@@ -1,0 +1,2594 @@
+{
+ "1": [
+  {
+   "q": "昨日、電車で財布を___。",
+   "a": "盗まれた",
+   "o": [
+    "盗ませた",
+    "盗まられた",
+    "盗まさせた"
+   ],
+   "es": "Ayer me robaron la cartera en el tren.",
+   "en": "Yesterday I had my wallet stolen on the train.",
+   "ees": "Pasiva (me pasó a mí): 盗む → 盗まれる. 盗ませた es causativa («hice que robara»); 盗まられた y 盗まさせた no existen.",
+   "een": "Passive (it happened to me): 盗む → 盗まれる. 盗ませた is causative («made someone steal»); 盗まられた and 盗まさせた don't exist."
+  },
+  {
+   "q": "子どもに嫌いな野菜を___のはよくない。",
+   "a": "食べさせる",
+   "o": [
+    "食べられる",
+    "食べさせられる",
+    "食べれる"
+   ],
+   "es": "No está bien obligar a los niños a comer verdura que no les gusta.",
+   "en": "It isn't good to make children eat vegetables they dislike.",
+   "ees": "Hacer que otro haga algo = causativa: 食べる → 食べさせる. 食べられる es pasiva/potencial y 食べさせられる es «ser obligado a comer».",
+   "een": "Making someone do something = causative: 食べる → 食べさせる. 食べられる is passive/potential and 食べさせられる means «be made to eat»."
+  },
+  {
+   "q": "雨に___、服がびしょびしょになった。",
+   "a": "降られて",
+   "o": [
+    "降らせて",
+    "降って",
+    "降られさせて"
+   ],
+   "es": "Me pilló la lluvia y se me empapó la ropa.",
+   "en": "I got caught in the rain and my clothes got soaked.",
+   "ees": "Pasiva de molestia: algo que te afecta negativamente, aunque el verbo sea intransitivo (雨に降られる).",
+   "een": "Passive of inconvenience: something that affects you badly, even with an intransitive verb (雨に降られる)."
+  },
+  {
+   "q": "すみません、少し休ま___ください。",
+   "a": "せて",
+   "o": [
+    "れて",
+    "されて",
+    "させられて"
+   ],
+   "es": "Perdone, déjeme descansar un poco, por favor.",
+   "en": "Excuse me, please let me rest a little.",
+   "ees": "Pedir permiso = causativa + てください: 休む → 休ませてください («déjeme descansar»).",
+   "een": "Asking permission = causative + てください: 休む → 休ませてください («let me rest»)."
+  },
+  {
+   "q": "昨日、先生に___。",
+   "a": "ほめられた",
+   "o": [
+    "ほめさせた",
+    "ほめれた",
+    "ほめさせられた"
+   ],
+   "es": "Ayer el profesor me elogió.",
+   "en": "Yesterday I was praised by my teacher.",
+   "ees": "Me lo hicieron a mí → pasiva: ほめる → ほめられる. ほめさせた = hice que elogiara; ほめれた es la forma coloquial mal construida del potencial.",
+   "een": "Done to me → passive: ほめる → ほめられる. ほめさせた = made someone praise; ほめれた is a sloppy colloquial potential.",
+   "t": "choose"
+  },
+  {
+   "q": "部長は新人に資料をコピー___。",
+   "a": "させた",
+   "o": [
+    "された",
+    "させられた",
+    "できた"
+   ],
+   "es": "El jefe hizo que el novato fotocopiara los documentos.",
+   "en": "The manager had the new employee copy the documents.",
+   "ees": "El jefe hace que otro lo haga → causativa: する → させる. された/させられた serían si el sujeto lo sufriera.",
+   "een": "The manager makes someone do it → causative: する → させる. された/させられた would mean the subject underwent it.",
+   "t": "choose"
+  }
+ ],
+ "2": [
+  {
+   "q": "もう十二時だ。早く寝___。",
+   "a": "なきゃ",
+   "o": [
+    "とく",
+    "ちゃう",
+    "なくて"
+   ],
+   "es": "Ya son las doce. Tengo que acostarme ya.",
+   "en": "It's already midnight. I have to go to bed.",
+   "ees": "～なきゃ = ～なければならない contraído («tengo que»). ～とく = hacer de antemano; ～ちゃう = acabar haciendo.",
+   "een": "～なきゃ = contracted ～なければならない («I have to»). ～とく = do in advance; ～ちゃう = end up doing."
+  },
+  {
+   "q": "お客さんが来る前に、部屋を片付け___。",
+   "a": "とく",
+   "o": [
+    "ちゃう",
+    "なきゃい",
+    "てく"
+   ],
+   "es": "Voy a ordenar la habitación antes de que venga la visita.",
+   "en": "I'll tidy the room before the guests come.",
+   "ees": "～ておく → ～とく: hacer algo como preparación.",
+   "een": "～ておく → ～とく: do something in preparation."
+  },
+  {
+   "q": "あ、ケーキを全部食べ___。",
+   "a": "ちゃった",
+   "o": [
+    "といた",
+    "なきゃった",
+    "てった"
+   ],
+   "es": "Ay, me he comido toda la tarta.",
+   "en": "Oops, I ate the whole cake.",
+   "ees": "～てしまった → ～ちゃった: acabar haciendo algo (a menudo con pesar).",
+   "een": "～てしまった → ～ちゃった: ended up doing something (often with regret)."
+  },
+  {
+   "q": "宿題、今日中にやら___。",
+   "a": "なきゃ",
+   "o": [
+    "とく",
+    "ちゃう",
+    "なくても"
+   ],
+   "es": "Tengo que hacer los deberes hoy.",
+   "en": "I've got to do my homework today.",
+   "ees": "なきゃ = tengo que. やっとく sería «lo dejo hecho» (con otra forma: やっとく), やらちゃう no existe.",
+   "een": "なきゃ = have to. やっとく would be «get it done in advance» (different form); やらちゃう doesn't exist.",
+   "t": "choose"
+  },
+  {
+   "q": "大事な書類を捨て___。",
+   "a": "ちゃった",
+   "o": [
+    "といた",
+    "なきゃった",
+    "てた"
+   ],
+   "es": "¡Tiré sin querer un documento importante!",
+   "en": "I accidentally threw away an important document!",
+   "ees": "Error lamentado → ～ちゃった (= てしまった).",
+   "een": "A regretted mistake → ～ちゃった (= てしまった).",
+   "t": "choose"
+  }
+ ],
+ "3": [
+  {
+   "q": "空が暗くなってきた。雨が降る___だ。",
+   "a": "みたい",
+   "o": [
+    "っぽい",
+    "らしさ",
+    "ぶり"
+   ],
+   "es": "El cielo se está oscureciendo. Parece que va a llover.",
+   "en": "The sky is getting dark. It looks like it's going to rain.",
+   "ees": "みたいだ = parece (por lo que veo), registro hablado. っぽい va con sustantivos/raíces (子どもっぽい).",
+   "een": "みたいだ = it seems (from what I see), spoken style. っぽい goes with nouns/stems (子どもっぽい)."
+  },
+  {
+   "q": "ニュースによると、来月から電気代が上がる___。",
+   "a": "らしい",
+   "o": [
+    "っぽい",
+    "みたいな",
+    "そうに"
+   ],
+   "es": "Según las noticias, la luz sube a partir del mes que viene.",
+   "en": "According to the news, electricity bills are going up next month.",
+   "ees": "らしい = según lo que he oído (información indirecta). Encaja con によると.",
+   "een": "らしい = from what I've heard (hearsay). It fits with によると."
+  },
+  {
+   "q": "彼はもう三十歳なのに、子ども___。",
+   "a": "っぽい",
+   "o": [
+    "らしさ",
+    "がち",
+    "ぶり"
+   ],
+   "es": "Ya tiene treinta años, pero es muy infantil.",
+   "en": "He's already thirty, but he's childish.",
+   "ees": "N + っぽい = tener rasgos de algo (crítico). 子どもらしい sería «propio de un niño» (positivo).",
+   "een": "N + っぽい = having traits of something (critical). 子どもらしい would be «typical of a child» (positive)."
+  },
+  {
+   "q": "彼女は最近、元気がない___。",
+   "a": "みたいだ",
+   "o": [
+    "っぽいだ",
+    "らしいだ",
+    "ようだだ"
+   ],
+   "es": "Parece que últimamente ella está desanimada.",
+   "en": "She seems a bit down lately.",
+   "ees": "ない + みたいだ. っぽい y らしい no llevan だ detrás.",
+   "een": "ない + みたいだ. っぽい and らしい aren't followed by だ.",
+   "t": "choose"
+  },
+  {
+   "q": "今日は春___暖かい日だ。",
+   "a": "らしい",
+   "o": [
+    "っぽさ",
+    "みたいに",
+    "そうな"
+   ],
+   "es": "Hoy es un día cálido, típico de primavera.",
+   "en": "It's a warm day, typical of spring.",
+   "ees": "N + らしい = típico de N, como debe ser.",
+   "een": "N + らしい = typical of N, as it should be.",
+   "t": "choose"
+  }
+ ],
+ "4": [
+  {
+   "q": "毎日野菜を食べる___しています。",
+   "a": "ように",
+   "o": [
+    "ことに",
+    "ために",
+    "ようと"
+   ],
+   "es": "Procuro comer verdura todos los días.",
+   "en": "I make a point of eating vegetables every day.",
+   "ees": "～ようにする = procurar hacer algo de forma habitual. ～ことにする = decidir.",
+   "een": "～ようにする = make an effort to do something regularly. ～ことにする = decide."
+  },
+  {
+   "q": "練習して、漢字が読める___なりました。",
+   "a": "ように",
+   "o": [
+    "ことに",
+    "そうに",
+    "ために"
+   ],
+   "es": "Practicando, he llegado a poder leer kanji.",
+   "en": "By practising, I became able to read kanji.",
+   "ees": "～ようになる = llegar a (cambio gradual de capacidad o hábito).",
+   "een": "～ようになる = come to (gradual change in ability or habit)."
+  },
+  {
+   "q": "後ろの人にも聞こえる___、大きな声で話してください。",
+   "a": "ように",
+   "o": [
+    "ために",
+    "ことに",
+    "そうに"
+   ],
+   "es": "Hable alto para que lo oigan también los de atrás.",
+   "en": "Please speak loudly so the people at the back can hear.",
+   "ees": "Con verbos potenciales o no voluntarios (聞こえる) la finalidad va con ように, no con ために.",
+   "een": "With potential or non-volitional verbs (聞こえる) purpose takes ように, not ために."
+  },
+  {
+   "q": "子どもが野菜を食べる___なった。",
+   "a": "ように",
+   "o": [
+    "ために",
+    "ことに",
+    "ようと"
+   ],
+   "es": "El niño ha empezado a comer verdura.",
+   "en": "My child has started eating vegetables.",
+   "ees": "Cambio de hábito → ～ようになる. ～ことになる = se decide.",
+   "een": "Change of habit → ～ようになる. ～ことになる = it's decided.",
+   "t": "choose"
+  },
+  {
+   "q": "忘れない___、メモしておこう。",
+   "a": "ように",
+   "o": [
+    "ことに",
+    "ところ",
+    "ばかり"
+   ],
+   "es": "Lo apuntaré para no olvidarlo.",
+   "en": "I'll write it down so I don't forget.",
+   "ees": "Finalidad con forma negativa o no voluntaria → ～ないように (para no…).",
+   "een": "Purpose with a negative or non-volitional verb → ～ないように (so as not to…).",
+   "t": "choose"
+  }
+ ],
+ "5": [
+  {
+   "q": "先生に、もっと早く来る___言われた。",
+   "a": "ように",
+   "o": [
+    "ために",
+    "ことを",
+    "そうに"
+   ],
+   "es": "El profesor me dijo que viniera más pronto.",
+   "en": "The teacher told me to come earlier.",
+   "ees": "Orden indirecta: verbo + ように言う.",
+   "een": "Indirect order: verb + ように言う."
+  },
+  {
+   "q": "試験に合格します___。",
+   "a": "ように",
+   "o": [
+    "ことに",
+    "そうに",
+    "ために"
+   ],
+   "es": "Ojalá apruebe el examen.",
+   "en": "I hope I pass the exam.",
+   "ees": "～ますように = deseo, como una plegaria.",
+   "een": "～ますように = a wish, like a prayer."
+  },
+  {
+   "q": "医者にタバコを___ように言われました。",
+   "a": "やめる",
+   "o": [
+    "やめた",
+    "やめて",
+    "やめよう"
+   ],
+   "es": "El médico me dijo que dejara de fumar.",
+   "en": "The doctor told me to quit smoking.",
+   "ees": "ように va tras la forma de diccionario (o ない): やめるように.",
+   "een": "ように follows the dictionary (or ない) form: やめるように."
+  },
+  {
+   "q": "部長に、明日までに報告書を出す___言われた。",
+   "a": "ように",
+   "o": [
+    "ために",
+    "ことを",
+    "ので"
+   ],
+   "es": "El jefe me dijo que entregara el informe antes de mañana.",
+   "en": "My boss told me to submit the report by tomorrow.",
+   "ees": "Orden indirecta → ～ように言われた.",
+   "een": "Indirect order → ～ように言われた.",
+   "t": "choose"
+  },
+  {
+   "q": "みんなが元気で過ごせ___。",
+   "a": "ますように",
+   "o": [
+    "ましょうに",
+    "ませように",
+    "たいように"
+   ],
+   "es": "Ojalá todos estén bien.",
+   "en": "May everyone stay well.",
+   "ees": "Deseo → ～ますように.",
+   "een": "A wish → ～ますように.",
+   "t": "choose"
+  }
+ ],
+ "6": [
+  {
+   "q": "来年、留学し___と思っています。",
+   "a": "よう",
+   "o": [
+    "そう",
+    "ろう",
+    "ように"
+   ],
+   "es": "Pienso estudiar en el extranjero el año que viene.",
+   "en": "I'm thinking of studying abroad next year.",
+   "ees": "Volitivo + と思う = tener intención. する → しよう.",
+   "een": "Volitional + と思う = intend to. する → しよう."
+  },
+  {
+   "q": "出かけ___としたとき、電話が鳴った。",
+   "a": "よう",
+   "o": [
+    "そう",
+    "ろう",
+    "ように"
+   ],
+   "es": "Justo cuando iba a salir, sonó el teléfono.",
+   "en": "Just as I was about to go out, the phone rang.",
+   "ees": "Volitivo + とする = estar a punto de / intentar. 出かける → 出かけよう.",
+   "een": "Volitional + とする = be about to / try to. 出かける → 出かけよう."
+  },
+  {
+   "q": "弟は何度言っても、部屋を掃除し___としない。",
+   "a": "よう",
+   "o": [
+    "そう",
+    "ろう",
+    "ように"
+   ],
+   "es": "Por mucho que se lo diga, mi hermano no quiere limpiar su cuarto.",
+   "en": "No matter how often I tell him, my brother won't clean his room.",
+   "ees": "～ようとしない = no tener intención de hacerlo (de otra persona).",
+   "een": "～ようとしない = refuse to / show no intention of doing (someone else)."
+  },
+  {
+   "q": "ドアを開けよう___が、鍵がかかっていた。",
+   "a": "とした",
+   "o": [
+    "とおり",
+    "とする",
+    "ことにした"
+   ],
+   "es": "Intenté abrir la puerta, pero estaba cerrada con llave.",
+   "en": "I tried to open the door, but it was locked.",
+   "ees": "～ようとした = intenté (pero no se pudo).",
+   "een": "～ようとした = tried to (but couldn't).",
+   "t": "choose"
+  },
+  {
+   "q": "将来、自分の店を開こ___と思っている。",
+   "a": "う",
+   "o": [
+    "よう",
+    "る",
+    "た"
+   ],
+   "es": "Pienso abrir mi propia tienda en el futuro.",
+   "en": "I'm thinking of opening my own shop in the future.",
+   "ees": "Volitivo godan: 開く → 開こう (-u → -ou).",
+   "een": "Godan volitional: 開く → 開こう (-u → -ou).",
+   "t": "choose"
+  }
+ ],
+ "7": [
+  {
+   "q": "弟はゲーム___して、全然勉強しない。",
+   "a": "ばかり",
+   "o": [
+    "さえ",
+    "こそ",
+    "しか"
+   ],
+   "es": "Mi hermano no hace más que jugar y no estudia nada.",
+   "en": "My brother does nothing but play games and never studies.",
+   "ees": "～ばかりする = no hacer otra cosa que (crítica). しか necesita negativo.",
+   "een": "～ばかりする = do nothing but (critical). しか needs a negative."
+  },
+  {
+   "q": "財布には百円___ない。",
+   "a": "しか",
+   "o": [
+    "だけ",
+    "ばかり",
+    "さえ"
+   ],
+   "es": "Solo tengo cien yenes en la cartera.",
+   "en": "I only have 100 yen in my wallet.",
+   "ees": "しか + negativo = solo (con sensación de poco). だけ va con afirmativo.",
+   "een": "しか + negative = only (feels like too little). だけ takes an affirmative."
+  },
+  {
+   "q": "忙しくて、水___飲む時間がなかった。",
+   "a": "さえ",
+   "o": [
+    "こそ",
+    "ばかり",
+    "だけ"
+   ],
+   "es": "Estaba tan ocupado que ni siquiera tuve tiempo de beber agua.",
+   "en": "I was so busy I didn't even have time to drink water.",
+   "ees": "さえ = incluso / ni siquiera (algo mínimo). こそ = precisamente (énfasis positivo).",
+   "een": "さえ = even / not even (something minimal). こそ = precisely (positive emphasis)."
+  },
+  {
+   "q": "「よろしくお願いします。」「こちら___よろしく。」",
+   "a": "こそ",
+   "o": [
+    "さえ",
+    "ばかり",
+    "しか"
+   ],
+   "es": "«Encantado.» «El gusto es mío.»",
+   "en": "«Nice to meet you.» «The pleasure is mine.»",
+   "ees": "こそ resalta: «yo soy quien debería decirlo».",
+   "een": "こそ emphasises: «I'm the one who should say it»."
+  },
+  {
+   "q": "子どもで___分かる問題だ。",
+   "a": "さえ",
+   "o": [
+    "こそ",
+    "ばかり",
+    "しか"
+   ],
+   "es": "Es un problema que hasta un niño entendería.",
+   "en": "Even a child could understand this problem.",
+   "ees": "さえ = incluso (algo extremo). しか necesita negativo.",
+   "een": "さえ = even (an extreme case). しか needs a negative.",
+   "t": "choose"
+  },
+  {
+   "q": "今度___絶対に勝つ。",
+   "a": "こそ",
+   "o": [
+    "さえ",
+    "しか",
+    "ばかり"
+   ],
+   "es": "Esta vez sí que voy a ganar.",
+   "en": "This time I'll definitely win.",
+   "ees": "こそ = precisamente esta vez (énfasis).",
+   "een": "こそ = this time for sure (emphasis).",
+   "t": "choose"
+  }
+ ],
+ "8": [
+  {
+   "q": "天気予報___、明日は晴れるそうだ。",
+   "a": "によれば",
+   "o": [
+    "に関して",
+    "について",
+    "によって"
+   ],
+   "es": "Según el pronóstico, mañana hará sol.",
+   "en": "According to the forecast, it will be sunny tomorrow.",
+   "ees": "によれば / によると = según (fuente). Suele acabar en そうだ o らしい.",
+   "een": "によれば / によると = according to (source). Usually ends in そうだ or らしい."
+  },
+  {
+   "q": "この町の歴史___調べています。",
+   "a": "について",
+   "o": [
+    "によれば",
+    "によって",
+    "にとって"
+   ],
+   "es": "Estoy investigando sobre la historia de esta ciudad.",
+   "en": "I'm researching the history of this town.",
+   "ees": "について = sobre / acerca de (tema).",
+   "een": "について = about (topic)."
+  },
+  {
+   "q": "この寺は千年前に有名な僧___建てられた。",
+   "a": "によって",
+   "o": [
+    "について",
+    "に関して",
+    "によれば"
+   ],
+   "es": "Este templo lo construyó hace mil años un monje famoso.",
+   "en": "This temple was built 1,000 years ago by a famous monk.",
+   "ees": "En pasiva, el autor de una obra se marca con によって.",
+   "een": "In the passive, the creator of a work is marked with によって."
+  },
+  {
+   "q": "この映画は実話___作られた。",
+   "a": "に基づいて",
+   "o": [
+    "について",
+    "によれば",
+    "にとって"
+   ],
+   "es": "Esta película se hizo basándose en hechos reales.",
+   "en": "This film was based on a true story.",
+   "ees": "に基づいて = basándose en. について = sobre (tema).",
+   "een": "に基づいて = based on. について = about (topic).",
+   "t": "choose"
+  },
+  {
+   "q": "新しい規則___、質問はありますか。",
+   "a": "に関して",
+   "o": [
+    "によって",
+    "によれば",
+    "にとって"
+   ],
+   "es": "¿Hay preguntas sobre las nuevas normas?",
+   "en": "Any questions about the new rules?",
+   "ees": "に関して = acerca de (formal, = について).",
+   "een": "に関して = regarding (formal, = について).",
+   "t": "choose"
+  }
+ ],
+ "9": [
+  {
+   "q": "この箱の重___は五キロです。",
+   "a": "さ",
+   "o": [
+    "み",
+    "の",
+    "こと"
+   ],
+   "es": "El peso de esta caja es de cinco kilos.",
+   "en": "This box weighs five kilos.",
+   "ees": "Adjetivo + さ = sustantivo medible (重さ = peso). み expresa una sensación (重み = peso emocional).",
+   "een": "Adjective + さ = measurable noun (重さ = weight). み expresses a feeling (重み = weightiness)."
+  },
+  {
+   "q": "週末の楽し___は、友達と食事をすることだ。",
+   "a": "み",
+   "o": [
+    "さ",
+    "の",
+    "こと"
+   ],
+   "es": "Lo que me hace ilusión del fin de semana es comer con amigos.",
+   "en": "What I look forward to at weekends is eating with friends.",
+   "ees": "楽しみ = ilusión, algo que esperas con ganas. 楽しさ = el grado de diversión.",
+   "een": "楽しみ = something you look forward to. 楽しさ = the degree of fun."
+  },
+  {
+   "q": "ピアノを弾く___が好きです。",
+   "a": "の",
+   "o": [
+    "さ",
+    "み",
+    "もの"
+   ],
+   "es": "Me gusta tocar el piano.",
+   "en": "I like playing the piano.",
+   "ees": "Verbo + の lo convierte en sustantivo (también こと). さ/み solo van con adjetivos.",
+   "een": "Verb + の turns it into a noun (also こと). さ/み only go with adjectives."
+  },
+  {
+   "q": "この川の深___は二メートルぐらいだ。",
+   "a": "さ",
+   "o": [
+    "み",
+    "の",
+    "こと"
+   ],
+   "es": "La profundidad de este río es de unos dos metros.",
+   "en": "This river is about two metres deep.",
+   "ees": "Medida → 深さ. 深み = profundidad emocional/de sabor.",
+   "een": "Measurement → 深さ. 深み = depth of feeling/flavour.",
+   "t": "choose"
+  },
+  {
+   "q": "子どもが外で遊んでいる___が見える。",
+   "a": "の",
+   "o": [
+    "こと",
+    "さ",
+    "もの"
+   ],
+   "es": "Se ve a los niños jugando fuera.",
+   "en": "I can see the children playing outside.",
+   "ees": "Con verbos de percepción (見える, 聞こえる) se nominaliza con の, no con こと.",
+   "een": "With perception verbs (見える, 聞こえる) nominalise with の, not こと.",
+   "t": "choose"
+  }
+ ],
+ "10": [
+  {
+   "q": "「さくら」___名前の店を知っていますか。",
+   "a": "という",
+   "o": [
+    "といった",
+    "というと",
+    "というより"
+   ],
+   "es": "¿Conoces una tienda que se llama «Sakura»?",
+   "en": "Do you know a shop called «Sakura»?",
+   "ees": "A + というN = una N llamada A.",
+   "een": "A + というN = an N called A."
+  },
+  {
+   "q": "寿司や天ぷら___日本料理が人気だ。",
+   "a": "といった",
+   "o": [
+    "という",
+    "というのは",
+    "といっても"
+   ],
+   "es": "La cocina japonesa como el sushi o el tempura es popular.",
+   "en": "Japanese food such as sushi and tempura is popular.",
+   "ees": "A や B といった N = N como A y B (ejemplos).",
+   "een": "A や B といった N = N such as A and B (examples)."
+  },
+  {
+   "q": "「ゆるキャラ」___、地方のマスコットのことです。",
+   "a": "というのは",
+   "o": [
+    "といった",
+    "という",
+    "といえば"
+   ],
+   "es": "«Yuru-kyara» quiere decir mascota regional.",
+   "en": "«Yuru-kyara» means a regional mascot.",
+   "ees": "A というのは B のことだ = A significa B (definición).",
+   "een": "A というのは B のことだ = A means B (definition)."
+  },
+  {
+   "q": "「花見」___のは、桜を見て楽しむことです。",
+   "a": "という",
+   "o": [
+    "といった",
+    "といえば",
+    "というより"
+   ],
+   "es": "«Hanami» significa disfrutar viendo los cerezos.",
+   "en": "«Hanami» means enjoying the cherry blossoms.",
+   "ees": "A というのは = A significa (definición).",
+   "een": "A というのは = A means (definition).",
+   "t": "choose"
+  },
+  {
+   "q": "これは___意味ですか。",
+   "a": "どういう",
+   "o": [
+    "どんなに",
+    "どう",
+    "どれ"
+   ],
+   "es": "¿Qué significa esto?",
+   "en": "What does this mean?",
+   "ees": "どういう + N = qué tipo de / qué (pregunta por contenido).",
+   "een": "どういう + noun = what kind of / what.",
+   "t": "choose"
+  }
+ ],
+ "11": [
+  {
+   "q": "彼は歌手___、むしろ俳優として有名だ。",
+   "a": "というより",
+   "o": [
+    "といえば",
+    "といっても",
+    "という"
+   ],
+   "es": "Más que cantante, es famoso como actor.",
+   "en": "He's famous more as an actor than as a singer.",
+   "ees": "A というより B = más que A, B (corrección de la descripción).",
+   "een": "A というより B = B rather than A (correcting the description)."
+  },
+  {
+   "q": "京都___、やっぱり古いお寺ですね。",
+   "a": "といえば",
+   "o": [
+    "というより",
+    "といっても",
+    "として"
+   ],
+   "es": "Hablando de Kioto, lo típico son los templos antiguos.",
+   "en": "Speaking of Kyoto, the old temples come to mind.",
+   "ees": "A といえば = hablando de A (lo primero que viene a la mente).",
+   "een": "A といえば = speaking of A (what first comes to mind)."
+  },
+  {
+   "q": "料理ができる___、カレーしか作れません。",
+   "a": "といっても",
+   "o": [
+    "といえば",
+    "というより",
+    "として"
+   ],
+   "es": "Aunque digo que sé cocinar, solo sé hacer curry.",
+   "en": "I say I can cook, but I can only make curry.",
+   "ees": "といっても = aunque se diga que…, en realidad es poco.",
+   "een": "といっても = even though I say…, it's really not much."
+  },
+  {
+   "q": "夏___、やっぱりかき氷だね。",
+   "a": "といえば",
+   "o": [
+    "というより",
+    "といっても",
+    "として"
+   ],
+   "es": "Hablando del verano, lo típico es el granizado.",
+   "en": "Speaking of summer, shaved ice is a must.",
+   "ees": "といえば = hablando de (asociación).",
+   "een": "といえば = speaking of (association).",
+   "t": "choose"
+  },
+  {
+   "q": "休み___、半日だけです。",
+   "a": "といっても",
+   "o": [
+    "といえば",
+    "というより",
+    "として"
+   ],
+   "es": "Aunque digo que tengo libre, es solo medio día.",
+   "en": "I say I'm off, but it's only half a day.",
+   "ees": "といっても = aunque se diga, en realidad es poco.",
+   "een": "といっても = though I say so, it's actually little.",
+   "t": "choose"
+  }
+ ],
+ "12": [
+  {
+   "q": "この服、着て___。似合うと思うよ。",
+   "a": "ごらん",
+   "o": [
+    "くださる",
+    "みろう",
+    "おる"
+   ],
+   "es": "Pruébate esta ropa, a ver. Creo que te queda bien.",
+   "en": "Try this on and see. I think it'll suit you.",
+   "ees": "～てごらん = intenta hacerlo y verás (a alguien de menor rango o niños).",
+   "een": "～てごらん = try it and see (to someone younger or of lower status)."
+  },
+  {
+   "q": "母に「夜遅く出かける___」と言われた。",
+   "a": "な",
+   "o": [
+    "ね",
+    "よ",
+    "か"
+   ],
+   "es": "Mi madre me dijo: «No salgas tarde por la noche».",
+   "en": "My mother told me, «Don't go out late at night».",
+   "ees": "Diccionario + な = prohibición directa («no hagas»).",
+   "een": "Dictionary form + な = direct prohibition («don't»)."
+  },
+  {
+   "q": "友達に宿題を手伝って___と頼まれた。",
+   "a": "くれ",
+   "o": [
+    "あげ",
+    "もらう",
+    "くる"
+   ],
+   "es": "Un amigo me pidió que le ayudara con los deberes.",
+   "en": "A friend asked me to help with his homework.",
+   "ees": "Petición citada: ～てくれと頼まれた (él dijo «ayúdame»).",
+   "een": "Reported request: ～てくれと頼まれた (he said «help me»)."
+  },
+  {
+   "q": "ちょっとこれを食べて___。おいしいよ。",
+   "a": "ごらん",
+   "o": [
+    "くださる",
+    "いらっしゃい",
+    "みろう"
+   ],
+   "es": "Prueba esto, a ver. Está rico.",
+   "en": "Try this and see. It's tasty.",
+   "ees": "～てごらん = prueba a hacerlo (a niños/inferiores).",
+   "een": "～てごらん = try it (to kids/juniors).",
+   "t": "choose"
+  },
+  {
+   "q": "先生に「廊下で走る___」と注意された。",
+   "a": "な",
+   "o": [
+    "ね",
+    "の",
+    "よ"
+   ],
+   "es": "El profesor me advirtió: «No corras por el pasillo».",
+   "en": "The teacher warned me: «Don't run in the corridor».",
+   "ees": "V-dicc. + な = prohibición.",
+   "een": "Dictionary form + な = prohibition.",
+   "t": "choose"
+  }
+ ],
+ "13": [
+  {
+   "q": "いくら練習し___、うまくならない。",
+   "a": "ても",
+   "o": [
+    "たら",
+    "たり",
+    "ずに"
+   ],
+   "es": "Por mucho que practique, no mejoro.",
+   "en": "No matter how much I practise, I don't improve.",
+   "ees": "いくら～ても = por mucho que.",
+   "een": "いくら～ても = no matter how much."
+  },
+  {
+   "q": "朝ご飯を食べ___、学校へ行った。",
+   "a": "ずに",
+   "o": [
+    "なくて",
+    "ても",
+    "たり"
+   ],
+   "es": "Fui a la escuela sin desayunar.",
+   "en": "I went to school without eating breakfast.",
+   "ees": "～ずに = sin hacer (más formal que ～ないで). 食べる → 食べずに.",
+   "een": "～ずに = without doing (more formal than ～ないで). 食べる → 食べずに."
+  },
+  {
+   "q": "だれに聞い___、答えはわからなかった。",
+   "a": "ても",
+   "o": [
+    "たら",
+    "たり",
+    "ずに"
+   ],
+   "es": "Le preguntara a quien le preguntara, nadie sabía la respuesta.",
+   "en": "Whoever I asked, nobody knew the answer.",
+   "ees": "Interrogativo + ～ても = sea quien/lo que sea.",
+   "een": "Question word + ～ても = whoever/whatever."
+  },
+  {
+   "q": "どんなに急い___、間に合わないだろう。",
+   "a": "でも",
+   "o": [
+    "だら",
+    "で",
+    "ずに"
+   ],
+   "es": "Por mucha prisa que nos demos, no llegaremos.",
+   "en": "However much we hurry, we won't make it.",
+   "ees": "どんなに～ても; 急ぐ → 急いでも.",
+   "een": "どんなに～ても; 急ぐ → 急いでも.",
+   "t": "choose"
+  },
+  {
+   "q": "彼は何も言わ___帰ってしまった。",
+   "a": "ずに",
+   "o": [
+    "なくて",
+    "ないでも",
+    "ずで"
+   ],
+   "es": "Se fue sin decir nada.",
+   "en": "He left without saying anything.",
+   "ees": "～ずに = sin (hacer). 言う → 言わずに.",
+   "een": "～ずに = without (doing). 言う → 言わずに.",
+   "t": "choose"
+  }
+ ],
+ "14": [
+  {
+   "q": "通訳___、国際会議に参加した。",
+   "a": "として",
+   "o": [
+    "にしては",
+    "にしても",
+    "としたら"
+   ],
+   "es": "Participé en la conferencia internacional como intérprete.",
+   "en": "I took part in the international conference as an interpreter.",
+   "ees": "として = en calidad de, como.",
+   "een": "として = in the capacity of, as."
+  },
+  {
+   "q": "初めて作った___、このケーキはおいしい。",
+   "a": "にしては",
+   "o": [
+    "として",
+    "としたら",
+    "にとって"
+   ],
+   "es": "Para ser la primera vez que lo hace, este pastel está bueno.",
+   "en": "For a first attempt, this cake is delicious.",
+   "ees": "にしては = para ser (resultado inesperado respecto a lo normal).",
+   "een": "にしては = for (a result unexpected compared to the norm)."
+  },
+  {
+   "q": "もし宝くじが当たった___、何に使いますか。",
+   "a": "としたら",
+   "o": [
+    "にしては",
+    "として",
+    "にしても"
+   ],
+   "es": "Si te tocara la lotería, ¿en qué lo gastarías?",
+   "en": "If you won the lottery, what would you spend it on?",
+   "ees": "としたら / とすれば = suponiendo que (hipótesis).",
+   "een": "としたら / とすれば = supposing (hypothesis)."
+  },
+  {
+   "q": "彼は日本人___、漢字をよく知らない。",
+   "a": "にしては",
+   "o": [
+    "として",
+    "としたら",
+    "にとって"
+   ],
+   "es": "Para ser japonés, no sabe muchos kanji.",
+   "en": "For a Japanese person, he doesn't know many kanji.",
+   "ees": "にしては = para ser (contradice lo esperado).",
+   "een": "にしては = for (contrary to expectation).",
+   "t": "choose"
+  },
+  {
+   "q": "たとえ冗談___、言っていいことと悪いことがある。",
+   "a": "にしても",
+   "o": [
+    "にしては",
+    "として",
+    "にとって"
+   ],
+   "es": "Aunque sea en broma, hay cosas que no se dicen.",
+   "en": "Even as a joke, some things shouldn't be said.",
+   "ees": "にしても = aunque sea (concesión).",
+   "een": "にしても = even if it's (concession).",
+   "t": "choose"
+  }
+ ],
+ "15": [
+  {
+   "q": "電話をかける___でしたが、忘れてしまいました。",
+   "a": "つもり",
+   "o": [
+    "はず",
+    "べき",
+    "もの"
+   ],
+   "es": "Tenía intención de llamar, pero se me olvidó.",
+   "en": "I meant to call, but I forgot.",
+   "ees": "つもりだった = tenía la intención (y no se hizo). はず = debería (expectativa lógica).",
+   "een": "つもりだった = I meant to (and didn't). はず = should (logical expectation)."
+  },
+  {
+   "q": "荷物は昨日出したから、今日着く___だ。",
+   "a": "はず",
+   "o": [
+    "つもり",
+    "べき",
+    "もの"
+   ],
+   "es": "Envié el paquete ayer, así que debería llegar hoy.",
+   "en": "I sent the parcel yesterday, so it should arrive today.",
+   "ees": "はずだ = debería (deducción lógica). べきだ = deber moral.",
+   "een": "はずだ = should (logical deduction). べきだ = moral duty."
+  },
+  {
+   "q": "約束は守る___だ。",
+   "a": "べき",
+   "o": [
+    "はず",
+    "つもり",
+    "わけ"
+   ],
+   "es": "Las promesas hay que cumplirlas.",
+   "en": "Promises should be kept.",
+   "ees": "べきだ = lo correcto es, deber moral.",
+   "een": "べきだ = the right thing to do, moral obligation."
+  },
+  {
+   "q": "若いころは、よく徹夜した___だ。",
+   "a": "もの",
+   "o": [
+    "はず",
+    "べき",
+    "つもり"
+   ],
+   "es": "De joven solía pasar la noche en vela.",
+   "en": "When I was young, I often stayed up all night.",
+   "ees": "～たものだ = solía (nostalgia).",
+   "een": "～たものだ = used to (nostalgia).",
+   "t": "choose"
+  },
+  {
+   "q": "子どもは早く寝る___だ。",
+   "a": "べき",
+   "o": [
+    "はず",
+    "つもり",
+    "わけ"
+   ],
+   "es": "Los niños deberían acostarse pronto.",
+   "en": "Children should go to bed early.",
+   "ees": "べきだ = deber (opinión, norma). はずだ = debería (deducción).",
+   "een": "べきだ = should (norm, opinion). はずだ = ought to (deduction).",
+   "t": "choose"
+  }
+ ],
+ "16": [
+  {
+   "q": "郵便局へ行く___、切手を買ってきてくれる？",
+   "a": "ついでに",
+   "o": [
+    "たびに",
+    "とたん",
+    "最中に"
+   ],
+   "es": "Ya que vas a correos, ¿me compras sellos?",
+   "en": "While you're at the post office, could you buy me some stamps?",
+   "ees": "ついでに = aprovechando que haces otra cosa.",
+   "een": "ついでに = while you're at it, taking the opportunity."
+  },
+  {
+   "q": "この写真を見る___、子どものころを思い出す。",
+   "a": "たびに",
+   "o": [
+    "ついでに",
+    "とたん",
+    "最中に"
+   ],
+   "es": "Cada vez que veo esta foto me acuerdo de mi infancia.",
+   "en": "Every time I see this photo I remember my childhood.",
+   "ees": "たびに = cada vez que.",
+   "een": "たびに = every time."
+  },
+  {
+   "q": "ドアを開けた___、猫が飛び出した。",
+   "a": "とたん",
+   "o": [
+    "たびに",
+    "ついでに",
+    "最中"
+   ],
+   "es": "Nada más abrir la puerta, salió el gato disparado.",
+   "en": "The moment I opened the door, the cat dashed out.",
+   "ees": "た形 + とたん（に） = justo en el momento en que (algo inesperado).",
+   "een": "た-form + とたん（に） = the moment that (something unexpected)."
+  },
+  {
+   "q": "会議の___に電話が鳴った。",
+   "a": "最中",
+   "o": [
+    "たび",
+    "ついで",
+    "とたん"
+   ],
+   "es": "El teléfono sonó en plena reunión.",
+   "en": "The phone rang in the middle of the meeting.",
+   "ees": "N の最中に = en pleno, justo durante.",
+   "een": "N の最中に = right in the middle of.",
+   "t": "choose"
+  },
+  {
+   "q": "ふるさとに帰る___、友達に会う。",
+   "a": "たびに",
+   "o": [
+    "最中に",
+    "とたんに",
+    "ついで"
+   ],
+   "es": "Cada vez que vuelvo a mi pueblo, veo a mis amigos.",
+   "en": "Every time I go home, I see my friends.",
+   "ees": "たびに = cada vez que.",
+   "een": "たびに = every time.",
+   "t": "choose"
+  }
+ ],
+ "17": [
+  {
+   "q": "説明書に書いてある___に組み立ててください。",
+   "a": "とおり",
+   "o": [
+    "まま",
+    "きり",
+    "っぱなし"
+   ],
+   "es": "Móntelo tal como pone en las instrucciones.",
+   "en": "Please assemble it exactly as written in the manual.",
+   "ees": "とおり = tal como, exactamente igual que.",
+   "een": "とおり = exactly as."
+  },
+  {
+   "q": "靴を履いた___、部屋に入らないでください。",
+   "a": "まま",
+   "o": [
+    "とおり",
+    "きり",
+    "ついで"
+   ],
+   "es": "No entre en la habitación con los zapatos puestos.",
+   "en": "Please don't enter the room with your shoes on.",
+   "ees": "た形 + まま = en el mismo estado, sin cambiarlo.",
+   "een": "た-form + まま = in the same state, unchanged."
+  },
+  {
+   "q": "窓を開け___にして出かけてしまった。",
+   "a": "っぱなし",
+   "o": [
+    "まま",
+    "とおり",
+    "ずつ"
+   ],
+   "es": "Me fui dejando la ventana abierta.",
+   "en": "I went out leaving the window open.",
+   "ees": "Raíz + っぱなし = dejar algo hecho sin terminar/cerrar (negligencia).",
+   "een": "Stem + っぱなし = leave something as it is (carelessly)."
+  },
+  {
+   "q": "彼は朝出かけた___、まだ帰ってこない。",
+   "a": "きり",
+   "o": [
+    "まま",
+    "とおり",
+    "っぱなし"
+   ],
+   "es": "Salió por la mañana y no ha vuelto todavía.",
+   "en": "He went out this morning and hasn't come back yet.",
+   "ees": "～たきり = desde entonces nada más.",
+   "een": "～たきり = and since then, nothing.",
+   "t": "choose"
+  },
+  {
+   "q": "レシピの___に作ったら、おいしくできた。",
+   "a": "とおり",
+   "o": [
+    "まま",
+    "きり",
+    "っぱなし"
+   ],
+   "es": "Lo hice tal cual la receta y salió rico.",
+   "en": "I made it exactly as the recipe said and it turned out well.",
+   "ees": "N のとおり = tal como.",
+   "een": "N のとおり = exactly as.",
+   "t": "choose"
+  }
+ ],
+ "18": [
+  {
+   "q": "子どもが注射を怖___いる。",
+   "a": "がって",
+   "o": [
+    "くて",
+    "そうで",
+    "らしくて"
+   ],
+   "es": "El niño tiene miedo de la inyección.",
+   "en": "The child is scared of the injection.",
+   "ees": "Para sentimientos de otra persona: adjetivo + がる (怖い → 怖がる).",
+   "een": "For someone else's feelings: adjective + がる (怖い → 怖がる)."
+  },
+  {
+   "q": "両親には健康でいて___。",
+   "a": "ほしい",
+   "o": [
+    "たい",
+    "ほしがる",
+    "もらう"
+   ],
+   "es": "Quiero que mis padres sigan sanos.",
+   "en": "I want my parents to stay healthy.",
+   "ees": "～てほしい = querer que otro haga/sea algo. ～たい es querer hacerlo uno mismo.",
+   "een": "～てほしい = want someone else to do/be something. ～たい is wanting to do it yourself."
+  },
+  {
+   "q": "話を聞いていない___をしたが、本当は全部聞いていた。",
+   "a": "ふり",
+   "o": [
+    "まま",
+    "とおり",
+    "ため"
+   ],
+   "es": "Fingí que no escuchaba, pero en realidad lo oí todo.",
+   "en": "I pretended not to listen, but I actually heard everything.",
+   "ees": "～ふりをする = fingir.",
+   "een": "～ふりをする = pretend."
+  },
+  {
+   "q": "弟は新しいゲームを欲し___いる。",
+   "a": "がって",
+   "o": [
+    "くて",
+    "そうで",
+    "たがって"
+   ],
+   "es": "Mi hermano quiere el videojuego nuevo.",
+   "en": "My brother wants the new game.",
+   "ees": "Deseo de otra persona: 欲しい → 欲しがる.",
+   "een": "Someone else's desire: 欲しい → 欲しがる.",
+   "t": "choose"
+  },
+  {
+   "q": "彼は寝た___をしていたが、本当は起きていた。",
+   "a": "ふり",
+   "o": [
+    "まま",
+    "ところ",
+    "とおり"
+   ],
+   "es": "Fingía estar dormido, pero en realidad estaba despierto.",
+   "en": "He pretended to be asleep, but he was actually awake.",
+   "ees": "～ふりをする = fingir.",
+   "een": "～ふりをする = pretend.",
+   "t": "choose"
+  }
+ ],
+ "19": [
+  {
+   "q": "この本は子ども___少し難しいかもしれない。",
+   "a": "にとって",
+   "o": [
+    "について",
+    "によって",
+    "に対して"
+   ],
+   "es": "Este libro quizá sea un poco difícil para un niño.",
+   "en": "This book may be a little difficult for children.",
+   "ees": "にとって = para (desde el punto de vista de alguien) con juicios como 難しい, 大切.",
+   "een": "にとって = for (from someone's point of view) with judgements like 難しい, 大切."
+  },
+  {
+   "q": "この店は値段が安い___、料理がおいしい。",
+   "a": "わりには",
+   "o": [
+    "くせに",
+    "おかげで",
+    "せいで"
+   ],
+   "es": "Para lo barato que es, en este restaurante se come bien.",
+   "en": "Considering how cheap it is, the food here is good.",
+   "ees": "わりには = para lo que cabría esperar (sorpresa positiva o negativa). くせに es reproche.",
+   "een": "わりには = considering (better/worse than expected). くせに is a reproach."
+  },
+  {
+   "q": "知っている___、教えてくれなかった。",
+   "a": "くせに",
+   "o": [
+    "わりには",
+    "おかげで",
+    "ついでに"
+   ],
+   "es": "¡Lo sabía y no me lo dijo!",
+   "en": "He knew, yet he didn't tell me!",
+   "ees": "くせに = aun siendo/sabiendo… (crítica, fastidio hacia otra persona).",
+   "een": "くせに = even though… (criticism, annoyance at someone)."
+  },
+  {
+   "q": "子どもの___に、えらそうなことを言うな。",
+   "a": "くせ",
+   "o": [
+    "わり",
+    "おかげ",
+    "かわり"
+   ],
+   "es": "¡Siendo un crío, no hables con tanta arrogancia!",
+   "en": "You're just a kid, don't talk so big!",
+   "ees": "N のくせに = siendo N (y aun así…), reproche.",
+   "een": "N のくせに = even though you're N, reproach.",
+   "t": "choose"
+  },
+  {
+   "q": "宿題___、やりたくない。",
+   "a": "なんか",
+   "o": [
+    "にとって",
+    "わりには",
+    "くせに"
+   ],
+   "es": "Los deberes y esas cosas, no me apetece hacerlos.",
+   "en": "I don't want to do homework or anything like that.",
+   "ees": "なんか = cosas como (desprecio o modestia).",
+   "een": "なんか = things like (dismissive or modest).",
+   "t": "choose"
+  }
+ ],
+ "20": [
+  {
+   "q": "先生の___、試験に合格できました。",
+   "a": "おかげで",
+   "o": [
+    "せいで",
+    "くせに",
+    "かわりに"
+   ],
+   "es": "Gracias al profesor, aprobé el examen.",
+   "en": "Thanks to my teacher, I passed the exam.",
+   "ees": "おかげで = gracias a (resultado bueno). せいで = por culpa de (malo).",
+   "een": "おかげで = thanks to (good result). せいで = because of (bad result)."
+  },
+  {
+   "q": "雪の___、電車が止まってしまった。",
+   "a": "せいで",
+   "o": [
+    "おかげで",
+    "かわりに",
+    "くせに"
+   ],
+   "es": "Por culpa de la nieve, se pararon los trenes.",
+   "en": "Because of the snow, the trains stopped.",
+   "ees": "Resultado negativo → せいで.",
+   "een": "Negative result → せいで."
+  },
+  {
+   "q": "病気の部長に___、田中さんが会議に出た。",
+   "a": "かわって",
+   "o": [
+    "とって",
+    "よって",
+    "対して"
+   ],
+   "es": "Tanaka fue a la reunión en lugar del jefe, que estaba enfermo.",
+   "en": "Tanaka attended the meeting in place of the sick manager.",
+   "ees": "Nにかわって = en lugar de N, sustituyéndole.",
+   "een": "Nにかわって = in place of N, substituting."
+  },
+  {
+   "q": "肉の___に魚を使ってもいい。",
+   "a": "かわり",
+   "o": [
+    "おかげ",
+    "せい",
+    "くせ"
+   ],
+   "es": "Puedes usar pescado en lugar de carne.",
+   "en": "You can use fish instead of meat.",
+   "ees": "N のかわりに = en lugar de N.",
+   "een": "N のかわりに = instead of N.",
+   "t": "choose"
+  },
+  {
+   "q": "君の___で、パーティーが楽しくなった。",
+   "a": "おかげ",
+   "o": [
+    "せい",
+    "かわり",
+    "くせ"
+   ],
+   "es": "Gracias a ti, la fiesta fue divertida.",
+   "en": "Thanks to you, the party was fun.",
+   "ees": "Resultado positivo → おかげで.",
+   "een": "Positive result → おかげで.",
+   "t": "choose"
+  }
+ ],
+ "21": [
+  {
+   "q": "日本語は勉強すれ___するほど面白くなる。",
+   "a": "ば",
+   "o": [
+    "たら",
+    "と",
+    "て"
+   ],
+   "es": "Cuanto más estudias japonés, más interesante se vuelve.",
+   "en": "The more you study Japanese, the more interesting it gets.",
+   "ees": "～ば～ほど = cuanto más…, más…: すれば するほど.",
+   "een": "～ば～ほど = the more…, the more…: すれば するほど."
+  },
+  {
+   "q": "疲れて、もう一歩も歩けない___だ。",
+   "a": "くらい",
+   "o": [
+    "ばかり",
+    "しか",
+    "さえ"
+   ],
+   "es": "Estoy tan cansado que no puedo dar ni un paso más.",
+   "en": "I'm so tired I can't take another step.",
+   "ees": "くらい／ほど = hasta el punto de (grado).",
+   "een": "くらい／ほど = to the extent that (degree)."
+  },
+  {
+   "q": "母___料理が上手な人はいない。",
+   "a": "ほど",
+   "o": [
+    "までに",
+    "だけ",
+    "しか"
+   ],
+   "es": "No hay nadie que cocine tan bien como mi madre.",
+   "en": "Nobody cooks as well as my mother.",
+   "ees": "N ほど～人はいない = no hay nadie tan… como N.",
+   "een": "N ほど～人はいない = there's nobody as… as N."
+  },
+  {
+   "q": "考えれ___考えるほど、分からなくなる。",
+   "a": "ば",
+   "o": [
+    "たら",
+    "と",
+    "ても"
+   ],
+   "es": "Cuanto más lo pienso, menos lo entiendo.",
+   "en": "The more I think about it, the less I understand.",
+   "ees": "～ば～ほど: 考える → 考えれば.",
+   "een": "～ば～ほど: 考える → 考えれば.",
+   "t": "choose"
+  },
+  {
+   "q": "お腹が痛くて、立てない___だった。",
+   "a": "ほど",
+   "o": [
+    "しか",
+    "ばかり",
+    "さえ"
+   ],
+   "es": "Me dolía tanto la barriga que no me podía levantar.",
+   "en": "My stomach hurt so much I couldn't stand.",
+   "ees": "～ほど = hasta el punto de.",
+   "een": "～ほど = to the point that.",
+   "t": "choose"
+  }
+ ],
+ "22": [
+  {
+   "q": "簡単な手術だから、心配する___はないよ。",
+   "a": "こと",
+   "o": [
+    "もの",
+    "わけ",
+    "はず"
+   ],
+   "es": "Es una operación sencilla, no hace falta que te preocupes.",
+   "en": "It's a simple operation, there's no need to worry.",
+   "ees": "～ことはない = no hace falta.",
+   "een": "～ことはない = there's no need to."
+  },
+  {
+   "q": "天気予報によると、明日は雨だという___だ。",
+   "a": "こと",
+   "o": [
+    "もの",
+    "はず",
+    "つもり"
+   ],
+   "es": "Según el pronóstico, dicen que mañana llueve.",
+   "en": "According to the forecast, it'll rain tomorrow.",
+   "ees": "～ということだ = dicen que (información transmitida).",
+   "een": "～ということだ = I hear that (reported information)."
+  },
+  {
+   "q": "合格したいなら、毎日復習する___だ。",
+   "a": "こと",
+   "o": [
+    "もの",
+    "わけ",
+    "ところ"
+   ],
+   "es": "Si quieres aprobar, lo que tienes que hacer es repasar cada día.",
+   "en": "If you want to pass, you should review every day.",
+   "ees": "Diccionario + ことだ = consejo: lo mejor es…",
+   "een": "Dictionary form + ことだ = advice: the best thing is to…"
+  },
+  {
+   "q": "合格できたら、どんなにうれしい___。",
+   "a": "ことか",
+   "o": [
+    "ものだ",
+    "わけか",
+    "ことだ"
+   ],
+   "es": "¡Qué feliz sería si aprobara!",
+   "en": "How happy I'd be if I passed!",
+   "ees": "どんなに～ことか = ¡cuánto…! (exclamación).",
+   "een": "どんなに～ことか = how very…! (exclamation).",
+   "t": "choose"
+  },
+  {
+   "q": "まだ時間があるから、急ぐ___。",
+   "a": "ことはない",
+   "o": [
+    "わけがない",
+    "はずがない",
+    "ものではない"
+   ],
+   "es": "Aún hay tiempo, no hace falta correr.",
+   "en": "There's still time; no need to hurry.",
+   "ees": "～ことはない = no hace falta.",
+   "een": "～ことはない = there's no need.",
+   "t": "choose"
+  }
+ ],
+ "23": [
+  {
+   "q": "あの人の名前、何だった___。",
+   "a": "っけ",
+   "o": [
+    "もん",
+    "わけ",
+    "こそ"
+   ],
+   "es": "¿Cómo se llamaba esa persona?",
+   "en": "What was that person's name again?",
+   "ees": "～っけ = pregunta para recordar algo que se sabía.",
+   "een": "～っけ = asking to recall something you once knew."
+  },
+  {
+   "q": "終電がない。歩いて帰る___。",
+   "a": "しかない",
+   "o": [
+    "ことはない",
+    "わけがない",
+    "はずがない"
+   ],
+   "es": "No hay último tren. No queda más remedio que volver andando.",
+   "en": "There's no last train. I have no choice but to walk home.",
+   "ees": "～しかない = no queda otra opción.",
+   "een": "～しかない = there's no other option."
+  },
+  {
+   "q": "田中さん、来月結婚するんだ___。",
+   "a": "って",
+   "o": [
+    "っけ",
+    "もん",
+    "ばかり"
+   ],
+   "es": "Dicen que Tanaka se casa el mes que viene.",
+   "en": "I hear Tanaka is getting married next month.",
+   "ees": "～んだって = he oído que (coloquial).",
+   "een": "～んだって = I heard that (casual)."
+  },
+  {
+   "q": "会議は何時からだった___。",
+   "a": "っけ",
+   "o": [
+    "って",
+    "もん",
+    "わ"
+   ],
+   "es": "¿A qué hora era la reunión?",
+   "en": "What time was the meeting again?",
+   "ees": "～っけ = pregunta para recordar.",
+   "een": "～っけ = asking to recall.",
+   "t": "choose"
+  },
+  {
+   "q": "だって、まだ子どもなんだ___。",
+   "a": "もん",
+   "o": [
+    "っけ",
+    "って",
+    "しか"
+   ],
+   "es": "¡Es que todavía es un niño!",
+   "en": "Well, he's still a kid!",
+   "ees": "だって～もん = es que (excusa, coloquial).",
+   "een": "だって～もん = but… (excuse, casual).",
+   "t": "choose"
+  }
+ ],
+ "24": [
+  {
+   "q": "彼は母の弟、___私のおじです。",
+   "a": "つまり",
+   "o": [
+    "ところが",
+    "それとも",
+    "ところで"
+   ],
+   "es": "Es el hermano de mi madre, o sea, mi tío.",
+   "en": "He's my mother's brother, in other words, my uncle.",
+   "ees": "つまり = es decir, reformula.",
+   "een": "つまり = in other words, rephrasing."
+  },
+  {
+   "q": "大雪が降った。___、学校は休みになった。",
+   "a": "そのため",
+   "o": [
+    "なぜなら",
+    "ところが",
+    "つまり"
+   ],
+   "es": "Nevó mucho. Por eso cerraron la escuela.",
+   "en": "It snowed heavily. Because of that, school was closed.",
+   "ees": "そのため = por eso (causa → consecuencia). なぜなら introduce la causa.",
+   "een": "そのため = because of that (cause → effect). なぜなら introduces the cause."
+  },
+  {
+   "q": "今日は休みます。なぜなら、熱がある___。",
+   "a": "からです",
+   "o": [
+    "のにです",
+    "ばかりです",
+    "ところです"
+   ],
+   "es": "Hoy falto. Porque tengo fiebre.",
+   "en": "I'm taking today off. Because I have a fever.",
+   "ees": "なぜなら～からだ: la frase con なぜなら se cierra con からだ.",
+   "een": "なぜなら～からだ: a sentence with なぜなら ends in からだ."
+  },
+  {
+   "q": "毎日練習した。___、試合に勝てた。",
+   "a": "その結果",
+   "o": [
+    "なぜなら",
+    "つまり",
+    "ところが"
+   ],
+   "es": "Entrené cada día. Como resultado, gané el partido.",
+   "en": "I practised every day. As a result, I won the match.",
+   "ees": "その結果 = como resultado.",
+   "een": "その結果 = as a result.",
+   "t": "choose"
+  },
+  {
+   "q": "来られない、___参加しないということですね。",
+   "a": "つまり",
+   "o": [
+    "そのため",
+    "その結果",
+    "なぜなら"
+   ],
+   "es": "No puedes venir; o sea, que no participas.",
+   "en": "You can't come — in other words, you won't take part.",
+   "ees": "つまり = es decir.",
+   "een": "つまり = in other words.",
+   "t": "choose"
+  }
+ ],
+ "25": [
+  {
+   "q": "この歌は日本___、海外でも人気がある。",
+   "a": "はもちろん",
+   "o": [
+    "に比べて",
+    "に対して",
+    "について"
+   ],
+   "es": "Esta canción es popular no solo en Japón, sino también en el extranjero.",
+   "en": "This song is popular abroad, not to mention in Japan.",
+   "ees": "A はもちろん B も = A, por supuesto, y también B.",
+   "een": "A はもちろん B も = not to mention A, B too."
+  },
+  {
+   "q": "去年___、今年は雨が多い。",
+   "a": "に比べて",
+   "o": [
+    "に対して",
+    "はもちろん",
+    "ばかりか"
+   ],
+   "es": "Comparado con el año pasado, este año llueve más.",
+   "en": "Compared with last year, there's more rain this year.",
+   "ees": "に比べて = comparado con.",
+   "een": "に比べて = compared with."
+  },
+  {
+   "q": "先生は学生___とても親切だ。",
+   "a": "に対して",
+   "o": [
+    "に比べて",
+    "はもちろん",
+    "ばかりか"
+   ],
+   "es": "El profesor es muy amable con los alumnos.",
+   "en": "The teacher is very kind to the students.",
+   "ees": "に対して = hacia, con respecto a (actitud dirigida a alguien).",
+   "een": "に対して = towards (attitude directed at someone)."
+  },
+  {
+   "q": "彼は勉強___、スポーツもできる。",
+   "a": "ばかりか",
+   "o": [
+    "に比べて",
+    "に対して",
+    "について"
+   ],
+   "es": "No solo estudia bien: también es bueno en deporte.",
+   "en": "He's not only good at studying but also at sports.",
+   "ees": "A ばかりか B も = no solo A sino B.",
+   "een": "A ばかりか B も = not only A but B.",
+   "t": "choose"
+  },
+  {
+   "q": "兄が静かなの___、弟はにぎやかだ。",
+   "a": "に対して",
+   "o": [
+    "に比べ",
+    "はもちろん",
+    "ばかりか"
+   ],
+   "es": "Mientras el hermano mayor es tranquilo, el pequeño es bullicioso.",
+   "en": "Whereas the older brother is quiet, the younger is lively.",
+   "ees": "～のに対して = mientras que (contraste).",
+   "een": "～のに対して = whereas (contrast).",
+   "t": "choose"
+  }
+ ],
+ "26": [
+  {
+   "q": "レポートを今夜中に書き___。",
+   "a": "上げる",
+   "o": [
+    "上がる",
+    "かける",
+    "たてる"
+   ],
+   "es": "Terminaré el informe esta noche.",
+   "en": "I'll finish writing the report tonight.",
+   "ees": "Raíz + 上げる = terminar algo (transitivo, lo haces tú). 上がる es intransitivo (できあがる).",
+   "een": "Stem + 上げる = finish something (transitive, you do it). 上がる is intransitive (できあがる)."
+  },
+  {
+   "q": "こんなにたくさんの料理、一人では食べ___。",
+   "a": "切れない",
+   "o": [
+    "上げない",
+    "かけない",
+    "たてない"
+   ],
+   "es": "Tanta comida no me la puedo acabar yo solo.",
+   "en": "I can't finish all this food by myself.",
+   "ees": "～切れない = no poder terminar del todo.",
+   "een": "～切れない = can't finish completely."
+  },
+  {
+   "q": "焼き___のパンはいいにおいがする。",
+   "a": "たて",
+   "o": [
+    "すぎ",
+    "切れ",
+    "がち"
+   ],
+   "es": "El pan recién hecho huele muy bien.",
+   "en": "Freshly baked bread smells great.",
+   "ees": "～たて = recién hecho. ～かけ = a medio hacer.",
+   "een": "～たて = freshly done. ～かけ = half-done."
+  },
+  {
+   "q": "この本は読み___で、まだ最後まで読んでいない。",
+   "a": "かけ",
+   "o": [
+    "たて",
+    "切れ",
+    "上げ"
+   ],
+   "es": "Este libro lo tengo a medio leer; aún no lo he acabado.",
+   "en": "I'm halfway through this book and haven't finished it.",
+   "ees": "～かけ = a medio hacer. ～たて = recién hecho.",
+   "een": "～かけ = half-done. ～たて = freshly done.",
+   "t": "choose"
+  },
+  {
+   "q": "空に数え___ほどの星が出ている。",
+   "a": "切れない",
+   "o": [
+    "かけない",
+    "上げない",
+    "たてない"
+   ],
+   "es": "Hay tantas estrellas en el cielo que no se pueden contar.",
+   "en": "There are countless stars in the sky.",
+   "ees": "～切れない = no poder acabar de.",
+   "een": "～切れない = can't fully.",
+   "t": "choose"
+  }
+ ],
+ "27": [
+  {
+   "q": "明日、晴れる___なあ。",
+   "a": "といい",
+   "o": [
+    "ばよかった",
+    "かな",
+    "ばかり"
+   ],
+   "es": "Ojalá haga sol mañana.",
+   "en": "I hope it's sunny tomorrow.",
+   "ees": "～といいなあ = ojalá (deseo para el futuro).",
+   "een": "～といいなあ = I hope (wish for the future)."
+  },
+  {
+   "q": "傘を持ってくれ___。びしょぬれだ。",
+   "a": "ばよかった",
+   "o": [
+    "といい",
+    "ばいい",
+    "たらいい"
+   ],
+   "es": "Debería haber traído paraguas. Estoy empapado.",
+   "en": "I should have brought an umbrella. I'm soaked.",
+   "ees": "～ばよかった = arrepentimiento por algo pasado. ～ばいい es consejo para ahora.",
+   "een": "～ばよかった = regret about the past. ～ばいい is advice for now."
+  },
+  {
+   "q": "あの映画、面白い___なあ。見てみようかな。",
+   "a": "か",
+   "o": [
+    "と",
+    "ば",
+    "のに"
+   ],
+   "es": "¿Será interesante esa peli? Igual la veo.",
+   "en": "I wonder if that film is good. Maybe I'll watch it.",
+   "ees": "～かなあ = me pregunto si…",
+   "een": "～かなあ = I wonder if…"
+  },
+  {
+   "q": "もっと早く出発すれ___のに。",
+   "a": "ばよかった",
+   "o": [
+    "といい",
+    "かな",
+    "ばいい"
+   ],
+   "es": "Ojalá hubiéramos salido antes.",
+   "en": "We should have left earlier.",
+   "ees": "～ばよかったのに = ojalá hubiera (arrepentimiento).",
+   "een": "～ばよかったのに = should have (regret).",
+   "t": "choose"
+  },
+  {
+   "q": "週末、晴れる___なあ。",
+   "a": "といい",
+   "o": [
+    "ばよかった",
+    "たらよかった",
+    "のに"
+   ],
+   "es": "Ojalá haga sol este fin de semana.",
+   "en": "I hope it's sunny this weekend.",
+   "ees": "Deseo futuro → ～といいなあ.",
+   "een": "Future wish → ～といいなあ.",
+   "t": "choose"
+  }
+ ],
+ "28": [
+  {
+   "q": "レポートは金曜日___出してください。",
+   "a": "までに",
+   "o": [
+    "まで",
+    "から",
+    "にかけて"
+   ],
+   "es": "Entregad el informe antes del viernes.",
+   "en": "Please hand in the report by Friday.",
+   "ees": "までに = como límite (una acción antes de). まで = acción continua hasta.",
+   "een": "までに = deadline (one action by then). まで = continuous action until."
+  },
+  {
+   "q": "五時___ここで待っています。",
+   "a": "まで",
+   "o": [
+    "までに",
+    "において",
+    "にかけて"
+   ],
+   "es": "Espero aquí hasta las cinco.",
+   "en": "I'll wait here until five.",
+   "ees": "Esperar es continuo → まで.",
+   "een": "Waiting is continuous → まで."
+  },
+  {
+   "q": "九州から四国___大雨が降るでしょう。",
+   "a": "にかけて",
+   "o": [
+    "までに",
+    "において",
+    "によって"
+   ],
+   "es": "Lloverá mucho desde Kyushu hasta Shikoku.",
+   "en": "Heavy rain is expected from Kyushu to Shikoku.",
+   "ees": "AからBにかけて = de A a B (zona o periodo aproximado).",
+   "een": "AからBにかけて = from A through B (approximate area or period)."
+  },
+  {
+   "q": "式は大ホール___行われます。",
+   "a": "において",
+   "o": [
+    "にかけて",
+    "までに",
+    "によって"
+   ],
+   "es": "La ceremonia se celebrará en el salón grande.",
+   "en": "The ceremony will be held in the main hall.",
+   "ees": "において = en (lugar, formal).",
+   "een": "において = in (place, formal).",
+   "t": "choose"
+  },
+  {
+   "q": "夏から秋___、台風が多い。",
+   "a": "にかけて",
+   "o": [
+    "までに",
+    "において",
+    "によって"
+   ],
+   "es": "Entre el verano y el otoño hay muchos tifones.",
+   "en": "There are many typhoons from summer through autumn.",
+   "ees": "AからBにかけて = de A a B (aprox.).",
+   "een": "AからBにかけて = from A through B.",
+   "t": "choose"
+  }
+ ],
+ "29": [
+  {
+   "q": "たとえ反対され___、留学するつもりだ。",
+   "a": "ても",
+   "o": [
+    "たら",
+    "ば",
+    "なら"
+   ],
+   "es": "Aunque se opongan, pienso estudiar fuera.",
+   "en": "Even if they oppose it, I intend to study abroad.",
+   "ees": "たとえ va siempre con ～ても.",
+   "een": "たとえ always goes with ～ても."
+  },
+  {
+   "q": "高い物が必ずしもいい___限らない。",
+   "a": "とは",
+   "o": [
+    "には",
+    "では",
+    "から"
+   ],
+   "es": "Lo caro no siempre es bueno.",
+   "en": "Expensive things aren't necessarily good.",
+   "ees": "必ずしも～とは限らない = no necesariamente.",
+   "een": "必ずしも～とは限らない = not necessarily."
+  },
+  {
+   "q": "彼女は日本語がうまくて、まるで日本人の___だ。",
+   "a": "よう",
+   "o": [
+    "そう",
+    "らしい",
+    "っぽい"
+   ],
+   "es": "Habla tan bien japonés que parece japonesa.",
+   "en": "Her Japanese is so good she's just like a Japanese person.",
+   "ees": "まるで～のようだ = como si fuera (comparación). の + そう/らしい no encaja aquí.",
+   "een": "まるで～のようだ = just like (simile). の + そう/らしい doesn't fit here."
+  },
+  {
+   "q": "もしかすると、彼は来ない___。",
+   "a": "かもしれない",
+   "o": [
+    "に違いない",
+    "はずだ",
+    "わけだ"
+   ],
+   "es": "Quizá no venga.",
+   "en": "He might not come.",
+   "ees": "もしかすると～かもしれない = quizás (poca certeza).",
+   "een": "もしかすると～かもしれない = maybe (low certainty).",
+   "t": "choose"
+  },
+  {
+   "q": "日本人が必ずしも寿司が好きだ___。",
+   "a": "とは限らない",
+   "o": [
+    "に決まっている",
+    "わけだ",
+    "はずだ"
+   ],
+   "es": "No todos los japoneses tienen por qué gustar del sushi.",
+   "en": "Not all Japanese necessarily like sushi.",
+   "ees": "必ずしも～とは限らない = no necesariamente.",
+   "een": "必ずしも～とは限らない = not necessarily.",
+   "t": "choose"
+  }
+ ],
+ "30": [
+  {
+   "q": "急いで駅へ行った。___、電車はもう出ていた。",
+   "a": "ところが",
+   "o": [
+    "ですから",
+    "ところで",
+    "つまり"
+   ],
+   "es": "Fui corriendo a la estación. Sin embargo, el tren ya había salido.",
+   "en": "I hurried to the station. However, the train had already left.",
+   "ees": "ところが = sin embargo (resultado inesperado). ところで cambia de tema.",
+   "een": "ところが = however (unexpected result). ところで changes the topic."
+  },
+  {
+   "q": "いい天気ですね。___、来週の会議は何時からですか。",
+   "a": "ところで",
+   "o": [
+    "ところが",
+    "ですから",
+    "だけど"
+   ],
+   "es": "Hace buen día. Por cierto, ¿a qué hora es la reunión de la semana que viene?",
+   "en": "Nice weather. By the way, what time is next week's meeting?",
+   "ees": "ところで = por cierto (cambio de tema).",
+   "een": "ところで = by the way (topic change)."
+  },
+  {
+   "q": "この道は危険です。___、夜は通らないでください。",
+   "a": "ですから",
+   "o": [
+    "ところが",
+    "ところで",
+    "だけど"
+   ],
+   "es": "Esta calle es peligrosa. Por eso, no pase por la noche.",
+   "en": "This road is dangerous. So please don't use it at night.",
+   "ees": "ですから = por eso (consecuencia, educado).",
+   "een": "ですから = therefore (consequence, polite)."
+  },
+  {
+   "q": "安いと思って買った。___、すぐ壊れた。",
+   "a": "ところが",
+   "o": [
+    "ですから",
+    "ところで",
+    "だから"
+   ],
+   "es": "Lo compré porque era barato. Pero se rompió enseguida.",
+   "en": "I bought it because it was cheap. But it broke right away.",
+   "ees": "ところが = pero (resultado inesperado).",
+   "een": "ところが = but (unexpected outcome).",
+   "t": "choose"
+  },
+  {
+   "q": "この店は高い___、とてもおいしい。",
+   "a": "けど",
+   "o": [
+    "ところで",
+    "ですから",
+    "それで"
+   ],
+   "es": "Este restaurante es caro, pero está riquísimo.",
+   "en": "This restaurant is expensive, but it's delicious.",
+   "ees": "だけど／けど = pero.",
+   "een": "だけど／けど = but.",
+   "t": "choose"
+  }
+ ],
+ "31": [
+  {
+   "q": "駅に着い___、電話してください。",
+   "a": "たら",
+   "o": [
+    "なら",
+    "ば",
+    "と"
+   ],
+   "es": "Cuando llegues a la estación, llámame.",
+   "en": "When you get to the station, call me.",
+   "ees": "～たら = cuando / una vez que ocurra A, haz B. なら no sirve para una secuencia en el tiempo.",
+   "een": "～たら = when / once A happens, do B. なら can't express a time sequence."
+  },
+  {
+   "q": "京都へ行く___、新幹線が便利ですよ。",
+   "a": "なら",
+   "o": [
+    "たら",
+    "と",
+    "ても"
+   ],
+   "es": "Si vas a ir a Kioto, el shinkansen es práctico.",
+   "en": "If you're going to Kyoto, the bullet train is convenient.",
+   "ees": "なら = si es el caso que (consejo antes de que ocurra A).",
+   "een": "なら = if that's the case (advice before A happens)."
+  },
+  {
+   "q": "もしも宝くじが当たった___、仕事は続ける。",
+   "a": "としても",
+   "o": [
+    "としたら",
+    "なら",
+    "たら"
+   ],
+   "es": "Aunque me tocara la lotería, seguiría trabajando.",
+   "en": "Even if I won the lottery, I'd keep working.",
+   "ees": "としても = aunque supongamos que… (concesión). としたら sería «si…».",
+   "een": "としても = even supposing… (concession). としたら would be «if…»."
+  },
+  {
+   "q": "雨が降っ___、試合は中止です。",
+   "a": "たら",
+   "o": [
+    "ても",
+    "ては",
+    "ずに"
+   ],
+   "es": "Si llueve, el partido se suspende.",
+   "en": "If it rains, the match is cancelled.",
+   "ees": "～たら = si (condición).",
+   "een": "～たら = if (condition).",
+   "t": "choose"
+  },
+  {
+   "q": "お酒を飲む___、運転してはいけない。",
+   "a": "なら",
+   "o": [
+    "たら",
+    "ても",
+    "ので"
+   ],
+   "es": "Si vas a beber alcohol, no debes conducir.",
+   "en": "If you're going to drink, you mustn't drive.",
+   "ees": "V-dicc. + なら = si vas a hacer (consejo previo). 飲んだら = después de beber.",
+   "een": "V-dict + なら = if you're going to (prior advice). 飲んだら = after drinking.",
+   "t": "choose"
+  }
+ ],
+ "32": [
+  {
+   "q": "来月から大阪で働く___になりました。",
+   "a": "こと",
+   "o": [
+    "よう",
+    "はず",
+    "わけ"
+   ],
+   "es": "Se ha decidido que trabajaré en Osaka a partir del mes que viene.",
+   "en": "It's been decided that I'll work in Osaka from next month.",
+   "ees": "～ことになる = se decide (por otros o por las circunstancias). ～ことにする = lo decido yo.",
+   "een": "～ことになる = it's decided (by others/circumstances). ～ことにする = I decide."
+  },
+  {
+   "q": "健康のために、毎朝走る___にしました。",
+   "a": "こと",
+   "o": [
+    "よう",
+    "はず",
+    "わけ"
+   ],
+   "es": "He decidido correr todas las mañanas por salud.",
+   "en": "I've decided to run every morning for my health.",
+   "ees": "～ことにした = decisión propia.",
+   "een": "～ことにした = your own decision."
+  },
+  {
+   "q": "刺身は食べられ___ことはないが、あまり好きじゃない。",
+   "a": "ない",
+   "o": [
+    "る",
+    "ず",
+    "なく"
+   ],
+   "es": "No es que no pueda comer sashimi, pero no me gusta mucho.",
+   "en": "It's not that I can't eat sashimi, but I'm not keen on it.",
+   "ees": "～ないことはない = no es que no… (doble negación suave).",
+   "een": "～ないことはない = it's not that I can't… (soft double negative)."
+  },
+  {
+   "q": "話し合って、来月から値段を上げる___になった。",
+   "a": "こと",
+   "o": [
+    "よう",
+    "はず",
+    "わけ"
+   ],
+   "es": "Tras hablarlo, se decidió subir los precios desde el mes que viene.",
+   "en": "After discussion, it was decided to raise prices from next month.",
+   "ees": "～ことになる = se decide (decisión colectiva).",
+   "een": "～ことになる = it's decided (collective decision).",
+   "t": "choose"
+  },
+  {
+   "q": "行くことは行く___、少し遅れるかもしれない。",
+   "a": "が",
+   "o": [
+    "から",
+    "ので",
+    "し"
+   ],
+   "es": "Ir, voy; pero puede que llegue algo tarde.",
+   "en": "I'm going, all right, but I may be a bit late.",
+   "ees": "A ことは A が = sí que A, pero…",
+   "een": "A ことは A が = A, sure, but…",
+   "t": "choose"
+  }
+ ],
+ "33": [
+  {
+   "q": "店に電話してみた___、もう閉まっていた。",
+   "a": "ところ",
+   "o": [
+    "うち",
+    "ばかり",
+    "まま"
+   ],
+   "es": "Llamé a la tienda y resultó que ya estaba cerrada.",
+   "en": "When I called the shop, it turned out it was already closed.",
+   "ees": "～たところ = al hacer A, descubrí B.",
+   "een": "～たところ = when I did A, I found B."
+  },
+  {
+   "q": "もう少しで車にひかれる___だった。",
+   "a": "ところ",
+   "o": [
+    "うち",
+    "ばかり",
+    "まま"
+   ],
+   "es": "Por poco me atropella un coche.",
+   "en": "I nearly got hit by a car.",
+   "ees": "～ところだった = casi ocurre (pero no).",
+   "een": "～ところだった = almost happened (but didn't)."
+  },
+  {
+   "q": "若い___に、いろいろな国へ行きたい。",
+   "a": "うち",
+   "o": [
+    "ところ",
+    "まで",
+    "あと"
+   ],
+   "es": "Quiero viajar a muchos países mientras sea joven.",
+   "en": "I want to visit many countries while I'm young.",
+   "ees": "～うちに = mientras (antes de que cambie la situación).",
+   "een": "～うちに = while (before the situation changes)."
+  },
+  {
+   "q": "病気になって___、健康の大切さが分かった。",
+   "a": "はじめて",
+   "o": [
+    "ところ",
+    "うちに",
+    "まで"
+   ],
+   "es": "Solo al enfermar comprendí lo importante que es la salud.",
+   "en": "Only when I got sick did I realise how important health is.",
+   "ees": "～てはじめて = solo después de.",
+   "een": "～てはじめて = only after.",
+   "t": "choose"
+  },
+  {
+   "q": "話している___に、駅に着いた。",
+   "a": "うち",
+   "o": [
+    "ところ",
+    "はじめて",
+    "まま"
+   ],
+   "es": "Mientras hablábamos, llegamos a la estación.",
+   "en": "While we were talking, we arrived at the station.",
+   "ees": "～ているうちに = mientras (sin darse cuenta).",
+   "een": "～ているうちに = while (without noticing).",
+   "t": "choose"
+  }
+ ],
+ "34": [
+  {
+   "q": "三年も日本に住んでいたのか。日本語が上手な___だ。",
+   "a": "わけ",
+   "o": [
+    "ため",
+    "ところ",
+    "つもり"
+   ],
+   "es": "¿Viviste tres años en Japón? Con razón hablas tan bien.",
+   "en": "You lived in Japan for three years? No wonder your Japanese is good.",
+   "ees": "～わけだ = con razón, eso lo explica.",
+   "een": "～わけだ = no wonder, that explains it."
+  },
+  {
+   "q": "あんなに練習したんだから、負ける___がない。",
+   "a": "わけ",
+   "o": [
+    "こと",
+    "ため",
+    "ところ"
+   ],
+   "es": "Con lo que hemos entrenado, es imposible que perdamos.",
+   "en": "After all that practice, there's no way we'll lose.",
+   "ees": "～わけがない = es imposible que.",
+   "een": "～わけがない = there's no way that."
+  },
+  {
+   "q": "大切な会議だから、休む___にはいかない。",
+   "a": "わけ",
+   "o": [
+    "こと",
+    "はず",
+    "もの"
+   ],
+   "es": "Es una reunión importante, no puedo faltar.",
+   "en": "It's an important meeting, so I can't take the day off.",
+   "ees": "～わけにはいかない = no puedo (por obligación social o moral).",
+   "een": "～わけにはいかない = I can't (because of social/moral reasons)."
+  },
+  {
+   "q": "日本に住んでいても、日本語が話せる___ではない。",
+   "a": "わけ",
+   "o": [
+    "はず",
+    "こと",
+    "もの"
+   ],
+   "es": "Vivir en Japón no significa que sepas hablar japonés.",
+   "en": "Living in Japan doesn't mean you can speak Japanese.",
+   "ees": "～わけではない = no significa que.",
+   "een": "～わけではない = it doesn't mean that.",
+   "t": "choose"
+  },
+  {
+   "q": "あの優しい人がそんなことをする___がない。",
+   "a": "わけ",
+   "o": [
+    "こと",
+    "ため",
+    "ところ"
+   ],
+   "es": "Es imposible que una persona tan amable haga eso.",
+   "en": "There's no way such a kind person would do that.",
+   "ees": "～わけがない = es imposible que.",
+   "een": "～わけがない = there's no way.",
+   "t": "choose"
+  }
+ ],
+ "35": [
+  {
+   "q": "このことは決して誰にも言い___でください。",
+   "a": "ない",
+   "o": [
+    "ます",
+    "たい",
+    "たく"
+   ],
+   "es": "No se lo digas a nadie, nunca.",
+   "en": "Never tell anyone about this.",
+   "ees": "決して va con negativo: 決して～ないでください.",
+   "een": "決して takes a negative: 決して～ないでください."
+  },
+  {
+   "q": "父はめったに怒ら___。",
+   "a": "ない",
+   "o": [
+    "ます",
+    "たい",
+    "たく"
+   ],
+   "es": "Mi padre casi nunca se enfada.",
+   "en": "My father rarely gets angry.",
+   "ees": "めったに～ない = casi nunca. Siempre con negativo.",
+   "een": "めったに～ない = rarely. Always with a negative."
+  },
+  {
+   "q": "説明を聞いても、少しも分から___。",
+   "a": "なかった",
+   "o": [
+    "た",
+    "れた",
+    "せた"
+   ],
+   "es": "Aunque escuché la explicación, no entendí nada.",
+   "en": "Even after the explanation, I didn't understand at all.",
+   "ees": "少しも～ない = nada en absoluto.",
+   "een": "少しも～ない = not at all."
+  },
+  {
+   "q": "この映画は決して面白く___。",
+   "a": "ない",
+   "o": [
+    "ある",
+    "なる",
+    "いる"
+   ],
+   "es": "Esta película no es nada interesante.",
+   "en": "This film is by no means interesting.",
+   "ees": "決して + negativo.",
+   "een": "決して + negative.",
+   "t": "choose"
+  },
+  {
+   "q": "彼の話はまったく理解でき___。",
+   "a": "なかった",
+   "o": [
+    "た",
+    "ている",
+    "よう"
+   ],
+   "es": "No entendí en absoluto lo que dijo.",
+   "en": "I couldn't understand what he said at all.",
+   "ees": "まったく～ない = nada en absoluto.",
+   "een": "まったく～ない = not at all.",
+   "t": "choose"
+  }
+ ],
+ "36": [
+  {
+   "q": "コーヒーにしますか、___紅茶にしますか。",
+   "a": "それとも",
+   "o": [
+    "そのうえ",
+    "それと",
+    "だから"
+   ],
+   "es": "¿Tomará café o té?",
+   "en": "Would you like coffee or tea?",
+   "ees": "それとも = o (en preguntas de elección).",
+   "een": "それとも = or (in either/or questions)."
+  },
+  {
+   "q": "この部屋は広い。___、駅から近い。",
+   "a": "そのうえ",
+   "o": [
+    "それとも",
+    "ところが",
+    "ですから"
+   ],
+   "es": "Esta habitación es amplia. Además, está cerca de la estación.",
+   "en": "This room is spacious. On top of that, it's near the station.",
+   "ees": "そのうえ = además (añade algo en la misma dirección).",
+   "een": "そのうえ = moreover (adds something in the same direction)."
+  },
+  {
+   "q": "牛乳を買ってきて。___、パンもお願い。",
+   "a": "あと",
+   "o": [
+    "それとも",
+    "ところが",
+    "つまり"
+   ],
+   "es": "Compra leche. Y también pan, por favor.",
+   "en": "Buy some milk. Oh, and bread too, please.",
+   "ees": "あと／それと = y además (coloquial, añade una petición).",
+   "een": "あと／それと = and also (casual, adding a request)."
+  },
+  {
+   "q": "電車で行きますか、___バスで行きますか。",
+   "a": "それとも",
+   "o": [
+    "それと",
+    "そのうえ",
+    "あと"
+   ],
+   "es": "¿Vas en tren o en autobús?",
+   "en": "Are you going by train or by bus?",
+   "ees": "Pregunta de elección → それとも.",
+   "een": "Either/or question → それとも.",
+   "t": "choose"
+  },
+  {
+   "q": "彼は頭がいい。___、性格もいい。",
+   "a": "そのうえ",
+   "o": [
+    "それとも",
+    "ところが",
+    "つまり"
+   ],
+   "es": "Es listo. Y además, tiene buen carácter.",
+   "en": "He's smart. On top of that, he's good-natured.",
+   "ees": "そのうえ = además.",
+   "een": "そのうえ = moreover.",
+   "t": "choose"
+  }
+ ],
+ "92": [
+  {
+   "q": "社長はもう帰ら___ました。",
+   "a": "れ",
+   "o": [
+    "せ",
+    "させ",
+    "られ"
+   ],
+   "es": "El presidente ya se ha ido.",
+   "en": "The company president has already left.",
+   "ees": "Respeto con ～れる/られる: 帰る (godan) → 帰られる. 帰らせ es causativa; 帰らられ no existe.",
+   "een": "Honorific ～れる/られる: 帰る (godan) → 帰られる. 帰らせ is causative; 帰らられ doesn't exist."
+  },
+  {
+   "q": "こちらで少々お待ち___。",
+   "a": "ください",
+   "o": [
+    "くださる",
+    "いたします",
+    "させます"
+   ],
+   "es": "Espere un momento aquí, por favor.",
+   "en": "Please wait here a moment.",
+   "ees": "お＋raíz＋ください = petición respetuosa.",
+   "een": "お + stem + ください = respectful request."
+  },
+  {
+   "q": "では、説明___いただきます。",
+   "a": "させて",
+   "o": [
+    "されて",
+    "させられて",
+    "して"
+   ],
+   "es": "Entonces, permítanme explicarlo.",
+   "en": "Then allow me to explain.",
+   "ees": "～させていただく = hacer algo con (permiso) humilde. されて es pasiva; させられて, obligado.",
+   "een": "～させていただく = humbly do (with permission). されて is passive; させられて, being made to."
+  },
+  {
+   "q": "お手洗いは二階に___。",
+   "a": "ございます",
+   "o": [
+    "いらっしゃいます",
+    "おります",
+    "まいります"
+   ],
+   "es": "El aseo está en la primera planta.",
+   "en": "The toilets are on the second floor.",
+   "ees": "ございます = あります cortés (para cosas). いらっしゃる/おる son para personas.",
+   "een": "ございます = polite あります (for things). いらっしゃる/おる are for people."
+  },
+  {
+   "q": "先生は何時ごろ___か。",
+   "a": "いらっしゃいます",
+   "o": [
+    "まいります",
+    "おります",
+    "いたします"
+   ],
+   "es": "¿Hacia qué hora vendrá el profesor?",
+   "en": "Around what time will the teacher come?",
+   "ees": "Acción del superior → respeto: いらっしゃる. まいる/おる/いたす son humildes.",
+   "een": "Superior's action → honorific: いらっしゃる. まいる/おる/いたす are humble.",
+   "t": "choose"
+  },
+  {
+   "q": "資料をお送り___。",
+   "a": "いたします",
+   "o": [
+    "になります",
+    "なさいます",
+    "くださいます"
+   ],
+   "es": "Le enviaré los documentos.",
+   "en": "I will send you the documents.",
+   "ees": "Acción propia → humilde: お～いたします.",
+   "een": "Your own action → humble: お～いたします.",
+   "t": "choose"
+  }
+ ]
+}

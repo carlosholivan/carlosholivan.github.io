@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony Internship 2023 | C. Hernandez-Olivan</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/site.css">
+    <style>
+        .blog-hero { width: 100%; max-height: 320px; object-fit: cover; border-radius: 4px; margin-bottom: 24px; }
+        .blog-meta { color: #888; font-size: 0.85rem; margin-bottom: 20px; }
+    </style>
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+<body>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3CDKKZRCVT');
+</script>
+
+<div class="nav-toggle" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+</div>
+
+<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+
+<nav class="nav-menu" id="navMenu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="curriculum.html">CV</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="projects.html">Projects</a></li>
+            <li><a href="community-service.html">Community Service</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">
+        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
+        <p>Postdoctoral Fellow · NTT Kyoto</p>
+    </div>
+</header>
+
+<section>
+    <img src="images/sony.png" alt="Sony AI Japan" class="blog-hero">
+    <h2>My Internship at Sony Research in Tokyo</h2>
+    <p class="blog-meta">28 August 2023 · <a href="blog.html">Blog</a></p>
+
+    <p>From April to July 2023 I had the opportunity to do an internship at Sony Research. It was an amazing experience not only for improving my technical skills but also contributed to my personal growth.</p>
+
+    <h3>At work</h3>
+    <p>Last April, I arrived in Tokyo, Japan for the first time in my life to do an internship at Sony Research. I was very excited about this opportunity, but also a bit nervous. I had never been in Japan before, and I was going to be there for more than 3 months. I was also a bit nervous about the language, since I did not speak Japanese. However, I was very excited about the opportunity to work in a big company like Sony, to learn new research topics, and about the Japanese culture.</p>
+    <p>All of those nervous and excitement feelings were gone after the first day. I was lucky to meet a group of Spanish people the day after I landed in Tokyo and we went to a Hanami in Ueno park to see the Sakura. It was amazing and I started to notice the first cultural differences — e.g., everyone cleaned up after the Hanami, and the next day the park was clean again.</p>
+    <p>After the first weekend resting from the trip and looking at places around my home, I went to the office the next Monday, and again more cultural differences (most of them very positive!). People waited for the train in organized queues! The train was very crowded, but that was something I was expecting.</p>
+    <p>I was lucky because my first working day coincided with Japan's official first working day of April, so I went to a Hanami with the team. I felt very lucky to have a great team, and most importantly, they were always open and ready to help me. In the next weeks I also met other interns from different countries, so I could learn about other cultures too.</p>
+
+    <h3>Visiting Japan</h3>
+    <p>Apart from working, I visited different Japanese cities. My stay in Japan coincided with the Golden Week, a long vacation in Japan. I took advantage of this to visit Kyoto, Osaka, Nara, and Himeji Castle. During the weekends, I also visited Kamakura, Nikko, Yokohama, and different parts of Tokyo.</p>
+    <p>I enjoyed the Takoyaki and Okonomiyaki in Osaka (a must try!), different kinds of Ramen, Sushi, Sashimi, Udon, Tempura, etc. I also experienced the "Omakase" where a fantastic chef prepared a closed menu that depended on what he had bought that day at the market.</p>
+    <img src="images/sony-blog.png" alt="Japan trip" style="max-width:100%; border-radius:4px; margin:16px 0;">
+
+    <h3>Conclusion</h3>
+    <p>Overall, the internship experience at Sony plus the opportunity to live in Japan was amazing — a 10/10. Going abroad to a different country without knowing the language can be something overwhelming, but the experience is worth it and I would recommend it to everyone. Not only to grow as a researcher but also as a person.</p>
+
+    <h3>Thank you</h3>
+    <p>I want to thank Sony for bringing me this amazing opportunity, and my tutor Koichi and all my collaborators: Marco, Naoki, Jesse, Wei-Hsiang, Yuki, and all the researchers and interns from the Music Foundation and Generative Models Teams — Kinwai, Roser, Frank, Donjoung, Kelly…</p>
+    <p>I also want to thank my Spanish friends who became a family: Nai, Rocío, Dani, Astrid — I will see you soon again in Japan.</p>
+
+    <h3>Recommendations</h3>
+    <p>If you are thinking about traveling to Japan, I would recommend learning at least Katakana — it will help you read menus in restaurants.</p>
+
+    <p style="margin-top:30px;"><a href="blog.html">&larr; Back to Blog</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: July 2026.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+    }
+    function toggleDark() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+        localStorage.setItem('theme', isDark ? 'light' : 'dark');
+        document.getElementById('darkBtn').textContent = isDark ? '\u2600\uFE0F' : '\U0001F319';
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        if (localStorage.getItem('theme') === 'dark') {
+        document.getElementById('darkBtn').textContent = '🌙';
+        }
+    });
+</script>
+
+</body>
+</html>

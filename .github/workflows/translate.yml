@@ -1,0 +1,39 @@
+# Machine translation of an app's texts into a new language with Qwen3-4B-Instruct-2507 (Apache-2.0, 4-bit GGUF,
+# llama.cpp) on free CPU runners, 20 shards in parallel. Run by hand with the app to translate; texts already
+# translated are kept in .github/ml/tr/<app>.json, so a run that stops early is simply continued by the next one.
+name: translate
+on:
+  workflow_dispatch:
+    inputs:
+      app: { description: 'nihongo (→ko) or chino', required: true, default: nihongo }
+      to: { description: 'language to add when the app gets several (chino: ja or ko)', required: false, default: '' }
+permissions: { contents: write }
+jobs:
+  tr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/ml\n${{ inputs.app }}-app/data\n${{ inputs.app }}-app/js", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q huggingface_hub && pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - run: cd .github/ml && python translate.py ${{ inputs.app }}${{ inputs.to && format('-{0}', inputs.to) || '' }} ${{ matrix.shard }} 20
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'tr-${{ matrix.shard }}', path: '.github/ml/out', if-no-files-found: ignore }
+  apply:
+    needs: tr
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: master }        # the latest code, so the translations land on top of it without conflicts
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'tr-*', path: .github/ml/out, merge-multiple: true }
+      - run: cd .github/ml && python3 apply.py ${{ inputs.app }}${{ inputs.to && format('-{0}', inputs.to) || '' }} && rm -rf out
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/ml/tr ${{ inputs.app }}-app idiomas/index.html && git commit -qm "Machine translation: ${{ inputs.app }} ${{ inputs.to }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin master && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 15; done; exit 1

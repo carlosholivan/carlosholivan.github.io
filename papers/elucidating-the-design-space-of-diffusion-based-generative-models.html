@@ -1,0 +1,279 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Carlos Hern&aacute;ndez Oliv&aacute;n</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<meta name="author" content="" />
+
+  <!-- Facebook and Twitter integration -->
+	<meta property="og:title" content=""/>
+	<meta property="og:image" content=""/>
+	<meta property="og:url" content=""/>
+	<meta property="og:site_name" content=""/>
+	<meta property="og:description" content=""/>
+	<meta name="twitter:title" content="" />
+	<meta name="twitter:image" content="" />
+	<meta name="twitter:url" content="" />
+	<meta name="twitter:card" content="" />
+
+	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+	<link rel="shortcut icon" href="favicon.ico">
+
+	<link href="https://fonts.googleapis.com/css?family=Karla:400,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
+	
+	<!-- Animate.css -->
+	<link rel="stylesheet" href="../css/animate.css">
+	<!-- Icomoon Icon Fonts-->
+	<link rel="stylesheet" href="../css/icomoon.css">
+	<!-- Bootstrap  -->
+	<link rel="stylesheet" href="../css/bootstrap.css">
+	<!-- Owl Carousel -->
+	<link rel="stylesheet" href="../css/owl.carousel.min.css">
+	<link rel="stylesheet" href="../css/owl.theme.default.min.css">
+	<!-- Magnific Popup -->
+	<link rel="stylesheet" href="../css/magnific-popup.css">
+
+	<link rel="stylesheet" href="../css/style.css">
+
+
+	<!-- Modernizr JS -->
+	<script src="js/modernizr-2.6.2.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+	<!-- FOR IE9 below -->
+	<!--[if lt IE 9]>
+	<script src="js/respond.min.js"></script>
+	<![endif]-->
+
+    
+
+	<style>
+.nav-toggle{position:fixed;top:20px;right:20px;z-index:10000;background:#fff;border:1px solid #eee;padding:10px;cursor:pointer;border-radius:4px;display:flex;flex-direction:column;gap:4px;}
+.nav-toggle span{display:block;width:25px;height:3px;background:#333;margin:0;}
+.nav-menu{position:fixed;top:0;right:-250px;width:250px;height:100%;background:#fff;box-shadow:-2px 0 5px rgba(0,0,0,.1);z-index:9999;transition:right .3s ease;padding-top:80px;}
+.nav-menu.active{right:0;}
+.nav-menu ul{list-style:none;padding:0;margin:0;}
+.nav-menu li{padding:12px 30px;}
+.nav-menu a{font-size:16.8px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#333;text-decoration:none;display:block;}
+.nav-menu a:hover{color:#0071bc;}
+.back-btn{position:fixed;top:20px;left:20px;z-index:10000;background:#fff;border:1px solid #eee;padding:6px 12px;border-radius:4px;font-size:13px;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#333;text-decoration:none;}
+.back-btn:hover{color:#0071bc;border-color:#0071bc;}
+.dark-btn{position:fixed;top:27px;right:77px;z-index:10001;background:none;border:none;padding:4px;cursor:pointer;font-size:18px;line-height:1;filter:grayscale(1) opacity(0.55);}
+html[data-theme="dark"] body{background-color:#1e1e1e!important;color:#d0d0d0!important;}
+html[data-theme="dark"] .nav-toggle{background:#2a2a2a!important;border-color:#444!important;}
+html[data-theme="dark"] .nav-toggle span{background:#d0d0d0!important;}
+html[data-theme="dark"] .nav-menu{background:#2a2a2a!important;}
+html[data-theme="dark"] .nav-menu a{color:#d0d0d0!important;}
+html[data-theme="dark"] .dark-btn{background:none!important;border:none!important;filter:none!important;color:#fff!important;}
+html[data-theme="dark"] .back-btn{background:#2a2a2a!important;border-color:#444!important;color:#d0d0d0!important;}
+html[data-theme="dark"] a{color:#6fb3ff!important;}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] h4{color:#d0d0d0!important;}
+html[data-theme="dark"] p,html[data-theme="dark"] li,html[data-theme="dark"] td{color:#d0d0d0!important;}
+html[data-theme="dark"] .bibtex-box{background:#2a2a2a!important;border-color:#444!important;color:#d0d0d0!important;}
+</style>
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+	<body>
+
+	<!-- Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-3CDKKZRCVT');
+	</script>
+
+    <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+
+    <nav class="nav-menu" id="navMenu">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../curriculum.html">CV</a></li>
+            <li><a href="../publications.html">Publications</a></li>
+            <li><a href="../talks.html">Talks</a></li>
+            <li><a href="../teaching.html">Teaching</a></li>
+            <li><a href="../community-service.html">Community Service</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <a class="back-btn" href="papers-index.html">&larr; Papers</a>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+        function toggleDark() {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+            localStorage.setItem('theme', isDark ? 'light' : 'dark');
+            document.getElementById('darkBtn').textContent = isDark ? '🌙' : '☀';
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+            const isDark = localStorage.getItem('theme') === 'dark';
+            document.getElementById('darkBtn').textContent = isDark ? '☀' : '🌙';
+        });
+    </script>
+	
+	<div id="colorlib-page">
+        <div id="colorlib-blog">
+            <div class="container">
+                <div class="row text-center">
+                    <h2 class="bold">Paper Title</h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="blog-entry">
+                            <div class="desc">
+                                <h1 class="text-center"><strong>Elucidating the Design Space of Diffusion-Based
+                                    Generative Models</strong></h1>
+                                <h3 class="text-center">Tero Karras, Miika Aittala, Timo Aila and  Samuli Laine</h3>
+                                <h4 class="text-center">In <em>Neural Information Processing Systems</em>, 2022</h4>
+                                <p class="text-center">diffusion models, sampling</p>
+                            
+                                <!--Bibtex citation-->
+                                <style>
+                                    body {
+                                        margin: 0 auto; /* Remove default margin */
+                                        background-color: #f0f0f0; /* Optional background color */
+                                    }
+                                    .bibtex-box {
+                                        border: 1px solid #ccc;
+                                        border-radius: 5px;
+                                        padding: 5px; /* Reduced padding */
+                                        margin: 20px auto; /* Center horizontally and add vertical margins */
+                                        font-family: monospace;
+                                        background-color: #f9f9f9;
+                                        max-width: 600px; /* Set a maximum width */
+                                        max-height: auto;
+                                        text-align: left; /* Align text to the left */
+                                    }
+                                    .title {
+                                        margin-bottom: 5px; /* 5px padding below the title */
+                                    }
+                                </style>
+                                <div class="bibtex-box">
+                                    <span style="font-size: smaller;" class="title">@article{author2024,</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">title={Title},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">author={Author},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">journal={Journal of Electronics},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">year={2024},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">volume={12},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">number={3},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">pages={45-67},</span><br>
+                                    <span style="padding-left: 20px;font-size: smaller;">publisher={Springer}</span><br>
+                                    <span>}</span>
+                                </div>
+                                <div class="text-center">
+                                    <a href="" class="btn btn-primary btn-outline">PDF</a>
+                                    <a href="" class="btn btn-primary btn-outline"><i class="icon-github"></i> Code</a>
+                                    <a href="" class="btn btn-primary btn-outline">Blog</a>
+                                </div>
+                                <div style="padding-left: 20px;">
+                                    <p>TL;DR: ...</p>
+                                </div>
+                            </div>
+                            <div class="row" style="padding-left: 20px;">
+                                <div class="col-md-12">
+                                    <div class="article animate-box">
+                                        <h2 id="table-of-contents">
+                                            Table of Contents
+                                        </h2>
+                                        <h4 style="padding-left: 20px;">
+                                            <a href="#introduction" style="text-decoration: none; color: inherit;">1. Introduction</a>
+                                        </h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="article animate-box">
+                                        <h2 id="introduction">
+                                            <a href="#table-of-contents" style="text-decoration: none; color: inherit;">1. Introduction</a>
+                                        </h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    
+
+
+                <!-- ==================== Comments (Giscus) ==================== -->
+        <div class="row">
+            <div class="col-md-10 col-md-offset-1">
+                <hr style="margin:40px 0 20px;">
+                <h2 id="comments" style="margin-bottom:16px;">Comments</h2>
+                <p style="color:#666;font-size:0.95rem;margin-bottom:20px;">
+                    Comments are powered by <a href="https://giscus.app" target="_blank" rel="noopener">Giscus</a> and stored as <a href="https://github.com/carlosholivan/carlosholivan.github.io/discussions" target="_blank" rel="noopener">GitHub Discussions</a>. You need a GitHub account to comment or react.
+                </p>
+                <script src="https://giscus.app/client.js"
+                    data-repo="carlosholivan/carlosholivan.github.io"
+                    data-repo-id="R_kgDOHAAyog"
+                    data-category="Blog comments"
+                    data-category-id="DIC_kwDOHAAyos4DA8SI"
+                    data-mapping="pathname"
+                    data-strict="0"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="bottom"
+                    data-theme="preferred_color_scheme"
+                    data-lang="es"
+                    data-loading="lazy"
+                    crossorigin="anonymous"
+                    async>
+                </script>
+            </div>
+        </div>
+        <!-- ================== End Comments (Giscus) =================== -->
+
+<div class="row">
+            <div class="col-md-12 text-center">
+                <p>
+                    &copy;
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | Carlos Hern&aacute;ndez Oliv&aacute;n | <a href="https://colorlib.com" target="_blank">Colorlib</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+</footer>
+
+</div>
+
+<!-- jQuery -->
+<script src="../js/jquery.min.js"></script>
+<!-- jQuery Easing -->
+<script src="../js/jquery.easing.1.3.js"></script>
+<!-- Bootstrap -->
+<script src="../js/bootstrap.min.js"></script>
+<!-- Waypoints -->
+<script src="../js/jquery.waypoints.min.js"></script>
+<!-- Owl Carousel -->
+<script src="../js/owl.carousel.min.js"></script>
+<!-- Magnific Popup -->
+<script src="../js/jquery.magnific-popup.min.js"></script>
+<script src="../js/magnific-popup-options.js"></script>
+
+<!-- Main JS (Do not remove) -->
+<script src="../js/main.js"></script>
+
+</body>
+</html>

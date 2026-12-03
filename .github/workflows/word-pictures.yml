@@ -1,0 +1,53 @@
+# Pictures for the vocabulary, shared by every language app: Qwen3-4B (Apache-2.0) picks the meanings a simple
+# picture can show and describes them; Stable Diffusion 1.5 (DreamShaper 8, CreativeML OpenRAIL-M) with LCM-LoRA
+# draws them on free CPU runners. Pictures already made are kept; run again to continue. Run by hand.
+name: word-pictures
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  concepts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/ml\n/*-app/data/*/vocab.json", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q huggingface_hub && pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - run: cd .github/ml && python concepts.py ${{ matrix.shard }} 4
+      - uses: actions/upload-artifact@v4
+        with: { name: 'concepts-${{ matrix.shard }}', path: '.github/ml/concepts-*.json', if-no-files-found: ignore }
+  draw:
+    needs: concepts
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/ml\nidiomas/img/words", sparse-checkout-cone-mode: false }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'concepts-*', path: .github/ml, merge-multiple: true }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate peft pillow
+      - run: cd .github/ml && python draw.py ${{ matrix.shard }} 16
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'pics-${{ matrix.shard }}', path: '.github/ml/out', if-no-files-found: ignore }
+  merge:
+    needs: draw
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/ml\nidiomas", sparse-checkout-cone-mode: false }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'concepts-*', path: .github/ml, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'pics-*', path: .github/ml/out, merge-multiple: true }
+      - run: cd .github/ml && python3 wimerge.py && rm -rf out
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/ml/concepts.json idiomas/img/words && git commit -qm "Word pictures" && git pull -q --rebase && git push -q || echo nothing

@@ -1,0 +1,36 @@
+# Second translation pass for the vocabulary lists: every meaning translated knowing its word (Qwen3-4B, CPU).
+name: translate-vocab
+on:
+  workflow_dispatch:
+    inputs:
+      app: { description: 'nihongo', required: true }
+permissions: { contents: write }
+jobs:
+  tr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/ml\n${{ inputs.app }}-app/data", sparse-checkout-cone-mode: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q huggingface_hub && pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - run: cd .github/ml && python vocab.py ${{ inputs.app }} ${{ matrix.shard }} 10
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'voc-${{ matrix.shard }}', path: '.github/ml/out', if-no-files-found: ignore }
+  apply:
+    needs: tr
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: master }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'voc-*', path: .github/ml/out, merge-multiple: true }
+      - run: cd .github/ml && python3 vocab_apply.py ${{ inputs.app }} && rm -rf out
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/ml/tr ${{ inputs.app }}-app && git commit -qm "Vocabulary meanings: ${{ inputs.app }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin master && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 15; done; exit 1
