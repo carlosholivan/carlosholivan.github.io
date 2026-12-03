@@ -1,0 +1,23 @@
+name: Korean voices → branch ko-audio
+# Takes the artifacts of a "Korean voices" run and stores them on the branch ko-audio (not the website),
+# so they can be fetched with git and put into the apps.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: 'run id of the Korean voices workflow', required: true }
+permissions:
+  contents: write
+  actions: read
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { run-id: '${{ inputs.run_id }}', github-token: '${{ github.token }}', path: art }
+      - run: |
+          ls art
+          mkdir -p pack && cd pack && git init -q -b ko-audio
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp -r ../art/* . 2>/dev/null || true
+          git add -A && git commit -qm "Korean voices from run ${{ inputs.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ko-audio
