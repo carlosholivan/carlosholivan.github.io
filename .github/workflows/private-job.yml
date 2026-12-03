@@ -1,0 +1,32 @@
+name: private-job
+on:
+  workflow_dispatch:
+    inputs:
+      branch: { description: 'work branch', required: true }
+      key: { description: 'key', required: true }
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Key
+        run: |
+          K=$(jq -r '.inputs.key' "$GITHUB_EVENT_PATH")
+          echo "::add-mask::$K"
+          echo "K=$K" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with: { ref: '${{ inputs.branch }}' }
+      - name: Unpack
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in job.enc | tar xz
+      - name: Work
+        run: |
+          pip install -q edge-tts pillow >/dev/null
+          python job/run.py
+      - name: Pack
+        run: |
+          tar cz out | openssl enc -aes-256-cbc -pbkdf2 -pass env:K -out /tmp/out.enc
+          git config user.name job; git config user.email job@users.noreply.github.com
+          git checkout --orphan res; git rm -rfq .; cp /tmp/out.enc out.enc; git add out.enc
+          git commit -qm r; git push -qf origin "res:${{ inputs.branch }}-out"
