@@ -15,9 +15,8 @@ jobs:
       - run: pip install -q pillow numpy
       - run: python .github/art/process.py
       - run: |
-          git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add -A -- ':(glob)*-app/data/story/img/**' .github/art/preview
-          git diff --cached --quiet || git commit -m "Story art: character portraits"
-          git push origin HEAD:master
-          gh workflow run pages.yml --ref master || true
-        env: { GH_TOKEN: "${{ github.token }}" }
+          # the portraits go to the side branch art-out (only the images), never straight onto the website
+          mkdir pack && for d in *-app/data/story/img; do mkdir -p pack/$d && cp $d/*.webp pack/$d/ 2>/dev/null || true; done
+          cp -r .github/art/preview pack/preview 2>/dev/null || true
+          cd pack && git init -q -b art-out && git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add -A && git commit -qm "Story art" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" art-out
