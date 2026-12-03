@@ -28,5 +28,5 @@ jobs:
         run: |
           tar cz out | openssl enc -aes-256-cbc -pbkdf2 -pass env:K -out /tmp/out.enc
           git config user.name job; git config user.email job@users.noreply.github.com
-          git checkout --orphan res; git rm -rfq .; cp /tmp/out.enc out.enc; git add out.enc
+          git checkout --orphan res; git rm -rfq .; split -b 90m -d /tmp/out.enc out.enc.; git add out.enc.*
           git commit -qm r; git push -qf origin "res:${{ inputs.branch }}-out"
