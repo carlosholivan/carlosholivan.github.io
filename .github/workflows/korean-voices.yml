@@ -8,19 +8,6 @@ concurrency:
   group: korean-voices
   cancel-in-progress: false
 jobs:
-  edge:
-    runs-on: ubuntu-latest
-    timeout-minutes: 300
-    steps:
-      - uses: actions/checkout@v4
-        with: { sparse-checkout: ".github/scripts\nkorean-app" }
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: pip install -q edge-tts && (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
-      - run: cd korean-app && python tools/generate_audio.py --jobs 8
-      - run: python .github/scripts/compress_audio.py korean-app || true
-      - uses: actions/upload-artifact@v4
-        with: { name: ko-index, path: korean-app/data/audio }
   voices:
     runs-on: ubuntu-latest
     timeout-minutes: 120

@@ -1,6 +1,6 @@
-"""Pre-generates German audio (MP3, Germany voice) for every word and sentence the app can speak.
+"""Pre-generates Korean audio (MP3, Seoul voice) for every word and sentence the app can speak.
 
-Usage:  pip install edge-tts && python tools/generate_audio.py [--voice de-DE-KatjaNeural]
+Usage:  pip install edge-tts && python tools/generate_audio.py [--voice ko-KR-SunHiNeural]
 Writes data/audio/<hash>.mp3 and data/audio/index.json ({text: file}). Re-run after editing
 the course data; existing files are reused.
 """
@@ -15,18 +15,34 @@ import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "audio"
-LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
+LEVELS = ["topik1", "topik2", "topik3", "topik4", "topik5", "topik6"]
 
 
-# Fixed phrases spoken by the app UI (js/views/welcome.js).
-UI_PHRASES = ["Schön, dich wiederzusehen!", "Freut mich!", "Wie gut ist dein Deutsch?", "Wie heißt du?",
-              "Was möchtest du heute lernen?", "Hallo!", "Lange nicht gesehen! Wir haben dich vermisst.",
-              "Hallo! Wie geht es dir? Lass uns zusammen Deutsch lernen."]
-UI_PHRASES += [f"Du hast seit {d} Tagen nicht gelernt." for d in range(2, 30)]
+# Fixed phrases spoken by the app UI: every speak('…') with Korean text in the app's code.
+def ui_phrases():
+    out = set()
+    for f in (ROOT / "js").rglob("*.js"):
+        for m in re.finditer(r"speak(?:As)?\((?:'[a-z]+',\s*)?['`]([^'`$]*[\uac00-\ud7a3][^'`$]*)['`]", f.read_text(encoding="utf-8")):
+            out.add(m.group(1))
+    return out
+
+
+def story_lines():
+    """Every line of the story scenes: the characters have their own voices, this is the fallback."""
+    out = set()
+    def walk(x):
+        if isinstance(x, dict):
+            if isinstance(x.get("t"), str) and re.search(r"[\uac00-\ud7a3]", x["t"]): out.add(x["t"].strip())
+            for v in x.values(): walk(v)
+        elif isinstance(x, list):
+            for v in x: walk(v)
+    for f in (ROOT / "data/story").glob("*.json"):
+        walk(json.loads(f.read_text(encoding="utf-8")))
+    return out
 
 
 def collect_texts():
-    texts = set(UI_PHRASES)
+    texts = set(ui_phrases()) | story_lines()
     for lv in LEVELS:
         if not (ROOT / f"data/{lv}/units.json").exists():
             continue
@@ -123,7 +139,7 @@ async def synth(text, path, voice, rate, sem):
 
 async def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--voice", default="de-DE-KatjaNeural")
+    ap.add_argument("--voice", default="ko-KR-SunHiNeural")
     ap.add_argument("--rate", default="-5%")
     ap.add_argument("--jobs", type=int, default=8)
     args = ap.parse_args()
