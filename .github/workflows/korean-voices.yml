@@ -1,0 +1,55 @@
+name: Korean voices (for the apps; downloaded, not committed)
+# Words, sentences and texts with edge-tts (data/audio/index.json) and the story characters with Qwen3-TTS
+# (refs + story clips). Everything is uploaded as artifacts and taken into the Android/iOS apps by hand.
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: korean-voices
+  cancel-in-progress: false
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/scripts\nkorean-app" }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q edge-tts && (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
+      - run: cd korean-app && python tools/generate_audio.py --jobs 8
+      - run: python .github/scripts/compress_audio.py korean-app || true
+      - uses: actions/upload-artifact@v4
+        with: { name: ko-index, path: korean-app/data/audio }
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/tts\nkorean-app/data/story" }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts soundfile
+      - run: cd .github/tts/v2 && python voices.py korean
+      - uses: actions/upload-artifact@v4
+        with: { name: refs-korean, path: .github/tts/v2/refs/korean }
+  gen:
+    needs: voices
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github/tts\nkorean-app/data/story" }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: refs-korean, path: .github/tts/v2/refs/korean }
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts soundfile faster-whisper resemblyzer librosa opencc-python-reimplemented
+      - run: cd .github/tts/v2 && python gen.py korean ${{ matrix.shard }} 10
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'out-korean-${{ matrix.shard }}', path: .github/tts/v2/out/korean }

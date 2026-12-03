@@ -1,0 +1,2863 @@
+[
+{
+"word": "사자성어",
+"m": {
+"es": "la expresión de cuatro caracteres",
+"en": "four-character idiom",
+"ja": "四字熟語"
+},
+"pos": "",
+"w": "사자성어",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1149
+},
+{
+"word": "관용어",
+"m": {
+"es": "la expresión idiomática",
+"en": "idiom",
+"ja": "慣用句"
+},
+"pos": "",
+"w": "관용어",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1150
+},
+{
+"word": "일석이조",
+"m": {
+"es": "matar dos pájaros de un tiro",
+"en": "killing two birds with one stone",
+"ja": "一石二鳥"
+},
+"pos": "",
+"w": "일석이조",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1151
+},
+{
+"word": "우물 안 개구리",
+"m": {
+"es": "la rana en el pozo (estrecho de miras)",
+"en": "frog in a well (narrow-minded)",
+"ja": "井戸の中の蛙（狭い視野）"
+},
+"pos": "",
+"w": "우물 안 개구리",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1152
+},
+{
+"word": "작심삼일",
+"m": {
+"es": "propósito que dura tres días",
+"en": "resolutions that last three days",
+"ja": "작심삼일:三日間の決意"
+},
+"pos": "",
+"w": "작심삼일",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1153
+},
+{
+"word": "이심전심",
+"m": {
+"es": "entenderse sin palabras",
+"en": "mutual understanding without words",
+"ja": "言葉の必要なしに相互理解"
+},
+"pos": "",
+"w": "이심전심",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1154
+},
+{
+"word": "발이 넓다",
+"m": {
+"es": "conocer a mucha gente",
+"en": "to know many people",
+"ja": "人知を広げる"
+},
+"pos": "",
+"w": "발이 넓다",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1155
+},
+{
+"word": "눈코 뜰 새 없다",
+"m": {
+"es": "no tener ni un respiro",
+"en": "to be extremely busy",
+"ja": "非常に忙しい"
+},
+"pos": "",
+"w": "눈코 뜰 새 없다",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1156
+},
+{
+"word": "비유하다",
+"m": {
+"es": "comparar (metafóricamente) · 비유해요 · 비유했어요",
+"en": "to compare figuratively · 비유해요 · 비유했어요",
+"ja": "比喩する · 比喩します · 比喩しました"
+},
+"pos": "verb",
+"w": "비유하다",
+"p": "",
+"pp": "비유해요 · 비유했어요",
+"unit": 1,
+"u": "topik6-1",
+"q": 1157
+},
+{
+"word": "교훈",
+"m": {
+"es": "la moraleja, la lección",
+"en": "lesson, moral",
+"ja": "授業、教訓"
+},
+"pos": "",
+"w": "교훈",
+"p": "",
+"unit": 1,
+"u": "topik6-1",
+"q": 1158
+},
+{
+"word": "망정",
+"m": {
+"es": "aunque, antes… que (-(으)ㄹ망정)",
+"en": "even if, rather (-(으)ㄹ망정)",
+"ja": "〜とも、〜ほうがまし (-(으)ㄹ망정)"
+},
+"pos": "",
+"w": "망정",
+"p": "",
+"unit": 2,
+"u": "topik6-2",
+"q": 1159
+},
+{
+"word": "굶주리다",
+"m": {
+"es": "pasar hambre · 굶주려요 · 굶주렸어요",
+"en": "to starve · 굶주려요 · 굶주렸어요",
+"ja": "飢える · 굶주려요 · 굶주렸어요"
+},
+"pos": "verb",
+"w": "굶주리다",
+"p": "",
+"pp": "굶주려요 · 굶주렸어요",
+"unit": 2,
+"u": "topik6-2",
+"q": 1160
+},
+{
+"word": "비굴하다",
+"m": {
+"es": "servil · 비굴해요 · 비굴했어요",
+"en": "servile · 비굴해요 · 비굴했어요",
+"ja": "卑しい · 비굴해요 · 비굴했어요"
+},
+"pos": "verb",
+"w": "비굴하다",
+"p": "",
+"adj": true,
+"pp": "비굴해요 · 비굴했어요",
+"unit": 2,
+"u": "topik6-2",
+"q": 1161
+},
+{
+"word": "자존감",
+"m": {
+"es": "la autoestima",
+"en": "self-esteem",
+"ja": "自己価値"
+},
+"pos": "",
+"w": "자존감",
+"p": "",
+"unit": 2,
+"u": "topik6-2",
+"q": 1162
+},
+{
+"word": "굴복하다",
+"m": {
+"es": "rendirse, someterse · 굴복해요 · 굴복했어요",
+"en": "to submit · 굴복해요 · 굴복했어요",
+"ja": "굴복하다:屈服 · 굴복해요 · 굴복했어요"
+},
+"pos": "verb",
+"w": "굴복하다",
+"p": "",
+"pp": "굴복해요 · 굴복했어요",
+"unit": 2,
+"u": "topik6-2",
+"q": 1163
+},
+{
+"word": "떳떳하다",
+"m": {
+"es": "con la cabeza alta · 떳떳해요 · 떳떳했어요",
+"en": "upright, unashamed · 떳떳해요 · 떳떳했어요",
+"ja": "正直である · 떳떳해요 · 떳떳했어요"
+},
+"pos": "verb",
+"w": "떳떳하다",
+"p": "",
+"adj": true,
+"pp": "떳떳해요 · 떳떳했어요",
+"unit": 2,
+"u": "topik6-2",
+"q": 1164
+},
+{
+"word": "명예",
+"m": {
+"es": "el honor",
+"en": "honour",
+"ja": "名誉"
+},
+"pos": "",
+"w": "명예",
+"p": "",
+"unit": 2,
+"u": "topik6-2",
+"q": 1165
+},
+{
+"word": "부당하다",
+"m": {
+"es": "injusto · 부당해요 · 부당했어요",
+"en": "unjust · 부당해요 · 부당했어요",
+"ja": "不正である · 부당해요 · 부당했어요"
+},
+"pos": "verb",
+"w": "부당하다",
+"p": "",
+"adj": true,
+"pp": "부당해요 · 부당했어요",
+"unit": 2,
+"u": "topik6-2",
+"q": 1166
+},
+{
+"word": "거절하다",
+"m": {
+"es": "rechazar · 거절해요 · 거절했어요",
+"en": "to refuse · 거절해요 · 거절했어요",
+"ja": "拒否する · 拒否します · 拒否しました"
+},
+"pos": "verb",
+"w": "거절하다",
+"p": "",
+"pp": "거절해요 · 거절했어요",
+"unit": 2,
+"u": "topik6-2",
+"q": 1167
+},
+{
+"word": "지조",
+"m": {
+"es": "la integridad",
+"en": "integrity",
+"ja": "正義"
+},
+"pos": "",
+"w": "지조",
+"p": "",
+"unit": 2,
+"u": "topik6-2",
+"q": 1168
+},
+{
+"word": "지언정",
+"m": {
+"es": "aunque, jamás (-(으)ㄹ지언정)",
+"en": "even if… never (-(으)ㄹ지언정)",
+"ja": "たとえ〜ても決して (-(으)ㄹ지언정)"
+},
+"pos": "",
+"w": "지언정",
+"p": "",
+"unit": 3,
+"u": "topik6-3",
+"q": 1169
+},
+{
+"word": "배신하다",
+"m": {
+"es": "traicionar · 배신해요 · 배신했어요",
+"en": "to betray · 배신해요 · 배신했어요",
+"ja": "裏切りをすること · 배신해요 · 배신했어요"
+},
+"pos": "verb",
+"w": "배신하다",
+"p": "",
+"pp": "배신해요 · 배신했어요",
+"unit": 3,
+"u": "topik6-3",
+"q": 1170
+},
+{
+"word": "의리",
+"m": {
+"es": "la lealtad",
+"en": "loyalty",
+"ja": "忠誠"
+},
+"pos": "",
+"w": "의리",
+"p": "",
+"unit": 3,
+"u": "topik6-3",
+"q": 1171
+},
+{
+"word": "약속을 저버리다",
+"m": {
+"es": "faltar a una promesa",
+"en": "to break a promise",
+"ja": "約束を破る"
+},
+"pos": "",
+"w": "약속을 저버리다",
+"p": "",
+"unit": 3,
+"u": "topik6-3",
+"q": 1172
+},
+{
+"word": "맹세하다",
+"m": {
+"es": "jurar · 맹세해요 · 맹세했어요",
+"en": "to swear · 맹세해요 · 맹세했어요",
+"ja": "맹세하다:誓う · 맹세해요 · 맹세했어요"
+},
+"pos": "verb",
+"w": "맹세하다",
+"p": "",
+"pp": "맹세해요 · 맹세했어요",
+"unit": 3,
+"u": "topik6-3",
+"q": 1173
+},
+{
+"word": "충성",
+"m": {
+"es": "la lealtad (a una causa)",
+"en": "allegiance",
+"ja": "忠誠"
+},
+"pos": "",
+"w": "충성",
+"p": "",
+"unit": 3,
+"u": "topik6-3",
+"q": 1174
+},
+{
+"word": "변함없다",
+"m": {
+"es": "inalterable · 변함없어요 · 변함없었어요",
+"en": "unchanging · 변함없어요 · 변함없었어요",
+"ja": "変らない · 変らない · 変らなかった"
+},
+"pos": "verb",
+"w": "변함없다",
+"p": "",
+"adj": true,
+"pp": "변함없어요 · 변함없었어요",
+"unit": 3,
+"u": "topik6-3",
+"q": 1175
+},
+{
+"word": "결심",
+"m": {
+"es": "la determinación",
+"en": "resolution",
+"ja": "解決策"
+},
+"pos": "",
+"w": "결심",
+"p": "",
+"unit": 3,
+"u": "topik6-3",
+"q": 1176
+},
+{
+"word": "굳다",
+"m": {
+"es": "firme, duro · 굳어요 · 굳었어요",
+"en": "firm · 굳어요 · 굳었어요",
+"ja": "固い · 固いです · 固かった"
+},
+"pos": "verb",
+"w": "굳다",
+"p": "",
+"adj": true,
+"pp": "굳어요 · 굳었어요",
+"unit": 3,
+"u": "topik6-3",
+"q": 1177
+},
+{
+"word": "흔들림 없다",
+"m": {
+"es": "inquebrantable",
+"en": "unwavering",
+"ja": "変わらない"
+},
+"pos": "",
+"w": "흔들림 없다",
+"p": "",
+"unit": 3,
+"u": "topik6-3",
+"q": 1178
+},
+{
+"word": "기대에 부응하다",
+"m": {
+"es": "estar a la altura de las expectativas",
+"en": "to live up to expectations",
+"ja": "期待に応える"
+},
+"pos": "",
+"w": "기대에 부응하다",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1179
+},
+{
+"word": "막중하다",
+"m": {
+"es": "enorme (responsabilidad) · 막중해요 · 막중했어요",
+"en": "grave, heavy · 막중해요 · 막중했어요",
+"ja": "重い、深刻な · 막중해요 · 막중했어요"
+},
+"pos": "verb",
+"w": "막중하다",
+"p": "",
+"adj": true,
+"pp": "막중해요 · 막중했어요",
+"unit": 4,
+"u": "topik6-4",
+"q": 1180
+},
+{
+"word": "위상",
+"m": {
+"es": "el prestigio, la posición",
+"en": "status",
+"ja": "地位"
+},
+"pos": "",
+"w": "위상",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1181
+},
+{
+"word": "국가 대표",
+"m": {
+"es": "el representante nacional",
+"en": "national representative",
+"ja": "国家代表"
+},
+"pos": "",
+"w": "국가 대표",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1182
+},
+{
+"word": "최선을 다하다",
+"m": {
+"es": "dar lo mejor de sí",
+"en": "to do one's best",
+"ja": "최선을 다하다:最善を尽くす"
+},
+"pos": "",
+"w": "최선을 다하다",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1183
+},
+{
+"word": "성과",
+"m": {
+"es": "el logro",
+"en": "achievement",
+"ja": "成果"
+},
+"pos": "",
+"w": "성과",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1184
+},
+{
+"word": "투자",
+"m": {
+"es": "la inversión",
+"en": "investment",
+"ja": "投資"
+},
+"pos": "",
+"w": "투자",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1185
+},
+{
+"word": "비중",
+"m": {
+"es": "el peso, la importancia",
+"en": "weight, proportion",
+"ja": "重さ、比率"
+},
+"pos": "",
+"w": "비중",
+"p": "",
+"unit": 4,
+"u": "topik6-4",
+"q": 1186
+},
+{
+"word": "걸맞다",
+"m": {
+"es": "estar a la altura · 걸맞아요 · 걸맞았어요",
+"en": "to befit · 걸맞아요 · 걸맞았어요",
+"ja": "合う · 合うです · 合うようになりました"
+},
+"pos": "verb",
+"w": "걸맞다",
+"p": "",
+"pp": "걸맞아요 · 걸맞았어요",
+"unit": 4,
+"u": "topik6-4",
+"q": 1187
+},
+{
+"word": "고서야",
+"m": {
+"es": "solo después de (-고서야)",
+"en": "only after (-고서야)"
+},
+"pos": "",
+"w": "고서야",
+"p": "",
+"unit": 5,
+"u": "topik6-5",
+"q": 1188
+},
+{
+"word": "비로소",
+"m": {
+"es": "solo entonces",
+"en": "only then",
+"ja": "ようやく、初めて"
+},
+"pos": "",
+"w": "비로소",
+"p": "",
+"unit": 5,
+"u": "topik6-5",
+"q": 1189
+},
+{
+"word": "깨닫다",
+"m": {
+"es": "darse cuenta · 깨달아요 · 깨달았어요",
+"en": "to realise · 깨달아요 · 깨달았어요",
+"ja": "気づく · 깨달아요 · 깨달았어요"
+},
+"pos": "verb",
+"w": "깨닫다",
+"p": "",
+"pp": "깨달아요 · 깨달았어요",
+"unit": 5,
+"u": "topik6-5",
+"q": 1190
+},
+{
+"word": "잃고 나서",
+"m": {
+"es": "después de perder",
+"en": "after losing",
+"ja": "失ってから"
+},
+"pos": "",
+"w": "잃고 나서",
+"p": "",
+"unit": 5,
+"u": "topik6-5",
+"q": 1191
+},
+{
+"word": "소중함",
+"m": {
+"es": "el valor (de algo querido)",
+"en": "preciousness",
+"ja": "貴重さ"
+},
+"pos": "",
+"w": "소중함",
+"p": "",
+"unit": 5,
+"u": "topik6-5",
+"q": 1192
+},
+{
+"word": "뒤늦게",
+"m": {
+"es": "tardíamente",
+"en": "belatedly",
+"ja": "뒤늦게:遅れて"
+},
+"pos": "",
+"w": "뒤늦게",
+"p": "",
+"unit": 5,
+"u": "topik6-5",
+"q": 1193
+},
+{
+"word": "실감하다",
+"m": {
+"es": "sentirlo de verdad · 실감해요 · 실감했어요",
+"en": "to really feel · 실감해요 · 실감했어요",
+"ja": "実感する · 실감해요 · 실감했어요"
+},
+"pos": "verb",
+"w": "실감하다",
+"p": "",
+"pp": "실감해요 · 실감했어요",
+"unit": 5,
+"u": "topik6-5",
+"q": 1194
+},
+{
+"word": "경험하다",
+"m": {
+"es": "experimentar · 경험해요 · 경험했어요",
+"en": "to experience · 경험해요 · 경험했어요",
+"ja": "経験する · 経験します · 経験しました"
+},
+"pos": "verb",
+"w": "경험하다",
+"p": "",
+"pp": "경험해요 · 경험했어요",
+"unit": 5,
+"u": "topik6-5",
+"q": 1195
+},
+{
+"word": "겪다",
+"m": {
+"es": "pasar por · 겪어요 · 겪었어요",
+"en": "to go through · 겪어요 · 겪었어요",
+"ja": "経つ · 겪어요 · 겪었어요"
+},
+"pos": "verb",
+"w": "겪다",
+"p": "",
+"pp": "겪어요 · 겪었어요",
+"unit": 5,
+"u": "topik6-5",
+"q": 1196
+},
+{
+"word": "성숙하다",
+"m": {
+"es": "maduro · 성숙해요 · 성숙했어요",
+"en": "mature · 성숙해요 · 성숙했어요",
+"ja": "成熟する · 成熟します · 成熟しました"
+},
+"pos": "verb",
+"w": "성숙하다",
+"p": "",
+"adj": true,
+"pp": "성숙해요 · 성숙했어요",
+"unit": 5,
+"u": "topik6-5",
+"q": 1197
+},
+{
+"word": "한",
+"m": {
+"es": "mientras (-는 한)",
+"en": "as long as (-는 한)",
+"ja": "～まで（-는 한）"
+},
+"pos": "",
+"w": "한",
+"p": "",
+"unit": 6,
+"u": "topik6-6",
+"q": 1198
+},
+{
+"word": "조건",
+"m": {
+"es": "la condición",
+"en": "condition",
+"ja": "条件"
+},
+"pos": "",
+"w": "조건",
+"p": "",
+"unit": 6,
+"u": "topik6-6",
+"q": 1199
+},
+{
+"word": "허용하다",
+"m": {
+"es": "permitir · 허용해요 · 허용했어요",
+"en": "to allow · 허용해요 · 허용했어요",
+"ja": "許可する · 許可します · 許可しました"
+},
+"pos": "verb",
+"w": "허용하다",
+"p": "",
+"pp": "허용해요 · 허용했어요",
+"unit": 6,
+"u": "topik6-6",
+"q": 1200
+},
+{
+"word": "위반하다",
+"m": {
+"es": "infringir · 위반해요 · 위반했어요",
+"en": "to violate · 위반해요 · 위반했어요",
+"ja": "違反する · 違反です · 違反しました"
+},
+"pos": "verb",
+"w": "위반하다",
+"p": "",
+"pp": "위반해요 · 위반했어요",
+"unit": 6,
+"u": "topik6-6",
+"q": 1201
+},
+{
+"word": "보장하다",
+"m": {
+"es": "garantizar · 보장해요 · 보장했어요",
+"en": "to guarantee · 보장해요 · 보장했어요",
+"ja": "保証する · 보장해요 · 보장했어요"
+},
+"pos": "verb",
+"w": "보장하다",
+"p": "",
+"pp": "보장해요 · 보장했어요",
+"unit": 6,
+"u": "topik6-6",
+"q": 1202
+},
+{
+"word": "권리",
+"m": {
+"es": "el derecho",
+"en": "right",
+"ja": "権利"
+},
+"pos": "",
+"w": "권리",
+"p": "",
+"unit": 6,
+"u": "topik6-6",
+"q": 1203
+},
+{
+"word": "의무적",
+"m": {
+"es": "obligatorio",
+"en": "compulsory",
+"ja": "強制"
+},
+"pos": "",
+"w": "의무적",
+"p": "",
+"unit": 6,
+"u": "topik6-6",
+"q": 1204
+},
+{
+"word": "예외",
+"m": {
+"es": "la excepción",
+"en": "exception",
+"ja": "例外"
+},
+"pos": "",
+"w": "예외",
+"p": "",
+"unit": 6,
+"u": "topik6-6",
+"q": 1205
+},
+{
+"word": "제한하다",
+"m": {
+"es": "limitar · 제한해요 · 제한했어요",
+"en": "to restrict · 제한해요 · 제한했어요",
+"ja": "制限する · 제한해요 · 제한했어요"
+},
+"pos": "verb",
+"w": "제한하다",
+"p": "",
+"pp": "제한해요 · 제한했어요",
+"unit": 6,
+"u": "topik6-6",
+"q": 1206
+},
+{
+"word": "개인 정보",
+"m": {
+"es": "los datos personales",
+"en": "personal data",
+"ja": "個人データ"
+},
+"pos": "",
+"w": "개인 정보",
+"p": "",
+"unit": 6,
+"u": "topik6-6",
+"q": 1207
+},
+{
+"word": "기에",
+"m": {
+"es": "porque (escrito) (-기에)",
+"en": "because (written) (-기에)",
+"ja": "〜ので（書き言葉）(-기에)"
+},
+"pos": "",
+"w": "기에",
+"p": "",
+"unit": 7,
+"u": "topik6-7",
+"q": 1208
+},
+{
+"word": "망정이지",
+"m": {
+"es": "menos mal que (-기에 망정이지)",
+"en": "it's lucky that (-기에 망정이지)",
+"ja": "それは幸運だ (-기에 망정이지)"
+},
+"pos": "",
+"w": "망정이지",
+"p": "",
+"unit": 7,
+"u": "topik6-7",
+"q": 1209
+},
+{
+"word": "다행이다",
+"m": {
+"es": "ser una suerte · 다행여요 · 다행였어요",
+"en": "to be fortunate · 다행여요 · 다행였어요",
+"ja": "幸運である · 다행여요 · 다행였어요"
+},
+"pos": "verb",
+"w": "다행이다",
+"p": "",
+"pp": "다행여요 · 다행였어요",
+"unit": 7,
+"u": "topik6-7",
+"q": 1210
+},
+{
+"word": "천만다행",
+"m": {
+"es": "menos mal, una suerte enorme",
+"en": "great fortune",
+"ja": "大いなる運命"
+},
+"pos": "",
+"w": "천만다행",
+"p": "",
+"unit": 7,
+"u": "topik6-7",
+"q": 1211
+},
+{
+"word": "아찔하다",
+"m": {
+"es": "dar vértigo · 아찔해요 · 아찔했어요",
+"en": "to be dizzying · 아찔해요 · 아찔했어요",
+"ja": "眩しい · 아찔해요 · 아찔했어요"
+},
+"pos": "verb",
+"w": "아찔하다",
+"p": "",
+"pp": "아찔해요 · 아찔했어요",
+"unit": 7,
+"u": "topik6-7",
+"q": 1212
+},
+{
+"word": "구조되다",
+"m": {
+"es": "ser rescatado · 구조돼요 · 구조됐어요",
+"en": "to be rescued · 구조돼요 · 구조됐어요",
+"ja": "助ける · 구조돼요 · 구조됐어요"
+},
+"pos": "verb",
+"w": "구조되다",
+"p": "",
+"pp": "구조돼요 · 구조됐어요",
+"unit": 7,
+"u": "topik6-7",
+"q": 1213
+},
+{
+"word": "무사하다",
+"m": {
+"es": "sano y salvo · 무사해요 · 무사했어요",
+"en": "safe and sound · 무사해요 · 무사했어요",
+"ja": "安全で無事 · 무사해요 · 무사했어요"
+},
+"pos": "verb",
+"w": "무사하다",
+"p": "",
+"adj": true,
+"pp": "무사해요 · 무사했어요",
+"unit": 7,
+"u": "topik6-7",
+"q": 1214
+},
+{
+"word": "대처하다",
+"m": {
+"es": "hacer frente · 대처해요 · 대처했어요",
+"en": "to deal with · 대처해요 · 대처했어요",
+"ja": "対処する · 대처해요 · 대처했어요"
+},
+"pos": "verb",
+"w": "대처하다",
+"p": "",
+"pp": "대처해요 · 대처했어요",
+"unit": 7,
+"u": "topik6-7",
+"q": 1215
+},
+{
+"word": "신속하다",
+"m": {
+"es": "rápido · 신속해요 · 신속했어요",
+"en": "swift · 신속해요 · 신속했어요",
+"ja": "迅速である · 신속해요 · 신속했어요"
+},
+"pos": "verb",
+"w": "신속하다",
+"p": "",
+"adj": true,
+"pp": "신속해요 · 신속했어요",
+"unit": 7,
+"u": "topik6-7",
+"q": 1216
+},
+{
+"word": "목숨",
+"m": {
+"es": "la vida",
+"en": "life",
+"ja": "人生"
+},
+"pos": "",
+"w": "목숨",
+"p": "",
+"unit": 7,
+"u": "topik6-7",
+"q": 1217
+},
+{
+"word": "느니",
+"m": {
+"es": "antes que (-느니 차라리)",
+"en": "rather than (-느니 차라리)",
+"ja": "〜くらいなら (-느니 차라리)"
+},
+"pos": "",
+"w": "느니",
+"p": "",
+"unit": 8,
+"u": "topik6-8",
+"q": 1218
+},
+{
+"word": "바에야",
+"m": {
+"es": "si es para… (-(으)ㄹ 바에야)",
+"en": "if it comes to (-(으)ㄹ 바에야)",
+"ja": "もしも (-(으)ㄹ 바에야)"
+},
+"pos": "",
+"w": "바에야",
+"p": "",
+"unit": 8,
+"u": "topik6-8",
+"q": 1219
+},
+{
+"word": "억지로",
+"m": {
+"es": "a la fuerza",
+"en": "against one's will",
+"ja": "強制的に · 에크지로"
+},
+"pos": "",
+"w": "억지로",
+"p": "",
+"unit": 8,
+"u": "topik6-8",
+"q": 1220
+},
+{
+"word": "마지못해",
+"m": {
+"es": "a regañadientes",
+"en": "reluctantly",
+"ja": "拒否的に"
+},
+"pos": "",
+"w": "마지못해",
+"p": "",
+"unit": 8,
+"u": "topik6-8",
+"q": 1221
+},
+{
+"word": "체념하다",
+"m": {
+"es": "resignarse · 체념해요 · 체념했어요",
+"en": "to resign oneself · 체념해요 · 체념했어요",
+"ja": "諦めること · 체념해요 · 체념했어요"
+},
+"pos": "verb",
+"w": "체념하다",
+"p": "",
+"pp": "체념해요 · 체념했어요",
+"unit": 8,
+"u": "topik6-8",
+"q": 1222
+},
+{
+"word": "타성",
+"m": {
+"es": "la inercia",
+"en": "inertia",
+"ja": "慣性"
+},
+"pos": "",
+"w": "타성",
+"p": "",
+"unit": 8,
+"u": "topik6-8",
+"q": 1223
+},
+{
+"word": "안주하다",
+"m": {
+"es": "acomodarse · 안주해요 · 안주했어요",
+"en": "to settle, to rest content · 안주해요 · 안주했어요",
+"ja": "落ち着く、満足する · 안주해요 · 안주했어요"
+},
+"pos": "verb",
+"w": "안주하다",
+"p": "",
+"pp": "안주해요 · 안주했어요",
+"unit": 8,
+"u": "topik6-8",
+"q": 1224
+},
+{
+"word": "도약하다",
+"m": {
+"es": "dar un salto · 도약해요 · 도약했어요",
+"en": "to leap forward · 도약해요 · 도약했어요",
+"ja": "前進する · 도약해요 · 도약했했어요"
+},
+"pos": "verb",
+"w": "도약하다",
+"p": "",
+"pp": "도약해요 · 도약했어요",
+"unit": 8,
+"u": "topik6-8",
+"q": 1225
+},
+{
+"word": "과감하다",
+"m": {
+"es": "audaz · 과감해요 · 과감했어요",
+"en": "bold · 과감해요 · 과감했어요",
+"ja": "大胆である · 과감해요 · 과감했어요"
+},
+"pos": "verb",
+"w": "과감하다",
+"p": "",
+"adj": true,
+"pp": "과감해요 · 과감했어요",
+"unit": 8,
+"u": "topik6-8",
+"q": 1226
+},
+{
+"word": "모험",
+"m": {
+"es": "la aventura, el riesgo",
+"en": "adventure, risk",
+"ja": "冒険、リスク"
+},
+"pos": "",
+"w": "모험",
+"p": "",
+"unit": 8,
+"u": "topik6-8",
+"q": 1227
+},
+{
+"word": "락",
+"m": {
+"es": "ya…, ya… (-(으)락 -(으)락)",
+"en": "now…, now… (-(으)락 -(으)락)",
+"ja": "〜たり〜たり (-(으)락 -(으)락)"
+},
+"pos": "",
+"w": "락",
+"p": "",
+"unit": 9,
+"u": "topik6-9",
+"q": 1228
+},
+{
+"word": "오락가락하다",
+"m": {
+"es": "ir y venir · 오락가락해요 · 오락가락했어요",
+"en": "to go back and forth · 오락가락해요 · 오락가락했어요",
+"ja": "行き来する · 오락가락해요 · 오락가락했어요"
+},
+"pos": "verb",
+"w": "오락가락하다",
+"p": "",
+"pp": "오락가락해요 · 오락가락했어요",
+"unit": 9,
+"u": "topik6-9",
+"q": 1229
+},
+{
+"word": "들락날락하다",
+"m": {
+"es": "entrar y salir · 들락날락해요 · 들락날락했어요",
+"en": "to go in and out · 들락날락해요 · 들락날락했어요",
+"ja": "出入する · 들락날락해요 · 들락날락했어요"
+},
+"pos": "verb",
+"w": "들락날락하다",
+"p": "",
+"pp": "들락날락해요 · 들락날락했어요",
+"unit": 9,
+"u": "topik6-9",
+"q": 1230
+},
+{
+"word": "엎치락뒤치락하다",
+"m": {
+"es": "dar vueltas, alternarse · 엎치락뒤치락해요 · 엎치락뒤치락했어요",
+"en": "to toss and turn, to seesaw · 엎치락뒤치락해요 · 엎치락뒤치락했어요",
+"ja": "行き来する · 엎치락뒤치락해요 · 엎치락뒤치락했어요"
+},
+"pos": "verb",
+"w": "엎치락뒤치락하다",
+"p": "",
+"pp": "엎치락뒤치락해요 · 엎치락뒤치락했어요",
+"unit": 9,
+"u": "topik6-9",
+"q": 1231
+},
+{
+"word": "울다가 웃다가",
+"m": {
+"es": "entre lágrimas y risas",
+"en": "crying and laughing",
+"ja": "泣きながら笑う"
+},
+"pos": "",
+"w": "울다가 웃다가",
+"p": "",
+"unit": 9,
+"u": "topik6-9",
+"q": 1232
+},
+{
+"word": "변덕스럽다",
+"m": {
+"es": "caprichoso · 변덕스러워요 · 변덕스러웠어요",
+"en": "fickle · 변덕스러워요 · 변덕스러웠어요",
+"ja": "ふickle · 변덕스러워요 · 변덕스러웠어요"
+},
+"pos": "verb",
+"w": "변덕스럽다",
+"p": "",
+"adj": true,
+"pp": "변덕스러워요 · 변덕스러웠어요",
+"unit": 9,
+"u": "topik6-9",
+"q": 1233
+},
+{
+"word": "기복",
+"m": {
+"es": "los altibajos",
+"en": "ups and downs",
+"ja": "上昇と下降"
+},
+"pos": "",
+"w": "기복",
+"p": "",
+"unit": 9,
+"u": "topik6-9",
+"q": 1234
+},
+{
+"word": "요동치다",
+"m": {
+"es": "oscilar · 요동쳐요 · 요동쳤어요",
+"en": "to fluctuate · 요동쳐요 · 요동쳤어요",
+"ja": "揺れ動く · 요동쳐요 · 요동쳤어요"
+},
+"pos": "verb",
+"w": "요동치다",
+"p": "",
+"pp": "요동쳐요 · 요동쳤어요",
+"unit": 9,
+"u": "topik6-9",
+"q": 1235
+},
+{
+"word": "감정",
+"m": {
+"es": "la emoción",
+"en": "emotion",
+"ja": "感情"
+},
+"pos": "",
+"w": "감정",
+"p": "",
+"unit": 9,
+"u": "topik6-9",
+"q": 1236
+},
+{
+"word": "불안정하다",
+"m": {
+"es": "inestable · 불안정해요 · 불안정했어요",
+"en": "unstable · 불안정해요 · 불안정했어요",
+"ja": "不安定である · 不安定です · 不安定でした"
+},
+"pos": "verb",
+"w": "불안정하다",
+"p": "",
+"adj": true,
+"pp": "불안정해요 · 불안정했어요",
+"unit": 9,
+"u": "topik6-9",
+"q": 1237
+},
+{
+"word": "우려",
+"m": {
+"es": "la preocupación, el riesgo",
+"en": "concern, risk",
+"ja": "懸念、恐れ"
+},
+"pos": "",
+"w": "우려",
+"p": "",
+"unit": 10,
+"u": "topik6-10",
+"q": 1238
+},
+{
+"word": "소지",
+"m": {
+"es": "la posibilidad (de problema)",
+"en": "potential",
+"ja": "可能性"
+},
+"pos": "",
+"w": "소지",
+"p": "",
+"unit": 10,
+"u": "topik6-10",
+"q": 1239
+},
+{
+"word": "악용되다",
+"m": {
+"es": "usarse de forma abusiva · 악용돼요 · 악용됐어요",
+"en": "to be abused · 악용돼요 · 악용됐어요",
+"ja": "悪用される · 악용돼요 · 악용됐어요"
+},
+"pos": "verb",
+"w": "악용되다",
+"p": "",
+"pp": "악용돼요 · 악용됐어요",
+"unit": 10,
+"u": "topik6-10",
+"q": 1240
+},
+{
+"word": "부작용",
+"m": {
+"es": "el efecto secundario",
+"en": "side effect",
+"ja": "副作用"
+},
+"pos": "",
+"w": "부작용",
+"p": "",
+"unit": 10,
+"u": "topik6-10",
+"q": 1241
+},
+{
+"word": "오남용",
+"m": {
+"es": "el uso indebido",
+"en": "misuse",
+"ja": "誤用"
+},
+"pos": "",
+"w": "오남용",
+"p": "",
+"unit": 10,
+"u": "topik6-10",
+"q": 1242
+},
+{
+"word": "규제하다",
+"m": {
+"es": "regular · 규제해요 · 규제했어요",
+"en": "to regulate · 규제해요 · 규제했어요",
+"ja": "規制する · 규제해요 · 규제했어요"
+},
+"pos": "verb",
+"w": "규제하다",
+"p": "",
+"pp": "규제해요 · 규제했어요",
+"unit": 10,
+"u": "topik6-10",
+"q": 1243
+},
+{
+"word": "초래하다",
+"m": {
+"es": "provocar · 초래해요 · 초래했어요",
+"en": "to cause · 초래해요 · 초래했어요",
+"ja": "原因をもたらす · 초래해요 · 초래했어요"
+},
+"pos": "verb",
+"w": "초래하다",
+"p": "",
+"pp": "초래해요 · 초래했어요",
+"unit": 10,
+"u": "topik6-10",
+"q": 1244
+},
+{
+"word": "위협하다",
+"m": {
+"es": "amenazar · 위협해요 · 위협했어요",
+"en": "to threaten · 위협해요 · 위협했어요",
+"ja": "脅す · 위협해요 · 위협했어요"
+},
+"pos": "verb",
+"w": "위협하다",
+"p": "",
+"pp": "위협해요 · 위협했어요",
+"unit": 10,
+"u": "topik6-10",
+"q": 1245
+},
+{
+"word": "안전성",
+"m": {
+"es": "la seguridad",
+"en": "safety",
+"ja": "安全性"
+},
+"pos": "",
+"w": "안전성",
+"p": "",
+"unit": 10,
+"u": "topik6-10",
+"q": 1246
+},
+{
+"word": "검증하다",
+"m": {
+"es": "verificar · 검증해요 · 검증했어요",
+"en": "to verify · 검증해요 · 검증했어요",
+"ja": "検証する · 検証해요 · 検証했어요"
+},
+"pos": "verb",
+"w": "검증하다",
+"p": "",
+"pp": "검증해요 · 검증했어요",
+"unit": 10,
+"u": "topik6-10",
+"q": 1247
+},
+{
+"word": "것으로 보이다",
+"m": {
+"es": "parece que (noticias)",
+"en": "appears to",
+"ja": "〜とみられる"
+},
+"pos": "",
+"w": "것으로 보이다",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1248
+},
+{
+"word": "것으로 예상되다",
+"m": {
+"es": "se prevé que",
+"en": "is expected to",
+"ja": "予想される"
+},
+"pos": "",
+"w": "것으로 예상되다",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1249
+},
+{
+"word": "것으로 알려지다",
+"m": {
+"es": "se sabe que",
+"en": "is known to",
+"ja": "知られている · 것으로 알려지다"
+},
+"pos": "",
+"w": "것으로 알려지다",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1250
+},
+{
+"word": "발생하다",
+"m": {
+"es": "producirse · 발생해요 · 발생했어요",
+"en": "to occur · 발생해요 · 발생했어요",
+"ja": "起こる · 发生해요 · 发생했어요"
+},
+"pos": "verb",
+"w": "발생하다",
+"p": "",
+"pp": "발생해요 · 발생했어요",
+"unit": 11,
+"u": "topik6-11",
+"q": 1251
+},
+{
+"word": "추정되다",
+"m": {
+"es": "estimarse · 추정돼요 · 추정됐어요",
+"en": "to be estimated · 추정돼요 · 추정됐어요",
+"ja": "予測される · 추정돼요 · 추정됐어요"
+},
+"pos": "verb",
+"w": "추정되다",
+"p": "",
+"pp": "추정돼요 · 추정됐어요",
+"unit": 11,
+"u": "topik6-11",
+"q": 1252
+},
+{
+"word": "당국",
+"m": {
+"es": "las autoridades",
+"en": "authorities",
+"ja": "当局"
+},
+"pos": "",
+"w": "당국",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1253
+},
+{
+"word": "관계자",
+"m": {
+"es": "el responsable, la fuente",
+"en": "official",
+"ja": "公式"
+},
+"pos": "",
+"w": "관계자",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1254
+},
+{
+"word": "경위",
+"m": {
+"es": "las circunstancias",
+"en": "details, circumstances",
+"ja": "詳細、状況"
+},
+"pos": "",
+"w": "경위",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1255
+},
+{
+"word": "조사 중이다",
+"m": {
+"es": "estar bajo investigación",
+"en": "to be under investigation",
+"ja": "調査中です"
+},
+"pos": "",
+"w": "조사 중이다",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1256
+},
+{
+"word": "피해액",
+"m": {
+"es": "el importe de los daños",
+"en": "amount of damage",
+"ja": "損害の量"
+},
+"pos": "",
+"w": "피해액",
+"p": "",
+"unit": 11,
+"u": "topik6-11",
+"q": 1257
+},
+{
+"word": "건만",
+"m": {
+"es": "aunque, pese a que (-건만)",
+"en": "although (-건만)",
+"ja": "〜のに（文語）(-건만)"
+},
+"pos": "",
+"w": "건만",
+"p": "",
+"unit": 12,
+"u": "topik6-12",
+"q": 1258
+},
+{
+"word": "련만",
+"m": {
+"es": "(debería…) pero (-(으)련만)",
+"en": "would…, but (-(으)련만)",
+"ja": "～だが (-(으)련만)"
+},
+"pos": "",
+"w": "련만",
+"p": "",
+"unit": 12,
+"u": "topik6-12",
+"q": 1259
+},
+{
+"word": "애쓰다",
+"m": {
+"es": "esforzarse · 애써요 · 애썼어요",
+"en": "to strive · 애써요 · 애썼어요",
+"ja": "努力する · 애써요 · 애썼어요"
+},
+"pos": "verb",
+"w": "애쓰다",
+"p": "",
+"pp": "애써요 · 애썼어요",
+"unit": 12,
+"u": "topik6-12",
+"q": 1260
+},
+{
+"word": "허무하다",
+"m": {
+"es": "vacío, en vano · 허무해요 · 허무했어요",
+"en": "empty, futile · 허무해요 · 허무했어요",
+"ja": "空っぽである, 無駄である · 허무해요 · 허무했어요"
+},
+"pos": "verb",
+"w": "허무하다",
+"p": "",
+"adj": true,
+"pp": "허무해요 · 허무했어요",
+"unit": 12,
+"u": "topik6-12",
+"q": 1261
+},
+{
+"word": "야속하다",
+"m": {
+"es": "ingrato, cruel · 야속해요 · 야속했어요",
+"en": "heartless · 야속해요 · 야속했어요",
+"ja": "心のない · 야속해요 · 야속했어요"
+},
+"pos": "verb",
+"w": "야속하다",
+"p": "",
+"adj": true,
+"pp": "야속해요 · 야속했어요",
+"unit": 12,
+"u": "topik6-12",
+"q": 1262
+},
+{
+"word": "보람",
+"m": {
+"es": "la satisfacción",
+"en": "reward, worth",
+"ja": "報酬、価値"
+},
+"pos": "",
+"w": "보람",
+"p": "",
+"unit": 12,
+"u": "topik6-12",
+"q": 1263
+},
+{
+"word": "아랑곳하지 않다",
+"m": {
+"es": "no hacer caso",
+"en": "to pay no heed",
+"ja": "無視する"
+},
+"pos": "",
+"w": "아랑곳하지 않다",
+"p": "",
+"unit": 12,
+"u": "topik6-12",
+"q": 1264
+},
+{
+"word": "무심하다",
+"m": {
+"es": "indiferente · 무심해요 · 무심했어요",
+"en": "indifferent · 무심해요 · 무심했어요",
+"ja": "無関心 · 무심해요 · 무심했어요"
+},
+"pos": "verb",
+"w": "무심하다",
+"p": "",
+"adj": true,
+"pp": "무심해요 · 무심했어요",
+"unit": 12,
+"u": "topik6-12",
+"q": 1265
+},
+{
+"word": "세월",
+"m": {
+"es": "el paso del tiempo",
+"en": "time, years",
+"ja": "時間、年"
+},
+"pos": "",
+"w": "세월",
+"p": "",
+"unit": 12,
+"u": "topik6-12",
+"q": 1266
+},
+{
+"word": "덧없다",
+"m": {
+"es": "efímero · 덧없어요 · 덧없었어요",
+"en": "fleeting · 덧없어요 · 덧없었어요",
+"ja": "一時的 · 덧없어요 · 덧없었어요"
+},
+"pos": "verb",
+"w": "덧없다",
+"p": "",
+"adj": true,
+"pp": "덧없어요 · 덧없었어요",
+"unit": 12,
+"u": "topik6-12",
+"q": 1267
+},
+{
+"word": "반하다",
+"m": {
+"es": "ser contrario (에 반해) · 반해요 · 반했어요",
+"en": "to contrast (에 반해) · 반해요 · 반했어요",
+"ja": "反する (에 반해) · 반해요 · 반했어요"
+},
+"pos": "verb",
+"w": "반하다",
+"p": "",
+"pp": "반해요 · 반했어요",
+"unit": 13,
+"u": "topik6-13",
+"q": 1268
+},
+{
+"word": "데 비해",
+"m": {
+"es": "en comparación con (-는 데 비해)",
+"en": "compared to (-는 데 비해)",
+"ja": "～と比べて (-는 데 비해)"
+},
+"pos": "",
+"w": "데 비해",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1269
+},
+{
+"word": "격차",
+"m": {
+"es": "la brecha",
+"en": "gap",
+"ja": "ギャップ"
+},
+"pos": "",
+"w": "격차",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1270
+},
+{
+"word": "불평등",
+"m": {
+"es": "la desigualdad",
+"en": "inequality",
+"ja": "不平等"
+},
+"pos": "",
+"w": "불평등",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1271
+},
+{
+"word": "양극화",
+"m": {
+"es": "la polarización",
+"en": "polarisation",
+"ja": "極端化"
+},
+"pos": "",
+"w": "양극화",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1272
+},
+{
+"word": "소득",
+"m": {
+"es": "los ingresos",
+"en": "income",
+"ja": "収入"
+},
+"pos": "",
+"w": "소득",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1273
+},
+{
+"word": "분배",
+"m": {
+"es": "la distribución",
+"en": "distribution",
+"ja": "分配"
+},
+"pos": "",
+"w": "분배",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1274
+},
+{
+"word": "수도권",
+"m": {
+"es": "el área metropolitana de Seúl",
+"en": "capital region",
+"ja": "首都圏"
+},
+"pos": "",
+"w": "수도권",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1275
+},
+{
+"word": "지역",
+"m": {
+"es": "la región",
+"en": "region",
+"ja": "地域"
+},
+"pos": "",
+"w": "지역",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1276
+},
+{
+"word": "균형",
+"m": {
+"es": "el equilibrio",
+"en": "balance",
+"ja": "バランス"
+},
+"pos": "",
+"w": "균형",
+"p": "",
+"unit": 13,
+"u": "topik6-13",
+"q": 1277
+},
+{
+"word": "한편",
+"m": {
+"es": "por otra parte",
+"en": "meanwhile, on the other hand",
+"ja": "一方"
+},
+"pos": "",
+"w": "한편",
+"p": "",
+"unit": 14,
+"u": "topik6-14",
+"q": 1278
+},
+{
+"word": "는가 하면",
+"m": {
+"es": "hay quien… y otros (-는가 하면)",
+"en": "while some… others",
+"ja": "一方では、他方では"
+},
+"pos": "",
+"w": "는가 하면",
+"p": "",
+"unit": 14,
+"u": "topik6-14",
+"q": 1279
+},
+{
+"word": "엇갈리다",
+"m": {
+"es": "dividirse (opiniones) · 엇갈려요 · 엇갈렸어요",
+"en": "to be divided · 엇갈려요 · 엇갈렸어요",
+"ja": "分かれる · 엇갈려요 · 엇갈렸어요"
+},
+"pos": "verb",
+"w": "엇갈리다",
+"p": "",
+"pp": "엇갈려요 · 엇갈렸어요",
+"unit": 14,
+"u": "topik6-14",
+"q": 1280
+},
+{
+"word": "찬반",
+"m": {
+"es": "el sí y el no",
+"en": "for and against",
+"ja": "賛成と反対"
+},
+"pos": "",
+"w": "찬반",
+"p": "",
+"unit": 14,
+"u": "topik6-14",
+"q": 1281
+},
+{
+"word": "입장",
+"m": {
+"es": "la postura",
+"en": "position, stance",
+"ja": "位置、姿勢"
+},
+"pos": "",
+"w": "입장",
+"p": "",
+"unit": 14,
+"u": "topik6-14",
+"q": 1282
+},
+{
+"word": "신중하다",
+"m": {
+"es": "prudente · 신중해요 · 신중했어요",
+"en": "prudent · 신중해요 · 신중했어요",
+"ja": "慎重である · シンジョウヘヨ · シンジョウヘッソ"
+},
+"pos": "verb",
+"w": "신중하다",
+"p": "",
+"adj": true,
+"pp": "신중해요 · 신중했어요",
+"unit": 14,
+"u": "topik6-14",
+"q": 1283
+},
+{
+"word": "섣부르다",
+"m": {
+"es": "precipitado · 섣불러요 · 섣불렀어요",
+"en": "hasty · 섣불러요 · 섣불렀어요",
+"ja": "急いで · 섣불러요 · 섣불렀어요"
+},
+"pos": "verb",
+"w": "섣부르다",
+"p": "",
+"adj": true,
+"pp": "섣불러요 · 섣불렀어요",
+"unit": 14,
+"u": "topik6-14",
+"q": 1284
+},
+{
+"word": "쟁점",
+"m": {
+"es": "el punto de debate",
+"en": "issue at stake",
+"ja": "問題点"
+},
+"pos": "",
+"w": "쟁점",
+"p": "",
+"unit": 14,
+"u": "topik6-14",
+"q": 1285
+},
+{
+"word": "합의",
+"m": {
+"es": "el acuerdo",
+"en": "agreement",
+"ja": "合意"
+},
+"pos": "",
+"w": "합의",
+"p": "",
+"unit": 14,
+"u": "topik6-14",
+"q": 1286
+},
+{
+"word": "도출하다",
+"m": {
+"es": "alcanzar (un acuerdo) · 도출해요 · 도출했어요",
+"en": "to reach (an agreement) · 도출해요 · 도출했어요",
+"ja": "到達する · 도출해요 · 도출했어요"
+},
+"pos": "verb",
+"w": "도출하다",
+"p": "",
+"pp": "도출해요 · 도출했어요",
+"unit": 14,
+"u": "topik6-14",
+"q": 1287
+},
+{
+"word": "않을 수 없다",
+"m": {
+"es": "no poder evitar (-지 않을 수 없다)",
+"en": "can't help (-지 않을 수 없다)",
+"ja": "〜せざるを得ない (-지 않을 수 없다)"
+},
+"pos": "",
+"w": "않을 수 없다",
+"p": "",
+"unit": 15,
+"u": "topik6-15",
+"q": 1288
+},
+{
+"word": "그지없다",
+"m": {
+"es": "infinito (-기 그지없다) · 그지없어요 · 그지없었어요",
+"en": "boundless (-기 그지없다) · 그지없어요 · 그지없었어요",
+"ja": "無限にある (-기 그지없다) · 그지없어요 · 그지없었어요"
+},
+"pos": "verb",
+"w": "그지없다",
+"p": "",
+"adj": true,
+"pp": "그지없어요 · 그지없었어요",
+"unit": 15,
+"u": "topik6-15",
+"q": 1289
+},
+{
+"word": "감탄하다",
+"m": {
+"es": "admirarse · 감탄해요 · 감탄했어요",
+"en": "to marvel · 감탄해요 · 감탄했어요",
+"ja": "感嘆する · 감탄해요 · 감탄했어요"
+},
+"pos": "verb",
+"w": "감탄하다",
+"p": "",
+"pp": "감탄해요 · 감탄했어요",
+"unit": 15,
+"u": "topik6-15",
+"q": 1290
+},
+{
+"word": "경이롭다",
+"m": {
+"es": "asombroso · 경이로워요 · 경이로웠어요",
+"en": "wondrous · 경이로워요 · 경이로웠어요",
+"ja": "驚く · 경이로워요 · 경이로웠어요"
+},
+"pos": "verb",
+"w": "경이롭다",
+"p": "",
+"adj": true,
+"pp": "경이로워요 · 경이로웠어요",
+"unit": 15,
+"u": "topik6-15",
+"q": 1291
+},
+{
+"word": "안타깝다",
+"m": {
+"es": "lamentable · 안타까워요 · 안타까웠어요",
+"en": "regrettable · 안타까워요 · 안타까웠어요",
+"ja": "残念なこと · 안타까워요 · 안타까웠어요"
+},
+"pos": "verb",
+"w": "안타깝다",
+"p": "",
+"adj": true,
+"pp": "안타까워요 · 안타까웠어요",
+"unit": 15,
+"u": "topik6-15",
+"q": 1292
+},
+{
+"word": "송구하다",
+"m": {
+"es": "sentirlo mucho (formal) · 송구해요 · 송구했어요",
+"en": "to be deeply sorry · 송구해요 · 송구했어요",
+"ja": "申し訳ないだ · 申し訳ないよ · 申し訳なかった"
+},
+"pos": "verb",
+"w": "송구하다",
+"p": "",
+"pp": "송구해요 · 송구했어요",
+"unit": 15,
+"u": "topik6-15",
+"q": 1293
+},
+{
+"word": "경의",
+"m": {
+"es": "el respeto, el homenaje",
+"en": "respect, homage",
+"ja": "敬意、称賛"
+},
+"pos": "",
+"w": "경의",
+"p": "",
+"unit": 15,
+"u": "topik6-15",
+"q": 1294
+},
+{
+"word": "찬사",
+"m": {
+"es": "el elogio",
+"en": "praise",
+"ja": "称賛"
+},
+"pos": "",
+"w": "찬사",
+"p": "",
+"unit": 15,
+"u": "topik6-15",
+"q": 1295
+},
+{
+"word": "위대하다",
+"m": {
+"es": "grandioso · 위대해요 · 위대했어요",
+"en": "great · 위대해요 · 위대했어요",
+"ja": "偉大である · 위대해요 · 위대했어요"
+},
+"pos": "verb",
+"w": "위대하다",
+"p": "",
+"adj": true,
+"pp": "위대해요 · 위대했어요",
+"unit": 15,
+"u": "topik6-15",
+"q": 1296
+},
+{
+"word": "업적",
+"m": {
+"es": "el logro, la obra",
+"en": "achievement",
+"ja": "達成"
+},
+"pos": "",
+"w": "업적",
+"p": "",
+"unit": 15,
+"u": "topik6-15",
+"q": 1297
+},
+{
+"word": "봤자",
+"m": {
+"es": "aunque (+ inútil) (-아/어 봤자)",
+"en": "even if (pointless) (-아/어 봤자)",
+"ja": "〜ても無駄 (-아/어 봤자)"
+},
+"pos": "",
+"w": "봤자",
+"p": "",
+"unit": 16,
+"u": "topik6-16",
+"q": 1298
+},
+{
+"word": "소용없다",
+"m": {
+"es": "no servir de nada · 소용없어요 · 소용없었어요",
+"en": "to be no use · 소용없어요 · 소용없었어요",
+"ja": "役に立たない · 소용없어요 · 소용없었어요"
+},
+"pos": "verb",
+"w": "소용없다",
+"p": "",
+"pp": "소용없어요 · 소용없었어요",
+"unit": 16,
+"u": "topik6-16",
+"q": 1299
+},
+{
+"word": "헛수고",
+"m": {
+"es": "el esfuerzo inútil",
+"en": "wasted effort",
+"ja": "無駄な努力"
+},
+"pos": "",
+"w": "헛수고",
+"p": "",
+"unit": 16,
+"u": "topik6-16",
+"q": 1300
+},
+{
+"word": "뒷북치다",
+"m": {
+"es": "reaccionar tarde · 뒷북쳐요 · 뒷북쳤어요",
+"en": "to react too late · 뒷북쳐요 · 뒷북쳤어요",
+"ja": "後ろから遅れて反応する · 뒷북쳐요 · 뒷북쳤어요"
+},
+"pos": "verb",
+"w": "뒷북치다",
+"p": "",
+"pp": "뒷북쳐요 · 뒷북쳤어요",
+"unit": 16,
+"u": "topik6-16",
+"q": 1301
+},
+{
+"word": "엎질러진 물",
+"m": {
+"es": "agua derramada (lo hecho, hecho está)",
+"en": "spilt milk",
+"ja": "流した牛乳"
+},
+"pos": "",
+"w": "엎질러진 물",
+"p": "",
+"unit": 16,
+"u": "topik6-16",
+"q": 1302
+},
+{
+"word": "되돌리다",
+"m": {
+"es": "revertir · 되돌려요 · 되돌렸어요",
+"en": "to undo · 되돌려요 · 되돌렸어요",
+"ja": "戻す · 되돌려요 · 되돌렸어요"
+},
+"pos": "verb",
+"w": "되돌리다",
+"p": "",
+"pp": "되돌려요 · 되돌렸어요",
+"unit": 16,
+"u": "topik6-16",
+"q": 1303
+},
+{
+"word": "만회하다",
+"m": {
+"es": "recuperar · 만회해요 · 만회했어요",
+"en": "to make up for · 만회해요 · 만회했어요",
+"ja": "補う · 만회해요 · 만회했어요"
+},
+"pos": "verb",
+"w": "만회하다",
+"p": "",
+"pp": "만회해요 · 만회했어요",
+"unit": 16,
+"u": "topik6-16",
+"q": 1304
+},
+{
+"word": "수습하다",
+"m": {
+"es": "arreglar (una situación) · 수습해요 · 수습했어요",
+"en": "to bring under control · 수습해요 · 수습했어요",
+"ja": "制御する · 수습해요 · 수습했어요"
+},
+"pos": "verb",
+"w": "수습하다",
+"p": "",
+"pp": "수습해요 · 수습했어요",
+"unit": 16,
+"u": "topik6-16",
+"q": 1305
+},
+{
+"word": "늑장",
+"m": {
+"es": "la lentitud",
+"en": "dawdling",
+"ja": "怠慢である"
+},
+"pos": "",
+"w": "늑장",
+"p": "",
+"unit": 16,
+"u": "topik6-16",
+"q": 1306
+},
+{
+"word": "이상",
+"m": {
+"es": "ya que, una vez que (-(으)ㄴ/는 이상)",
+"en": "now that (-(으)ㄴ/는 이상)",
+"ja": "今から（-(으)ㄴ/는 이상）"
+},
+"pos": "",
+"w": "이상",
+"p": "",
+"unit": 17,
+"u": "topik6-17",
+"q": 1307
+},
+{
+"word": "기왕",
+"m": {
+"es": "ya puestos",
+"en": "since it's done anyway",
+"ja": "どうせ〜なら"
+},
+"pos": "",
+"w": "기왕",
+"p": "",
+"unit": 17,
+"u": "topik6-17",
+"q": 1308
+},
+{
+"word": "어차피",
+"m": {
+"es": "de todas formas",
+"en": "anyway",
+"ja": "とにかく"
+},
+"pos": "",
+"w": "어차피",
+"p": "",
+"unit": 17,
+"u": "topik6-17",
+"q": 1309
+},
+{
+"word": "결정된",
+"m": {
+"es": "decidido",
+"en": "decided",
+"ja": "決まった · 결정된"
+},
+"pos": "",
+"w": "결정된",
+"p": "",
+"unit": 17,
+"u": "topik6-17",
+"q": 1310
+},
+{
+"word": "물러서다",
+"m": {
+"es": "echarse atrás · 물러서요 · 물러섰어요",
+"en": "to back down · 물러서요 · 물러섰어요",
+"ja": "後退する · 물러서요 · 물러섰어요"
+},
+"pos": "verb",
+"w": "물러서다",
+"p": "",
+"pp": "물러서요 · 물러섰어요",
+"unit": 17,
+"u": "topik6-17",
+"q": 1311
+},
+{
+"word": "각오하다",
+"m": {
+"es": "estar preparado (mentalmente) · 각오해요 · 각오했어요",
+"en": "to be prepared · 각오해요 · 각오했어요",
+"ja": "準備ができている · 각오해요 · 각오했어요"
+},
+"pos": "verb",
+"w": "각오하다",
+"p": "",
+"pp": "각오해요 · 각오했어요",
+"unit": 17,
+"u": "topik6-17",
+"q": 1312
+},
+{
+"word": "책임지다",
+"m": {
+"es": "responsabilizarse · 책임져요 · 책임졌어요",
+"en": "to take responsibility · 책임져요 · 책임졌어요",
+"ja": "責任を負う · 책임져요 · 責任졌어요"
+},
+"pos": "verb",
+"w": "책임지다",
+"p": "",
+"pp": "책임져요 · 책임졌어요",
+"unit": 17,
+"u": "topik6-17",
+"q": 1313
+},
+{
+"word": "끝장",
+"m": {
+"es": "el final (definitivo)",
+"en": "the bitter end",
+"ja": "苦末"
+},
+"pos": "",
+"w": "끝장",
+"p": "",
+"unit": 17,
+"u": "topik6-17",
+"q": 1314
+},
+{
+"word": "전념하다",
+"m": {
+"es": "dedicarse por completo · 전념해요 · 전념했어요",
+"en": "to devote oneself · 전념해요 · 전념했어요",
+"ja": "尽くす · 전념해요 · 전념했했어요"
+},
+"pos": "verb",
+"w": "전념하다",
+"p": "",
+"pp": "전념해요 · 전념했어요",
+"unit": 17,
+"u": "topik6-17",
+"q": 1315
+},
+{
+"word": "매진하다",
+"m": {
+"es": "volcarse · 매진해요 · 매진했어요",
+"en": "to strive · 매진해요 · 매진했어요",
+"ja": "奮闘する · 매진해요 · 매진했어요"
+},
+"pos": "verb",
+"w": "매진하다",
+"p": "",
+"pp": "매진해요 · 매진했어요",
+"unit": 17,
+"u": "topik6-17",
+"q": 1316
+},
+{
+"word": "으로써",
+"m": {
+"es": "mediante (-(으)ㅁ으로써)",
+"en": "by (-(으)ㅁ으로써)",
+"ja": "によって（-(으)ㅁ으로써）"
+},
+"pos": "",
+"w": "으로써",
+"p": "",
+"unit": 18,
+"u": "topik6-18",
+"q": 1317
+},
+{
+"word": "데 있다",
+"m": {
+"es": "residir en (-는 데 있다)",
+"en": "to lie in (-는 데 있다)",
+"ja": "〜ことにある (-는 데 있다)"
+},
+"pos": "",
+"w": "데 있다",
+"p": "",
+"unit": 18,
+"u": "topik6-18",
+"q": 1318
+},
+{
+"word": "본질",
+"m": {
+"es": "la esencia",
+"en": "essence",
+"ja": "本質"
+},
+"pos": "",
+"w": "본질",
+"p": "",
+"unit": 18,
+"u": "topik6-18",
+"q": 1319
+},
+{
+"word": "핵심",
+"m": {
+"es": "el núcleo",
+"en": "core",
+"ja": "核心"
+},
+"pos": "",
+"w": "핵심",
+"p": "",
+"unit": 18,
+"u": "topik6-18",
+"q": 1320
+},
+{
+"word": "수단",
+"m": {
+"es": "el medio",
+"en": "means",
+"ja": "意味する"
+},
+"pos": "",
+"w": "수단",
+"p": "",
+"unit": 18,
+"u": "topik6-18",
+"q": 1321
+},
+{
+"word": "극복하다",
+"m": {
+"es": "superar · 극복해요 · 극복했어요",
+"en": "to overcome · 극복해요 · 극복했어요",
+"ja": "克服 · 극복해요 · 극복했어요"
+},
+"pos": "verb",
+"w": "극복하다",
+"p": "",
+"pp": "극복해요 · 극복했어요",
+"unit": 18,
+"u": "topik6-18",
+"q": 1322
+},
+{
+"word": "기여하다",
+"m": {
+"es": "contribuir · 기여해요 · 기여했어요",
+"en": "to contribute · 기여해요 · 기여했어요",
+"ja": "貢献する · 기여해요 · 기여했어요"
+},
+"pos": "verb",
+"w": "기여하다",
+"p": "",
+"pp": "기여해요 · 기여했어요",
+"unit": 18,
+"u": "topik6-18",
+"q": 1323
+},
+{
+"word": "증진하다",
+"m": {
+"es": "fomentar · 증진해요 · 증진했어요",
+"en": "to promote · 증진해요 · 증진했어요",
+"ja": "促進する · 증진해요 · 증진했어요"
+},
+"pos": "verb",
+"w": "증진하다",
+"p": "",
+"pp": "증진해요 · 증진했어요",
+"unit": 18,
+"u": "topik6-18",
+"q": 1324
+},
+{
+"word": "도모하다",
+"m": {
+"es": "procurar · 도모해요 · 도모했어요",
+"en": "to seek · 도모해요 · 도모했어요",
+"ja": "探す · 도모해요 · 도모했어요"
+},
+"pos": "verb",
+"w": "도모하다",
+"p": "",
+"pp": "도모해요 · 도모했어요",
+"unit": 18,
+"u": "topik6-18",
+"q": 1325
+},
+{
+"word": "실현하다",
+"m": {
+"es": "hacer realidad · 실현해요 · 실현했어요",
+"en": "to realise · 실현해요 · 실현했어요",
+"ja": "実現する · 실현해요 · 실현했어요"
+},
+"pos": "verb",
+"w": "실현하다",
+"p": "",
+"pp": "실현해요 · 실현했어요",
+"unit": 18,
+"u": "topik6-18",
+"q": 1326
+},
+{
+"word": "볼 수 있다",
+"m": {
+"es": "puede considerarse",
+"en": "can be seen as",
+"ja": "見えることができる"
+},
+"pos": "",
+"w": "볼 수 있다",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1327
+},
+{
+"word": "필요가 있다",
+"m": {
+"es": "ser necesario",
+"en": "there is a need",
+"ja": "必要がある"
+},
+"pos": "",
+"w": "필요가 있다",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1328
+},
+{
+"word": "여지",
+"m": {
+"es": "el margen",
+"en": "room, scope",
+"ja": "余地"
+},
+"pos": "",
+"w": "여지",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1329
+},
+{
+"word": "한계",
+"m": {
+"es": "el límite",
+"en": "limitation",
+"ja": "限界"
+},
+"pos": "",
+"w": "한계",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1330
+},
+{
+"word": "타당하다",
+"m": {
+"es": "válido · 타당해요 · 타당했어요",
+"en": "valid · 타당해요 · 타당했어요",
+"ja": "妥当である · 타당해요 · 타당했어요"
+},
+"pos": "verb",
+"w": "타당하다",
+"p": "",
+"adj": true,
+"pp": "타당해요 · 타당했어요",
+"unit": 19,
+"u": "topik6-19",
+"q": 1331
+},
+{
+"word": "객관적",
+"m": {
+"es": "objetivo",
+"en": "objective",
+"ja": "目的"
+},
+"pos": "",
+"w": "객관적",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1332
+},
+{
+"word": "주관적",
+"m": {
+"es": "subjetivo",
+"en": "subjective",
+"ja": "主観的"
+},
+"pos": "",
+"w": "주관적",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1333
+},
+{
+"word": "일반화하다",
+"m": {
+"es": "generalizar · 일반화해요 · 일반화했어요",
+"en": "to generalise · 일반화해요 · 일반화했어요",
+"ja": "一般化する · 일반화해요 · 일반화했어요"
+},
+"pos": "verb",
+"w": "일반화하다",
+"p": "",
+"pp": "일반화해요 · 일반화했어요",
+"unit": 19,
+"u": "topik6-19",
+"q": 1334
+},
+{
+"word": "가설",
+"m": {
+"es": "la hipótesis",
+"en": "hypothesis",
+"ja": "仮説"
+},
+"pos": "",
+"w": "가설",
+"p": "",
+"unit": 19,
+"u": "topik6-19",
+"q": 1335
+},
+{
+"word": "검토하다",
+"m": {
+"es": "examinar · 검토해요 · 검토했어요",
+"en": "to review · 검토해요 · 검토했어요",
+"ja": "検討する · 검토해요 · 검토했어요"
+},
+"pos": "verb",
+"w": "검토하다",
+"p": "",
+"pp": "검토해요 · 검토했어요",
+"unit": 19,
+"u": "topik6-19",
+"q": 1336
+},
+{
+"word": "정체성",
+"m": {
+"es": "la identidad",
+"en": "identity",
+"ja": "アイデンティティ"
+},
+"pos": "",
+"w": "정체성",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1337
+},
+{
+"word": "언어",
+"m": {
+"es": "la lengua",
+"en": "language",
+"ja": "言語"
+},
+"pos": "",
+"w": "언어",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1338
+},
+{
+"word": "계승하다",
+"m": {
+"es": "heredar, continuar · 계승해요 · 계승했어요",
+"en": "to inherit, to carry on · 계승해요 · 계승했어요",
+"ja": "継承する · 계승해요 · 계승했어요"
+},
+"pos": "verb",
+"w": "계승하다",
+"p": "",
+"pp": "계승해요 · 계승했어요",
+"unit": 20,
+"u": "topik6-20",
+"q": 1339
+},
+{
+"word": "보존하다",
+"m": {
+"es": "conservar · 보존해요 · 보존했어요",
+"en": "to preserve · 보존해요 · 보존했어요",
+"ja": "保存する · 보존해요 · 보존했어요"
+},
+"pos": "verb",
+"w": "보존하다",
+"p": "",
+"pp": "보존해요 · 보존했어요",
+"unit": 20,
+"u": "topik6-20",
+"q": 1340
+},
+{
+"word": "창제",
+"m": {
+"es": "la creación (de un sistema)",
+"en": "creation (of a script)",
+"ja": "文字の創出"
+},
+"pos": "",
+"w": "창제",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1341
+},
+{
+"word": "과학적",
+"m": {
+"es": "científico",
+"en": "scientific",
+"ja": "科学的"
+},
+"pos": "",
+"w": "과학적",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1342
+},
+{
+"word": "독창적",
+"m": {
+"es": "original",
+"en": "original",
+"ja": "オリジナル"
+},
+"pos": "",
+"w": "독창적",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1343
+},
+{
+"word": "유산",
+"m": {
+"es": "el legado",
+"en": "heritage",
+"ja": "遺産"
+},
+"pos": "",
+"w": "유산",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1344
+},
+{
+"word": "후손",
+"m": {
+"es": "los descendientes",
+"en": "descendants",
+"ja": "後継者"
+},
+"pos": "",
+"w": "후손",
+"p": "",
+"unit": 20,
+"u": "topik6-20",
+"q": 1345
+}
+]
