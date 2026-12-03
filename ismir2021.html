@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISMIR 2021 | C. Hernandez-Olivan</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/site.css">
+    <style>
+        .blog-hero { width: 100%; max-height: 240px; object-fit: contain; margin-bottom: 24px; }
+        .blog-meta { color: #888; font-size: 0.85rem; margin-bottom: 20px; }
+    </style>
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+<body>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3CDKKZRCVT');
+</script>
+
+<div class="nav-toggle" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+</div>
+
+<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+
+<nav class="nav-menu" id="navMenu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="curriculum.html">CV</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="projects.html">Projects</a></li>
+            <li><a href="community-service.html">Community Service</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">
+        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
+        <p>Postdoctoral Fellow · NTT Kyoto</p>
+    </div>
+</header>
+
+<section>
+    <img src="images/ismir2021-logo.png" alt="ISMIR 2021" class="blog-hero">
+    <h2>ISMIR 2021 Conference</h2>
+    <p class="blog-meta">20 November 2021 · <a href="blog.html">Blog</a></p>
+
+    <p>I have been a volunteer at ISMIR 2021, my first ever conference (online edition). These are the things I liked the most and a review of the presentations I attended.</p>
+
+    <h3>Introduction Session</h3>
+    <p>The first session was an introduction with well-known MIR researchers such as Meinard Müller, Masataka Goto, Emilia Gómez, and Geoffrey Peeters. Newcomers asked questions like whether it was mandatory to read a paper before attending a poster session — the common answer was "no". The poster session is there for any kind of question. What I loved about the researchers' answers was that they all seemed very open to meeting newcomers in the field.</p>
+    <p>I remember Meinard Müller saying that in his first conference he met Masataka Goto — one of his "heroes" — and he expected Masataka to arrive by helicopter as in a film, but it was very different. He greeted and met him and they had a very interesting conversation. Newcomers should not be shy when meeting well-known researchers at conferences because they are usually open and happy to talk.</p>
+
+    <h3>Poster Sessions</h3>
+    <p>The poster sessions were the perfect place to ask questions to the authors. The papers I was most interested in were:</p>
+    <ul>
+        <li>The MetaMIDI dataset (Ens et al.) [<a href="https://archives.ismir.net/ismir2021/paper/000022.pdf">paper</a>]</li>
+        <li>"Leveraging Hierarchical Structures for Few-shot Musical Instrument Recognition" (Flores Garcia et al.) [<a href="https://archives.ismir.net/ismir2021/paper/000027.pdf">paper</a>]</li>
+    </ul>
+
+    <h3>Industry Presentations</h3>
+    <ul>
+        <li><strong>Pandora.</strong> Fabien Gouyon presented the work done at Pandora, followed by Sergio Oramas. They ended with a Jam session.</li>
+        <li><strong>Dolby.</strong> Jordi Pons presented recent work and research at Dolby.</li>
+        <li><strong>Spotify.</strong> Rachel Bittner and other Spotify researchers answered questions live. Very open and easy to talk to. There was also an ML engineer interview demonstration by Peter Sobot, very well done.</li>
+    </ul>
+
+    <h3>Keynotes</h3>
+
+    <p><strong>MuseNet &amp; Jukebox, Human and AI Composition</strong> — Christine McLeavey (OpenAI).</p>
+    <p>Not only did McLeavey show examples of the models developed by the OpenAI team but she also pointed out new directions in music composition — such as the power of AI in creating new music genres. She showed how Jukebox's embeddings could represent composers, genres, and styles, and how many "white spaces" existed between existing music genres, spaces that might be filled by new genres created by AI.</p>
+    <img src="images/mcleavey-jukebox-embeddings.png" alt="Jukebox Embeddings" style="max-width:100%; border-radius:4px; margin:12px 0;">
+
+    <p><strong>Music AI — Perspectives on authorship with creative artificial intelligence in music</strong> — KTH Royal Institute of Technology.</p>
+    <p>A very interesting discussion about ownership of music composed with AI. Who is the author of music composed by a neural network? The person who builds the model? The people who made the dataset? Are neural networks capable of extrapolating or do they just interpolate between training samples? And how do we measure creativity or similarity between music pieces?</p>
+
+    <p><strong>Tuning Music Transformer</strong> — Anna Huang.</p>
+    <p>Very inspiring. Huang presented a smart tree UI interface where the model generates a short sequence in a starting node, then opens branches with different musical continuations. The user can select the branch they prefer and the model generates new continuations from there. See an example <a href="https://youtu.be/vnRrGCB04WE">here</a> (at 23:10).</p>
+    <img src="images/huang-tuning-music-transformer.png" alt="Tuning Music Transformer" style="max-width:100%; border-radius:4px; margin:12px 0;">
+
+    <h3>Conclusions</h3>
+    <p>As a volunteer of the general chairs I did not have many duties, but hanging around the virtual room was an amazing experience even though the conference was virtual. I could learn more about the MIR field and see where new research directions are pointing. I highly recommend volunteering — it is the perfect way to meet people in the field and make first contact with the conference world.</p>
+
+    <p style="margin-top:30px;"><a href="blog.html">&larr; Back to Blog</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: July 2026.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+    }
+    function toggleDark() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+        localStorage.setItem('theme', isDark ? 'light' : 'dark');
+        document.getElementById('darkBtn').textContent = isDark ? '\u2600\uFE0F' : '\U0001F319';
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        if (localStorage.getItem('theme') === 'dark') {
+        document.getElementById('darkBtn').textContent = '🌙';
+        }
+    });
+</script>
+
+</body>
+</html>

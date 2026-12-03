@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C. Hernandez-Olivan | Postdoctoral Fellow</title>
+    <style>
+        :root {
+            --text-color: #333;
+            --link-color: #0071bc;
+            --bg-color: #ffffff;
+            --section-margin: 40px;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            font-weight: 500;
+        }
+
+        .profile-pic {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-left: 20px;
+        }
+
+        section {
+            margin-bottom: var(--section-margin);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            color: #222;
+        }
+
+        .intro-text p {
+            margin: 10px 0;
+        }
+
+        .research-interests ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .pub-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .pub-item {
+            margin-bottom: 0px;
+            padding-left: 35px;
+            position: relative;
+            padding-top: 2px;
+            padding-bottom: 2px;
+        }
+
+        .pub-number {
+            position: absolute;
+            left: 0;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .pub-title {
+            color: var(--link-color);
+            text-decoration: underline;
+            font-weight: 500;
+        }
+
+        .me {
+            font-weight: bold;
+        }
+
+        .impact-factor {
+            color: #666;
+            font-size: 0.85rem;
+            font-style: italic;
+        }
+
+        .cv-item {
+            margin-bottom: 8px;
+        }
+
+        .cv-date {
+            font-weight: bold;
+            color: #555;
+            min-width: 160px;
+            display: inline-block;
+        }
+
+        .logo-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            padding: 20px 0;
+        }
+
+        .logo-grid img {
+            height: 40px;
+            max-width: 110px;
+            object-fit: contain;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+
+        .logo-grid img:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+
+        .visitor-map {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.85rem;
+            color: #777;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header { flex-direction: column-reverse; text-align: center; }
+            .profile-pic { margin-left: 0; margin-bottom: 20px; }
+            .cv-date { display: block; margin-bottom: 2px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-text">
+            <h1>C. Hernandez-Olivan</h1>
+            <p>PhD Researcher in Music Technology & Deep Learning</p>
+            <p>
+                <a href="mailto:carloshero@unizar.es">Email</a> | 
+                <a href="https://github.com/carlosholivan">GitHub</a> | 
+                <a href="https://scholar.google.es/citations?user=ojJqbYwAAAAJ&hl=es">Google Scholar</a> |
+                <a href="https://www.linkedin.com/in/carloshernandezolivan/">LinkedIn</a>
+            </p>
+        </div>
+        <img src="images/ch.png" alt="C. Hernandez-Olivan" class="profile-pic">
+    </header>
+
+    <section class="intro-text">
+        <p>Hi, I am <strong>C. Hernandez-Olivan</strong> from <strong>Zaragoza, Spain</strong>, a historic city known for its Roman heritage. I am passionate about <strong>music</strong> and <strong>cinema</strong>.</p>
+        
+        <p>Currently, I am a Postdoctoral Fellow at NTT. My research interests include:</p>
+        <ul>
+            <li><strong>Source separation/Target sound extraction</strong> (general sounds, audio tagging, sound event detection)</li>
+            <li><strong>Music restoration</strong> (audio enhancement, bandwidth extension, declipping)</li>
+            <li><strong>Music generation</strong> (symbolic and generative models)</li>
+            <li><strong>Music structure analysis</strong> (boundary detection and graph representations)</li>
+        </ul>
+    </section>
+
+    <section id="employment">
+        <h2>Employment</h2>
+        <div class="cv-item"><span class="cv-date">Sep 2025 ~ </span> Postdoctoral Fellow, <a href="https://www.rd.ntt/e/cs/team_project/media/signal/">NTT Kyoto</a>, Japan</div>
+        <div class="cv-item"><span class="cv-date">Apr 2025 - Aug 2025</span> Research Intern, MAML, <a href="https://www.universalmusic.com">Universal Music Group</a>, UK</div>
+        <div class="cv-item"><span class="cv-date">Jan 2025 - May 2025</span> Visiting Research Scientist, <a href="https://www.c4dm.eecs.qmul.ac.uk">Centre for Digital Music, Queen Mary University of London</a>, UK (Supported by <a href="https://www.fundacionibercaja.es/convocatorias/programa-ibercaja-cai-de-estancias-de-investigacion-zaragoza/">Ibercaja Grant</a>)</div>
+        <div class="cv-item"><span class="cv-date">Mar 2024 - May 2025</span> Research Intern, <a href="https://www.sonycsl.co.jp/en/laboratories/">SONY CSL Japan</a></div>
+        <div class="cv-item"><span class="cv-date">Jan 2024 - Aug 2024</span> Research Intern, <a href="https://www.rd.ntt/e/cs/team_project/media/signal/">NTT Kyoto</a>, Japan (Supported by <a href="https://www.eu-japan.eu/events/vulcanus-japan">Vulcanus Japan</a>)</div>
+        <div class="cv-item"><span class="cv-date">Apr 2023 - Jul 2023</span> Research Intern, <a href="https://ai.sony/about/index_jp.html">Sony AI</a>, Japan</div>
+        <div class="cv-item"><span class="cv-date">Mar 2021 - Mar 2023</span> Assistant Researcher, <a href="http://www.unizar.es">University of Zaragoza</a>, Spain</div>
+        <div class="cv-item"><span class="cv-date">Feb 2020 - Mar 2023</span> Co-Founder and Research Scientist, AIBeatz, Spain</div>
+        <div class="cv-item"><span class="cv-date">Nov 2019 - Jun 2020</span> Junior Researcher, <a href="http://www.unizar.es">University of Zaragoza</a>, Spain</div>
+        <div class="cv-item"><span class="cv-date">Sep 2016 - Jun 2017</span> Engineering Intern, <a href="https://www.bsh-group.com/es/">BSH</a>, Spain</div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="cv-item"><span class="cv-date">Feb 2020 - Mar 2025</span> PhD in Electronics, University of Zaragoza, Spain</div>
+        <div class="cv-item"><span class="cv-date">Sep 2017 - Dec 2019</span> MSc in Industrial Engineering, University of Zaragoza, Spain</div>
+        <div class="cv-item"><span class="cv-date">Sep 2011 - Sep 2017</span> BSc in Industrial Technologies Engineering, University of Zaragoza, Spain</div>
+        <div class="cv-item"><span class="cv-date">Sep 2003 - Jun 2013</span> Professional Degree in Viola, Professional Conservatory of Zaragoza, Spain</div>
+    </section>
+
+    <section id="journal-publications">
+        <h2>Journal Publications</h2>
+        <div class="pub-list">
+            <div class="pub-item">
+                <span class="pub-number">[4]</span>
+                <span class="me">C. Hernandez-Olivan</span>, and Jose R. Beltran, 
+                <a href="https://www.sciencedirect.com/science/article/pii/S0925231225028802" class="pub-title">“Symbolic music structure analysis with graph representations and changepoint detection methods”</a>. 
+                <i>Neurocomputing</i>, vol. 666, 132208, 2026. <span class="impact-factor">(IF: 6.5, Q1)</span>
+            </div>
+            <div class="pub-item">
+                <span class="pub-number">[3]</span>
+                <span class="me">C. Hernandez-Olivan</span>, and Jose R. Beltran. 
+                <a href="https://www.sciencedirect.com/science/article/pii/S2352711023000614" class="pub-title">"Musicaiz: A python library for symbolic music generation, analysis and visualization."</a> 
+                <i>SoftwareX</i>, vol. 22, 101365, 2023. <span class="impact-factor">(IF: 2.4, Q2)</span>
+            </div>
+            <div class="pub-item">
+                <span class="pub-number">[2]</span>
+                <span class="me">C. Hernandez-Olivan</span>, C. Hernandez Lopez, I. Zay, Jose R. Beltran. 
+                <a href="https://www.mdpi.com/2079-9292/10/7/810" class="pub-title">"A comparison of deep learning methods for timbre analysis in polyphonic automatic music transcription."</a>
+                <i>Electronics</i>, vol. 10, no. 7, 810, 2021. <span class="impact-factor">(IF: 2.397, Q3)</span>
+            </div>
+            <div class="pub-item">
+                <span class="pub-number">[1]</span>
+                <span class="me">C. Hernandez-Olivan</span>, Jose R. Beltran, and D. Diaz-Guerra. 
+                <span class="pub-title">"Music boundary detection using convolutional neural networks."</span> 
+                <i>IJIMAI</i>,  vol. 7, no 2, pp. 78-88, 2020. <span class="impact-factor">(IF: 3.137, Q2)</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="conference-publications">
+        <h2>Conference Publications</h2>
+        <div class="pub-list">
+            <div class="pub-item">
+                <span class="pub-number">[4]</span>
+                <span class="me">C. Hernandez-Olivan</span>*, V. Koops*, H. H. Tan, E. Quinton,
+                <a href="" class="pub-title">"Single-step Controllable Music Bandwidth Extension with Flow Matching"</a> in <i>ICASSP</i>, 2026.
+            </div>
+            <div class="pub-item">
+                <span class="pub-number">[3]</span>
+                <span class="me">C. Hernandez-Olivan</span>, M. Delcroix; T. Ochiai, D. Niizumi, N. Tawara; T. Nakatani, S. Araki,
+                <a href="https://ieeexplore.ieee.org/document/10888410/" class="pub-title">"SoundBeam meets M2D: Target sound extraction with audio foundation model"</a> in <i>ICASSP</i>, 2025.
+            </div>
+            <div class="pub-item">
+                <span class="pub-number">[2]</span>
+                <span class="me">C. Hernandez-Olivan</span>, M. Delcroix; T. Ochiai, N. Tawara; T. Nakatani, S. Araki,
+                <a href="https://ieeexplore.ieee.org/document/10694612/" class="pub-title">"Interaural time difference loss for binaural target sound extraction"</a> in <i>IWAENC</i>, 2024.
+            </div>
+            <div class="pub-item">
+                <span class="pub-number">[1]</span>
+                <span class="me">C. Hernandez-Olivan</span>, K. Saito, N. Murata, C.H. Lai, W. Liao, Y. Mitsufuji,
+                <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10446423" class="pub-title">"VRDMG: Vocal Restoration via Diffusion Posterior Sampling with Multiple Guidance
+                    "</a> in <i>ICASSP</i>, 2024.
+            </div>
+        </div>
+    </section>
+
+    <section id="languages">
+        <h2>Languages</h2>
+        <p>Spanish (MT), Italian (B2), French (B1), Japanese (N5), Chinese (HSK 1)</p>
+    </section>
+
+    <section id="professional-services">
+        <h2>Professional Service</h2>
+        <div class="service-item">
+            <strong>Journal Reviewer:</strong>
+            <ul class="service-list">
+                <li>IEEE Transactions on Neural Networks and Learning Systems (TNNLS)</li>
+                <li>Computer Music Journal (CMJ)</li>
+                <li>Transactions of the International Society for Music Information Retrieval (TISMIR)</li>
+                <li>Nature Scientific Reports</li>
+                <li>International Journal of Interactive Multimedia and Artificial Intelligence (IJIMAI)</li>
+            </ul>
+        </div>
+        <div class="service-item">
+            <strong>Conference Reviewer:</strong>
+            <ul class="service-list">
+                <li>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="acknowledgements">
+        <h2>Acknowledgements & Collaborations</h2>
+        <div class="logo-grid">
+            <img src="images/cv/logo-unizar.png" alt="University of Zaragoza">
+            <img src="images/cv/logo-bsh.png" alt="BSH">
+            <img src="images/cv/logo-sonyai.png" alt="Sony AI">
+            <img src="images/cv/logo-ntt.png" alt="NTT">
+            <img src="images/cv/logo-sonycsl.png" alt="Sony CSL">
+            <img src="images/cv/logo-qmul.png" alt="QMUL">
+            <img src="images/cv/logo-universal.png" alt="Universal Music Group">
+        </div>
+    </section>
+
+    <div class="visitor-map">
+        <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=YOUR_KEY_HERE&cl=ffffff&w=a"></script>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 C. Hernandez-Olivan. Last updated: December 2025.</p>
+    </footer>
+
+</body>
+</html>

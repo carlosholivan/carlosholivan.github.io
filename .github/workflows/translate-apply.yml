@@ -1,0 +1,22 @@
+# Applies the translations of an earlier "translate" run (its artifacts) on top of the latest master, without
+# translating again. For runs whose own apply step could not push.
+name: translate-apply
+on:
+  workflow_dispatch:
+    inputs:
+      app: { description: 'nihongo', required: true }
+      run: { description: 'id of the translate run', required: true }
+permissions: { contents: write, actions: read }
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: master }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'tr-*', path: .github/ml/out, merge-multiple: true, run-id: '${{ inputs.run }}', github-token: '${{ secrets.GITHUB_TOKEN }}' }
+      - run: cd .github/ml && python3 apply.py ${{ inputs.app }} && rm -rf out
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/ml/tr ${{ inputs.app }}-app idiomas/index.html && git commit -qm "Machine translation: ${{ inputs.app }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin master && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 15; done; exit 1

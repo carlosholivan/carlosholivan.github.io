@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Service | C. Hernandez-Olivan</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/site.css">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+<body>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3CDKKZRCVT');
+</script>
+
+<div class="nav-toggle" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+</div>
+
+<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+
+<nav class="nav-menu" id="navMenu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="curriculum.html">CV</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="projects.html">Projects</a></li>
+            <li><a href="community-service.html">Community Service</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">
+        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
+        <p>Postdoctoral Fellow · NTT Kyoto</p>
+    </div>
+</header>
+
+<section>
+    <h2>Reviewing</h2>
+
+    <p><strong>Journal Reviewer</strong></p>
+    <ul>
+        <li>IEEE Transactions on Audio, Speech, and Language Processing (TASLP)</li>
+        <li>IEEE Transactions on Neural Networks and Learning Systems (TNNLS)</li>
+        <li>Transactions of the International Society for Music Information Retrieval (TISMIR) — 2 papers</li>
+        <li>Computer Music Journal (CMJ) — 1 paper</li>
+        <li>Applied Artificial Intelligence (UAAI) — 1 paper</li>
+        <li>International Journal of Interactive Multimedia and Artificial Intelligence (IJIMAI) — 2 papers</li>
+        <li>Nature Scientific Reports</li>
+        <li>EURASIP Journal on Advances in Signal Processing</li>
+    </ul>
+
+    <p><strong>Conference Reviewer</strong></p>
+    <ul>
+        <li>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Volunteering</h2>
+
+    <div class="cv-item">
+        <strong>General Chairs Volunteer, ISMIR 2021 Conference.</strong><br>
+        International Society for Music Information Retrieval Conference (online).
+        [<a href="https://ismir2021.ismir.net/team/">Web</a>]
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: July 2026.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+    }
+    function toggleDark() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+        localStorage.setItem('theme', isDark ? 'light' : 'dark');
+        document.getElementById('darkBtn').textContent = isDark ? '\u2600\uFE0F' : '\U0001F319';
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        if (localStorage.getItem('theme') === 'dark') {
+        document.getElementById('darkBtn').textContent = '🌙';
+        }
+    });
+</script>
+
+</body>
+</html>
