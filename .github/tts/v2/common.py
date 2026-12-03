@@ -3,7 +3,7 @@ voice description of each character. Voices are designed from text (Qwen3-TTS Vo
 real person, and stored in refs/<app>/<who>.wav so a character always keeps the same voice."""
 import glob, hashlib, json, os, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../..'))
-LANG = {'chino': ('zh', 'Chinese'), 'nihongo': ('ja', 'Japanese')}
+LANG = {'chino': ('zh', 'Chinese'), 'nihongo': ('ja', 'Japanese'), 'korean': ('ko', 'Korean')}
 AGE = {'kid': {'m': 'a 10-year-old boy, bright, curious and lively', 'f': 'a 10-year-old girl, bright, cheerful and sweet'},
        'adult': {'m': 'a man around 40 with a deep, low-pitched mature voice, warm, calm and kind', 'f': 'a mature woman around 40 with a medium-low, grown-up voice (not a girl), warm, gentle and caring'},
        'old': {'m': 'an elderly man around 75, slow, wise and friendly', 'f': 'an elderly woman around 75, soft, slow and kind'}}
@@ -25,6 +25,10 @@ def lines(app):
             for v in x: walk(v)
     for f in glob.glob(f'{ROOT}/{app}-app/data/story/*.json'):
         if not f.endswith('meta.json'): walk(json.load(open(f, encoding='utf8')))
+    # extra words read by the narrator (study and story mode play them in that voice)
+    wf = f'{os.path.dirname(os.path.abspath(__file__))}/words-{app}.json'
+    if os.path.exists(wf):
+        for w in json.load(open(wf, encoding='utf8')): out.add(('narr', w))
     m = meta(app)
     for who, c in m.get('cast', {}).items():
         if who != 'narr' and (c.get('voice') or {}).get('age') != 'pet':
