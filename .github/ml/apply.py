@@ -36,7 +36,7 @@ print(app, 'translated', n[0], 'missing', n[1])
 
 # switch the new language on in the app (settings list, accepted languages, the hub's translation picker)
 import re
-LABEL = {'ja': '日本語', 'ko': '한국어'}
+LABEL = {'ja': '日本語', 'ko': '한국어', 'id': 'Bahasa Indonesia'}
 ROOT_ = os.path.abspath(os.path.join(HERE, '../..'))
 job, app = app, app_of(app)
 def edit(path, fn):

@@ -4,12 +4,13 @@ import glob, json, os, re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAMES = {'ja': 'Japanese', 'ko': 'Korean', 'es': 'Spanish', 'en': 'English', 'fr': 'French', 'zh': 'Simplified Chinese'}
+NAMES = {'ja': 'Japanese', 'ko': 'Korean', 'es': 'Spanish', 'en': 'English', 'fr': 'French', 'zh': 'Simplified Chinese', 'id': 'Indonesian'}
 # job → (target language to add, source key to translate from); a job is an app, or <app>-<language> when an app
 # gets several new languages
-JOBS = {'nihongo': ('ko', 'en'), 'chino-ja': ('ja', 'en'), 'chino-ko': ('ko', 'en')}
+JOBS = {'nihongo': ('ko', 'en'), 'chino-ja': ('ja', 'en'), 'chino-ko': ('ko', 'en'),
+        'nihongo-id': ('id', 'en'), 'english-id': ('id', 'es')}
 # what each app teaches (to tell the model which words to leave untranslated)
-TEACHES = {'nihongo': 'Japanese', 'chino': 'Chinese'}
+TEACHES = {'nihongo': 'Japanese', 'chino': 'Chinese', 'english': 'English'}
 app_of = lambda job: job.split('-')[0]
 
 
