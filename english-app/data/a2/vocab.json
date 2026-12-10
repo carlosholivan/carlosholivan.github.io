@@ -536,7 +536,7 @@
 "m": {
 "es": "premio; premiar",
 "ja": "賞; 奖励",
-"id": "premio; premiar"
+"id": "hadiah; memberi penghargaan"
 },
 "pos": "noun/verb",
 "w": "award",
@@ -1361,7 +1361,7 @@
 "m": {
 "es": "ganga",
 "ja": "バガン",
-"id": "ganga"
+"id": "barang murah"
 },
 "pos": "noun/verb",
 "w": "bargain",
@@ -1739,7 +1739,7 @@
 "m": {
 "es": "peligroso",
 "ja": "危険な",
-"id": "peligroso"
+"id": "berbahaya"
 },
 "pos": "adjective",
 "w": "dangerous",
@@ -1935,7 +1935,7 @@
 "m": {
 "es": "inolvidable",
 "ja": "忘れられない",
-"id": "inolvidable"
+"id": "tak terlupakan"
 },
 "pos": "adjective",
 "w": "unforgettable",
@@ -1991,7 +1991,7 @@
 "m": {
 "es": "enorme",
 "ja": "大きな",
-"id": "enorme"
+"id": "sangat besar"
 },
 "pos": "adjective",
 "w": "enormous",
@@ -2089,7 +2089,7 @@
 "m": {
 "es": "continente",
 "ja": "大陸",
-"id": "continente"
+"id": "benua"
 },
 "pos": "noun",
 "w": "continent",
@@ -3000,7 +3000,7 @@
 "m": {
 "es": "solar",
 "ja": "太陽の",
-"id": "solar"
+"id": "surya"
 },
 "pos": "adjective",
 "w": "solar",
@@ -3252,7 +3252,7 @@
 "m": {
 "es": "(Shall we…?) ¿…? (ofrecimiento, sugerencia)",
 "ja": "shall; (Shall we…?) ¿…? (ofrecimiento, sugerencia)",
-"id": "(Apakah kita…?) ¿…? (tawaran, saran)"
+"id": "(Shall we…?) Bagaimana kalau kita…? (tawaran, saran)"
 },
 "pos": "modal auxiliary",
 "w": "shall",
@@ -8367,7 +8367,7 @@
 "m": {
 "es": "críquet; grillo",
 "ja": "クリケット; グリロ",
-"id": "críquet; grillo"
+"id": "kriket; jangkrik"
 },
 "pos": "noun",
 "w": "cricket",
@@ -8423,7 +8423,7 @@
 "m": {
 "es": "corona",
 "ja": "コロナ",
-"id": "corona"
+"id": "mahkota"
 },
 "pos": "noun",
 "w": "crown",
@@ -8619,7 +8619,7 @@
 "m": {
 "es": "debate",
 "ja": "議論",
-"id": "debate"
+"id": "debat"
 },
 "pos": "noun",
 "w": "debate",
@@ -9810,7 +9810,7 @@
 "m": {
 "es": "moda",
 "ja": "ファッション",
-"id": "moda"
+"id": "mode"
 },
 "pos": "noun",
 "w": "fashion",
@@ -11874,7 +11874,7 @@
 "m": {
 "es": "pereza",
 "ja": "怠け",
-"id": "pereza"
+"id": "kemalasan"
 },
 "pos": "noun",
 "w": "laziness",
@@ -12353,7 +12353,7 @@
 "m": {
 "es": "nota; marca",
 "ja": "マーク；マーカー",
-"id": "nota; marca"
+"id": "catatan; tanda"
 },
 "pos": "noun/verb",
 "w": "mark",
@@ -13379,7 +13379,7 @@
 "m": {
 "es": "peniques",
 "ja": "ペンス",
-"id": "penique"
+"id": "penny"
 },
 "pos": "noun",
 "w": "pence",
@@ -13827,7 +13827,7 @@
 "m": {
 "es": "retrato",
 "ja": "肖像",
-"id": "retrato"
+"id": "potret"
 },
 "pos": "noun",
 "w": "portrait",
@@ -13953,7 +13953,7 @@
 "m": {
 "es": "orgullo",
 "ja": "誇り",
-"id": "orgullo"
+"id": "kebanggaan"
 },
 "pos": "noun",
 "w": "pride",
@@ -14723,7 +14723,7 @@
 "m": {
 "es": "petirrojo",
 "ja": "ロビン",
-"id": "petirrojo"
+"id": "burung robin"
 },
 "pos": "noun",
 "w": "robin",
@@ -14891,7 +14891,7 @@
 "m": {
 "es": "rugby",
 "ja": "ラグビー",
-"id": "rugby"
+"id": "rugbi"
 },
 "pos": "noun",
 "w": "rugby",
@@ -16938,7 +16938,7 @@
 "m": {
 "es": "cinta",
 "ja": "テープ",
-"id": "cinta"
+"id": "pita"
 },
 "pos": "noun/verb",
 "w": "tape",
@@ -17148,7 +17148,7 @@
 "m": {
 "es": "mil",
 "ja": "千",
-"id": "mil"
+"id": "seribu"
 },
 "pos": "number",
 "w": "thousand",
