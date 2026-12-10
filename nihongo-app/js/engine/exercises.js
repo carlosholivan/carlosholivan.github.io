@@ -1,5 +1,5 @@
-import { S } from '../state.js?v=202612030930';
-import { splitPinyin, toneOf, pinyinText, hira } from '../ja.js?v=202612030930';
+import { S } from '../state.js?v=202612100425';
+import { splitPinyin, toneOf, pinyinText, hira } from '../ja.js?v=202612100425';
 
 export function tr(obj, lang = S.lang) {
   if (!obj) return '';

@@ -29,7 +29,7 @@ import {
   getCountFromServer,
   deleteDoc
 } from 'https://www.gstatic.com/firebasejs/12.16.0/firebase-firestore.js';
-import firebaseConfig from './firebase-config.js?v=202612030930';
+import firebaseConfig from './firebase-config.js?v=202612100425';
 
 let app = null;
 let auth = null;
