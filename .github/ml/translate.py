@@ -25,12 +25,17 @@ SHOTS = {
                  '["りんご", "お名前は何ですか。", "<p>動詞 <b>to be</b> には3つの形があります：am, is, are。</p>", "正解ですが、つづりを確認してください："]'),
   ('ko', 'en'): ('["to eat · 食べる", "rice ball", "<p>Use <b>は</b> to mark the topic: 私<b>は</b>学生です。</p>", "I\'m Ken. I live in Osaka."]',
                  '["먹다 · 食べる", "주먹밥", "<p>주제를 나타낼 때는 <b>は</b>를 써요: 私<b>は</b>学生です。</p>", "저는 켄이에요. 오사카에 살아요."]'),
+  ('id', 'en'): ('["hello (polite)", "to go · 行く · 行きました", "<p>Verbs ending in <b>る</b> drop it before <b>ます</b>: 食べる → 食べます.</p>", "I\'m Maria. I study Japanese in Tokyo."]',
+                 '["halo (sopan)", "pergi · 行く · 行きました", "<p>Kata kerja berakhiran <b>る</b> menghilangkan <b>る</b> sebelum <b>ます</b>: 食べる → 食べます.</p>", "Saya Maria. Saya belajar bahasa Jepang di Tokyo."]'),
+  ('id', 'es'): ('["la manzana", "¿Cómo te llamas?", "<p>El verbo <b>to be</b> tiene tres formas: am, is, are.</p>", "Correcto, pero revisa la ortografía:"]',
+                 '["apel", "Siapa namamu?", "<p>Kata kerja <b>to be</b> memiliki tiga bentuk: am, is, are.</p>", "Benar, tetapi periksa ejaannya:"]'),
 }
-RX = {'ja': r'[\u3040-\u30ff\u4e00-\u9fff]', 'ko': r'[\uac00-\ud7a3]'}
-FOREIGN = {'ja': r'[\uac00-\ud7a3]', 'ko': r'[\u3040-\u30ff]'}
+RX = {'ja': r'[\u3040-\u30ff\u4e00-\u9fff]', 'ko': r'[\uac00-\ud7a3]', 'id': None}
+FOREIGN = {'ja': r'[\uac00-\ud7a3]', 'ko': r'[\u3040-\u30ff]', 'id': r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]'}
 def good(src_t, out_t):
     """The answer is in the target language and adds no text in the language being taught."""
-    if not re.search(RX[tgt], out_t) and re.search(r'[^\W\d_]{3,}', re.sub(r'<[^>]+>', '', src_t)): return False
+    if tgt == 'id' and out_t.strip() == src_t.strip() and len(src_t) > 15: return False      # left untranslated
+    if RX[tgt] and not re.search(RX[tgt], out_t) and re.search(r'[^\W\d_]{3,}', re.sub(r'<[^>]+>', '', src_t)): return False
     if len(re.findall(FOREIGN[tgt], out_t)) > len(re.findall(FOREIGN[tgt], src_t)) + 1: return False
     return True
 
