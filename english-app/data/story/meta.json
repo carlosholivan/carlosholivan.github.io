@@ -1,332 +1,363 @@
 {
- "gloss": "es",
- "title": {
-  "es": "Inglés · La historia de Nell",
-  "en": "English · Nell's story",
-  "ja": "英語 · ネルの物語"
- },
- "subtitle": {
-  "es": "Del faro de Cornualles al telégrafo del Atlántico",
-  "en": "From a Cornish lighthouse to the Atlantic telegraph",
-  "ja": "コーンウォールの灯台から大西洋の電気通信機まで"
- },
- "pitch": {
-  "es": "Gran Bretaña victoriana. La hija del farero de Cornualles aprende a capturar la luz con una cámara, vive el tren, la Gran Exposición, la guerra y el primer mensaje que cruza el océano. Lo que la guía no es la luz del faro: son sus amigos.",
-  "en": "Victorian Britain. A Cornish lighthouse keeper's daughter learns to catch light with a camera and lives through the railways, the Great Exhibition, war and the first message to cross the ocean. What guides her isn't the lighthouse beam: it's her friends.",
-  "ja": "ヴィクトリア時代のイギリス。コーンウォールの灯台の息子がカメラで光を捉えることを学び、電車に乗る、グランドエクスポジションを体験し、戦争を経て、初めて海洋を越えるメッセージを送る。彼を導いているのは灯台の光ではなく、友人たちです。"
- },
- "hero": "nell",
- "cast": {
-  "nell": {
-   "t": "Nell",
-   "n": {
-    "es": "Nell",
-    "en": "Nell",
-    "ja": "ネル"
-   },
-   "role": {
-    "es": "Protagonista",
-    "en": "Hero",
-    "ja": "主役"
-   },
-   "color": "#4f86c6",
-   "img": "data/story/img/nell.webp",
-   "voice": {
-    "g": "f",
-    "age": "kid"
-   }
-  },
-  "sam": {
-   "t": "Sam",
-   "n": {
-    "es": "Sam",
-    "en": "Sam",
-    "ja": "サム"
-   },
-   "role": {
-    "es": "Hijo del pescador",
-    "en": "The fisherman's son",
-    "ja": "漁師の息子"
-   },
-   "color": "#e39b3b",
-   "img": "data/story/img/sam.webp",
-   "voice": {
-    "g": "m",
-    "age": "kid"
-   }
-  },
-  "priya": {
-   "t": "Priya",
-   "n": {
-    "es": "Priya",
-    "en": "Priya",
-    "ja": "プライヤ"
-   },
-   "role": {
-    "es": "Hija del médico de barco",
-    "en": "The ship's doctor's daughter",
-    "ja": "船医の娘"
-   },
-   "color": "#c0634f",
-   "img": "data/story/img/priya.webp",
-   "voice": {
-    "g": "f",
-    "age": "kid"
-   }
-  },
-  "henry": {
-   "t": "Henry",
-   "n": {
-    "es": "Henry",
-    "en": "Henry",
-    "ja": "ヘンリー"
-   },
-   "role": {
-    "es": "Hijo del dueño de la fábrica",
-    "en": "The mill owner's son",
-    "ja": "工場の所有者の息子"
-   },
-   "color": "#5b5f97",
-   "img": "data/story/img/henry.webp",
-   "voice": {
-    "g": "m",
-    "age": "kid"
-   }
-  },
-  "mum": {
-   "t": "Mum",
-   "n": {
-    "es": "Mamá",
-    "en": "Mum",
-    "ja": "ママ"
-   },
-   "role": {
-    "es": "La madre de Nell",
-    "en": "Nell's mother",
-    "ja": "ネルの母"
-   },
-   "color": "#c98a6b",
-   "voice": {
-    "g": "f",
-    "age": "adult"
-   },
-   "img": "data/story/img/mum.webp"
-  },
-  "dad": {
-   "t": "Dad",
-   "n": {
-    "es": "Papá",
-    "en": "Dad",
-    "ja": "パパ"
-   },
-   "role": {
-    "es": "Farero",
-    "en": "Lighthouse keeper",
-    "ja": "灯台の職人"
-   },
-   "color": "#8a6d4b",
-   "voice": {
-    "g": "m",
-    "age": "adult"
-   },
-   "img": "data/story/img/dad.webp"
-  },
-  "gran": {
-   "t": "Gran",
-   "n": {
-    "es": "Abuela",
-    "en": "Gran",
-    "ja": "祖母"
-   },
-   "role": {
-    "es": "Cuenta historias",
-    "en": "Storyteller",
-    "ja": "物語を語る"
-   },
-   "color": "#9b8ab8",
-   "img": "data/story/img/gran.webp",
-   "voice": {
-    "g": "f",
-    "age": "old"
-   }
-  },
-  "biscuit": {
-   "t": "Biscuit",
-   "n": {
-    "es": "Biscuit",
-    "en": "Biscuit",
-    "ja": "ビスケット"
-   },
-   "role": {
-    "es": "El perro",
-    "en": "The dog",
-    "ja": "犬"
-   },
-   "color": "#b9874c",
-   "voice": {
-    "g": "f",
-    "age": "pet"
-   },
-   "img": "data/story/img/biscuit.webp"
-  },
-  "fenwick": {
-   "t": "Mr Fenwick",
-   "n": {
-    "es": "Sr. Fenwick",
-    "en": "Mr Fenwick",
-    "ja": "フェンウィック氏"
-   },
-   "role": {
-    "es": "Fotógrafo",
-    "en": "Photographer",
-    "ja": "写真家"
-   },
-   "color": "#3f6b4f",
-   "img": "data/story/img/fenwick.webp",
-   "voice": {
-    "g": "m",
-    "age": "adult"
-   }
-  },
-  "crane": {
-   "t": "Mr Crane",
-   "n": {
-    "es": "Sr. Crane",
-    "en": "Mr Crane",
-    "ja": "クレインさん"
-   },
-   "role": {
-    "es": "Industrial sin escrúpulos",
-    "en": "Ruthless industrialist",
-    "ja": "倫理に従わない産業"
-   },
-   "color": "#5a5a5a",
-   "img": "data/story/img/crane.webp",
-   "voice": {
-    "g": "m",
-    "age": "adult"
-   }
-  },
-  "narr": {
-   "t": "",
-   "n": {
-    "es": "",
-    "en": ""
-   },
-   "voice": {
-    "g": "f",
-    "age": "adult"
-   }
-  },
-  "annie": {
-   "t": "Annie",
-   "n": {
-    "es": "Annie",
-    "en": "Annie",
-    "ja": "アニ"
-   },
-   "role": {
-    "es": "La niña de la fábrica",
-    "en": "The mill girl",
-    "ja": "工場の女の子"
-   },
-   "color": "#7aa35a",
-   "voice": {
-    "g": "f",
-    "age": "kid"
-   },
-   "img": "data/story/img/annie.webp"
-  }
- },
- "chapters": {
-  "a1": {
-   "t": "Chapter 1 · The Lighthouse",
-   "n": {
-    "es": "Una niña en un faro de Cornualles: familia, amigos y una caja mágica.",
-    "en": "A girl in a Cornish lighthouse: family, friends and a magic box.",
-    "ja": "コーンウォールの灯台にある女の子：家族、友達、そして魔法の箱。"
-   },
-   "bg": [
-    "#bfe3ff",
-    "#9fc9a8"
-   ]
-  },
-  "a2": {
-   "t": "Chapter 2 · The Road to London",
-   "n": {
-    "es": "El tren, Londres y el estudio del señor Fenwick.",
-    "en": "The railway, London and Mr Fenwick's studio.",
-    "ja": "電車、ロンドン、フェンウィックさんの研究室。"
-   },
-   "bg": [
-    "#e6dcc8",
-    "#b9c98a"
-   ]
-  },
-  "b1": {
-   "t": "Chapter 3 · Light and Silver",
-   "n": {
-    "es": "Aprendiz de fotógrafa, la Gran Exposición y un rival poderoso.",
-    "en": "Apprentice photographer, the Great Exhibition and a powerful rival.",
-    "ja": "写真家としての学徒、大規模展示会、そして強いライバル。"
-   },
-   "bg": [
-    "#d7e3f4",
-    "#c9c3a8"
-   ]
-  },
-  "b2": {
-   "t": "Chapter 4 · War and Smoke",
-   "n": {
-    "es": "La guerra de Crimea, las fábricas y la verdad en una foto.",
-    "en": "The Crimean War, the mills and the truth in a photograph.",
-    "ja": "クリミア戦争、工場、そして一枚の写真にある真実。"
-   },
-   "bg": [
-    "#6b6f7f",
-    "#a39a8a"
-   ]
-  },
-  "c1": {
-   "t": "Chapter 5 · The Iron Ship",
-   "n": {
-    "es": "El gran barco de hierro, una huelga y una boda.",
-    "en": "The great iron ship, a strike and a wedding.",
-    "ja": "鉄の大きな船、ストライキ、結婚式。"
-   },
-   "bg": [
-    "#9fb3c8",
-    "#c9a3a3"
-   ]
-  },
-  "c2": {
-   "t": "Finale · A Message Across the Sea",
-   "n": {
-    "es": "1866: el cable del Atlántico y la última foto.",
-    "en": "1866: the Atlantic cable and the last photograph.",
-    "ja": "1866年：大西洋のケーブルと最終的な写真。"
-   },
-   "bg": [
-    "#ffcf8a",
-    "#8fc1d9"
-   ]
-  }
- },
- "hero3d": {
-  "style": "braid",
-  "hair": "#c0602a",
-  "top": "#2c3e6b",
-  "skirt": "#2c3e6b",
-  "bottom": "#3a3550",
-  "accent": "#24345c",
-  "scarfNeck": "#c94a3f",
-  "skin": "#f5d3b8"
- },
- "coach": [
-  "Let's review together!",
-  "Well done!",
-  "Brilliant!",
-  "So close!",
-  "Great work today!"
- ]
+"gloss": "es",
+"title": {
+"es": "Inglés · La historia de Nell",
+"en": "English · Nell's story",
+"ja": "英語 · ネルの物語",
+"id": "Bahasa Inggris · Cerita Nell"
+},
+"subtitle": {
+"es": "Del faro de Cornualles al telégrafo del Atlántico",
+"en": "From a Cornish lighthouse to the Atlantic telegraph",
+"ja": "コーンウォールの灯台から大西洋の電気通信機まで",
+"id": "Dari menara lampu di Cornualles hingga telegraf di Atlantik"
+},
+"pitch": {
+"es": "Gran Bretaña victoriana. La hija del farero de Cornualles aprende a capturar la luz con una cámara, vive el tren, la Gran Exposición, la guerra y el primer mensaje que cruza el océano. Lo que la guía no es la luz del faro: son sus amigos.",
+"en": "Victorian Britain. A Cornish lighthouse keeper's daughter learns to catch light with a camera and lives through the railways, the Great Exhibition, war and the first message to cross the ocean. What guides her isn't the lighthouse beam: it's her friends.",
+"ja": "ヴィクトリア時代のイギリス。コーンウォールの灯台の息子がカメラで光を捉えることを学び、電車に乗る、グランドエクスポジションを体験し、戦争を経て、初めて海洋を越えるメッセージを送る。彼を導いているのは灯台の光ではなく、友人たちです。",
+"id": "Britania Victoriana. Putri dari petugas lampu di Cornualles belajar menangkap cahaya dengan kamera, mengalami perjalanan kereta, Pameran Besar, perang, dan pesan pertama yang menyeberangi laut. Yang memandu ia bukan cahaya dari lampu: itu adalah teman-temannya."
+},
+"hero": "nell",
+"cast": {
+"nell": {
+"t": "Nell",
+"n": {
+"es": "Nell",
+"en": "Nell",
+"ja": "ネル",
+"id": "Nell"
+},
+"role": {
+"es": "Protagonista",
+"en": "Hero",
+"ja": "主役",
+"id": "Pahlawan utama"
+},
+"color": "#4f86c6",
+"img": "data/story/img/nell.webp",
+"voice": {
+"g": "f",
+"age": "kid"
+}
+},
+"sam": {
+"t": "Sam",
+"n": {
+"es": "Sam",
+"en": "Sam",
+"ja": "サム",
+"id": "Sam"
+},
+"role": {
+"es": "Hijo del pescador",
+"en": "The fisherman's son",
+"ja": "漁師の息子",
+"id": "Anak dari nelayan"
+},
+"color": "#e39b3b",
+"img": "data/story/img/sam.webp",
+"voice": {
+"g": "m",
+"age": "kid"
+}
+},
+"priya": {
+"t": "Priya",
+"n": {
+"es": "Priya",
+"en": "Priya",
+"ja": "プライヤ",
+"id": "Priya"
+},
+"role": {
+"es": "Hija del médico de barco",
+"en": "The ship's doctor's daughter",
+"ja": "船医の娘",
+"id": "Putri dokter kapal"
+},
+"color": "#c0634f",
+"img": "data/story/img/priya.webp",
+"voice": {
+"g": "f",
+"age": "kid"
+}
+},
+"henry": {
+"t": "Henry",
+"n": {
+"es": "Henry",
+"en": "Henry",
+"ja": "ヘンリー",
+"id": "Henry"
+},
+"role": {
+"es": "Hijo del dueño de la fábrica",
+"en": "The mill owner's son",
+"ja": "工場の所有者の息子",
+"id": "Anak dari pemilik pabrik"
+},
+"color": "#5b5f97",
+"img": "data/story/img/henry.webp",
+"voice": {
+"g": "m",
+"age": "kid"
+}
+},
+"mum": {
+"t": "Mum",
+"n": {
+"es": "Mamá",
+"en": "Mum",
+"ja": "ママ",
+"id": "Ibu saya"
+},
+"role": {
+"es": "La madre de Nell",
+"en": "Nell's mother",
+"ja": "ネルの母",
+"id": "Ibu Nell"
+},
+"color": "#c98a6b",
+"voice": {
+"g": "f",
+"age": "adult"
+},
+"img": "data/story/img/mum.webp"
+},
+"dad": {
+"t": "Dad",
+"n": {
+"es": "Papá",
+"en": "Dad",
+"ja": "パパ",
+"id": "Ayahku"
+},
+"role": {
+"es": "Farero",
+"en": "Lighthouse keeper",
+"ja": "灯台の職人",
+"id": "Pengawal lampu"
+},
+"color": "#8a6d4b",
+"voice": {
+"g": "m",
+"age": "adult"
+},
+"img": "data/story/img/dad.webp"
+},
+"gran": {
+"t": "Gran",
+"n": {
+"es": "Abuela",
+"en": "Gran",
+"ja": "祖母",
+"id": "Nenek"
+},
+"role": {
+"es": "Cuenta historias",
+"en": "Storyteller",
+"ja": "物語を語る",
+"id": "Menceritakan cerita"
+},
+"color": "#9b8ab8",
+"img": "data/story/img/gran.webp",
+"voice": {
+"g": "f",
+"age": "old"
+}
+},
+"biscuit": {
+"t": "Biscuit",
+"n": {
+"es": "Biscuit",
+"en": "Biscuit",
+"ja": "ビスケット",
+"id": "Biscuit"
+},
+"role": {
+"es": "El perro",
+"en": "The dog",
+"ja": "犬",
+"id": "Anak anjing"
+},
+"color": "#b9874c",
+"voice": {
+"g": "f",
+"age": "pet"
+},
+"img": "data/story/img/biscuit.webp"
+},
+"fenwick": {
+"t": "Mr Fenwick",
+"n": {
+"es": "Sr. Fenwick",
+"en": "Mr Fenwick",
+"ja": "フェンウィック氏",
+"id": "Pak Fenwick"
+},
+"role": {
+"es": "Fotógrafo",
+"en": "Photographer",
+"ja": "写真家",
+"id": "Pengambil foto"
+},
+"color": "#3f6b4f",
+"img": "data/story/img/fenwick.webp",
+"voice": {
+"g": "m",
+"age": "adult"
+}
+},
+"crane": {
+"t": "Mr Crane",
+"n": {
+"es": "Sr. Crane",
+"en": "Mr Crane",
+"ja": "クレインさん",
+"id": "Pak Crane"
+},
+"role": {
+"es": "Industrial sin escrúpulos",
+"en": "Ruthless industrialist",
+"ja": "倫理に従わない産業",
+"id": "Industri tanpa batas etika"
+},
+"color": "#5a5a5a",
+"img": "data/story/img/crane.webp",
+"voice": {
+"g": "m",
+"age": "adult"
+}
+},
+"narr": {
+"t": "",
+"n": {
+"es": "",
+"en": ""
+},
+"voice": {
+"g": "f",
+"age": "adult"
+}
+},
+"annie": {
+"t": "Annie",
+"n": {
+"es": "Annie",
+"en": "Annie",
+"ja": "アニ",
+"id": "Annie"
+},
+"role": {
+"es": "La niña de la fábrica",
+"en": "The mill girl",
+"ja": "工場の女の子",
+"id": "Anak perempuan dari pabrik"
+},
+"color": "#7aa35a",
+"voice": {
+"g": "f",
+"age": "kid"
+},
+"img": "data/story/img/annie.webp"
+}
+},
+"chapters": {
+"a1": {
+"t": "Chapter 1 · The Lighthouse",
+"n": {
+"es": "Una niña en un faro de Cornualles: familia, amigos y una caja mágica.",
+"en": "A girl in a Cornish lighthouse: family, friends and a magic box.",
+"ja": "コーンウォールの灯台にある女の子：家族、友達、そして魔法の箱。",
+"id": "Seorang anak perempuan di menara lampu Cornualles: keluarga, teman-teman, dan sebuah kotak ajaib."
+},
+"bg": [
+"#bfe3ff",
+"#9fc9a8"
+]
+},
+"a2": {
+"t": "Chapter 2 · The Road to London",
+"n": {
+"es": "El tren, Londres y el estudio del señor Fenwick.",
+"en": "The railway, London and Mr Fenwick's studio.",
+"ja": "電車、ロンドン、フェンウィックさんの研究室。",
+"id": "Kereta, London, dan ruang belajar tuan Fenwick."
+},
+"bg": [
+"#e6dcc8",
+"#b9c98a"
+]
+},
+"b1": {
+"t": "Chapter 3 · Light and Silver",
+"n": {
+"es": "Aprendiz de fotógrafa, la Gran Exposición y un rival poderoso.",
+"en": "Apprentice photographer, the Great Exhibition and a powerful rival.",
+"ja": "写真家としての学徒、大規模展示会、そして強いライバル。",
+"id": "Pelajar fotografi, pameran besar, dan lawan yang kuat."
+},
+"bg": [
+"#d7e3f4",
+"#c9c3a8"
+]
+},
+"b2": {
+"t": "Chapter 4 · War and Smoke",
+"n": {
+"es": "La guerra de Crimea, las fábricas y la verdad en una foto.",
+"en": "The Crimean War, the mills and the truth in a photograph.",
+"ja": "クリミア戦争、工場、そして一枚の写真にある真実。",
+"id": "Perang Crimea, pabrik, dan kebenaran dalam sebuah foto."
+},
+"bg": [
+"#6b6f7f",
+"#a39a8a"
+]
+},
+"c1": {
+"t": "Chapter 5 · The Iron Ship",
+"n": {
+"es": "El gran barco de hierro, una huelga y una boda.",
+"en": "The great iron ship, a strike and a wedding.",
+"ja": "鉄の大きな船、ストライキ、結婚式。",
+"id": "Kapal besar baja, sebuah mogok kerja, dan sebuah pernikahan."
+},
+"bg": [
+"#9fb3c8",
+"#c9a3a3"
+]
+},
+"c2": {
+"t": "Finale · A Message Across the Sea",
+"n": {
+"es": "1866: el cable del Atlántico y la última foto.",
+"en": "1866: the Atlantic cable and the last photograph.",
+"ja": "1866年：大西洋のケーブルと最終的な写真。",
+"id": "1866: kabel Atlantik dan foto terakhir."
+},
+"bg": [
+"#ffcf8a",
+"#8fc1d9"
+]
+}
+},
+"hero3d": {
+"style": "braid",
+"hair": "#c0602a",
+"top": "#2c3e6b",
+"skirt": "#2c3e6b",
+"bottom": "#3a3550",
+"accent": "#24345c",
+"scarfNeck": "#c94a3f",
+"skin": "#f5d3b8"
+},
+"coach": [
+"Let's review together!",
+"Well done!",
+"Brilliant!",
+"So close!",
+"Great work today!"
+]
 }

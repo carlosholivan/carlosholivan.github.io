@@ -1,5 +1,5 @@
-import { S } from '../state.js?v=202612030930';
-import { fold, tidy } from '../es.js?v=202612030930';
+import { S } from '../state.js?v=202612100437';
+import { fold, tidy } from '../es.js?v=202612100437';
 
 export function tr(obj, lang = S.lang) {
   if (!obj) return '';
