@@ -1,17 +1,17 @@
 // Characters per HSK level: grid, detail card with stroke-order animation and a writing quiz (Hanzi Writer).
-import { S, update } from '../state.js?v=202612100425';
-import { register } from '../router.js?v=202612100425';
-import { loadHanzi } from '../data.js?v=202612100425';
-import { levelChips, levelLabel } from '../levels.js?v=202612100425';
-import { addCards } from '../engine/anki.js?v=202612100425';
-import { bottomNav, header } from '../ui/components.js?v=202612100425';
-import { speak } from '../audio.js?v=202612100425';
-import { t } from '../i18n.js?v=202612100425';
-import { esc, mean, tonedPinyin, toneOf, sylReady, ruby, pyReady } from '../ja.js?v=202612100425';
-import { allVocab, allHanzi, hanziExtra } from './review.js?v=202612100425';
-import { LEVELS } from '../levels.js?v=202612100425';
-import { icon } from '../ui/icons.js?v=202612100425';
-import { shortMean } from '../chars.js?v=202612100425';
+import { S, update } from '../state.js?v=202612111754';
+import { register } from '../router.js?v=202612111754';
+import { loadHanzi } from '../data.js?v=202612111754';
+import { levelChips, levelLabel } from '../levels.js?v=202612111754';
+import { addCards } from '../engine/anki.js?v=202612111754';
+import { bottomNav, header } from '../ui/components.js?v=202612111754';
+import { speak } from '../audio.js?v=202612111754';
+import { t } from '../i18n.js?v=202612111754';
+import { esc, mean, tonedPinyin, toneOf, sylReady, ruby, pyReady } from '../ja.js?v=202612111754';
+import { allVocab, allHanzi, hanziExtra } from './review.js?v=202612111754';
+import { LEVELS } from '../levels.js?v=202612111754';
+import { icon } from '../ui/icons.js?v=202612111754';
+import { shortMean } from '../chars.js?v=202612111754';
 
 const PAGE = 120;
 
