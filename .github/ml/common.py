@@ -4,14 +4,33 @@ import glob, json, os, re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
-NAMES = {'ja': 'Japanese', 'ko': 'Korean', 'es': 'Spanish', 'en': 'English', 'fr': 'French', 'zh': 'Simplified Chinese', 'id': 'Indonesian'}
+NAMES = {'ja': 'Japanese', 'ko': 'Korean', 'es': 'Spanish', 'en': 'English', 'fr': 'French', 'zh': 'Simplified Chinese', 'id': 'Indonesian', 'it': 'Italian'}
 # job → (target language to add, source key to translate from); a job is an app, or <app>-<language> when an app
 # gets several new languages
 JOBS = {'nihongo': ('ko', 'en'), 'chino-ja': ('ja', 'en'), 'chino-ko': ('ko', 'en'),
-        'nihongo-id': ('id', 'en'), 'english-id': ('id', 'es')}
+        'nihongo-id': ('id', 'en'), 'english-id': ('id', 'es'),
+        'nihongo-it': ('it', 'es'), 'chino-it': ('it', 'es'), 'english-it': ('it', 'es'),
+        'nihongo-fr': ('fr', 'es'), 'chino-fr': ('fr', 'es'), 'english-fr': ('fr', 'es')}
+# Jobs for apps kept outside this repository ("ext-<app>-<lang>"): only their texts come here, in src/<job>.json
+# {"tgt", "src", "teaches", "strings": [...]}, and only the translations (tr/<job>.json) go back.
+EXT = lambda job: job.startswith('ext-')
+def _ext(job):
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src', job + '.json')
+    return json.load(open(p, encoding='utf8'))
+class _Jobs(dict):
+    def __getitem__(self, k):
+        if EXT(k): d = _ext(k); return (d['tgt'], d['src'])
+        return dict.__getitem__(self, k)
+JOBS = _Jobs(JOBS)
 # what each app teaches (to tell the model which words to leave untranslated)
 TEACHES = {'nihongo': 'Japanese', 'chino': 'Chinese', 'english': 'English'}
-app_of = lambda job: job.split('-')[0]
+class _Teach(dict):
+    def __getitem__(self, k):
+        return dict.get(self, k) or k
+TEACHES = _Teach(TEACHES)
+def app_of(job):
+    if EXT(job): return _ext(job)['teaches']
+    return job.split('-')[0]
 
 
 def data_files(app):
@@ -50,6 +69,7 @@ def i18n_rows(path):
 
 def strings(app):
     """Every distinct source text of the app that still lacks the target language."""
+    if EXT(app): return list(dict.fromkeys(_ext(app)['strings']))
     tgt, src = JOBS[app]
     seen = {}
     def add(d):
