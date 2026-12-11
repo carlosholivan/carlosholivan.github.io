@@ -1,10 +1,10 @@
-import { isConfigured, saveStateToCloud } from './firebase-auth.js?v=202612100437';
+import { isConfigured, saveStateToCloud } from './firebase-auth.js?v=202612110448';
 
 const STORAGE_KEY = 'english_state';   // same key as the first version of the app, so local progress is kept
 
 // Older versions may have left a level this app doesn't have.
 const LEVEL_IDS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
-export const UI_LANGS = ['es', 'ja', 'id'];
+export const UI_LANGS = ['es', 'ja', 'id', 'it'];
 function fixLevel(s) {
   if (!LEVEL_IDS.includes(s.level)) { s.level = 'a1'; s.unit = 1; }
   if (!UI_LANGS.includes(s.lang)) s.lang = guessLang();

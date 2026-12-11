@@ -4,7 +4,8 @@
 "m": {
 "es": "hola",
 "ja": "こんにちは",
-"id": "halo"
+"id": "halo",
+"it": "ciao"
 },
 "pos": "noun",
 "w": "hello",
@@ -18,7 +19,8 @@
 "m": {
 "es": "hola",
 "ja": "こんにちは",
-"id": "halo"
+"id": "halo",
+"it": "ciao"
 },
 "pos": "interjection",
 "w": "hi",
@@ -32,7 +34,8 @@
 "m": {
 "es": "adiós",
 "ja": "さようなら",
-"id": "selamat tinggal"
+"id": "selamat tinggal",
+"it": "arrivederci"
 },
 "pos": "",
 "w": "goodbye",
@@ -46,7 +49,8 @@
 "m": {
 "es": "adiós",
 "ja": "バイ",
-"id": "selamat tinggal"
+"id": "selamat tinggal",
+"it": "arrivederci"
 },
 "pos": "noun",
 "w": "bye",
@@ -60,7 +64,8 @@
 "m": {
 "es": "buenos días",
 "ja": "おはようございます",
-"id": "selamat pagi"
+"id": "selamat pagi",
+"it": "buongiorno"
 },
 "pos": "interjection",
 "w": "good morning",
@@ -74,7 +79,8 @@
 "m": {
 "es": "buenas tardes",
 "ja": "こんにちは",
-"id": "siang hari"
+"id": "siang hari",
+"it": "buonasera"
 },
 "pos": "interjection",
 "w": "good afternoon",
@@ -88,7 +94,8 @@
 "m": {
 "es": "buenas noches (al despedirse)",
 "ja": "おやすみ (別れの挨拶)",
-"id": "selamat malam (saat meminta maaf)"
+"id": "selamat malam (saat meminta maaf)",
+"it": "buonasera (per salutarsi)"
 },
 "pos": "interjection",
 "w": "good night",
@@ -102,7 +109,8 @@
 "m": {
 "es": "tarde-noche",
 "ja": "午後遅く",
-"id": "malam-kepagian"
+"id": "malam-kepagian",
+"it": "tardo-notte"
 },
 "pos": "noun",
 "w": "evening",
@@ -116,7 +124,8 @@
 "m": {
 "es": "nombre",
 "ja": "名前",
-"id": "nama"
+"id": "nama",
+"it": "nome"
 },
 "pos": "noun/verb",
 "w": "name",
@@ -130,7 +139,8 @@
 "m": {
 "es": "yo",
 "ja": "私",
-"id": "saya"
+"id": "saya",
+"it": "io"
 },
 "pos": "pronoun",
 "w": "I",
@@ -144,7 +154,8 @@
 "m": {
 "es": "tú, usted, vosotros; te, os",
 "ja": "あなた",
-"id": "kamu, Anda, kalian; kamu, kalian"
+"id": "kamu, Anda, kalian; kamu, kalian",
+"it": "tu, Lei, voi; te, vi"
 },
 "pos": "pronoun",
 "w": "you",
@@ -158,7 +169,8 @@
 "m": {
 "es": "ser, estar",
 "ja": "ある、いる",
-"id": "ser, berada"
+"id": "ser, berada",
+"it": "essere, stare"
 },
 "pos": "be-verb",
 "w": "be",
@@ -172,7 +184,8 @@
 "m": {
 "es": "gracias",
 "ja": "ありがとう",
-"id": "terima kasih"
+"id": "terima kasih",
+"it": "grazie"
 },
 "pos": "noun",
 "w": "thanks",
@@ -186,7 +199,8 @@
 "m": {
 "es": "dar las gracias",
 "ja": "ありがとう",
-"id": "mengucapkan terima kasih"
+"id": "mengucapkan terima kasih",
+"it": "ringraziare"
 },
 "pos": "verb",
 "w": "thank",
@@ -200,7 +214,8 @@
 "m": {
 "es": "por favor",
 "ja": "お願いします",
-"id": "silakan"
+"id": "silakan",
+"it": "per favore"
 },
 "pos": "adverb/verb",
 "w": "please",
@@ -214,7 +229,8 @@
 "m": {
 "es": "perdón, lo siento",
 "ja": "すみません",
-"id": "maaf, saya menyesal"
+"id": "maaf, saya menyesal",
+"it": "scusa, mi dispiace"
 },
 "pos": "adjective",
 "w": "sorry",
@@ -228,7 +244,8 @@
 "m": {
 "es": "sí",
 "ja": "はい",
-"id": "ya"
+"id": "ya",
+"it": "sì"
 },
 "pos": "adverb",
 "w": "yes",
@@ -242,7 +259,8 @@
 "m": {
 "es": "no; ningún",
 "ja": "いいえ；なし",
-"id": "tidak; tidak ada"
+"id": "tidak; tidak ada",
+"it": "no; nessuno"
 },
 "pos": "adverb/determiner",
 "w": "no",
@@ -256,7 +274,8 @@
 "m": {
 "es": "vale, bien",
 "ja": "OK",
-"id": "okay, baik"
+"id": "okay, baik",
+"it": "vale, bene"
 },
 "pos": "adjective/adverb",
 "w": "OK",
@@ -270,7 +289,8 @@
 "m": {
 "es": "agradable, bonito, simpático",
 "ja": "楽しい、美しい、親しみやすい",
-"id": "enak, indah, ramah"
+"id": "enak, indah, ramah",
+"it": "aggradibile, bello, simpatico"
 },
 "pos": "adjective",
 "w": "nice",
@@ -284,7 +304,8 @@
 "m": {
 "es": "conocer; quedar con",
 "ja": "会う; 会う",
-"id": "mengenal; bertemu"
+"id": "mengenal; bertemu",
+"it": "conoscere; incontrarsi"
 },
 "pos": "verb",
 "w": "meet",
@@ -298,7 +319,8 @@
 "m": {
 "es": "bien; multa",
 "ja": "良い；罰",
-"id": "baik; denda"
+"id": "baik; denda",
+"it": "bene; multa"
 },
 "pos": "adjective/adverb/noun/verb",
 "w": "fine",
@@ -312,7 +334,8 @@
 "m": {
 "es": "cómo",
 "ja": "どうぞ",
-"id": "bagaimana"
+"id": "bagaimana",
+"it": "come"
 },
 "pos": "adverb",
 "w": "how",
@@ -326,7 +349,8 @@
 "m": {
 "es": "y",
 "ja": "アンド",
-"id": "dan"
+"id": "dan",
+"it": "e"
 },
 "pos": "conjunction",
 "w": "and",
@@ -340,7 +364,8 @@
 "m": {
 "es": "mi",
 "ja": "私の",
-"id": "saya"
+"id": "saya",
+"it": "il mio"
 },
 "pos": "determiner",
 "w": "my",
@@ -354,7 +379,8 @@
 "m": {
 "es": "tu, su, vuestro",
 "ja": "あなたの、彼の、あなたの（複数）",
-"id": "kamu, dia, kalian"
+"id": "kamu, dia, kalian",
+"it": "tu, suo, vostro"
 },
 "pos": "determiner",
 "w": "your",
@@ -368,7 +394,8 @@
 "m": {
 "es": "señor (Sr.)",
 "ja": "先生 (Sr.)",
-"id": "tuan (Bu/Sr.)"
+"id": "tuan (Bu/Sr.)",
+"it": "signore (Sr.)"
 },
 "pos": "noun",
 "w": "Mr",
@@ -383,7 +410,8 @@
 "m": {
 "es": "señora (Sra.)",
 "ja": "おばあさん（Sra.）",
-"id": "ibu (Sra.)"
+"id": "ibu (Sra.)",
+"it": "signora (Sra.)"
 },
 "pos": "noun",
 "w": "Mrs",
@@ -398,7 +426,8 @@
 "m": {
 "es": "señorita",
 "ja": "ミス",
-"id": "pembantu perempuan"
+"id": "pembantu perempuan",
+"it": "signorina"
 },
 "pos": "noun/verb",
 "w": "Miss",
@@ -412,7 +441,8 @@
 "m": {
 "es": "bienvenido",
 "ja": "ウェルカム",
-"id": "selamat datang"
+"id": "selamat datang",
+"it": "benvenuto"
 },
 "pos": "adjective/interjection/noun/verb",
 "w": "welcome",
@@ -426,7 +456,8 @@
 "m": {
 "es": "él",
 "ja": "彼",
-"id": "dia"
+"id": "dia",
+"it": "lui"
 },
 "pos": "pronoun",
 "w": "he",
@@ -440,7 +471,8 @@
 "m": {
 "es": "ella",
 "ja": "彼女",
-"id": "dia"
+"id": "dia",
+"it": "lei"
 },
 "pos": "pronoun",
 "w": "she",
@@ -454,7 +486,8 @@
 "m": {
 "es": "informática (TI)",
 "ja": "IT",
-"id": "komputer (TI)"
+"id": "komputer (TI)",
+"it": "informatica (TI)"
 },
 "pos": "noun/pronoun",
 "w": "IT",
@@ -468,7 +501,8 @@
 "m": {
 "es": "nosotros",
 "ja": "ウェ",
-"id": "kita"
+"id": "kita",
+"it": "noi"
 },
 "pos": "pronoun",
 "w": "we",
@@ -482,7 +516,8 @@
 "m": {
 "es": "ellos",
 "ja": "彼ら",
-"id": "mereka"
+"id": "mereka",
+"it": "loro"
 },
 "pos": "pronoun",
 "w": "they",
@@ -496,7 +531,8 @@
 "m": {
 "es": "dónde",
 "ja": "どこ",
-"id": "di mana"
+"id": "di mana",
+"it": "dove"
 },
 "pos": "adverb/conjunction",
 "w": "where",
@@ -510,7 +546,8 @@
 "m": {
 "es": "de, desde",
 "ja": "の、から",
-"id": "de, dari"
+"id": "de, dari",
+"it": "de, da"
 },
 "pos": "preposition",
 "w": "from",
@@ -524,7 +561,8 @@
 "m": {
 "es": "país; campo",
 "ja": "国；場",
-"id": "negara; pertanian"
+"id": "negara; pertanian",
+"it": "paese; campo"
 },
 "pos": "noun",
 "w": "country",
@@ -538,7 +576,8 @@
 "m": {
 "es": "ciudad",
 "ja": "都市",
-"id": "kota"
+"id": "kota",
+"it": "città"
 },
 "pos": "noun",
 "w": "city",
@@ -552,7 +591,8 @@
 "m": {
 "es": "pueblo, ciudad pequeña",
 "ja": "町、小さな都市",
-"id": "desa, kota kecil"
+"id": "desa, kota kecil",
+"it": "paese, città piccola"
 },
 "pos": "noun",
 "w": "town",
@@ -566,7 +606,8 @@
 "m": {
 "es": "extranjero",
 "ja": "外国の",
-"id": "asing"
+"id": "asing",
+"it": "straniero"
 },
 "pos": "adjective",
 "w": "foreign",
@@ -580,7 +621,8 @@
 "m": {
 "es": "extranjero (persona)",
 "ja": "外国の人",
-"id": "asing (orang)"
+"id": "asing (orang)",
+"it": "straniero (persona)"
 },
 "pos": "noun",
 "w": "foreigner",
@@ -594,7 +636,8 @@
 "m": {
 "es": "nacionalidad",
 "ja": "国籍",
-"id": "nasionalitas"
+"id": "nasionalitas",
+"it": "nacionalità"
 },
 "pos": "noun",
 "w": "nationality",
@@ -608,7 +651,8 @@
 "m": {
 "es": "idioma",
 "ja": "言語",
-"id": "bahasa"
+"id": "bahasa",
+"it": "lingua"
 },
 "pos": "noun",
 "w": "language",
@@ -622,7 +666,8 @@
 "m": {
 "es": "inglés",
 "ja": "英語",
-"id": "bahasa Inggris"
+"id": "bahasa Inggris",
+"it": "inglese"
 },
 "pos": "",
 "w": "English",
@@ -636,7 +681,8 @@
 "m": {
 "es": "vivir; en directo",
 "ja": "生きる; エンディレクト",
-"id": "hidup; langsung"
+"id": "hidup; langsung",
+"it": "vivere; in diretta"
 },
 "pos": "adjective/verb",
 "w": "live",
@@ -650,7 +696,8 @@
 "m": {
 "es": "mundo",
 "ja": "世界",
-"id": "dunia"
+"id": "dunia",
+"it": "mondo"
 },
 "pos": "noun",
 "w": "world",
@@ -664,7 +711,8 @@
 "m": {
 "es": "mapa",
 "ja": "マップ",
-"id": "peta"
+"id": "peta",
+"it": "mappa"
 },
 "pos": "noun",
 "w": "map",
@@ -678,7 +726,8 @@
 "m": {
 "es": "bandera",
 "ja": "旗",
-"id": "bendera"
+"id": "bendera",
+"it": "bandiera"
 },
 "pos": "noun",
 "w": "flag",
@@ -692,7 +741,8 @@
 "m": {
 "es": "famoso",
 "ja": "有名",
-"id": "terkenal"
+"id": "terkenal",
+"it": "famoso"
 },
 "pos": "adjective",
 "w": "famous",
@@ -706,7 +756,8 @@
 "m": {
 "es": "grande",
 "ja": "大きい",
-"id": "besar"
+"id": "besar",
+"it": "grande"
 },
 "pos": "adjective",
 "w": "big",
@@ -720,7 +771,8 @@
 "m": {
 "es": "pequeño",
 "ja": "小さい",
-"id": "kecil"
+"id": "kecil",
+"it": "piccolo"
 },
 "pos": "adjective",
 "w": "small",
@@ -734,7 +786,8 @@
 "m": {
 "es": "precioso, bonito",
 "ja": "美しい",
-"id": "indah, cantik"
+"id": "indah, cantik",
+"it": "prezioso, bello"
 },
 "pos": "adjective",
 "w": "beautiful",
@@ -748,7 +801,8 @@
 "m": {
 "es": "aquí",
 "ja": "ここ",
-"id": "di sini"
+"id": "di sini",
+"it": "qui"
 },
 "pos": "adverb",
 "w": "here",
@@ -762,7 +816,8 @@
 "m": {
 "es": "allí",
 "ja": "そこ",
-"id": "di sana"
+"id": "di sana",
+"it": "lì"
 },
 "pos": "adverb",
 "w": "there",
@@ -776,7 +831,8 @@
 "m": {
 "es": "amigo",
 "ja": "友達",
-"id": "teman"
+"id": "teman",
+"it": "amico"
 },
 "pos": "noun",
 "w": "friend",
@@ -790,7 +846,8 @@
 "m": {
 "es": "uno",
 "ja": "一つ",
-"id": "satu"
+"id": "satu",
+"it": "uno"
 },
 "pos": "determiner/number/pronoun",
 "w": "one",
@@ -804,7 +861,8 @@
 "m": {
 "es": "dos",
 "ja": "二",
-"id": "dua"
+"id": "dua",
+"it": "due"
 },
 "pos": "number",
 "w": "two",
@@ -818,7 +876,8 @@
 "m": {
 "es": "tres",
 "ja": "三人",
-"id": "tiga"
+"id": "tiga",
+"it": "tre"
 },
 "pos": "number",
 "w": "three",
@@ -832,7 +891,8 @@
 "m": {
 "es": "cuatro",
 "ja": "四",
-"id": "empat"
+"id": "empat",
+"it": "quattro"
 },
 "pos": "number",
 "w": "four",
@@ -846,7 +906,8 @@
 "m": {
 "es": "cinco",
 "ja": "五",
-"id": "lima"
+"id": "lima",
+"it": "cinque"
 },
 "pos": "number",
 "w": "five",
@@ -860,7 +921,8 @@
 "m": {
 "es": "seis",
 "ja": "六",
-"id": "enam"
+"id": "enam",
+"it": "sei"
 },
 "pos": "number",
 "w": "six",
@@ -874,7 +936,8 @@
 "m": {
 "es": "siete",
 "ja": "七",
-"id": "tujuh"
+"id": "tujuh",
+"it": "sette"
 },
 "pos": "number",
 "w": "seven",
@@ -888,7 +951,8 @@
 "m": {
 "es": "ocho",
 "ja": "ハチ",
-"id": "delapan"
+"id": "delapan",
+"it": "otto"
 },
 "pos": "number",
 "w": "eight",
@@ -902,7 +966,8 @@
 "m": {
 "es": "nueve",
 "ja": "九",
-"id": "sembilan"
+"id": "sembilan",
+"it": "nove"
 },
 "pos": "number",
 "w": "nine",
@@ -916,7 +981,8 @@
 "m": {
 "es": "diez",
 "ja": "十",
-"id": "sepuluh"
+"id": "sepuluh",
+"it": "dieci"
 },
 "pos": "number",
 "w": "ten",
@@ -930,7 +996,8 @@
 "m": {
 "es": "once",
 "ja": "十一",
-"id": "sebelas"
+"id": "sebelas",
+"it": "undici"
 },
 "pos": "number",
 "w": "eleven",
@@ -944,7 +1011,8 @@
 "m": {
 "es": "doce",
 "ja": "十二",
-"id": "dua belas"
+"id": "dua belas",
+"it": "dodici"
 },
 "pos": "number",
 "w": "twelve",
@@ -958,7 +1026,8 @@
 "m": {
 "es": "trece",
 "ja": "十三",
-"id": "tiga belas"
+"id": "tiga belas",
+"it": "tredici"
 },
 "pos": "number",
 "w": "thirteen",
@@ -972,7 +1041,8 @@
 "m": {
 "es": "catorce",
 "ja": "十四",
-"id": "sepuluh empat"
+"id": "sepuluh empat",
+"it": "quattordici"
 },
 "pos": "number",
 "w": "fourteen",
@@ -986,7 +1056,8 @@
 "m": {
 "es": "quince",
 "ja": "十五",
-"id": "fifteen"
+"id": "fifteen",
+"it": "quindici"
 },
 "pos": "number",
 "w": "fifteen",
@@ -1000,7 +1071,8 @@
 "m": {
 "es": "dieciséis",
 "ja": "十六",
-"id": "satu belas"
+"id": "satu belas",
+"it": "diciassette"
 },
 "pos": "number",
 "w": "sixteen",
@@ -1014,7 +1086,8 @@
 "m": {
 "es": "diecisiete",
 "ja": "十七",
-"id": "ditempatkan"
+"id": "ditempatkan",
+"it": "diciassette"
 },
 "pos": "number",
 "w": "seventeen",
@@ -1028,7 +1101,8 @@
 "m": {
 "es": "dieciocho",
 "ja": "デシオーテス",
-"id": "delapan belas"
+"id": "delapan belas",
+"it": "diciotto"
 },
 "pos": "number",
 "w": "eighteen",
@@ -1042,7 +1116,8 @@
 "m": {
 "es": "diecinueve",
 "ja": "十九",
-"id": "dua belas"
+"id": "dua belas",
+"it": "diecinueve"
 },
 "pos": "number",
 "w": "nineteen",
@@ -1056,7 +1131,8 @@
 "m": {
 "es": "veinte",
 "ja": "二十",
-"id": "dua puluh"
+"id": "dua puluh",
+"it": "venti"
 },
 "pos": "number",
 "w": "twenty",
@@ -1070,7 +1146,8 @@
 "m": {
 "es": "treinta",
 "ja": "三十",
-"id": "tiga puluh"
+"id": "tiga puluh",
+"it": "trenta"
 },
 "pos": "number",
 "w": "thirty",
@@ -1083,7 +1160,8 @@
 "word": "forty",
 "m": {
 "es": "cuarenta",
-"id": "empat puluh"
+"id": "empat puluh",
+"it": "quaranta"
 },
 "pos": "number",
 "w": "forty",
@@ -1097,7 +1175,8 @@
 "m": {
 "es": "cincuenta",
 "ja": "五十",
-"id": "lima puluh"
+"id": "lima puluh",
+"it": "cinquanta"
 },
 "pos": "number",
 "w": "fifty",
@@ -1111,7 +1190,8 @@
 "m": {
 "es": "sesenta",
 "ja": "ロープタ",
-"id": "enam puluh"
+"id": "enam puluh",
+"it": "sessanta"
 },
 "pos": "number",
 "w": "sixty",
@@ -1125,7 +1205,8 @@
 "m": {
 "es": "setenta",
 "ja": "七十",
-"id": "tujuh puluh"
+"id": "tujuh puluh",
+"it": "settantasei"
 },
 "pos": "number",
 "w": "seventy",
@@ -1139,7 +1220,8 @@
 "m": {
 "es": "ochenta",
 "ja": "はちゅう",
-"id": "delapan puluh"
+"id": "delapan puluh",
+"it": "ottanta"
 },
 "pos": "number",
 "w": "eighty",
@@ -1153,7 +1235,8 @@
 "m": {
 "es": "noventa",
 "ja": "九十",
-"id": "sembilan puluh"
+"id": "sembilan puluh",
+"it": "novanta"
 },
 "pos": "number",
 "w": "ninety",
@@ -1167,7 +1250,8 @@
 "m": {
 "es": "número",
 "ja": "ナンバー",
-"id": "angka"
+"id": "angka",
+"it": "numero"
 },
 "pos": "noun",
 "w": "number",
@@ -1181,7 +1265,8 @@
 "m": {
 "es": "edad",
 "ja": "年齢",
-"id": "usia"
+"id": "usia",
+"it": "età"
 },
 "pos": "noun",
 "w": "age",
@@ -1195,7 +1280,8 @@
 "m": {
 "es": "viejo; mayor",
 "ja": "古い；年長の",
-"id": "tua; lebih tua"
+"id": "tua; lebih tua",
+"it": "vecchio; maggiore"
 },
 "pos": "adjective",
 "w": "old",
@@ -1209,7 +1295,8 @@
 "m": {
 "es": "joven",
 "ja": "若い",
-"id": "muda"
+"id": "muda",
+"it": "giovane"
 },
 "pos": "adjective",
 "w": "young",
@@ -1223,7 +1310,8 @@
 "m": {
 "es": "qué",
 "ja": "何",
-"id": "apa"
+"id": "apa",
+"it": "quale"
 },
 "pos": "determiner/pronoun",
 "w": "what",
@@ -1237,7 +1325,8 @@
 "m": {
 "es": "quién; que",
 "ja": "誰",
-"id": "siapa; yang"
+"id": "siapa; yang",
+"it": "chi; che"
 },
 "pos": "pronoun",
 "w": "who",
@@ -1251,7 +1340,8 @@
 "m": {
 "es": "dirección (postal)",
 "ja": "住所",
-"id": "alamat (pos)"
+"id": "alamat (pos)",
+"it": "indirizzo (postale)"
 },
 "pos": "noun/verb",
 "w": "address",
@@ -1265,7 +1355,8 @@
 "m": {
 "es": "teléfono",
 "ja": "電話",
-"id": "telepon"
+"id": "telepon",
+"it": "telefono"
 },
 "pos": "noun/verb",
 "w": "phone",
@@ -1279,7 +1370,8 @@
 "m": {
 "es": "correo electrónico; enviar un correo",
 "ja": "メール；メールを送る",
-"id": "email elektronik; mengirim email"
+"id": "email elektronik; mengirim email",
+"it": "e-mail; inviare un messaggio"
 },
 "pos": "verb/noun",
 "w": "email",
@@ -1293,7 +1385,8 @@
 "m": {
 "es": "apellido",
 "ja": "苗字",
-"id": "nama keluarga"
+"id": "nama keluarga",
+"it": "cognome"
 },
 "pos": "noun",
 "w": "last name",
@@ -1307,7 +1400,8 @@
 "m": {
 "es": "deletrear",
 "ja": "スペル",
-"id": "mengucapkan huruf"
+"id": "mengucapkan huruf",
+"it": "delettrare"
 },
 "pos": "noun/verb",
 "w": "spell",
@@ -1321,7 +1415,8 @@
 "m": {
 "es": "estudiante",
 "ja": "学生",
-"id": "siswa"
+"id": "siswa",
+"it": "studente"
 },
 "pos": "noun",
 "w": "student",
@@ -1335,7 +1430,8 @@
 "m": {
 "es": "soltero; individual",
 "ja": "未婚；個人",
-"id": "single; individual"
+"id": "single; individual",
+"it": "single; individuale"
 },
 "pos": "adjective/noun",
 "w": "single",
@@ -1349,7 +1445,8 @@
 "m": {
 "es": "casado",
 "ja": "結婚した",
-"id": "menikah"
+"id": "menikah",
+"it": "matrimonialmente sposato"
 },
 "pos": "adjective",
 "w": "married",
@@ -1363,7 +1460,8 @@
 "m": {
 "es": "un, una",
 "ja": "一つ、一つ",
-"id": "satu, satu"
+"id": "satu, satu",
+"it": "un, una"
 },
 "pos": "determiner",
 "w": "a",
@@ -1377,7 +1475,8 @@
 "m": {
 "es": "un, una (ante vocal)",
 "ja": "一つ、一つ（前置音）",
-"id": "un, una (didepan vokal)"
+"id": "un, una (didepan vokal)",
+"it": "un, una (prima della vocale)"
 },
 "pos": "determiner",
 "w": "an",
@@ -1391,7 +1490,8 @@
 "m": {
 "es": "este, esto",
 "ja": "この、これ",
-"id": "ini, ini"
+"id": "ini, ini",
+"it": "questo, questo"
 },
 "pos": "determiner/pronoun",
 "w": "this",
@@ -1405,7 +1505,8 @@
 "m": {
 "es": "ese, aquel; que",
 "ja": "その、あの; それが",
-"id": "itu, itu; yang"
+"id": "itu, itu; yang",
+"it": "quello, quello; che"
 },
 "pos": "adverb/conjunction/determiner/pronoun",
 "w": "that",
@@ -1419,7 +1520,8 @@
 "m": {
 "es": "estos",
 "ja": "これら",
-"id": "ini"
+"id": "ini",
+"it": "questi"
 },
 "pos": "determiner/pronoun",
 "w": "these",
@@ -1433,7 +1535,8 @@
 "m": {
 "es": "esos, aquellos",
 "ja": "それら",
-"id": "those, those"
+"id": "those, those",
+"it": "quelli, quelli"
 },
 "pos": "determiner/pronoun",
 "w": "those",
@@ -1447,7 +1550,8 @@
 "m": {
 "es": "libro; reservar",
 "ja": "ブック",
-"id": "buku; reservasi"
+"id": "buku; reservasi",
+"it": "libro; prenotare"
 },
 "pos": "noun/verb",
 "w": "book",
@@ -1461,7 +1565,8 @@
 "m": {
 "es": "bolígrafo",
 "ja": "ペン",
-"id": "spidol"
+"id": "spidol",
+"it": "pennello"
 },
 "pos": "noun",
 "w": "pen",
@@ -1475,7 +1580,8 @@
 "m": {
 "es": "lápiz",
 "ja": "鉛筆",
-"id": "pencil"
+"id": "pencil",
+"it": "pennello"
 },
 "pos": "noun",
 "w": "pencil",
@@ -1489,7 +1595,8 @@
 "m": {
 "es": "cuaderno",
 "ja": "ノート",
-"id": "buku catatan"
+"id": "buku catatan",
+"it": "libro"
 },
 "pos": "noun",
 "w": "notebook",
@@ -1503,7 +1610,8 @@
 "m": {
 "es": "bolso, bolsa",
 "ja": "バッグ、バッグ",
-"id": "tas, tas"
+"id": "tas, tas",
+"it": "zaino, borsa"
 },
 "pos": "noun",
 "w": "bag",
@@ -1517,7 +1625,8 @@
 "m": {
 "es": "escritorio, pupitre",
 "ja": "机",
-"id": "meja, bangku"
+"id": "meja, bangku",
+"it": "scrivania, sedia"
 },
 "pos": "noun",
 "w": "desk",
@@ -1531,7 +1640,8 @@
 "m": {
 "es": "silla",
 "ja": "ソファー",
-"id": "kursi"
+"id": "kursi",
+"it": "sedia"
 },
 "pos": "noun",
 "w": "chair",
@@ -1545,7 +1655,8 @@
 "m": {
 "es": "mesa; tabla",
 "ja": "テーブル; テーブル",
-"id": "meja; meja"
+"id": "meja; meja",
+"it": "tavolo; tavola"
 },
 "pos": "noun",
 "w": "table",
@@ -1559,7 +1670,8 @@
 "m": {
 "es": "puerta",
 "ja": "ドア",
-"id": "pintu"
+"id": "pintu",
+"it": "porta"
 },
 "pos": "noun",
 "w": "door",
@@ -1573,7 +1685,8 @@
 "m": {
 "es": "ventana",
 "ja": "窓",
-"id": "jendela"
+"id": "jendela",
+"it": "finestra"
 },
 "pos": "noun",
 "w": "window",
@@ -1587,7 +1700,8 @@
 "m": {
 "es": "llave; clave",
 "ja": "キー",
-"id": "key; key"
+"id": "key; key",
+"it": "chiave; chiave"
 },
 "pos": "adjective/noun",
 "w": "key",
@@ -1601,7 +1715,8 @@
 "m": {
 "es": "paraguas",
 "ja": "傘",
-"id": "payung"
+"id": "payung",
+"it": "ombrello"
 },
 "pos": "noun",
 "w": "umbrella",
@@ -1615,7 +1730,8 @@
 "m": {
 "es": "gafas",
 "ja": "サングラス",
-"id": "kacamata"
+"id": "kacamata",
+"it": "occhiali"
 },
 "pos": "noun",
 "w": "glasses",
@@ -1629,7 +1745,8 @@
 "m": {
 "es": "mirar, ver; reloj (de pulsera)",
 "ja": "見る、見る; 電子時計 (手袋)",
-"id": "melihat, memandang; jam (tangan)"
+"id": "melihat, memandang; jam (tangan)",
+"it": "guardare, vedere; orologio (da polso)"
 },
 "pos": "noun/verb",
 "w": "watch",
@@ -1643,7 +1760,8 @@
 "m": {
 "es": "foto",
 "ja": "写真",
-"id": "foto"
+"id": "foto",
+"it": "foto"
 },
 "pos": "noun",
 "w": "photo",
@@ -1657,7 +1775,8 @@
 "m": {
 "es": "diccionario",
 "ja": "辞書",
-"id": "diksi"
+"id": "diksi",
+"it": "dizionario"
 },
 "pos": "noun",
 "w": "dictionary",
@@ -1671,7 +1790,8 @@
 "m": {
 "es": "caja",
 "ja": "箱",
-"id": "kotak"
+"id": "kotak",
+"it": "scatola"
 },
 "pos": "noun",
 "w": "box",
@@ -1685,7 +1805,8 @@
 "m": {
 "es": "botella",
 "ja": "ボトル",
-"id": "botol"
+"id": "botol",
+"it": "botte"
 },
 "pos": "noun/verb",
 "w": "bottle",
@@ -1699,7 +1820,8 @@
 "m": {
 "es": "cosa",
 "ja": "物",
-"id": "hal"
+"id": "hal",
+"it": "cosa"
 },
 "pos": "noun",
 "w": "thing",
@@ -1713,7 +1835,8 @@
 "m": {
 "es": "aula",
 "ja": "教室",
-"id": "kamar kelas"
+"id": "kamar kelas",
+"it": "aula"
 },
 "pos": "noun",
 "w": "classroom",
@@ -1727,7 +1850,8 @@
 "m": {
 "es": "tabla; pizarra",
 "ja": "ボード",
-"id": "meja; papan tulis"
+"id": "meja; papan tulis",
+"it": "tavola; lavagna"
 },
 "pos": "noun/verb",
 "w": "board",
@@ -1741,7 +1865,8 @@
 "m": {
 "es": "regla (para medir)",
 "ja": "ルール (測るため)",
-"id": "aturan (untuk mengukur)"
+"id": "aturan (untuk mengukur)",
+"it": "regola (per misurare)"
 },
 "pos": "noun",
 "w": "ruler",
@@ -1755,7 +1880,8 @@
 "m": {
 "es": "ordenador",
 "ja": "コンピュータ",
-"id": "komputer"
+"id": "komputer",
+"it": "computer"
 },
 "pos": "noun",
 "w": "computer",
@@ -1769,7 +1895,8 @@
 "m": {
 "es": "familia",
 "ja": "家族",
-"id": "keluarga"
+"id": "keluarga",
+"it": "famiglia"
 },
 "pos": "noun",
 "w": "family",
@@ -1783,7 +1910,8 @@
 "m": {
 "es": "madre",
 "ja": "母",
-"id": "ibu"
+"id": "ibu",
+"it": "madre"
 },
 "pos": "noun",
 "w": "mother",
@@ -1797,7 +1925,8 @@
 "m": {
 "es": "padre",
 "ja": "父",
-"id": "ayah"
+"id": "ayah",
+"it": "padre"
 },
 "pos": "noun",
 "w": "father",
@@ -1811,7 +1940,8 @@
 "m": {
 "es": "padre o madre",
 "ja": "お父さんまたはお母さん",
-"id": "ayah atau ibu"
+"id": "ayah atau ibu",
+"it": "padre o madre"
 },
 "pos": "noun",
 "w": "parent",
@@ -1825,7 +1955,8 @@
 "m": {
 "es": "hermano",
 "ja": "兄",
-"id": "saudara laki-laki"
+"id": "saudara laki-laki",
+"it": "fratello"
 },
 "pos": "noun",
 "w": "brother",
@@ -1839,7 +1970,8 @@
 "m": {
 "es": "hermana",
 "ja": "姉",
-"id": "sister"
+"id": "sister",
+"it": "sorella"
 },
 "pos": "noun",
 "w": "sister",
@@ -1853,7 +1985,8 @@
 "m": {
 "es": "hijo",
 "ja": "息子",
-"id": "anak laki-laki"
+"id": "anak laki-laki",
+"it": "figlio"
 },
 "pos": "noun",
 "w": "son",
@@ -1867,7 +2000,8 @@
 "m": {
 "es": "hija",
 "ja": "娘",
-"id": "daughter"
+"id": "daughter",
+"it": "figlia"
 },
 "pos": "noun",
 "w": "daughter",
@@ -1881,7 +2015,8 @@
 "m": {
 "es": "marido",
 "ja": "夫",
-"id": "suami"
+"id": "suami",
+"it": "marito"
 },
 "pos": "noun",
 "w": "husband",
@@ -1895,7 +2030,8 @@
 "m": {
 "es": "esposa (pl. wives)",
 "ja": "妻 (複数：妻たち)",
-"id": "istri (banyak istri)"
+"id": "istri (banyak istri)",
+"it": "moglie (pl. mogli)"
 },
 "pos": "noun",
 "w": "wife",
@@ -1909,7 +2045,8 @@
 "m": {
 "es": "niño (pl. children)",
 "ja": "子ども (複数形：子どもたち)",
-"id": "anak (banyak anak)"
+"id": "anak (banyak anak)",
+"it": "bambino (pl. bambini)"
 },
 "pos": "noun",
 "w": "child",
@@ -1923,7 +2060,8 @@
 "m": {
 "es": "bebé",
 "ja": "赤ちゃん",
-"id": "anak kecil"
+"id": "anak kecil",
+"it": "bambino"
 },
 "pos": "noun",
 "w": "baby",
@@ -1937,7 +2075,8 @@
 "m": {
 "es": "abuela",
 "ja": "祖母",
-"id": "ibu"
+"id": "ibu",
+"it": "nonna"
 },
 "pos": "noun",
 "w": "grandmother",
@@ -1951,7 +2090,8 @@
 "m": {
 "es": "abuelo",
 "ja": "祖父",
-"id": "kakek"
+"id": "kakek",
+"it": "zio"
 },
 "pos": "noun",
 "w": "grandfather",
@@ -1965,7 +2105,8 @@
 "m": {
 "es": "abuelo/a",
 "ja": "祖父母",
-"id": "kakek/cekik"
+"id": "kakek/cekik",
+"it": "nonno"
 },
 "pos": "noun",
 "w": "grandparent",
@@ -1979,7 +2120,8 @@
 "m": {
 "es": "tía",
 "ja": "叔母",
-"id": "kakak"
+"id": "kakak",
+"it": "zia"
 },
 "pos": "noun",
 "w": "aunt",
@@ -1993,7 +2135,8 @@
 "m": {
 "es": "tío",
 "ja": "叔父",
-"id": "kakek"
+"id": "kakek",
+"it": "zio"
 },
 "pos": "noun",
 "w": "uncle",
@@ -2007,7 +2150,8 @@
 "m": {
 "es": "primo, prima",
 "ja": "姪",
-"id": "kakak, kembaran"
+"id": "kakak, kembaran",
+"it": "primo, prima"
 },
 "pos": "noun",
 "w": "cousin",
@@ -2021,7 +2165,8 @@
 "m": {
 "es": "su (de él); suyo",
 "ja": "彼の",
-"id": "su (dari dia); miliknya"
+"id": "su (dari dia); miliknya",
+"it": "il suo (di lui); suo"
 },
 "pos": "determiner/pronoun",
 "w": "his",
@@ -2035,7 +2180,8 @@
 "m": {
 "es": "su (de ella); la, le",
 "ja": "彼女のは（su）；彼女に（le）",
-"id": "su (dari dia); la, le"
+"id": "su (dari dia); la, le",
+"it": "su (della); la, le"
 },
 "pos": "determiner/pronoun",
 "w": "her",
@@ -2049,7 +2195,8 @@
 "m": {
 "es": "su (de una cosa o animal)",
 "ja": "その",
-"id": "dia (dari sesuatu atau hewan)"
+"id": "dia (dari sesuatu atau hewan)",
+"it": "su (di un oggetto o animale)"
 },
 "pos": "determiner/pronoun",
 "w": "its",
@@ -2063,7 +2210,8 @@
 "m": {
 "es": "nuestro",
 "ja": "私たちの",
-"id": "kami"
+"id": "kami",
+"it": "nostro"
 },
 "pos": "determiner",
 "w": "our",
@@ -2077,7 +2225,8 @@
 "m": {
 "es": "su (de ellos)",
 "ja": "彼らの",
-"id": "su (dari mereka)"
+"id": "su (dari mereka)",
+"it": "il suo (de loro)"
 },
 "pos": "determiner",
 "w": "their",
@@ -2091,7 +2240,8 @@
 "m": {
 "es": "de quién",
 "ja": "誰のもの",
-"id": "dari siapa"
+"id": "dari siapa",
+"it": "di chi"
 },
 "pos": "determiner/pronoun",
 "w": "whose",
@@ -2105,7 +2255,8 @@
 "m": {
 "es": "mamá (EE. UU.: mom)",
 "ja": "ママ (アメリカ語: モム)",
-"id": "ibu (AS: mom)"
+"id": "ibu (AS: mom)",
+"it": "mamma (EE. UU.: mom)"
 },
 "pos": "noun",
 "w": "mum",
@@ -2120,7 +2271,8 @@
 "m": {
 "es": "papá",
 "ja": "パパ",
-"id": "ayah"
+"id": "ayah",
+"it": "padre"
 },
 "pos": "noun",
 "w": "dad",
@@ -2134,7 +2286,8 @@
 "m": {
 "es": "chico, niño",
 "ja": "少年、子ども",
-"id": "pria, anak laki-laki"
+"id": "pria, anak laki-laki",
+"it": "ragazzo, bambino"
 },
 "pos": "noun",
 "w": "boy",
@@ -2148,7 +2301,8 @@
 "m": {
 "es": "chica, niña",
 "ja": "女の子",
-"id": "perempuan, anak perempuan"
+"id": "perempuan, anak perempuan",
+"it": "ragazza, bambina"
 },
 "pos": "noun",
 "w": "girl",
@@ -2162,7 +2316,8 @@
 "m": {
 "es": "hombre (pl. men)",
 "ja": "男 (複数: 男性)",
-"id": "pria (bentuk jamak)"
+"id": "pria (bentuk jamak)",
+"it": "uomo (pl. uomini)"
 },
 "pos": "noun/verb",
 "w": "man",
@@ -2176,7 +2331,8 @@
 "m": {
 "es": "mujer (pl. women)",
 "ja": "女性",
-"id": "perempuan (banyak perempuan)"
+"id": "perempuan (banyak perempuan)",
+"it": "donna (pl. donne)"
 },
 "pos": "noun",
 "w": "woman",
@@ -2190,7 +2346,8 @@
 "m": {
 "es": "gente, personas",
 "ja": "人々、人々",
-"id": "orang, manusia"
+"id": "orang, manusia",
+"it": "gente, persone"
 },
 "pos": "noun",
 "w": "people",
@@ -2204,7 +2361,8 @@
 "m": {
 "es": "alto",
 "ja": "高い",
-"id": "tinggi"
+"id": "tinggi",
+"it": "alto"
 },
 "pos": "adjective",
 "w": "tall",
@@ -2218,7 +2376,8 @@
 "m": {
 "es": "corto; bajo",
 "ja": "短い",
-"id": "pendek; rendah"
+"id": "pendek; rendah",
+"it": "corto; basso"
 },
 "pos": "adjective/adverb/noun",
 "w": "short",
@@ -2232,7 +2391,8 @@
 "m": {
 "es": "largo",
 "ja": "長い",
-"id": "panjang"
+"id": "panjang",
+"it": "lungo"
 },
 "pos": "adjective/adverb",
 "w": "long",
@@ -2246,7 +2406,8 @@
 "m": {
 "es": "gordo; grasa",
 "ja": "ふと; おおきい",
-"id": "gemuk; lemak"
+"id": "gemuk; lemak",
+"it": "grasso; grasso"
 },
 "pos": "adjective/noun",
 "w": "fat",
@@ -2260,7 +2421,8 @@
 "m": {
 "es": "delgado; fino",
 "ja": "細い; 細い",
-"id": "cenderung kurus; tipis"
+"id": "cenderung kurus; tipis",
+"it": "sottile; sottile"
 },
 "pos": "adjective",
 "w": "thin",
@@ -2274,7 +2436,8 @@
 "m": {
 "es": "guapo",
 "ja": "かっこいい",
-"id": "ganteng"
+"id": "ganteng",
+"it": "bello"
 },
 "pos": "adjective",
 "w": "handsome",
@@ -2288,7 +2451,8 @@
 "m": {
 "es": "bonito; bastante",
 "ja": "きれい",
-"id": "indah; cukup"
+"id": "indah; cukup",
+"it": "bello; abbastanza"
 },
 "pos": "adjective/adverb",
 "w": "pretty",
@@ -2302,7 +2466,8 @@
 "m": {
 "es": "feo",
 "ja": "醜い",
-"id": "jelek"
+"id": "jelek",
+"it": "falso"
 },
 "pos": "adjective",
 "w": "ugly",
@@ -2316,7 +2481,8 @@
 "m": {
 "es": "pelo",
 "ja": "髪",
-"id": "rambut"
+"id": "rambut",
+"it": "capello"
 },
 "pos": "noun",
 "w": "hair",
@@ -2330,7 +2496,8 @@
 "m": {
 "es": "ojo",
 "ja": "目",
-"id": "mati"
+"id": "mati",
+"it": "occhio"
 },
 "pos": "noun",
 "w": "eye",
@@ -2344,7 +2511,8 @@
 "m": {
 "es": "cara",
 "ja": "cara",
-"id": "wajah"
+"id": "wajah",
+"it": "faccia"
 },
 "pos": "noun/verb",
 "w": "face",
@@ -2358,7 +2526,8 @@
 "m": {
 "es": "nariz",
 "ja": "低い; 短い",
-"id": "nose"
+"id": "nose",
+"it": "naso"
 },
 "pos": "noun",
 "w": "nose",
@@ -2372,7 +2541,8 @@
 "m": {
 "es": "boca",
 "ja": "口",
-"id": "mulut"
+"id": "mulut",
+"it": "bocca"
 },
 "pos": "noun",
 "w": "mouth",
@@ -2386,7 +2556,8 @@
 "m": {
 "es": "oreja; oído",
 "ja": "耳; 耳",
-"id": "telinga; telinga"
+"id": "telinga; telinga",
+"it": "orecchio; udito"
 },
 "pos": "noun",
 "w": "ear",
@@ -2400,7 +2571,8 @@
 "m": {
 "es": "negro",
 "ja": "黒い",
-"id": "hitam"
+"id": "hitam",
+"it": "nero"
 },
 "pos": "adjective/noun",
 "w": "black",
@@ -2414,7 +2586,8 @@
 "m": {
 "es": "marrón",
 "ja": "ブラウン",
-"id": "coklat"
+"id": "coklat",
+"it": "marrone"
 },
 "pos": "adjective/noun",
 "w": "brown",
@@ -2428,7 +2601,8 @@
 "m": {
 "es": "azul",
 "ja": "青",
-"id": "biru"
+"id": "biru",
+"it": "blu"
 },
 "pos": "adjective/noun",
 "w": "blue",
@@ -2442,7 +2616,8 @@
 "m": {
 "es": "verde",
 "ja": "緑",
-"id": "hijau"
+"id": "hijau",
+"it": "verde"
 },
 "pos": "adjective/noun",
 "w": "green",
@@ -2456,7 +2631,8 @@
 "m": {
 "es": "gris (EE. UU.: gray)",
 "ja": "灰色",
-"id": "gray (EE. UU.: gray)"
+"id": "gray (EE. UU.: gray)",
+"it": "grigio (Stati Uniti: gray)"
 },
 "pos": "adjective/noun",
 "w": "grey",
@@ -2471,7 +2647,8 @@
 "m": {
 "es": "amable; tipo",
 "ja": "やさしい; タイプ",
-"id": "ramah; jenis"
+"id": "ramah; jenis",
+"it": "amabile; tipo"
 },
 "pos": "adjective/noun",
 "w": "kind",
@@ -2485,7 +2662,8 @@
 "m": {
 "es": "gracioso",
 "ja": "面白い",
-"id": "menyenangkan"
+"id": "menyenangkan",
+"it": "grazioso"
 },
 "pos": "adjective",
 "w": "funny",
@@ -2499,7 +2677,8 @@
 "m": {
 "es": "tímido",
 "ja": "鼻",
-"id": "pendiam"
+"id": "pendiam",
+"it": "timido"
 },
 "pos": "adjective",
 "w": "shy",
@@ -2513,7 +2692,8 @@
 "m": {
 "es": "listo, inteligente",
 "ja": "賢い、知的な",
-"id": "cerdas, pintar"
+"id": "cerdas, pintar",
+"it": "pronto, intelligente"
 },
 "pos": "adjective",
 "w": "clever",
@@ -2527,7 +2707,8 @@
 "m": {
 "es": "vago",
 "ja": "無関心",
-"id": "lengah"
+"id": "lengah",
+"it": "poco attento"
 },
 "pos": "adjective",
 "w": "lazy",
@@ -2541,7 +2722,8 @@
 "m": {
 "es": "muy",
 "ja": "非常に",
-"id": "sangat"
+"id": "sangat",
+"it": "molto"
 },
 "pos": "adjective/adverb",
 "w": "very",
@@ -2555,7 +2737,8 @@
 "m": {
 "es": "tener; tomar",
 "ja": "持つ; 取る",
-"id": "memiliki; mengambil"
+"id": "memiliki; mengambil",
+"it": "avere; prendere"
 },
 "pos": "have-verb",
 "w": "have",
@@ -2569,7 +2752,8 @@
 "m": {
 "es": "barba",
 "ja": "髭",
-"id": "bola rambut"
+"id": "bola rambut",
+"it": "barba"
 },
 "pos": "noun",
 "w": "beard",
@@ -2583,7 +2767,8 @@
 "m": {
 "es": "trabajo, empleo",
 "ja": "仕事、雇用",
-"id": "kerja, pekerjaan"
+"id": "kerja, pekerjaan",
+"it": "lavoro, impiego"
 },
 "pos": "noun",
 "w": "job",
@@ -2597,7 +2782,8 @@
 "m": {
 "es": "trabajar; trabajo",
 "ja": "働く;仕事",
-"id": "bekerja; bekerja"
+"id": "bekerja; bekerja",
+"it": "lavorare; lavoro"
 },
 "pos": "noun/verb",
 "w": "work",
@@ -2611,7 +2797,8 @@
 "m": {
 "es": "trabajador",
 "ja": "労働者",
-"id": "pekerja"
+"id": "pekerja",
+"it": "lavoratore"
 },
 "pos": "noun",
 "w": "worker",
@@ -2625,7 +2812,8 @@
 "m": {
 "es": "profesor",
 "ja": "先生",
-"id": "guru"
+"id": "guru",
+"it": "insegnante"
 },
 "pos": "noun",
 "w": "teacher",
@@ -2639,7 +2827,8 @@
 "m": {
 "es": "médico",
 "ja": "害羞",
-"id": "dokter"
+"id": "dokter",
+"it": "medico"
 },
 "pos": "noun",
 "w": "doctor",
@@ -2653,7 +2842,8 @@
 "m": {
 "es": "enfermero/a",
 "ja": "看護師",
-"id": "perawat"
+"id": "perawat",
+"it": "infermiera"
 },
 "pos": "noun/verb",
 "w": "nurse",
@@ -2667,7 +2857,8 @@
 "m": {
 "es": "ingeniero",
 "ja": "エンジニア",
-"id": "insinyur"
+"id": "insinyur",
+"it": "ingegnere"
 },
 "pos": "noun/verb",
 "w": "engineer",
@@ -2681,7 +2872,8 @@
 "m": {
 "es": "conductor",
 "ja": "運転手",
-"id": "pengemudi"
+"id": "pengemudi",
+"it": "conducente"
 },
 "pos": "noun",
 "w": "driver",
@@ -2695,7 +2887,8 @@
 "m": {
 "es": "camarero",
 "ja": "ウェイター",
-"id": "pelayan"
+"id": "pelayan",
+"it": "cameriere"
 },
 "pos": "noun",
 "w": "waiter",
@@ -2709,7 +2902,8 @@
 "m": {
 "es": "camarera",
 "ja": "キャマラ",
-"id": "pelaya"
+"id": "pelaya",
+"it": "cameriera"
 },
 "pos": "noun",
 "w": "waitress",
@@ -2723,7 +2917,8 @@
 "m": {
 "es": "granjero, agricultor",
 "ja": "農夫、農業者",
-"id": "petani, petani"
+"id": "petani, petani",
+"it": "agricoltore, agricoltore"
 },
 "pos": "noun",
 "w": "farmer",
@@ -2737,7 +2932,8 @@
 "m": {
 "es": "cantante",
 "ja": "歌手",
-"id": "pemusik"
+"id": "pemusik",
+"it": "cantante"
 },
 "pos": "noun",
 "w": "singer",
@@ -2751,7 +2947,8 @@
 "m": {
 "es": "escritor",
 "ja": "作家",
-"id": "penulis"
+"id": "penulis",
+"it": "scrittore"
 },
 "pos": "noun",
 "w": "writer",
@@ -2765,7 +2962,8 @@
 "m": {
 "es": "policía",
 "ja": "警察",
-"id": "polisi"
+"id": "polisi",
+"it": "polizia"
 },
 "pos": "noun",
 "w": "police",
@@ -2779,7 +2977,8 @@
 "m": {
 "es": "agente; oficial",
 "ja": "医者",
-"id": "agente; petugas"
+"id": "agente; petugas",
+"it": "agente; ufficiale"
 },
 "pos": "noun",
 "w": "officer",
@@ -2793,7 +2992,8 @@
 "m": {
 "es": "oficina",
 "ja": "オフィス",
-"id": "kantor"
+"id": "kantor",
+"it": "ufficio"
 },
 "pos": "noun",
 "w": "office",
@@ -2807,7 +3007,8 @@
 "m": {
 "es": "hospital",
 "ja": "病院",
-"id": "rumah sakit"
+"id": "rumah sakit",
+"it": "ospedale"
 },
 "pos": "noun",
 "w": "hospital",
@@ -2821,7 +3022,8 @@
 "m": {
 "es": "colegio, escuela",
 "ja": "学校、小学校",
-"id": "sekolah, sekolah"
+"id": "sekolah, sekolah",
+"it": "scuola, collegio"
 },
 "pos": "noun",
 "w": "school",
@@ -2835,7 +3037,8 @@
 "m": {
 "es": "fábrica",
 "ja": "工場",
-"id": "pabrik"
+"id": "pabrik",
+"it": "fabbrica"
 },
 "pos": "noun",
 "w": "factory",
@@ -2849,7 +3052,8 @@
 "m": {
 "es": "tienda; ir de compras",
 "ja": "店; 買い物する",
-"id": "toko; pergi berbelanja"
+"id": "toko; pergi berbelanja",
+"it": "negozio; andare in negozio"
 },
 "pos": "noun/verb",
 "w": "shop",
@@ -2863,7 +3067,8 @@
 "m": {
 "es": "restaurante",
 "ja": "レストラン",
-"id": "restoran"
+"id": "restoran",
+"it": "ristorante"
 },
 "pos": "noun",
 "w": "restaurant",
@@ -2877,7 +3082,8 @@
 "m": {
 "es": "banco",
 "ja": "銀行",
-"id": "meja"
+"id": "meja",
+"it": "banco"
 },
 "pos": "noun/verb",
 "w": "bank",
@@ -2891,7 +3097,8 @@
 "m": {
 "es": "empresa; compañía",
 "ja": "会社; 会社",
-"id": "perusahaan; perusahaan"
+"id": "perusahaan; perusahaan",
+"it": "azienda; società"
 },
 "pos": "noun",
 "w": "company",
@@ -2905,7 +3112,8 @@
 "m": {
 "es": "negocio; empresa",
 "ja": "ビジネス; 企業",
-"id": "bisnis; perusahaan"
+"id": "bisnis; perusahaan",
+"it": "negozio; azienda"
 },
 "pos": "noun",
 "w": "business",
@@ -2919,7 +3127,8 @@
 "m": {
 "es": "hacer",
 "ja": "警官; 官僚",
-"id": "melakukan"
+"id": "melakukan",
+"it": "fare"
 },
 "pos": "do-verb",
 "w": "do",
@@ -2933,7 +3142,8 @@
 "m": {
 "es": "gustar; como",
 "ja": "好き; どう",
-"id": "suka; seperti"
+"id": "suka; seperti",
+"it": "piacere; come"
 },
 "pos": "conjunction/preposition/verb",
 "w": "like",
@@ -2947,7 +3157,8 @@
 "m": {
 "es": "querer",
 "ja": "ほしい",
-"id": "ingin"
+"id": "ingin",
+"it": "vogliere"
 },
 "pos": "noun/verb",
 "w": "want",
@@ -2961,7 +3172,8 @@
 "m": {
 "es": "necesitar",
 "ja": "必要である",
-"id": "perlu"
+"id": "perlu",
+"it": "necessitare"
 },
 "pos": "modal auxiliary/noun/verb",
 "w": "need",
@@ -2975,7 +3187,8 @@
 "m": {
 "es": "hablar",
 "ja": "話す",
-"id": "berbicara"
+"id": "berbicara",
+"it": "parlare"
 },
 "pos": "verb",
 "w": "speak",
@@ -2989,7 +3202,8 @@
 "m": {
 "es": "ir",
 "ja": "行く",
-"id": "pergi"
+"id": "pergi",
+"it": "andare"
 },
 "pos": "noun/verb",
 "w": "go",
@@ -3003,7 +3217,8 @@
 "m": {
 "es": "conseguir; llegar; ponerse",
 "ja": "取得；到着；なる",
-"id": "mendapatkan; tiba; memakai"
+"id": "mendapatkan; tiba; memakai",
+"it": "ottenere; arrivare; mettersi"
 },
 "pos": "verb",
 "w": "get",
@@ -3017,7 +3232,8 @@
 "m": {
 "es": "despertar(se)",
 "ja": "目覚める",
-"id": "bangun (diri)"
+"id": "bangun (diri)",
+"it": "svegliarsi"
 },
 "pos": "noun/verb",
 "w": "wake",
@@ -3031,7 +3247,8 @@
 "m": {
 "es": "arriba",
 "ja": "上",
-"id": "atas"
+"id": "atas",
+"it": "sopra"
 },
 "pos": "adverb/preposition",
 "w": "up",
@@ -3045,7 +3262,8 @@
 "m": {
 "es": "lavar",
 "ja": "洗う",
-"id": "mencuci"
+"id": "mencuci",
+"it": "lavare"
 },
 "pos": "noun/verb",
 "w": "wash",
@@ -3059,7 +3277,8 @@
 "m": {
 "es": "ducha",
 "ja": "する",
-"id": "mandi"
+"id": "mandi",
+"it": "doccia"
 },
 "pos": "noun/verb",
 "w": "shower",
@@ -3073,7 +3292,8 @@
 "m": {
 "es": "desayuno",
 "ja": "朝食",
-"id": "sarapan"
+"id": "sarapan",
+"it": "colazione"
 },
 "pos": "noun",
 "w": "breakfast",
@@ -3087,7 +3307,8 @@
 "m": {
 "es": "comida (de mediodía)",
 "ja": "昼食（の食べ物）",
-"id": "makanan (siang)"
+"id": "makanan (siang)",
+"it": "cena (del pomeriggio)"
 },
 "pos": "noun",
 "w": "lunch",
@@ -3101,7 +3322,8 @@
 "m": {
 "es": "cena",
 "ja": "夕食",
-"id": "makan malam"
+"id": "makan malam",
+"it": "cena"
 },
 "pos": "noun",
 "w": "dinner",
@@ -3115,7 +3337,8 @@
 "m": {
 "es": "empezar",
 "ja": "始める",
-"id": "mula-mula"
+"id": "mula-mula",
+"it": "iniziare"
 },
 "pos": "noun/verb",
 "w": "start",
@@ -3129,7 +3352,8 @@
 "m": {
 "es": "terminar",
 "ja": "終わる",
-"id": "selesai"
+"id": "selesai",
+"it": "finire"
 },
 "pos": "noun/verb",
 "w": "finish",
@@ -3143,7 +3367,8 @@
 "m": {
 "es": "salir de; dejar; marcharse",
 "ja": "出る；捨てる；去る",
-"id": "keluar dari; meninggalkan; pergi"
+"id": "keluar dari; meninggalkan; pergi",
+"it": "uscire di; lasciare; andarsene"
 },
 "pos": "noun/verb",
 "w": "leave",
@@ -3157,7 +3382,8 @@
 "m": {
 "es": "casa, hogar",
 "ja": "家",
-"id": "rumah, tempat tinggal"
+"id": "rumah, tempat tinggal",
+"it": "casa, domicilio"
 },
 "pos": "adverb/noun",
 "w": "home",
@@ -3171,7 +3397,8 @@
 "m": {
 "es": "tele",
 "ja": "テレビ",
-"id": "TV"
+"id": "TV",
+"it": "tele"
 },
 "pos": "noun",
 "w": "TV",
@@ -3185,7 +3412,8 @@
 "m": {
 "es": "leer",
 "ja": "読む",
-"id": "membaca"
+"id": "membaca",
+"it": "leggere"
 },
 "pos": "verb",
 "w": "read",
@@ -3199,7 +3427,8 @@
 "m": {
 "es": "dormir; sueño",
 "ja": "寝る; 眠り",
-"id": "tidur; mimpi"
+"id": "tidur; mimpi",
+"it": "dormire; sonno"
 },
 "pos": "noun/verb",
 "w": "sleep",
@@ -3213,7 +3442,8 @@
 "m": {
 "es": "cama",
 "ja": "ベッド",
-"id": "tempat tidur"
+"id": "tempat tidur",
+"it": "letto"
 },
 "pos": "noun",
 "w": "bed",
@@ -3227,7 +3457,8 @@
 "m": {
 "es": "tiempo; vez; hora",
 "ja": "時間; とき; 時",
-"id": "waktu; kali; jam"
+"id": "waktu; kali; jam",
+"it": "tempo; volta; ora"
 },
 "pos": "noun/verb",
 "w": "time",
@@ -3241,7 +3472,8 @@
 "m": {
 "es": "en punto (hora)",
 "ja": "ちょうど（時間）",
-"id": "pada jam tepat (waktu)"
+"id": "pada jam tepat (waktu)",
+"it": "in punto (ora)"
 },
 "pos": "adverb",
 "w": "o'clock",
@@ -3255,7 +3487,8 @@
 "m": {
 "es": "mitad; medio",
 "ja": "半分; 一半",
-"id": "setengah; tengah"
+"id": "setengah; tengah",
+"it": "metà; mezzo"
 },
 "pos": "adverb/determiner/noun/pronoun",
 "w": "half",
@@ -3269,7 +3502,8 @@
 "m": {
 "es": "cuarto",
 "ja": "四分の一つ",
-"id": "ruang keempat"
+"id": "ruang keempat",
+"it": "camera"
 },
 "pos": "noun",
 "w": "quarter",
@@ -3283,7 +3517,8 @@
 "m": {
 "es": "pasado",
 "ja": "過去",
-"id": "lampau"
+"id": "lampau",
+"it": "passato"
 },
 "pos": "adjective/adverb/preposition",
 "w": "past",
@@ -3297,7 +3532,8 @@
 "m": {
 "es": "a, hacia; para",
 "ja": "a, へ; ため",
-"id": "a, ke arah; untuk"
+"id": "a, ke arah; untuk",
+"it": "a, verso; per"
 },
 "pos": "infinitive-to/preposition",
 "w": "to",
@@ -3311,7 +3547,8 @@
 "m": {
 "es": "minuto",
 "ja": "分",
-"id": "menit"
+"id": "menit",
+"it": "minuto"
 },
 "pos": "noun",
 "w": "minute",
@@ -3325,7 +3562,8 @@
 "m": {
 "es": "hora",
 "ja": "時間",
-"id": "jam"
+"id": "jam",
+"it": "ora"
 },
 "pos": "noun",
 "w": "hour",
@@ -3339,7 +3577,8 @@
 "m": {
 "es": "mañana",
 "ja": "朝",
-"id": "esok"
+"id": "esok",
+"it": "domani"
 },
 "pos": "noun",
 "w": "morning",
@@ -3353,7 +3592,8 @@
 "m": {
 "es": "tarde",
 "ja": "午後",
-"id": "siang"
+"id": "siang",
+"it": "pomeriggio"
 },
 "pos": "noun",
 "w": "afternoon",
@@ -3367,7 +3607,8 @@
 "m": {
 "es": "noche",
 "ja": "夜",
-"id": "malam"
+"id": "malam",
+"it": "notte"
 },
 "pos": "noun",
 "w": "night",
@@ -3381,7 +3622,8 @@
 "m": {
 "es": "temprano; pronto",
 "ja": "早めの; 早い",
-"id": "pagi; segera"
+"id": "pagi; segera",
+"it": "presto; presto"
 },
 "pos": "adjective/adverb",
 "w": "early",
@@ -3395,7 +3637,8 @@
 "m": {
 "es": "tarde; tardío",
 "ja": "遅い; 遅い",
-"id": "siang; lambat"
+"id": "siang; lambat",
+"it": "tardo; tardi"
 },
 "pos": "adjective/adverb",
 "w": "late",
@@ -3409,7 +3652,8 @@
 "m": {
 "es": "cada, todos los",
 "ja": "毎",
-"id": "setiap, semua"
+"id": "setiap, semua",
+"it": "ciascuno, tutti i"
 },
 "pos": "determiner",
 "w": "every",
@@ -3423,7 +3667,8 @@
 "m": {
 "es": "día",
 "ja": "日",
-"id": "hari"
+"id": "hari",
+"it": "giorno"
 },
 "pos": "noun",
 "w": "day",
@@ -3437,7 +3682,8 @@
 "m": {
 "es": "siempre",
 "ja": "常に",
-"id": "selalu"
+"id": "selalu",
+"it": "sempre"
 },
 "pos": "adverb",
 "w": "always",
@@ -3451,7 +3697,8 @@
 "m": {
 "es": "normalmente",
 "ja": "通常",
-"id": "secara umum"
+"id": "secara umum",
+"it": "normalmente"
 },
 "pos": "adverb",
 "w": "usually",
@@ -3465,7 +3712,8 @@
 "m": {
 "es": "a menudo",
 "ja": "よく",
-"id": "sering"
+"id": "sering",
+"it": "spesso"
 },
 "pos": "adverb",
 "w": "often",
@@ -3479,7 +3727,8 @@
 "m": {
 "es": "a veces",
 "ja": "ときどき",
-"id": "kadang-kadang"
+"id": "kadang-kadang",
+"it": "a volte"
 },
 "pos": "adverb",
 "w": "sometimes",
@@ -3493,7 +3742,8 @@
 "m": {
 "es": "nunca",
 "ja": "決して",
-"id": "tidak pernah"
+"id": "tidak pernah",
+"it": "mai"
 },
 "pos": "adverb",
 "w": "never",
@@ -3507,7 +3757,8 @@
 "m": {
 "es": "afición, hobby",
 "ja": "趣味、ハobby",
-"id": "hobi, minat"
+"id": "hobi, minat",
+"it": "passione, hobby"
 },
 "pos": "noun",
 "w": "hobby",
@@ -3521,7 +3772,8 @@
 "m": {
 "es": "libre; gratis",
 "ja": "自由；無料",
-"id": "bebas; gratis"
+"id": "bebas; gratis",
+"it": "libero; gratuito"
 },
 "pos": "adjective/adverb/verb",
 "w": "free",
@@ -3535,7 +3787,8 @@
 "m": {
 "es": "fin de semana",
 "ja": "週末",
-"id": "akhir minggu"
+"id": "akhir minggu",
+"it": "fine di settimana"
 },
 "pos": "noun",
 "w": "weekend",
@@ -3549,7 +3802,8 @@
 "m": {
 "es": "música",
 "ja": "音楽",
-"id": "musik"
+"id": "musik",
+"it": "musica"
 },
 "pos": "noun",
 "w": "music",
@@ -3563,7 +3817,8 @@
 "m": {
 "es": "deporte",
 "ja": "スポーツ",
-"id": "olahraga"
+"id": "olahraga",
+"it": "sport"
 },
 "pos": "noun",
 "w": "sport",
@@ -3577,7 +3832,8 @@
 "m": {
 "es": "fútbol",
 "ja": "サッカー",
-"id": "sepak bola"
+"id": "sepak bola",
+"it": "calcio"
 },
 "pos": "noun",
 "w": "football",
@@ -3591,7 +3847,8 @@
 "m": {
 "es": "tenis",
 "ja": "テニス",
-"id": "tenis"
+"id": "tenis",
+"it": "tennis"
 },
 "pos": "noun",
 "w": "tennis",
@@ -3605,7 +3862,8 @@
 "m": {
 "es": "nadar",
 "ja": "泳ぐ",
-"id": "berenang"
+"id": "berenang",
+"it": "nuotare"
 },
 "pos": "noun/verb",
 "w": "swim",
@@ -3619,7 +3877,8 @@
 "m": {
 "es": "natación",
 "ja": "水泳",
-"id": "berenang"
+"id": "berenang",
+"it": "nuoto"
 },
 "pos": "noun",
 "w": "swimming",
@@ -3633,7 +3892,8 @@
 "m": {
 "es": "bailar; baile",
 "ja": "ダンス; バイール",
-"id": "tari; tari"
+"id": "tari; tari",
+"it": "bailare; ballo"
 },
 "pos": "noun/verb",
 "w": "dance",
@@ -3647,7 +3907,8 @@
 "m": {
 "es": "baile (actividad)",
 "ja": "バイル（活動）",
-"id": "dansa (kegiatan)"
+"id": "dansa (kegiatan)",
+"it": "ballata (attività)"
 },
 "pos": "noun",
 "w": "dancing",
@@ -3661,7 +3922,8 @@
 "m": {
 "es": "cine",
 "ja": "映画",
-"id": "film"
+"id": "film",
+"it": "cine"
 },
 "pos": "noun",
 "w": "cinema",
@@ -3675,7 +3937,8 @@
 "m": {
 "es": "película (EE. UU.)",
 "ja": "映画",
-"id": "film (AS)"
+"id": "film (AS)",
+"it": "película (Stati Uniti)"
 },
 "pos": "noun",
 "w": "movie",
@@ -3689,7 +3952,8 @@
 "m": {
 "es": "juego; partido",
 "ja": "ゲーム; パートイ",
-"id": "permainan; pertandingan"
+"id": "permainan; pertandingan",
+"it": "gioco; partita"
 },
 "pos": "noun",
 "w": "game",
@@ -3703,7 +3967,8 @@
 "m": {
 "es": "jugar; tocar; obra de teatro",
 "ja": "遊ぶ；弾く；舞台劇",
-"id": "bermain; memainkan; pertunjukan teater"
+"id": "bermain; memainkan; pertunjukan teater",
+"it": "giocare; suonare; spettacolo teatrale"
 },
 "pos": "noun/verb",
 "w": "play",
@@ -3717,7 +3982,8 @@
 "m": {
 "es": "escuchar",
 "ja": "聞く",
-"id": "mendengarkan"
+"id": "mendengarkan",
+"it": "ascoltare"
 },
 "pos": "verb",
 "w": "listen",
@@ -3731,7 +3997,8 @@
 "m": {
 "es": "amor; encantar, querer",
 "ja": "愛；惹かれる、好き",
-"id": "cinta; menarik, mencintai"
+"id": "cinta; menarik, mencintai",
+"it": "amore; entusiasmare, volere"
 },
 "pos": "noun/verb",
 "w": "love",
@@ -3745,7 +4012,8 @@
 "m": {
 "es": "odiar",
 "ja": "嫌う",
-"id": "menyukai"
+"id": "menyukai",
+"it": "odiar"
 },
 "pos": "noun/verb",
 "w": "hate",
@@ -3759,7 +4027,8 @@
 "m": {
 "es": "disfrutar",
 "ja": "楽しむ",
-"id": "menikmati"
+"id": "menikmati",
+"it": "godere"
 },
 "pos": "verb",
 "w": "enjoy",
@@ -3773,7 +4042,8 @@
 "m": {
 "es": "lectura",
 "ja": "読書",
-"id": "bacaan"
+"id": "bacaan",
+"it": "lettura"
 },
 "pos": "noun",
 "w": "reading",
@@ -3787,7 +4057,8 @@
 "m": {
 "es": "compras",
 "ja": "買い物をする",
-"id": "belanja"
+"id": "belanja",
+"it": "compras"
 },
 "pos": "noun",
 "w": "shopping",
@@ -3801,7 +4072,8 @@
 "m": {
 "es": "caminar, pasear; paseo",
 "ja": "歩く、散歩；散歩",
-"id": "berjalan, berjalan-jalan; berjalan-jalan"
+"id": "berjalan, berjalan-jalan; berjalan-jalan",
+"it": "camminare, passeggiare; passeggiata"
 },
 "pos": "noun/verb",
 "w": "walk",
@@ -3815,7 +4087,8 @@
 "m": {
 "es": "una vez",
 "ja": "一度",
-"id": "satu kali"
+"id": "satu kali",
+"it": "una volta"
 },
 "pos": "adverb/conjunction",
 "w": "once",
@@ -3829,7 +4102,8 @@
 "m": {
 "es": "lunes",
 "ja": "月曜日",
-"id": "senin"
+"id": "senin",
+"it": "lunedì"
 },
 "pos": "noun",
 "w": "Monday",
@@ -3843,7 +4117,8 @@
 "m": {
 "es": "martes",
 "ja": "火曜日",
-"id": "senin"
+"id": "senin",
+"it": "martedì"
 },
 "pos": "noun",
 "w": "Tuesday",
@@ -3857,7 +4132,8 @@
 "m": {
 "es": "miércoles",
 "ja": "水曜日",
-"id": "rabu"
+"id": "rabu",
+"it": "mercoledì"
 },
 "pos": "noun",
 "w": "Wednesday",
@@ -3871,7 +4147,8 @@
 "m": {
 "es": "jueves",
 "ja": "木曜日",
-"id": "kamis"
+"id": "kamis",
+"it": "giovedì"
 },
 "pos": "noun",
 "w": "Thursday",
@@ -3885,7 +4162,8 @@
 "m": {
 "es": "viernes",
 "ja": "金曜日",
-"id": "jumat"
+"id": "jumat",
+"it": "venerdì"
 },
 "pos": "noun",
 "w": "Friday",
@@ -3899,7 +4177,8 @@
 "m": {
 "es": "sábado",
 "ja": "土曜日",
-"id": "minggu kedua"
+"id": "minggu kedua",
+"it": "sabato"
 },
 "pos": "noun",
 "w": "Saturday",
@@ -3913,7 +4192,8 @@
 "m": {
 "es": "domingo",
 "ja": "日曜日",
-"id": "minggu"
+"id": "minggu",
+"it": "domenica"
 },
 "pos": "noun",
 "w": "Sunday",
@@ -3927,7 +4207,8 @@
 "m": {
 "es": "enero",
 "ja": "1月",
-"id": "januari"
+"id": "januari",
+"it": "gennaio"
 },
 "pos": "noun",
 "w": "January",
@@ -3941,7 +4222,8 @@
 "m": {
 "es": "febrero",
 "ja": "2月",
-"id": "februari"
+"id": "februari",
+"it": "febbraio"
 },
 "pos": "noun",
 "w": "February",
@@ -3955,7 +4237,8 @@
 "m": {
 "es": "marzo",
 "ja": "3月",
-"id": "maret"
+"id": "maret",
+"it": "marzo"
 },
 "pos": "noun/verb",
 "w": "March",
@@ -3969,7 +4252,8 @@
 "m": {
 "es": "abril",
 "ja": "4月",
-"id": "april"
+"id": "april",
+"it": "aprile"
 },
 "pos": "noun",
 "w": "April",
@@ -3983,7 +4267,8 @@
 "m": {
 "es": "poder (permiso, posibilidad)",
 "ja": "できる（許可、可能性）",
-"id": "dapat (izin, kemungkinan)"
+"id": "dapat (izin, kemungkinan)",
+"it": "potere (permesso, possibilità)"
 },
 "pos": "modal auxiliary/noun",
 "w": "may",
@@ -3997,7 +4282,8 @@
 "m": {
 "es": "junio",
 "ja": "6月",
-"id": "juni"
+"id": "juni",
+"it": "giugno"
 },
 "pos": "noun",
 "w": "June",
@@ -4011,7 +4297,8 @@
 "m": {
 "es": "julio",
 "ja": "7月",
-"id": "juli"
+"id": "juli",
+"it": "giugno"
 },
 "pos": "noun",
 "w": "July",
@@ -4025,7 +4312,8 @@
 "m": {
 "es": "agosto",
 "ja": "8月",
-"id": "Agustus"
+"id": "Agustus",
+"it": "agosto"
 },
 "pos": "noun",
 "w": "August",
@@ -4039,7 +4327,8 @@
 "m": {
 "es": "septiembre",
 "ja": "9月",
-"id": "september"
+"id": "september",
+"it": "settembre"
 },
 "pos": "noun",
 "w": "September",
@@ -4053,7 +4342,8 @@
 "m": {
 "es": "octubre",
 "ja": "10月",
-"id": "oktober"
+"id": "oktober",
+"it": "ottobre"
 },
 "pos": "noun",
 "w": "October",
@@ -4067,7 +4357,8 @@
 "m": {
 "es": "noviembre",
 "ja": "11月",
-"id": "november"
+"id": "november",
+"it": "novembre"
 },
 "pos": "noun",
 "w": "November",
@@ -4081,7 +4372,8 @@
 "m": {
 "es": "diciembre",
 "ja": "12月",
-"id": "desember"
+"id": "desember",
+"it": "dicembre"
 },
 "pos": "noun",
 "w": "December",
@@ -4095,7 +4387,8 @@
 "m": {
 "es": "primavera",
 "ja": "春",
-"id": "musim semi"
+"id": "musim semi",
+"it": "primavera"
 },
 "pos": "noun",
 "w": "spring",
@@ -4109,7 +4402,8 @@
 "m": {
 "es": "verano",
 "ja": "夏",
-"id": "musim panas"
+"id": "musim panas",
+"it": "estate"
 },
 "pos": "noun",
 "w": "summer",
@@ -4123,7 +4417,8 @@
 "m": {
 "es": "otoño",
 "ja": "秋",
-"id": "musim gugur"
+"id": "musim gugur",
+"it": "autunno"
 },
 "pos": "noun",
 "w": "autumn",
@@ -4137,7 +4432,8 @@
 "m": {
 "es": "invierno",
 "ja": "冬",
-"id": "musim dingin"
+"id": "musim dingin",
+"it": "inverno"
 },
 "pos": "noun",
 "w": "winter",
@@ -4151,7 +4447,8 @@
 "m": {
 "es": "mes",
 "ja": "月",
-"id": "bulan"
+"id": "bulan",
+"it": "mese"
 },
 "pos": "noun",
 "w": "month",
@@ -4165,7 +4462,8 @@
 "m": {
 "es": "año",
 "ja": "年",
-"id": "tahun"
+"id": "tahun",
+"it": "anno"
 },
 "pos": "noun",
 "w": "year",
@@ -4179,7 +4477,8 @@
 "m": {
 "es": "semana",
 "ja": "週",
-"id": "minggu"
+"id": "minggu",
+"it": "settimana"
 },
 "pos": "noun",
 "w": "week",
@@ -4193,7 +4492,8 @@
 "m": {
 "es": "cumpleaños",
 "ja": "誕生日",
-"id": "hari lahir"
+"id": "hari lahir",
+"it": "completamento"
 },
 "pos": "noun",
 "w": "birthday",
@@ -4207,7 +4507,8 @@
 "m": {
 "es": "fecha; cita",
 "ja": "date; 予約",
-"id": "tanggal; janji"
+"id": "tanggal; janji",
+"it": "data; appuntamento"
 },
 "pos": "noun/verb",
 "w": "date",
@@ -4221,7 +4522,8 @@
 "m": {
 "es": "primero",
 "ja": "最初",
-"id": "pertama"
+"id": "pertama",
+"it": "primo"
 },
 "pos": "adjective/adverb",
 "w": "first",
@@ -4235,7 +4537,8 @@
 "m": {
 "es": "segundo",
 "ja": "二番目",
-"id": "detik"
+"id": "detik",
+"it": "secondo"
 },
 "pos": "adjective/adverb/noun/pronoun",
 "w": "second",
@@ -4249,7 +4552,8 @@
 "m": {
 "es": "hoy",
 "ja": "今日",
-"id": "hari ini"
+"id": "hari ini",
+"it": "oggi"
 },
 "pos": "adverb/noun",
 "w": "today",
@@ -4263,7 +4567,8 @@
 "m": {
 "es": "mañana",
 "ja": "明日",
-"id": "esok"
+"id": "esok",
+"it": "domani"
 },
 "pos": "adverb/noun",
 "w": "tomorrow",
@@ -4277,7 +4582,8 @@
 "m": {
 "es": "ayer",
 "ja": "昨日",
-"id": "kemarin"
+"id": "kemarin",
+"it": "ieri"
 },
 "pos": "adverb",
 "w": "yesterday",
@@ -4291,7 +4597,8 @@
 "m": {
 "es": "fiesta",
 "ja": "パーティ",
-"id": "pesta"
+"id": "pesta",
+"it": "festa"
 },
 "pos": "noun",
 "w": "party",
@@ -4305,7 +4612,8 @@
 "m": {
 "es": "comida",
 "ja": "食べ物",
-"id": "makanan"
+"id": "makanan",
+"it": "cibo"
 },
 "pos": "noun",
 "w": "food",
@@ -4319,7 +4627,8 @@
 "m": {
 "es": "beber; bebida",
 "ja": "飲む；飲料",
-"id": "minum; minuman"
+"id": "minum; minuman",
+"it": "bevete; bevanda"
 },
 "pos": "noun/verb",
 "w": "drink",
@@ -4333,7 +4642,8 @@
 "m": {
 "es": "agua",
 "ja": "水",
-"id": "air"
+"id": "air",
+"it": "acqua"
 },
 "pos": "noun/verb",
 "w": "water",
@@ -4347,7 +4657,8 @@
 "m": {
 "es": "leche",
 "ja": "milk; 牛乳",
-"id": "susu"
+"id": "susu",
+"it": "latte"
 },
 "pos": "noun",
 "w": "milk",
@@ -4361,7 +4672,8 @@
 "m": {
 "es": "café",
 "ja": "コーヒー",
-"id": "kopi"
+"id": "kopi",
+"it": "café"
 },
 "pos": "noun",
 "w": "coffee",
@@ -4375,7 +4687,8 @@
 "m": {
 "es": "té",
 "ja": "ティ",
-"id": "teh"
+"id": "teh",
+"it": "tè"
 },
 "pos": "noun",
 "w": "tea",
@@ -4389,7 +4702,8 @@
 "m": {
 "es": "zumo",
 "ja": "ジュース",
-"id": "sari"
+"id": "sari",
+"it": "succo"
 },
 "pos": "noun",
 "w": "juice",
@@ -4403,7 +4717,8 @@
 "m": {
 "es": "pan",
 "ja": "パン",
-"id": "roti"
+"id": "roti",
+"it": "pane"
 },
 "pos": "noun",
 "w": "bread",
@@ -4417,7 +4732,8 @@
 "m": {
 "es": "mantequilla",
 "ja": "バターフィールド",
-"id": "mentega"
+"id": "mentega",
+"it": "burro"
 },
 "pos": "noun",
 "w": "butter",
@@ -4431,7 +4747,8 @@
 "m": {
 "es": "queso",
 "ja": "チーズ",
-"id": "keju"
+"id": "keju",
+"it": "formaggio"
 },
 "pos": "noun",
 "w": "cheese",
@@ -4445,7 +4762,8 @@
 "m": {
 "es": "huevo",
 "ja": "卵",
-"id": "telur"
+"id": "telur",
+"it": "uovo"
 },
 "pos": "noun",
 "w": "egg",
@@ -4459,7 +4777,8 @@
 "m": {
 "es": "carne",
 "ja": "肉",
-"id": "daging"
+"id": "daging",
+"it": "carne"
 },
 "pos": "noun",
 "w": "meat",
@@ -4473,7 +4792,8 @@
 "m": {
 "es": "pollo; gallina",
 "ja": "鶏; 雉",
-"id": "ayam; burung"
+"id": "ayam; burung",
+"it": "pollo; gallina"
 },
 "pos": "noun",
 "w": "chicken",
@@ -4487,7 +4807,8 @@
 "m": {
 "es": "carne de ternera",
 "ja": "beef; 牛肉",
-"id": "daging sapi"
+"id": "daging sapi",
+"it": "carne di manzo"
 },
 "pos": "noun",
 "w": "beef",
@@ -4501,7 +4822,8 @@
 "m": {
 "es": "pez; pescado; pescar",
 "ja": "魚; フィッシュ; フィッシング",
-"id": "ikan; ikan; memancing"
+"id": "ikan; ikan; memancing",
+"it": "pesce; pesca; pescare"
 },
 "pos": "noun/verb",
 "w": "fish",
@@ -4515,7 +4837,8 @@
 "m": {
 "es": "arroz",
 "ja": "米",
-"id": "nasi"
+"id": "nasi",
+"it": "riso"
 },
 "pos": "noun",
 "w": "rice",
@@ -4529,7 +4852,8 @@
 "m": {
 "es": "patata",
 "ja": "じゃがいも",
-"id": "kentang"
+"id": "kentang",
+"it": "patata"
 },
 "pos": "noun",
 "w": "potato",
@@ -4543,7 +4867,8 @@
 "m": {
 "es": "tomate",
 "ja": "トマト",
-"id": "tomat"
+"id": "tomat",
+"it": "tomate"
 },
 "pos": "noun",
 "w": "tomato",
@@ -4557,7 +4882,8 @@
 "m": {
 "es": "verdura",
 "ja": "野菜",
-"id": "sayuran"
+"id": "sayuran",
+"it": "verdura"
 },
 "pos": "noun",
 "w": "vegetable",
@@ -4571,7 +4897,8 @@
 "m": {
 "es": "fruta",
 "ja": "フルット",
-"id": "buah"
+"id": "buah",
+"it": "frutta"
 },
 "pos": "noun",
 "w": "fruit",
@@ -4585,7 +4912,8 @@
 "m": {
 "es": "manzana",
 "ja": "りんご",
-"id": "apel"
+"id": "apel",
+"it": "mela"
 },
 "pos": "noun",
 "w": "apple",
@@ -4599,7 +4927,8 @@
 "m": {
 "es": "plátano",
 "ja": "バナナ",
-"id": "pisang"
+"id": "pisang",
+"it": "banana"
 },
 "pos": "noun",
 "w": "banana",
@@ -4613,7 +4942,8 @@
 "m": {
 "es": "naranja",
 "ja": "オレンジ",
-"id": "jeruk"
+"id": "jeruk",
+"it": "arancia"
 },
 "pos": "adjective/noun",
 "w": "orange",
@@ -4627,7 +4957,8 @@
 "m": {
 "es": "azúcar",
 "ja": "sugar; 砂糖",
-"id": "gula"
+"id": "gula",
+"it": "zucchero"
 },
 "pos": "noun",
 "w": "sugar",
@@ -4641,7 +4972,8 @@
 "m": {
 "es": "ensalada",
 "ja": "サラダ",
-"id": "salad"
+"id": "salad",
+"it": "insalata"
 },
 "pos": "noun",
 "w": "salad",
@@ -4655,7 +4987,8 @@
 "m": {
 "es": "sopa",
 "ja": "スープ",
-"id": "sup"
+"id": "sup",
+"it": "minestra"
 },
 "pos": "noun",
 "w": "soup",
@@ -4669,7 +5002,8 @@
 "m": {
 "es": "sándwich, bocadillo",
 "ja": "サンドイッチ, ボカディリョ",
-"id": "sandwich, bocadillo"
+"id": "sandwich, bocadillo",
+"it": "panino, bocconcino"
 },
 "pos": "noun",
 "w": "sandwich",
@@ -4683,7 +5017,8 @@
 "m": {
 "es": "pastel, tarta",
 "ja": "ケーキ",
-"id": "pastel, kue"
+"id": "pastel, kue",
+"it": "pastel, torta"
 },
 "pos": "noun",
 "w": "cake",
@@ -4697,7 +5032,8 @@
 "m": {
 "es": "chocolate",
 "ja": "チョコレート",
-"id": "chocolate"
+"id": "chocolate",
+"it": "cioccolato"
 },
 "pos": "noun",
 "w": "chocolate",
@@ -4711,7 +5047,8 @@
 "m": {
 "es": "algo de, algunos",
 "ja": "いくつか",
-"id": "beberapa dari, beberapa"
+"id": "beberapa dari, beberapa",
+"it": "qualcosa di, alcuni"
 },
 "pos": "determiner/pronoun",
 "w": "some",
@@ -4725,7 +5062,8 @@
 "m": {
 "es": "algún, ningún; cualquier",
 "ja": "ある",
-"id": "beberapa, tidak ada; setiap"
+"id": "beberapa, tidak ada; setiap",
+"it": "qualcuno, nessuno; qualsiasi"
 },
 "pos": "determiner/pronoun",
 "w": "any",
@@ -4739,7 +5077,8 @@
 "m": {
 "es": "mucho",
 "ja": "たくさん",
-"id": "banyak"
+"id": "banyak",
+"it": "tanto"
 },
 "pos": "adverb/determiner/pronoun",
 "w": "much",
@@ -4753,7 +5092,8 @@
 "m": {
 "es": "muchos",
 "ja": "多い",
-"id": "banyak"
+"id": "banyak",
+"it": "tanti"
 },
 "pos": "determiner/pronoun",
 "w": "many",
@@ -4767,7 +5107,8 @@
 "m": {
 "es": "hambriento",
 "ja": "hungry; 食欲がある",
-"id": "lapar"
+"id": "lapar",
+"it": "affamato"
 },
 "pos": "adjective",
 "w": "hungry",
@@ -4781,7 +5122,8 @@
 "m": {
 "es": "casa",
 "ja": "家",
-"id": "rumah"
+"id": "rumah",
+"it": "casa"
 },
 "pos": "noun/verb",
 "w": "house",
@@ -4795,7 +5137,8 @@
 "m": {
 "es": "piso (vivienda); plano",
 "ja": "一階",
-"id": "lantai (tempat tinggal); lantai"
+"id": "lantai (tempat tinggal); lantai",
+"it": "piano (abitazione); piano"
 },
 "pos": "adjective/adverb/noun",
 "w": "flat",
@@ -4809,7 +5152,8 @@
 "m": {
 "es": "habitación; espacio",
 "ja": "部屋; 空間",
-"id": "kamar; ruang"
+"id": "kamar; ruang",
+"it": "camera; spazio"
 },
 "pos": "noun/verb",
 "w": "room",
@@ -4823,7 +5167,8 @@
 "m": {
 "es": "cocina",
 "ja": "キッチン",
-"id": "dapur"
+"id": "dapur",
+"it": "cucina"
 },
 "pos": "noun",
 "w": "kitchen",
@@ -4837,7 +5182,8 @@
 "m": {
 "es": "cuarto de baño",
 "ja": "バスルーム",
-"id": "kamar mandi"
+"id": "kamar mandi",
+"it": "camera da bagno"
 },
 "pos": "noun",
 "w": "bathroom",
@@ -4851,7 +5197,8 @@
 "m": {
 "es": "dormitorio",
 "ja": "寝室",
-"id": "kamar tidur"
+"id": "kamar tidur",
+"it": "camera da letto"
 },
 "pos": "noun",
 "w": "bedroom",
@@ -4865,7 +5212,8 @@
 "m": {
 "es": "salón",
 "ja": "リビングルーム",
-"id": "ruang tamu"
+"id": "ruang tamu",
+"it": "salone"
 },
 "pos": "noun",
 "w": "living room",
@@ -4879,7 +5227,8 @@
 "m": {
 "es": "comedor",
 "ja": "食堂",
-"id": "ruang makan"
+"id": "ruang makan",
+"it": "sala da pranzo"
 },
 "pos": "noun",
 "w": "dining room",
@@ -4893,7 +5242,8 @@
 "m": {
 "es": "jardín",
 "ja": "庭",
-"id": "taman"
+"id": "taman",
+"it": "giardino"
 },
 "pos": "noun",
 "w": "garden",
@@ -4907,7 +5257,8 @@
 "m": {
 "es": "pared; muro",
 "ja": "wall; 壁",
-"id": "dinding; dinding"
+"id": "dinding; dinding",
+"it": "parete; muro"
 },
 "pos": "noun",
 "w": "wall",
@@ -4921,7 +5272,8 @@
 "m": {
 "es": "suelo; planta (piso)",
 "ja": "床; フロア (階)",
-"id": "lantai; tumbuhan (piso)"
+"id": "lantai; tumbuhan (piso)",
+"it": "pavimento; pianta (piano)"
 },
 "pos": "noun",
 "w": "floor",
@@ -4935,7 +5287,8 @@
 "m": {
 "es": "sofá",
 "ja": "ソファー",
-"id": "sofa"
+"id": "sofa",
+"it": "divano"
 },
 "pos": "noun",
 "w": "sofa",
@@ -4949,7 +5302,8 @@
 "m": {
 "es": "estante (pl. shelves)",
 "ja": "棚 (複数形: シェルフ)",
-"id": "rak (banyaknya rak)"
+"id": "rak (banyaknya rak)",
+"it": "scaffale (pl. scaffali)"
 },
 "pos": "noun",
 "w": "shelf",
@@ -4963,7 +5317,8 @@
 "m": {
 "es": "váter; baño",
 "ja": "トイレ; バス",
-"id": "kamar mandi; kamar kecil"
+"id": "kamar mandi; kamar kecil",
+"it": "water; bagno"
 },
 "pos": "noun",
 "w": "toilet",
@@ -4977,7 +5332,8 @@
 "m": {
 "es": "baño (bañera)",
 "ja": "バス",
-"id": "kamar mandi (kolam mandi)"
+"id": "kamar mandi (kolam mandi)",
+"it": "bagno (vasca)"
 },
 "pos": "noun",
 "w": "bath",
@@ -4991,7 +5347,8 @@
 "m": {
 "es": "debajo de",
 "ja": "下",
-"id": "di bawah"
+"id": "di bawah",
+"it": "sotto di"
 },
 "pos": "preposition",
 "w": "under",
@@ -5005,7 +5362,8 @@
 "m": {
 "es": "detrás (de)",
 "ja": "後ろ",
-"id": "di belakang (de)"
+"id": "di belakang (de)",
+"it": "dietro (di)"
 },
 "pos": "adverb/preposition",
 "w": "behind",
@@ -5019,7 +5377,8 @@
 "m": {
 "es": "entre",
 "ja": "間に",
-"id": "antara"
+"id": "antara",
+"it": "tra"
 },
 "pos": "preposition",
 "w": "between",
@@ -5033,7 +5392,8 @@
 "m": {
 "es": "cerca (de)",
 "ja": "近く",
-"id": "dekat (dari)"
+"id": "dekat (dari)",
+"it": "vicino (a)"
 },
 "pos": "adjective/adverb/preposition",
 "w": "near",
@@ -5047,7 +5407,8 @@
 "m": {
 "es": "siguiente, próximo; (next to) al lado de",
 "ja": "next; 次、隣",
-"id": "selanjutnya, berikut; (dampingan) di samping"
+"id": "selanjutnya, berikut; (dampingan) di samping",
+"it": "successivo, prossimo; (accanto a) accanto a"
 },
 "pos": "adverb/determiner/pronoun",
 "w": "next",
@@ -5061,7 +5422,8 @@
 "m": {
 "es": "delantero; parte delantera",
 "ja": "前面; 前面",
-"id": "bagian depan; bagian depan"
+"id": "bagian depan; bagian depan",
+"it": "anteriore; parte anteriore"
 },
 "pos": "adjective/noun",
 "w": "front",
@@ -5075,7 +5437,8 @@
 "m": {
 "es": "en, dentro de",
 "ja": "内",
-"id": "dalam, di dalam"
+"id": "dalam, di dalam",
+"it": "in, dentro di"
 },
 "pos": "adverb/preposition",
 "w": "in",
@@ -5089,7 +5452,8 @@
 "m": {
 "es": "en, sobre; encendido",
 "ja": "on; 電源が入っている",
-"id": "di, atas; menyala"
+"id": "di, atas; menyala",
+"it": "in, sopra; acceso"
 },
 "pos": "adverb/preposition",
 "w": "on",
@@ -5103,7 +5467,8 @@
 "m": {
 "es": "foto; dibujo, cuadro",
 "ja": "写真; 絵",
-"id": "foto; gambar, lukisan"
+"id": "foto; gambar, lukisan",
+"it": "foto; disegno, quadro"
 },
 "pos": "noun/verb",
 "w": "picture",
@@ -5117,7 +5482,8 @@
 "m": {
 "es": "lámpara",
 "ja": "ランプ",
-"id": "lampu"
+"id": "lampu",
+"it": "lampada"
 },
 "pos": "noun",
 "w": "lamp",
@@ -5131,7 +5497,8 @@
 "m": {
 "es": "calle",
 "ja": "ストリート",
-"id": "jalan"
+"id": "jalan",
+"it": "strada"
 },
 "pos": "noun",
 "w": "street",
@@ -5145,7 +5512,8 @@
 "m": {
 "es": "estación",
 "ja": "駅",
-"id": "stasiun"
+"id": "stasiun",
+"it": "stazione"
 },
 "pos": "noun",
 "w": "station",
@@ -5159,7 +5527,8 @@
 "m": {
 "es": "parque; aparcar",
 "ja": "パーク; パーキング",
-"id": "taman; parkir"
+"id": "taman; parkir",
+"it": "parco; parcheggiare"
 },
 "pos": "noun/verb",
 "w": "park",
@@ -5173,7 +5542,8 @@
 "m": {
 "es": "hotel",
 "ja": "ホテル",
-"id": "hotel"
+"id": "hotel",
+"it": "hotel"
 },
 "pos": "noun",
 "w": "hotel",
@@ -5187,7 +5557,8 @@
 "m": {
 "es": "museo",
 "ja": "museum; ミュージアム",
-"id": "museum"
+"id": "museum",
+"it": "museo"
 },
 "pos": "noun",
 "w": "museum",
@@ -5201,7 +5572,8 @@
 "m": {
 "es": "biblioteca",
 "ja": "図書館",
-"id": "perpustakaan"
+"id": "perpustakaan",
+"it": "biblioteca"
 },
 "pos": "noun",
 "w": "library",
@@ -5215,7 +5587,8 @@
 "m": {
 "es": "iglesia",
 "ja": "教会",
-"id": "gereja"
+"id": "gereja",
+"it": "chiesa"
 },
 "pos": "noun",
 "w": "church",
@@ -5229,7 +5602,8 @@
 "m": {
 "es": "supermercado",
 "ja": "スーパー",
-"id": "supermarket"
+"id": "supermarket",
+"it": "supermercato"
 },
 "pos": "noun",
 "w": "supermarket",
@@ -5243,7 +5617,8 @@
 "m": {
 "es": "cafetería",
 "ja": "カフェ",
-"id": "kafe"
+"id": "kafe",
+"it": "café"
 },
 "pos": "noun",
 "w": "cafe",
@@ -5257,7 +5632,8 @@
 "m": {
 "es": "autobús",
 "ja": "バス",
-"id": "bus"
+"id": "bus",
+"it": "autobus"
 },
 "pos": "noun",
 "w": "bus",
@@ -5271,7 +5647,8 @@
 "m": {
 "es": "taxi",
 "ja": "タクシー",
-"id": "taxi"
+"id": "taxi",
+"it": "taxi"
 },
 "pos": "noun",
 "w": "taxi",
@@ -5285,7 +5662,8 @@
 "m": {
 "es": "tren; entrenar",
 "ja": "電車",
-"id": "kereta; melatih"
+"id": "kereta; melatih",
+"it": "treno; allenarsi"
 },
 "pos": "noun/verb",
 "w": "train",
@@ -5299,7 +5677,8 @@
 "m": {
 "es": "aeropuerto",
 "ja": "空港",
-"id": "bandar udara"
+"id": "bandar udara",
+"it": "aeroporto"
 },
 "pos": "noun",
 "w": "airport",
@@ -5313,7 +5692,8 @@
 "m": {
 "es": "puente",
 "ja": "橋",
-"id": "jembatan"
+"id": "jembatan",
+"it": "ponte"
 },
 "pos": "noun",
 "w": "bridge",
@@ -5327,7 +5707,8 @@
 "m": {
 "es": "esquina, rincón",
 "ja": "corner; 角、隅",
-"id": "sudut, pojok"
+"id": "sudut, pojok",
+"it": "angolo, rincòno"
 },
 "pos": "noun",
 "w": "corner",
@@ -5341,7 +5722,8 @@
 "m": {
 "es": "girar; turno",
 "ja": "曲がる; ターン",
-"id": "menggiring; putaran"
+"id": "menggiring; putaran",
+"it": "girare; turno"
 },
 "pos": "noun/verb",
 "w": "turn",
@@ -5355,7 +5737,8 @@
 "m": {
 "es": "izquierda",
 "ja": "左",
-"id": "kiri"
+"id": "kiri",
+"it": "sinistra"
 },
 "pos": "adjective/adverb/noun",
 "w": "left",
@@ -5369,7 +5752,8 @@
 "m": {
 "es": "derecha; correcto",
 "ja": "右; 正しい",
-"id": "kanan; benar"
+"id": "kanan; benar",
+"it": "destra; corretto"
 },
 "pos": "adjective/adverb/noun",
 "w": "right",
@@ -5383,7 +5767,8 @@
 "m": {
 "es": "recto; directamente",
 "ja": "直線; 直接",
-"id": "sehat; langsung"
+"id": "sehat; langsung",
+"it": "retto; direttamente"
 },
 "pos": "adjective/adverb",
 "w": "straight",
@@ -5397,7 +5782,8 @@
 "m": {
 "es": "cruzar; cruz",
 "ja": "渡る; 交差",
-"id": "melintasi; lintasan"
+"id": "melintasi; lintasan",
+"it": "cruzzare; croce"
 },
 "pos": "noun/verb",
 "w": "cross",
@@ -5411,7 +5797,8 @@
 "m": {
 "es": "parar; parada",
 "ja": "ストップ; パラダ",
-"id": "menghentikan; tempat berhenti"
+"id": "menghentikan; tempat berhenti",
+"it": "fermarsi; fermata"
 },
 "pos": "noun/verb",
 "w": "stop",
@@ -5425,7 +5812,8 @@
 "m": {
 "es": "excusa; perdonar",
 "ja": "許す",
-"id": "alasan; memaafkan"
+"id": "alasan; memaafkan",
+"it": "scusa; perdonare"
 },
 "pos": "noun/verb",
 "w": "excuse",
@@ -5439,7 +5827,8 @@
 "m": {
 "es": "dejar, permitir",
 "ja": "許す, よく",
-"id": "melepas, memperbolehkan"
+"id": "melepas, memperbolehkan",
+"it": "lasciare, permettere"
 },
 "pos": "verb",
 "w": "let",
@@ -5453,7 +5842,8 @@
 "m": {
 "es": "poder, saber (hacer algo)",
 "ja": "できる; 知る",
-"id": "dapat, tahu (melakukan sesuatu)"
+"id": "dapat, tahu (melakukan sesuatu)",
+"it": "potere, sapere (fare qualcosa)"
 },
 "pos": "modal auxiliary/noun",
 "w": "can",
@@ -5467,7 +5857,8 @@
 "m": {
 "es": "cocinar; cocinero",
 "ja": "cook; 煮る；調理師",
-"id": "memasak; juru masak"
+"id": "memasak; juru masak",
+"it": "cuocere; cuoco"
 },
 "pos": "noun/verb",
 "w": "cook",
@@ -5481,7 +5872,8 @@
 "m": {
 "es": "conducir",
 "ja": "運転",
-"id": "mengemudi"
+"id": "mengemudi",
+"it": "conduci"
 },
 "pos": "noun/verb",
 "w": "drive",
@@ -5495,7 +5887,8 @@
 "m": {
 "es": "cantar",
 "ja": "歌う",
-"id": "menyanyi"
+"id": "menyanyi",
+"it": "cantare"
 },
 "pos": "verb",
 "w": "sing",
@@ -5509,7 +5902,8 @@
 "m": {
 "es": "dibujar",
 "ja": "描く",
-"id": "menggambar"
+"id": "menggambar",
+"it": "disegnare"
 },
 "pos": "noun/verb",
 "w": "draw",
@@ -5523,7 +5917,8 @@
 "m": {
 "es": "montar (en bici, a caballo); viaje",
 "ja": "乗る (自転車、馬); 旅行",
-"id": "mengendarai (dengan sepeda, dengan kuda); perjalanan"
+"id": "mengendarai (dengan sepeda, dengan kuda); perjalanan",
+"it": "montare (in bicicletta, a cavallo); viaggio"
 },
 "pos": "noun/verb",
 "w": "ride",
@@ -5537,7 +5932,8 @@
 "m": {
 "es": "bici",
 "ja": "自転車",
-"id": "sepeda"
+"id": "sepeda",
+"it": "bici"
 },
 "pos": "noun",
 "w": "bike",
@@ -5551,7 +5947,8 @@
 "m": {
 "es": "caballo",
 "ja": "ホース",
-"id": "kuda"
+"id": "kuda",
+"it": "cavallino"
 },
 "pos": "noun",
 "w": "horse",
@@ -5565,7 +5962,8 @@
 "m": {
 "es": "guitarra",
 "ja": "ギター",
-"id": "gitar"
+"id": "gitar",
+"it": "chitarra"
 },
 "pos": "noun",
 "w": "guitar",
@@ -5579,7 +5977,8 @@
 "m": {
 "es": "piano",
 "ja": "ピアノ",
-"id": "perlahan"
+"id": "perlahan",
+"it": "piano"
 },
 "pos": "noun",
 "w": "piano",
@@ -5593,7 +5992,8 @@
 "m": {
 "es": "bien; pozo",
 "ja": "よく; 井戸",
-"id": "baik; sumur"
+"id": "baik; sumur",
+"it": "bene; pozzo"
 },
 "pos": "adjective/adverb",
 "w": "well",
@@ -5607,7 +6007,8 @@
 "m": {
 "es": "ayudar; ayuda",
 "ja": "help; 助ける；援助",
-"id": "membantu; membantu"
+"id": "membantu; membantu",
+"it": "aiutare; aiuta"
 },
 "pos": "noun/verb",
 "w": "help",
@@ -5621,7 +6022,8 @@
 "m": {
 "es": "abierto; abrir",
 "ja": "開く; 開いている",
-"id": "terbuka; membuka"
+"id": "terbuka; membuka",
+"it": "aperto; aprire"
 },
 "pos": "adjective/verb",
 "w": "open",
@@ -5635,7 +6037,8 @@
 "m": {
 "es": "cerca; cerrar",
 "ja": "近い; 閉じる",
-"id": "dekat; menutup"
+"id": "dekat; menutup",
+"it": "vicino; chiudere"
 },
 "pos": "adjective/verb",
 "w": "close",
@@ -5649,7 +6052,8 @@
 "m": {
 "es": "usar; uso",
 "ja": "使う; 使い方",
-"id": "menggunakan; penggunaan"
+"id": "menggunakan; penggunaan",
+"it": "usare; uso"
 },
 "pos": "noun/verb",
 "w": "use",
@@ -5663,7 +6067,8 @@
 "m": {
 "es": "habilidad",
 "ja": "スキル",
-"id": "kemampuan"
+"id": "kemampuan",
+"it": "abilità"
 },
 "pos": "noun",
 "w": "skill",
@@ -5677,7 +6082,8 @@
 "m": {
 "es": "correr",
 "ja": "走る",
-"id": "berlari"
+"id": "berlari",
+"it": "correre"
 },
 "pos": "noun/verb",
 "w": "run",
@@ -5691,7 +6097,8 @@
 "m": {
 "es": "rápido",
 "ja": "速い",
-"id": "cepat"
+"id": "cepat",
+"it": "veloce"
 },
 "pos": "adjective/adverb",
 "w": "fast",
@@ -5705,7 +6112,8 @@
 "m": {
 "es": "saltar; salto",
 "ja": "ジャンプ",
-"id": "melompat; melompat"
+"id": "melompat; melompat",
+"it": "saltare; salto"
 },
 "pos": "noun/verb",
 "w": "jump",
@@ -5719,7 +6127,8 @@
 "m": {
 "es": "escalar, subir",
 "ja": "登る、上がる",
-"id": "menggali, naik"
+"id": "menggali, naik",
+"it": "salire, scalare"
 },
 "pos": "noun/verb",
 "w": "climb",
@@ -5733,7 +6142,8 @@
 "m": {
 "es": "ahora",
 "ja": "今",
-"id": "sekarang"
+"id": "sekarang",
+"it": "ora"
 },
 "pos": "adverb/conjunction",
 "w": "now",
@@ -5747,7 +6157,8 @@
 "m": {
 "es": "momento",
 "ja": "moment; 時間",
-"id": "saat itu"
+"id": "saat itu",
+"it": "momento"
 },
 "pos": "noun",
 "w": "moment",
@@ -5761,7 +6172,8 @@
 "m": {
 "es": "mirar; parecer",
 "ja": "見る; 見える",
-"id": "melihat; terlihat"
+"id": "melihat; terlihat",
+"it": "guardare; sembrare"
 },
 "pos": "noun/verb",
 "w": "look",
@@ -5775,7 +6187,8 @@
 "m": {
 "es": "esperar",
 "ja": "待つ",
-"id": "menunggu"
+"id": "menunggu",
+"it": "aspettare"
 },
 "pos": "noun/verb",
 "w": "wait",
@@ -5789,7 +6202,8 @@
 "m": {
 "es": "sentarse",
 "ja": "座る",
-"id": "duduk"
+"id": "duduk",
+"it": "sedersi"
 },
 "pos": "verb",
 "w": "sit",
@@ -5803,7 +6217,8 @@
 "m": {
 "es": "estar de pie",
 "ja": "立つ",
-"id": "berdiri"
+"id": "berdiri",
+"it": "in piedi"
 },
 "pos": "noun/verb",
 "w": "stand",
@@ -5817,7 +6232,8 @@
 "m": {
 "es": "hablar; charla",
 "ja": "話す; 話し合い",
-"id": "berbicara; percakapan"
+"id": "berbicara; percakapan",
+"it": "parlare; conversazione"
 },
 "pos": "noun/verb",
 "w": "talk",
@@ -5831,7 +6247,8 @@
 "m": {
 "es": "escribir",
 "ja": "書く",
-"id": "menulis"
+"id": "menulis",
+"it": "scrivere"
 },
 "pos": "verb",
 "w": "write",
@@ -5845,7 +6262,8 @@
 "m": {
 "es": "llevar puesto",
 "ja": "着用",
-"id": "dikenakan"
+"id": "dikenakan",
+"it": "indossare"
 },
 "pos": "verb",
 "w": "wear",
@@ -5859,7 +6277,8 @@
 "m": {
 "es": "lluvia; llover",
 "ja": "雨；降る",
-"id": "hujan; turun hujan"
+"id": "hujan; turun hujan",
+"it": "pioggia; piovere"
 },
 "pos": "noun/verb",
 "w": "rain",
@@ -5873,7 +6292,8 @@
 "m": {
 "es": "nieve; nevar",
 "ja": "雪; 雪が降る",
-"id": "salju; turun salju"
+"id": "salju; turun salju",
+"it": "neve; nevare"
 },
 "pos": "noun/verb",
 "w": "snow",
@@ -5887,7 +6307,8 @@
 "m": {
 "es": "llorar; grito",
 "ja": "cry; 泣く；叫び",
-"id": "menangis; teriak"
+"id": "menangis; teriak",
+"it": "piangere; grido"
 },
 "pos": "noun/verb",
 "w": "cry",
@@ -5901,7 +6322,8 @@
 "m": {
 "es": "reír(se); risa",
 "ja": "笑う; 笑い",
-"id": "tertawa; tawa"
+"id": "tertawa; tawa",
+"it": "ridere; risata"
 },
 "pos": "noun/verb",
 "w": "laugh",
@@ -5915,7 +6337,8 @@
 "m": {
 "es": "sonreír; sonrisa",
 "ja": "笑う; 笑み",
-"id": "senyum; senyum"
+"id": "senyum; senyum",
+"it": "sorrider; sorriso"
 },
 "pos": "noun/verb",
 "w": "smile",
@@ -5929,7 +6352,8 @@
 "m": {
 "es": "estudiar; estudio",
 "ja": "勉強; 学習",
-"id": "mengajar; mengajar"
+"id": "mengajar; mengajar",
+"it": "studiar; studio"
 },
 "pos": "noun/verb",
 "w": "study",
@@ -5943,7 +6367,8 @@
 "m": {
 "es": "ocupado",
 "ja": "忙しい",
-"id": "sudah terisi"
+"id": "sudah terisi",
+"it": "occupato"
 },
 "pos": "adjective",
 "w": "busy",
@@ -5957,7 +6382,8 @@
 "m": {
 "es": "tranquilo, silencioso",
 "ja": "静か",
-"id": "tenang, diam"
+"id": "tenang, diam",
+"it": "tranquillo, silenzioso"
 },
 "pos": "adjective/noun",
 "w": "quiet",
@@ -5971,7 +6397,8 @@
 "m": {
 "es": "ruido",
 "ja": "ノイズ",
-"id": "bunyi"
+"id": "bunyi",
+"it": "rumore"
 },
 "pos": "noun",
 "w": "noise",
@@ -5985,7 +6412,8 @@
 "m": {
 "es": "pasar, ocurrir",
 "ja": "起こる",
-"id": "melalui, terjadi"
+"id": "melalui, terjadi",
+"it": "passare, accadere"
 },
 "pos": "verb",
 "w": "happen",
@@ -5999,7 +6427,8 @@
 "m": {
 "es": "ropa",
 "ja": "服",
-"id": "pakaian"
+"id": "pakaian",
+"it": "abbigliamento"
 },
 "pos": "noun",
 "w": "clothes",
@@ -6013,7 +6442,8 @@
 "m": {
 "es": "camisa",
 "ja": "シャツ",
-"id": "kemeja"
+"id": "kemeja",
+"it": "maglione"
 },
 "pos": "noun",
 "w": "shirt",
@@ -6027,7 +6457,8 @@
 "m": {
 "es": "camiseta",
 "ja": "T-shirt; タイツ",
-"id": "kaos"
+"id": "kaos",
+"it": "maglione"
 },
 "pos": "noun",
 "w": "T-shirt",
@@ -6041,7 +6472,8 @@
 "m": {
 "es": "vestido; vestirse",
 "ja": "ドレス; 着る",
-"id": "pakaian; memakai pakaian"
+"id": "pakaian; memakai pakaian",
+"it": "vestito; vestirsi"
 },
 "pos": "noun/verb",
 "w": "dress",
@@ -6055,7 +6487,8 @@
 "m": {
 "es": "falda",
 "ja": "スカート",
-"id": "rok"
+"id": "rok",
+"it": "grembo"
 },
 "pos": "noun",
 "w": "skirt",
@@ -6069,7 +6502,8 @@
 "m": {
 "es": "pantalones",
 "ja": "パンツ",
-"id": "celana"
+"id": "celana",
+"it": "pantaloncini"
 },
 "pos": "noun",
 "w": "trousers",
@@ -6083,7 +6517,8 @@
 "m": {
 "es": "vaqueros",
 "ja": "ジーンズ",
-"id": "pakaian petani"
+"id": "pakaian petani",
+"it": "jeans"
 },
 "pos": "noun",
 "w": "jeans",
@@ -6097,7 +6532,8 @@
 "m": {
 "es": "chaqueta",
 "ja": "ジャケット",
-"id": "jaket"
+"id": "jaket",
+"it": "giacca"
 },
 "pos": "noun",
 "w": "jacket",
@@ -6111,7 +6547,8 @@
 "m": {
 "es": "abrigo",
 "ja": "コート",
-"id": "mantel"
+"id": "mantel",
+"it": "giacca"
 },
 "pos": "noun",
 "w": "coat",
@@ -6125,7 +6562,8 @@
 "m": {
 "es": "zapato",
 "ja": "靴",
-"id": "sepatu"
+"id": "sepatu",
+"it": "stivaletto"
 },
 "pos": "noun",
 "w": "shoe",
@@ -6139,7 +6577,8 @@
 "m": {
 "es": "sombrero",
 "ja": "ハット",
-"id": "topi"
+"id": "topi",
+"it": "berretto"
 },
 "pos": "noun",
 "w": "hat",
@@ -6153,7 +6592,8 @@
 "m": {
 "es": "gorra",
 "ja": "キャップ",
-"id": "topi"
+"id": "topi",
+"it": "cappello"
 },
 "pos": "noun",
 "w": "cap",
@@ -6167,7 +6607,8 @@
 "m": {
 "es": "talla; tamaño",
 "ja": "size; サイズ；大きさ",
-"id": "ukuran; ukuran"
+"id": "ukuran; ukuran",
+"it": "taglia; dimensione"
 },
 "pos": "noun",
 "w": "size",
@@ -6181,7 +6622,8 @@
 "m": {
 "es": "color (EE. UU.: color)",
 "ja": "色 (アメリカ英語: color)",
-"id": "warna (EE. UU.: warna)"
+"id": "warna (EE. UU.: warna)",
+"it": "colore (EE. UU.: color)"
 },
 "pos": "noun/verb",
 "w": "colour",
@@ -6196,7 +6638,8 @@
 "m": {
 "es": "rojo",
 "ja": "赤",
-"id": "merah"
+"id": "merah",
+"it": "rosso"
 },
 "pos": "adjective/noun",
 "w": "red",
@@ -6210,7 +6653,8 @@
 "m": {
 "es": "blanco",
 "ja": "白",
-"id": "putih"
+"id": "putih",
+"it": "bianco"
 },
 "pos": "adjective/noun",
 "w": "white",
@@ -6224,7 +6668,8 @@
 "m": {
 "es": "amarillo",
 "ja": "黄色",
-"id": "kuning"
+"id": "kuning",
+"it": "giallo"
 },
 "pos": "adjective/noun",
 "w": "yellow",
@@ -6238,7 +6683,8 @@
 "m": {
 "es": "rosa",
 "ja": "ピンク",
-"id": "mawar"
+"id": "mawar",
+"it": "rosa"
 },
 "pos": "adjective/noun",
 "w": "pink",
@@ -6252,7 +6698,8 @@
 "m": {
 "es": "morado",
 "ja": "マードو",
-"id": "ungu"
+"id": "ungu",
+"it": "viola"
 },
 "pos": "adjective/noun",
 "w": "purple",
@@ -6266,7 +6713,8 @@
 "m": {
 "es": "precio",
 "ja": "価格",
-"id": "harga"
+"id": "harga",
+"it": "prezzo"
 },
 "pos": "noun/verb",
 "w": "price",
@@ -6280,7 +6728,8 @@
 "m": {
 "es": "caro",
 "ja": "高い",
-"id": "mahal"
+"id": "mahal",
+"it": "caro"
 },
 "pos": "adjective",
 "w": "expensive",
@@ -6294,7 +6743,8 @@
 "m": {
 "es": "barato",
 "ja": "安価",
-"id": "murah"
+"id": "murah",
+"it": "economico"
 },
 "pos": "adjective",
 "w": "cheap",
@@ -6308,7 +6758,8 @@
 "m": {
 "es": "comprar",
 "ja": "買う",
-"id": "beli"
+"id": "beli",
+"it": "comprare"
 },
 "pos": "verb",
 "w": "buy",
@@ -6322,7 +6773,8 @@
 "m": {
 "es": "vender",
 "ja": "売る",
-"id": "menjual"
+"id": "menjual",
+"it": "vendere"
 },
 "pos": "verb",
 "w": "sell",
@@ -6336,7 +6788,8 @@
 "m": {
 "es": "pagar",
 "ja": "支払う",
-"id": "membayar"
+"id": "membayar",
+"it": "pagare"
 },
 "pos": "noun/verb",
 "w": "pay",
@@ -6350,7 +6803,8 @@
 "m": {
 "es": "intentar; probar",
 "ja": "try:試す; 試みる",
-"id": "mencoba; mencoba"
+"id": "mencoba; mencoba",
+"it": "provare; provare"
 },
 "pos": "noun/verb",
 "w": "try",
@@ -6364,7 +6818,8 @@
 "m": {
 "es": "dinero",
 "ja": "お金",
-"id": "uang"
+"id": "uang",
+"it": "denaro"
 },
 "pos": "noun",
 "w": "money",
@@ -6378,7 +6833,8 @@
 "m": {
 "es": "tarjeta de crédito",
 "ja": "クレジットカード",
-"id": "kartu kredit"
+"id": "kartu kredit",
+"it": "carta di credito"
 },
 "pos": "noun",
 "w": "credit card",
@@ -6392,7 +6848,8 @@
 "m": {
 "es": "me, mí",
 "ja": "私：み",
-"id": "saya, saya"
+"id": "saya, saya",
+"it": "me, mio"
 },
 "pos": "pronoun",
 "w": "me",
@@ -6406,7 +6863,8 @@
 "m": {
 "es": "lo, le (a él)",
 "ja": "lo, le (a él)",
-"id": "yang, dia (kepadanya)"
+"id": "yang, dia (kepadanya)",
+"it": "lo, le (a lui)"
 },
 "pos": "pronoun",
 "w": "him",
@@ -6420,7 +6878,8 @@
 "m": {
 "es": "los, les (a ellos)",
 "ja": "los, les (彼らに)",
-"id": "los, les (ke mereka)"
+"id": "los, les (ke mereka)",
+"it": "gli, le (a loro)"
 },
 "pos": "pronoun",
 "w": "them",
@@ -6434,7 +6893,8 @@
 "m": {
 "es": "nos, nosotros",
 "ja": "私達、私達",
-"id": "kita, kami"
+"id": "kita, kami",
+"it": "nos, noi"
 },
 "pos": "pronoun",
 "w": "us",
@@ -6448,7 +6908,8 @@
 "m": {
 "es": "tiempo (meteorológico)",
 "ja": "天気 (meteorológico)",
-"id": "waktu (meteorologis)"
+"id": "waktu (meteorologis)",
+"it": "tempo (meteorologico)"
 },
 "pos": "noun",
 "w": "weather",
@@ -6462,7 +6923,8 @@
 "m": {
 "es": "sol",
 "ja": "太陽",
-"id": "matahari"
+"id": "matahari",
+"it": "sole"
 },
 "pos": "noun",
 "w": "sun",
@@ -6476,7 +6938,8 @@
 "m": {
 "es": "soleado",
 "ja": "晴れている",
-"id": "cerah"
+"id": "cerah",
+"it": "soleggiato"
 },
 "pos": "adjective",
 "w": "sunny",
@@ -6490,7 +6953,8 @@
 "m": {
 "es": "lluvioso",
 "ja": "rainy:雨の日; 雨が降る",
-"id": "hujan"
+"id": "hujan",
+"it": "pioggioso"
 },
 "pos": "adjective",
 "w": "rainy",
@@ -6504,7 +6968,8 @@
 "m": {
 "es": "nevado",
 "ja": "雪の",
-"id": "berhujan"
+"id": "berhujan",
+"it": "nevato"
 },
 "pos": "adjective",
 "w": "snowy",
@@ -6518,7 +6983,8 @@
 "m": {
 "es": "nube",
 "ja": "クラウド",
-"id": "awan"
+"id": "awan",
+"it": "nuvola"
 },
 "pos": "noun",
 "w": "cloud",
@@ -6532,7 +6998,8 @@
 "m": {
 "es": "nublado",
 "ja": "曇り",
-"id": "berawan"
+"id": "berawan",
+"it": "nuvoloso"
 },
 "pos": "adjective",
 "w": "cloudy",
@@ -6546,7 +7013,8 @@
 "m": {
 "es": "viento",
 "ja": "風",
-"id": "angin"
+"id": "angin",
+"it": "vento"
 },
 "pos": "noun/verb",
 "w": "wind",
@@ -6560,7 +7028,8 @@
 "m": {
 "es": "con niebla",
 "ja": "霧",
-"id": "dengan kabut"
+"id": "dengan kabut",
+"it": "con nebbia"
 },
 "pos": "adjective",
 "w": "foggy",
@@ -6574,7 +7043,8 @@
 "m": {
 "es": "caliente; caluroso",
 "ja": "熱い; 暑い",
-"id": "panas; panas"
+"id": "panas; panas",
+"it": "caldo; caluroso"
 },
 "pos": "adjective",
 "w": "hot",
@@ -6588,7 +7058,8 @@
 "m": {
 "es": "frío; resfriado",
 "ja": "冷たい; ひまわり",
-"id": "dingin; flu"
+"id": "dingin; flu",
+"it": "freddo; raffreddamento"
 },
 "pos": "adjective/noun",
 "w": "cold",
@@ -6602,7 +7073,8 @@
 "m": {
 "es": "cálido; templado",
 "ja": "温かい; ぬくもり",
-"id": "hangat; nyaman"
+"id": "hangat; nyaman",
+"it": "caldo; temperato"
 },
 "pos": "adjective/verb",
 "w": "warm",
@@ -6616,7 +7088,8 @@
 "m": {
 "es": "fresco; guay",
 "ja": "クール；ふれし",
-"id": "sejuk; enak"
+"id": "sejuk; enak",
+"it": "freddo; bello"
 },
 "pos": "adjective/verb",
 "w": "cool",
@@ -6630,7 +7103,8 @@
 "m": {
 "es": "seco; secar",
 "ja": "dry:乾く; 乾燥する",
-"id": "kering; mengeringkan"
+"id": "kering; mengeringkan",
+"it": "asciutto; asciugare"
 },
 "pos": "adjective/verb",
 "w": "dry",
@@ -6644,7 +7118,8 @@
 "m": {
 "es": "cielo",
 "ja": "空",
-"id": "langit"
+"id": "langit",
+"it": "cielo"
 },
 "pos": "noun",
 "w": "sky",
@@ -6658,7 +7133,8 @@
 "m": {
 "es": "fuera (de)",
 "ja": "外",
-"id": "luar (dari)"
+"id": "luar (dari)",
+"it": "fuera (de)"
 },
 "pos": "adjective/adverb/noun/preposition",
 "w": "outside",
@@ -6672,7 +7148,8 @@
 "m": {
 "es": "dentro (de)",
 "ja": "中に",
-"id": "dalam (dari)"
+"id": "dalam (dari)",
+"it": "dentro (di)"
 },
 "pos": "adjective/adverb/noun/preposition",
 "w": "inside",
@@ -6686,7 +7163,8 @@
 "m": {
 "es": "en (lugar, hora)",
 "ja": "（場所、時間）",
-"id": "di (tempat, waktu)"
+"id": "di (tempat, waktu)",
+"it": "in (luogo, ora)"
 },
 "pos": "preposition",
 "w": "at",
@@ -6700,7 +7178,8 @@
 "m": {
 "es": "temperatura",
 "ja": "温度",
-"id": "suhu"
+"id": "suhu",
+"it": "temperatura"
 },
 "pos": "noun",
 "w": "temperature",
@@ -6714,7 +7193,8 @@
 "m": {
 "es": "último; pasado (last week)",
 "ja": "最後の; 過去の (last week)",
-"id": "terakhir; masa lalu (minggu lalu)"
+"id": "terakhir; masa lalu (minggu lalu)",
+"it": "ultimo; passato (last week)"
 },
 "pos": "adverb/determiner/pronoun/verb",
 "w": "last",
@@ -6728,7 +7208,8 @@
 "m": {
 "es": "hace (tiempo)",
 "ja": "前に (時間)",
-"id": "ada (cuaca)"
+"id": "ada (cuaca)",
+"it": "fa (tempo)"
 },
 "pos": "adverb",
 "w": "ago",
@@ -6742,7 +7223,8 @@
 "m": {
 "es": "nacido (be born: nacer)",
 "ja": "生まれた (生まれる)",
-"id": "lahir (dilahirkan: lahir)"
+"id": "lahir (dilahirkan: lahir)",
+"it": "nato (nascere: nascere)"
 },
 "pos": "",
 "w": "born",
@@ -6756,7 +7238,8 @@
 "m": {
 "es": "entonces; luego",
 "ja": "それならば、その後",
-"id": "kemudian; selanjutnya"
+"id": "kemudian; selanjutnya",
+"it": "allora; poi"
 },
 "pos": "adverb",
 "w": "then",
@@ -6770,7 +7253,8 @@
 "m": {
 "es": "antes (de)",
 "ja": "before:前に; 以前",
-"id": "sebelum (dari)"
+"id": "sebelum (dari)",
+"it": "prima (di)"
 },
 "pos": "adverb/conjunction/preposition",
 "w": "before",
@@ -6784,7 +7268,8 @@
 "m": {
 "es": "cansado",
 "ja": "疲れた",
-"id": "lelah"
+"id": "lelah",
+"it": "stanco"
 },
 "pos": "adjective",
 "w": "tired",
@@ -6798,7 +7283,8 @@
 "m": {
 "es": "aburrido (que se aburre)",
 "ja": "飽きる",
-"id": "bosan (yang bosan)"
+"id": "bosan (yang bosan)",
+"it": "noioso (che si noia)"
 },
 "pos": "adjective",
 "w": "bored",
@@ -6812,7 +7298,8 @@
 "m": {
 "es": "enfermo",
 "ja": "病気",
-"id": "sakit"
+"id": "sakit",
+"it": "malato"
 },
 "pos": "adjective",
 "w": "ill",
@@ -6826,7 +7313,8 @@
 "m": {
 "es": "concierto",
 "ja": "コンサート",
-"id": "konser"
+"id": "konser",
+"it": "concerto"
 },
 "pos": "noun",
 "w": "concert",
@@ -6840,7 +7328,8 @@
 "m": {
 "es": "playa",
 "ja": "ビーチ",
-"id": "pantai"
+"id": "pantai",
+"it": "spiaggia"
 },
 "pos": "noun",
 "w": "beach",
@@ -6854,7 +7343,8 @@
 "m": {
 "es": "vacaciones; día festivo",
 "ja": "休み; 休日",
-"id": "liburan; hari libur"
+"id": "liburan; hari libur",
+"it": "vacanze; giorno festivo"
 },
 "pos": "noun",
 "w": "holiday",
@@ -6868,7 +7358,8 @@
 "m": {
 "es": "viaje, excursión",
 "ja": "旅行",
-"id": "perjalanan, tur"
+"id": "perjalanan, tur",
+"it": "viaggio, escursione"
 },
 "pos": "noun/verb",
 "w": "trip",
@@ -6882,7 +7373,8 @@
 "m": {
 "es": "genial; grande",
 "ja": "素晴らしい; 大きい",
-"id": "hebat; besar"
+"id": "hebat; besar",
+"it": "eccellente; grande"
 },
 "pos": "adjective",
 "w": "great",
@@ -6896,7 +7388,8 @@
 "m": {
 "es": "terrible",
 "ja": "terrible",
-"id": "menyeramkan"
+"id": "menyeramkan",
+"it": "terribile"
 },
 "pos": "adjective",
 "w": "terrible",
@@ -6910,7 +7403,8 @@
 "m": {
 "es": "enfadado",
 "ja": "angry:怒っている",
-"id": "marah"
+"id": "marah",
+"it": "arrabbiato"
 },
 "pos": "adjective",
 "w": "angry",
@@ -6924,7 +7418,8 @@
 "m": {
 "es": "feliz, contento",
 "ja": "幸せ、満足",
-"id": "gembira, senang"
+"id": "gembira, senang",
+"it": "felice, contento"
 },
 "pos": "adjective",
 "w": "happy",
@@ -6938,7 +7433,8 @@
 "m": {
 "es": "triste",
 "ja": "悲しい",
-"id": "sedih"
+"id": "sedih",
+"it": "triste"
 },
 "pos": "adjective",
 "w": "sad",
@@ -6952,7 +7448,8 @@
 "m": {
 "es": "visitar; visita",
 "ja": "訪問; 訪問",
-"id": "mengunjungi; kunjungan"
+"id": "mengunjungi; kunjungan",
+"it": "visita; visita"
 },
 "pos": "noun/verb",
 "w": "visit",
@@ -6966,7 +7463,8 @@
 "m": {
 "es": "quedarse; alojarse; estancia",
 "ja": "滞在する；宿泊する；滞在期間",
-"id": "menginap; menginap; masa tinggal"
+"id": "menginap; menginap; masa tinggal",
+"it": "rimanere; soggiornare; permanenza"
 },
 "pos": "noun/verb",
 "w": "stay",
@@ -6980,7 +7478,8 @@
 "m": {
 "es": "limpio; limpiar",
 "ja": "きれい; きれいにする",
-"id": "bersih; membersihkan"
+"id": "bersih; membersihkan",
+"it": "limpio; pulire"
 },
 "pos": "adjective/verb",
 "w": "clean",
@@ -6994,7 +7493,8 @@
 "m": {
 "es": "llamar; llamada",
 "ja": "呼び込む; 電話",
-"id": "menelepon; panggilan"
+"id": "menelepon; panggilan",
+"it": "chiamare; chiamata"
 },
 "pos": "noun/verb",
 "w": "call",
@@ -7008,7 +7508,8 @@
 "m": {
 "es": "viajar",
 "ja": "旅行する",
-"id": "berpergian"
+"id": "berpergian",
+"it": "viaggiare"
 },
 "pos": "noun/verb",
 "w": "travel",
@@ -7022,7 +7523,8 @@
 "m": {
 "es": "ver",
 "ja": "見る",
-"id": "melihat"
+"id": "melihat",
+"it": "vedere"
 },
 "pos": "verb",
 "w": "see",
@@ -7036,7 +7538,8 @@
 "m": {
 "es": "comer",
 "ja": "食べる",
-"id": "makan"
+"id": "makan",
+"it": "mangiare"
 },
 "pos": "verb",
 "w": "eat",
@@ -7050,7 +7553,8 @@
 "m": {
 "es": "hacer, fabricar",
 "ja": "make:作る; 作り出す",
-"id": "melakukan, memproduksi"
+"id": "melakukan, memproduksi",
+"it": "fare, produrre"
 },
 "pos": "noun/verb",
 "w": "make",
@@ -7064,7 +7568,8 @@
 "m": {
 "es": "venir",
 "ja": "来る",
-"id": "datang"
+"id": "datang",
+"it": "venire"
 },
 "pos": "verb",
 "w": "come",
@@ -7078,7 +7583,8 @@
 "m": {
 "es": "tomar; llevar; tardar",
 "ja": "取る; 搬送; 時間をかける",
-"id": "mengambil; membawa; membutuhkan waktu"
+"id": "mengambil; membawa; membutuhkan waktu",
+"it": "prendere; portare; tardare"
 },
 "pos": "noun/verb",
 "w": "take",
@@ -7092,7 +7598,8 @@
 "m": {
 "es": "encontrar",
 "ja": "見つける",
-"id": "menemukan"
+"id": "menemukan",
+"it": "trovare"
 },
 "pos": "verb",
 "w": "find",
@@ -7106,7 +7613,8 @@
 "m": {
 "es": "dar",
 "ja": "あげる",
-"id": "menghadiahkan"
+"id": "menghadiahkan",
+"it": "dare"
 },
 "pos": "verb",
 "w": "give",
@@ -7120,7 +7628,8 @@
 "m": {
 "es": "película",
 "ja": "映画",
-"id": "film"
+"id": "film",
+"it": "pellicola"
 },
 "pos": "noun/verb",
 "w": "film",
@@ -7134,7 +7643,8 @@
 "m": {
 "es": "juntos",
 "ja": "一緒に",
-"id": "bersama"
+"id": "bersama",
+"it": "insieme"
 },
 "pos": "adverb",
 "w": "together",
@@ -7148,7 +7658,8 @@
 "m": {
 "es": "esta noche",
 "ja": "今夜",
-"id": "malam ini"
+"id": "malam ini",
+"it": "stasera"
 },
 "pos": "adverb/noun",
 "w": "tonight",
@@ -7162,7 +7673,8 @@
 "m": {
 "es": "plan; planear",
 "ja": "計画; 計画する",
-"id": "rencana; merencanakan"
+"id": "rencana; merencanakan",
+"it": "piano; pianificare"
 },
 "pos": "noun/verb",
 "w": "plan",
@@ -7176,7 +7688,8 @@
 "m": {
 "es": "futuro",
 "ja": "未来",
-"id": "masa depan"
+"id": "masa depan",
+"it": "futuro"
 },
 "pos": "adjective/noun",
 "w": "future",
@@ -7190,7 +7703,8 @@
 "m": {
 "es": "(condicional) -ría",
 "ja": "would:（条件形）-ría",
-"id": "(kondisional) -ría"
+"id": "(kondisional) -ría",
+"it": "(condizionale) -ría"
 },
 "pos": "modal auxiliary",
 "w": "would",
@@ -7204,7 +7718,8 @@
 "m": {
 "es": "esperar (desear); esperanza",
 "ja": "希望 (願う；希望)",
-"id": "menunggu (menginginkan); harapan"
+"id": "menunggu (menginginkan); harapan",
+"it": "aspettare (desiderare); speranza"
 },
 "pos": "noun/verb",
 "w": "hope",
@@ -7218,7 +7733,8 @@
 "m": {
 "es": "aprender",
 "ja": "学ぶ",
-"id": "mengajar"
+"id": "mengajar",
+"it": "imparare"
 },
 "pos": "verb",
 "w": "learn",
@@ -7232,7 +7748,8 @@
 "m": {
 "es": "billete, entrada",
 "ja": "チケット、入場券",
-"id": "tiket, tiket masuk"
+"id": "tiket, tiket masuk",
+"it": "biglietto, ingresso"
 },
 "pos": "noun",
 "w": "ticket",
@@ -7246,7 +7763,8 @@
 "m": {
 "es": "en el extranjero",
 "ja": "海外",
-"id": "di luar negeri"
+"id": "di luar negeri",
+"it": "all'estero"
 },
 "pos": "adverb",
 "w": "abroad",
@@ -7260,7 +7778,8 @@
 "m": {
 "es": "sueño; soñar",
 "ja": "夢；夢を見る",
-"id": "mimpi; bermimpi"
+"id": "mimpi; bermimpi",
+"it": "sonno; sognare"
 },
 "pos": "noun/verb",
 "w": "dream",
@@ -7274,7 +7793,8 @@
 "m": {
 "es": "pronto",
 "ja": "すぐ",
-"id": "cepat"
+"id": "cepat",
+"it": "presto"
 },
 "pos": "adverb",
 "w": "soon",
@@ -7288,7 +7808,8 @@
 "m": {
 "es": "más tarde",
 "ja": "あとで",
-"id": "lebih kemudian"
+"id": "lebih kemudian",
+"it": "più tardi"
 },
 "pos": "adjective/adverb",
 "w": "later",
@@ -7302,7 +7823,8 @@
 "m": {
 "es": "idea",
 "ja": "アイデア",
-"id": "ide"
+"id": "ide",
+"it": "idea"
 },
 "pos": "noun",
 "w": "idea",
@@ -7316,7 +7838,8 @@
 "m": {
 "es": "listo, preparado",
 "ja": "準備ができています、就けました",
-"id": "siap, siap"
+"id": "siap, siap",
+"it": "pronto, preparato"
 },
 "pos": "adjective",
 "w": "ready",
@@ -7330,7 +7853,8 @@
 "m": {
 "es": "desear; deseo",
 "ja": "wish:願う; 愛好",
-"id": "ingin; keinginan"
+"id": "ingin; keinginan",
+"it": "desiderare; desiderio"
 },
 "pos": "noun/verb",
 "w": "wish",
@@ -7344,7 +7868,8 @@
 "m": {
 "es": "de la mañana (a.m.)",
 "ja": "午前 (a.m.)",
-"id": "pagi (a.m.)"
+"id": "pagi (a.m.)",
+"it": "della mattina (a.m.)"
 },
 "pos": "adverb",
 "w": "a.m.",
@@ -7358,7 +7883,8 @@
 "m": {
 "es": "sobre, acerca de; aproximadamente",
 "ja": "について; 約",
-"id": "tentang, mengenai; sekitar"
+"id": "tentang, mengenai; sekitar",
+"it": "sopra, circa; approssimativamente"
 },
 "pos": "adverb/preposition",
 "w": "about",
@@ -7372,7 +7898,8 @@
 "m": {
 "es": "encima de, por encima",
 "ja": "上に、上",
-"id": "di atas, di atas"
+"id": "di atas, di atas",
+"it": "sopra, sopra di"
 },
 "pos": "adjective/adverb/preposition",
 "w": "above",
@@ -7386,7 +7913,8 @@
 "m": {
 "es": "acción",
 "ja": "行動",
-"id": "tindakan"
+"id": "tindakan",
+"it": "azione"
 },
 "pos": "noun",
 "w": "action",
@@ -7400,7 +7928,8 @@
 "m": {
 "es": "actividad",
 "ja": "活動",
-"id": "kegiatan"
+"id": "kegiatan",
+"it": "attività"
 },
 "pos": "noun",
 "w": "activity",
@@ -7414,7 +7943,8 @@
 "m": {
 "es": "actor",
 "ja": "俳優",
-"id": "pemain"
+"id": "pemain",
+"it": "attore"
 },
 "pos": "noun",
 "w": "actor",
@@ -7428,7 +7958,8 @@
 "m": {
 "es": "añadir; sumar",
 "ja": "足す; 加える",
-"id": "tambah; jumlahkan"
+"id": "tambah; jumlahkan",
+"it": "aggiungere; sommare"
 },
 "pos": "verb",
 "w": "add",
@@ -7442,7 +7973,8 @@
 "m": {
 "es": "asustado; con miedo",
 "ja": "怖い; おそれている",
-"id": "terkejut; dengan rasa takut"
+"id": "terkejut; dengan rasa takut",
+"it": "spaventato; con paura"
 },
 "pos": "adjective",
 "w": "afraid",
@@ -7456,7 +7988,8 @@
 "m": {
 "es": "después (de)",
 "ja": "あと",
-"id": "setelah (de)"
+"id": "setelah (de)",
+"it": "dopo (di)"
 },
 "pos": "adverb/conjunction/preposition",
 "w": "after",
@@ -7470,7 +8003,8 @@
 "m": {
 "es": "otra vez, de nuevo",
 "ja": "again:また; 二度",
-"id": "lagi, sekali lagi"
+"id": "lagi, sekali lagi",
+"it": "un'altra volta, di nuovo"
 },
 "pos": "adverb",
 "w": "again",
@@ -7484,7 +8018,8 @@
 "m": {
 "es": "estar de acuerdo",
 "ja": "同意する",
-"id": "setuju"
+"id": "setuju",
+"it": "essere d'accordo"
 },
 "pos": "verb",
 "w": "agree",
@@ -7498,7 +8033,8 @@
 "m": {
 "es": "álbum",
 "ja": "アルバム",
-"id": "album"
+"id": "album",
+"it": "album"
 },
 "pos": "noun",
 "w": "album",
@@ -7512,7 +8048,8 @@
 "m": {
 "es": "todo, todos",
 "ja": "すべて、すべての",
-"id": "semua, semua"
+"id": "semua, semua",
+"it": "tutto, tutti"
 },
 "pos": "adverb/determiner/pronoun",
 "w": "all",
@@ -7526,7 +8063,8 @@
 "m": {
 "es": "bien; de acuerdo",
 "ja": "いいね；同意",
-"id": "baik; setuju"
+"id": "baik; setuju",
+"it": "bene; d'accordo"
 },
 "pos": "adjective/adverb",
 "w": "all right",
@@ -7540,7 +8078,8 @@
 "m": {
 "es": "casi",
 "ja": "ほぼ",
-"id": "hampir"
+"id": "hampir",
+"it": "casi"
 },
 "pos": "adverb",
 "w": "almost",
@@ -7554,7 +8093,8 @@
 "m": {
 "es": "solo (sin compañía)",
 "ja": "一人 (ともにない)",
-"id": "sendiri (tanpa teman)"
+"id": "sendiri (tanpa teman)",
+"it": "solo (senza compagnia)"
 },
 "pos": "adjective/adverb",
 "w": "alone",
@@ -7568,7 +8108,8 @@
 "m": {
 "es": "a lo largo de",
 "ja": "長さに沿って",
-"id": "selama"
+"id": "selama",
+"it": "lungo"
 },
 "pos": "adverb/preposition",
 "w": "along",
@@ -7582,7 +8123,8 @@
 "m": {
 "es": "ya",
 "ja": "すでに",
-"id": "sudah"
+"id": "sudah",
+"it": "già"
 },
 "pos": "adverb",
 "w": "already",
@@ -7596,7 +8138,8 @@
 "m": {
 "es": "también",
 "ja": "また",
-"id": "juga"
+"id": "juga",
+"it": "anche"
 },
 "pos": "adverb",
 "w": "also",
@@ -7610,7 +8153,8 @@
 "m": {
 "es": "animal",
 "ja": "animal:動物",
-"id": "hewan"
+"id": "hewan",
+"it": "animale"
 },
 "pos": "noun",
 "w": "animal",
@@ -7624,7 +8168,8 @@
 "m": {
 "es": "otro",
 "ja": "もう一つ",
-"id": "lain"
+"id": "lain",
+"it": "un altro"
 },
 "pos": "determiner/pronoun",
 "w": "another",
@@ -7638,7 +8183,8 @@
 "m": {
 "es": "respuesta; responder",
 "ja": "答え; 回答する",
-"id": "jawaban; menjawab"
+"id": "jawaban; menjawab",
+"it": "risposta; rispondere"
 },
 "pos": "noun/verb",
 "w": "answer",
@@ -7652,7 +8198,8 @@
 "m": {
 "es": "alguien; nadie (en negativas)",
 "ja": "誰も; 誰か (否定時)",
-"id": "seseorang; tidak ada (dalam negatif)"
+"id": "seseorang; tidak ada (dalam negatif)",
+"it": "qualcuno; nessuno (in negazioni)"
 },
 "pos": "pronoun",
 "w": "anybody",
@@ -7666,7 +8213,8 @@
 "m": {
 "es": "alguien; nadie (en negativas)",
 "ja": "誰も; 誰も (否定形)",
-"id": "seseorang; tidak ada (dalam negatif)"
+"id": "seseorang; tidak ada (dalam negatif)",
+"it": "qualcuno; nessuno (in negazioni)"
 },
 "pos": "pronoun",
 "w": "anyone",
@@ -7680,7 +8228,8 @@
 "m": {
 "es": "algo; nada (en negativas)",
 "ja": "何か；何も（否定形）",
-"id": "sesuatu; tidak ada (dalam negatif)"
+"id": "sesuatu; tidak ada (dalam negatif)",
+"it": "qualcosa; niente (in negazioni)"
 },
 "pos": "pronoun",
 "w": "anything",
@@ -7694,7 +8243,8 @@
 "m": {
 "es": "delantal",
 "ja": "デラル",
-"id": "kain baju"
+"id": "kain baju",
+"it": "delantal"
 },
 "pos": "noun",
 "w": "apron",
@@ -7708,7 +8258,8 @@
 "m": {
 "es": "brazo",
 "ja": "腕",
-"id": "lengan"
+"id": "lengan",
+"it": "braccio"
 },
 "pos": "noun/verb",
 "w": "arm",
@@ -7722,7 +8273,8 @@
 "m": {
 "es": "alrededor (de); por",
 "ja": "周り (の); 通り",
-"id": "sekitar (dari); melalui"
+"id": "sekitar (dari); melalui",
+"it": "intorno (a); per"
 },
 "pos": "adverb/preposition",
 "w": "around",
@@ -7736,7 +8288,8 @@
 "m": {
 "es": "llegar",
 "ja": "着く",
-"id": "tiba"
+"id": "tiba",
+"it": "arrivare"
 },
 "pos": "verb",
 "w": "arrive",
@@ -7750,7 +8303,8 @@
 "m": {
 "es": "arte",
 "ja": "art:芸術",
-"id": "seni"
+"id": "seni",
+"it": "arte"
 },
 "pos": "noun",
 "w": "art",
@@ -7764,7 +8318,8 @@
 "m": {
 "es": "artículo",
 "ja": "記事",
-"id": "benda"
+"id": "benda",
+"it": "articolo"
 },
 "pos": "noun",
 "w": "article",
@@ -7778,7 +8333,8 @@
 "m": {
 "es": "como; mientras",
 "ja": "として; ながら",
-"id": "seperti; sambil"
+"id": "seperti; sambil",
+"it": "come; mentre"
 },
 "pos": "conjunction/preposition",
 "w": "as",
@@ -7792,7 +8348,8 @@
 "m": {
 "es": "preguntar; pedir",
 "ja": "問う; 要請",
-"id": "mengajukan pertanyaan; meminta"
+"id": "mengajukan pertanyaan; meminta",
+"it": "chiedere; chiedere"
 },
 "pos": "verb",
 "w": "ask",
@@ -7806,7 +8363,8 @@
 "m": {
 "es": "despierto",
 "ja": "目覚めた",
-"id": "bangun"
+"id": "bangun",
+"it": "destro"
 },
 "pos": "adjective",
 "w": "awake",
@@ -7820,7 +8378,8 @@
 "m": {
 "es": "lejos; fuera",
 "ja": "遠い；外",
-"id": "jauh; di luar"
+"id": "jauh; di luar",
+"it": "lontano; fuori"
 },
 "pos": "adverb",
 "w": "away",
@@ -7834,7 +8393,8 @@
 "m": {
 "es": "espalda; de vuelta; trasero",
 "ja": "後ろ; 戻る; 背",
-"id": "punggung; kembali; belakang"
+"id": "punggung; kembali; belakang",
+"it": "schiena; indietro; posteriore"
 },
 "pos": "adjective/adverb/noun/verb",
 "w": "back",
@@ -7848,7 +8408,8 @@
 "m": {
 "es": "malo",
 "ja": "悪い",
-"id": "buruk"
+"id": "buruk",
+"it": "malo"
 },
 "pos": "adjective",
 "w": "bad",
@@ -7862,7 +8423,8 @@
 "m": {
 "es": "pelota, balón",
 "ja": "ボール",
-"id": "bola, ball"
+"id": "bola, ball",
+"it": "palla, pallone"
 },
 "pos": "noun",
 "w": "ball",
@@ -7876,7 +8438,8 @@
 "m": {
 "es": "grupo (de música)",
 "ja": "グループ（音楽）",
-"id": "grup (musik)"
+"id": "grup (musik)",
+"it": "gruppo (di musica)"
 },
 "pos": "noun",
 "w": "band",
@@ -7890,7 +8453,8 @@
 "m": {
 "es": "bar; barra",
 "ja": "bar:バー; バー",
-"id": "bar; bar"
+"id": "bar; bar",
+"it": "barra; bar"
 },
 "pos": "noun/verb",
 "w": "bar",
@@ -7904,7 +8468,8 @@
 "m": {
 "es": "béisbol",
 "ja": "野球",
-"id": "baseball"
+"id": "baseball",
+"it": "pallacanestro"
 },
 "pos": "noun",
 "w": "baseball",
@@ -7918,7 +8483,8 @@
 "m": {
 "es": "baloncesto",
 "ja": "バスケットボール",
-"id": "basketball"
+"id": "basketball",
+"it": "basket"
 },
 "pos": "noun",
 "w": "basketball",
@@ -7932,7 +8498,8 @@
 "m": {
 "es": "murciélago; bate",
 "ja": "蝙蝠; バット",
-"id": "serigala; pemukul"
+"id": "serigala; pemukul",
+"it": "ragnolo; batte"
 },
 "pos": "noun/verb",
 "w": "bat",
@@ -7946,7 +8513,8 @@
 "m": {
 "es": "judía, alubia",
 "ja": "ユダヤ、アルビア",
-"id": "juda, alubia"
+"id": "juda, alubia",
+"it": "giuda, alubia"
 },
 "pos": "noun",
 "w": "bean",
@@ -7960,7 +8528,8 @@
 "m": {
 "es": "oso",
 "ja": "熊",
-"id": "beruang"
+"id": "beruang",
+"it": "orso"
 },
 "pos": "noun/verb",
 "w": "bear",
@@ -7974,7 +8543,8 @@
 "m": {
 "es": "porque",
 "ja": "なぜなら",
-"id": "karena"
+"id": "karena",
+"it": "perché"
 },
 "pos": "conjunction",
 "w": "because",
@@ -7988,7 +8558,8 @@
 "m": {
 "es": "llegar a ser, hacerse",
 "ja": "なる; なる",
-"id": "menjadi, berkembang"
+"id": "menjadi, berkembang",
+"it": "diventare, essere diventato"
 },
 "pos": "verb",
 "w": "become",
@@ -8002,7 +8573,8 @@
 "m": {
 "es": "abeja",
 "ja": "アリス",
-"id": "lebah"
+"id": "lebah",
+"it": "ape"
 },
 "pos": "noun",
 "w": "bee",
@@ -8016,7 +8588,8 @@
 "m": {
 "es": "empezar",
 "ja": "始める",
-"id": "mula-mula"
+"id": "mula-mula",
+"it": "iniziare"
 },
 "pos": "verb",
 "w": "begin",
@@ -8030,7 +8603,8 @@
 "m": {
 "es": "creer",
 "ja": "believe:信じる",
-"id": "mempercayai"
+"id": "mempercayai",
+"it": "credere"
 },
 "pos": "verb",
 "w": "believe",
@@ -8044,7 +8618,8 @@
 "m": {
 "es": "campana; timbre",
 "ja": "ベル",
-"id": "bunyi; bel"
+"id": "bunyi; bel",
+"it": "campana; timbro"
 },
 "pos": "noun",
 "w": "bell",
@@ -8058,7 +8633,8 @@
 "m": {
 "es": "debajo (de)",
 "ja": "下",
-"id": "di bawah (dari)"
+"id": "di bawah (dari)",
+"it": "sotto (di)"
 },
 "pos": "adverb/preposition",
 "w": "below",
@@ -8072,7 +8648,8 @@
 "m": {
 "es": "al lado de",
 "ja": "そばに",
-"id": "di samping"
+"id": "di samping",
+"it": "accanto a"
 },
 "pos": "preposition",
 "w": "beside",
@@ -8086,7 +8663,8 @@
 "m": {
 "es": "el mejor",
 "ja": "最も良い",
-"id": "yang terbaik"
+"id": "yang terbaik",
+"it": "il migliore"
 },
 "pos": "adjective/adverb",
 "w": "best",
@@ -8100,7 +8678,8 @@
 "m": {
 "es": "mejor",
 "ja": "良い",
-"id": "lebih baik"
+"id": "lebih baik",
+"it": "meglio"
 },
 "pos": "adjective/adverb",
 "w": "better",
@@ -8114,7 +8693,8 @@
 "m": {
 "es": "bicicleta",
 "ja": "自転車",
-"id": "sepeda"
+"id": "sepeda",
+"it": "bicicletta"
 },
 "pos": "noun",
 "w": "bicycle",
@@ -8128,7 +8708,8 @@
 "m": {
 "es": "pájaro",
 "ja": "鳥",
-"id": "burung"
+"id": "burung",
+"it": "uccello"
 },
 "pos": "noun",
 "w": "bird",
@@ -8142,7 +8723,8 @@
 "m": {
 "es": "nacimiento",
 "ja": "出産",
-"id": "lahir"
+"id": "lahir",
+"it": "nascita"
 },
 "pos": "noun",
 "w": "birth",
@@ -8156,7 +8738,8 @@
 "m": {
 "es": "galleta",
 "ja": "チョコレート",
-"id": "kacang"
+"id": "kacang",
+"it": "crosta"
 },
 "pos": "noun",
 "w": "biscuit",
@@ -8170,7 +8753,8 @@
 "m": {
 "es": "en blanco",
 "ja": "blank:空白",
-"id": "dalam warna putih"
+"id": "dalam warna putih",
+"it": "in bianco"
 },
 "pos": "adjective",
 "w": "blank",
@@ -8184,7 +8768,8 @@
 "m": {
 "es": "bloque; manzana (de casas)",
 "ja": "ブロック；マンション",
-"id": "blok; manzana (rumah)"
+"id": "blok; manzana (rumah)",
+"it": "blocco; manzana (di case)"
 },
 "pos": "noun/verb",
 "w": "block",
@@ -8198,7 +8783,8 @@
 "m": {
 "es": "soplar; golpe",
 "ja": "吹く; ゴール",
-"id": "menghembuskan; pukulan"
+"id": "menghembuskan; pukulan",
+"it": "soffiare; colpo"
 },
 "pos": "noun/verb",
 "w": "blow",
@@ -8212,7 +8798,8 @@
 "m": {
 "es": "barco, barca",
 "ja": "船, 小船",
-"id": "kapal, perahu"
+"id": "kapal, perahu",
+"it": "barco, barca"
 },
 "pos": "noun",
 "w": "boat",
@@ -8226,7 +8813,8 @@
 "m": {
 "es": "cuerpo",
 "ja": "体",
-"id": "tubuh"
+"id": "tubuh",
+"it": "corpo"
 },
 "pos": "noun",
 "w": "body",
@@ -8240,7 +8828,8 @@
 "m": {
 "es": "hueso",
 "ja": "骨",
-"id": "tulang"
+"id": "tulang",
+"it": "osso"
 },
 "pos": "noun",
 "w": "bone",
@@ -8254,7 +8843,8 @@
 "m": {
 "es": "librería",
 "ja": "本屋",
-"id": "toystore"
+"id": "toystore",
+"it": "libreria"
 },
 "pos": "noun",
 "w": "bookshop",
@@ -8269,7 +8859,8 @@
 "m": {
 "es": "aburrido (que aburre)",
 "ja": "つまらない (つまらない)",
-"id": "bosan (yang bosan)"
+"id": "bosan (yang bosan)",
+"it": "noioso (che noia)"
 },
 "pos": "adjective",
 "w": "boring",
@@ -8283,7 +8874,8 @@
 "m": {
 "es": "tomar prestado",
 "ja": "借りる",
-"id": "menginjakkan"
+"id": "menginjakkan",
+"it": "prestare"
 },
 "pos": "verb",
 "w": "borrow",
@@ -8297,7 +8889,8 @@
 "m": {
 "es": "ambos",
 "ja": "両方",
-"id": "keduanya"
+"id": "keduanya",
+"it": "entrambi"
 },
 "pos": "adverb/determiner/pronoun",
 "w": "both",
@@ -8311,7 +8904,8 @@
 "m": {
 "es": "fondo, parte de abajo",
 "ja": "bottom:底; 下部",
-"id": "bagian bawah, latar"
+"id": "bagian bawah, latar",
+"it": "fondo, parte di sotto"
 },
 "pos": "noun",
 "w": "bottom",
@@ -8325,7 +8919,8 @@
 "m": {
 "es": "cuenco, bol",
 "ja": "ボウル",
-"id": "wadah, mangkuk"
+"id": "wadah, mangkuk",
+"it": "cucina, secchio"
 },
 "pos": "noun/verb",
 "w": "bowl",
@@ -8339,7 +8934,8 @@
 "m": {
 "es": "novio",
 "ja": "ボーイフレンド",
-"id": "kekasih"
+"id": "kekasih",
+"it": "fidanzato"
 },
 "pos": "noun",
 "w": "boyfriend",
@@ -8353,7 +8949,8 @@
 "m": {
 "es": "cerebro",
 "ja": "脳",
-"id": "otak"
+"id": "otak",
+"it": "cervello"
 },
 "pos": "noun",
 "w": "brain",
@@ -8367,7 +8964,8 @@
 "m": {
 "es": "descanso; romper",
 "ja": "休み；割る",
-"id": "istirahat; berhenti"
+"id": "istirahat; berhenti",
+"it": "riposo; interruzione"
 },
 "pos": "noun/verb",
 "w": "break",
@@ -8381,7 +8979,8 @@
 "m": {
 "es": "respirar",
 "ja": "呼吸",
-"id": "menyipitkan napas"
+"id": "menyipitkan napas",
+"it": "respirare"
 },
 "pos": "verb",
 "w": "breathe",
@@ -8395,7 +8994,8 @@
 "m": {
 "es": "brillante; luminoso",
 "ja": "明るい; 光る",
-"id": "cerah; terang"
+"id": "cerah; terang",
+"it": "luminoso; brillante"
 },
 "pos": "adjective",
 "w": "bright",
@@ -8409,7 +9009,8 @@
 "m": {
 "es": "traer",
 "ja": "持ってくる",
-"id": "bawa"
+"id": "bawa",
+"it": "portare"
 },
 "pos": "verb",
 "w": "bring",
@@ -8423,7 +9024,8 @@
 "m": {
 "es": "roto",
 "ja": "壊れた",
-"id": "rusak"
+"id": "rusak",
+"it": "rotto"
 },
 "pos": "adjective",
 "w": "broken",
@@ -8437,7 +9039,8 @@
 "m": {
 "es": "cepillo; cepillar",
 "ja": "ブラシ; こすりつける",
-"id": "penggosok; menyikat"
+"id": "penggosok; menyikat",
+"it": "spazzolino; spazzolare"
 },
 "pos": "noun/verb",
 "w": "brush",
@@ -8451,7 +9054,8 @@
 "m": {
 "es": "cubo",
 "ja": "キューブ",
-"id": "kubus"
+"id": "kubus",
+"it": "cubo"
 },
 "pos": "noun",
 "w": "bucket",
@@ -8465,7 +9069,8 @@
 "m": {
 "es": "construir",
 "ja": "建てる",
-"id": "membangun"
+"id": "membangun",
+"it": "costruire"
 },
 "pos": "verb",
 "w": "build",
@@ -8479,7 +9084,8 @@
 "m": {
 "es": "edificio",
 "ja": "建物",
-"id": "bangunan"
+"id": "bangunan",
+"it": "edificio"
 },
 "pos": "noun",
 "w": "building",
@@ -8493,7 +9099,8 @@
 "m": {
 "es": "hamburguesa",
 "ja": "バーガー",
-"id": "burger"
+"id": "burger",
+"it": "hamburger"
 },
 "pos": "noun",
 "w": "burger",
@@ -8507,7 +9114,8 @@
 "m": {
 "es": "pero",
 "ja": "だが",
-"id": "tapi"
+"id": "tapi",
+"it": "ma"
 },
 "pos": "conjunction/preposition",
 "w": "but",
@@ -8521,7 +9129,8 @@
 "m": {
 "es": "mariposa",
 "ja": "バタフライ",
-"id": "lebah"
+"id": "lebah",
+"it": "farfalla"
 },
 "pos": "noun",
 "w": "butterfly",
@@ -8535,7 +9144,8 @@
 "m": {
 "es": "botón",
 "ja": "ボタン",
-"id": "tombol"
+"id": "tombol",
+"it": "tasto"
 },
 "pos": "noun",
 "w": "button",
@@ -8549,7 +9159,8 @@
 "m": {
 "es": "por; junto a; antes de",
 "ja": "por；一緒に；前に",
-"id": "por; berdekatan; sebelum"
+"id": "por; berdekatan; sebelum",
+"it": "per; accanto a; prima di"
 },
 "pos": "preposition",
 "w": "by",
@@ -8563,7 +9174,8 @@
 "m": {
 "es": "cámara",
 "ja": "カメラ",
-"id": "kamera"
+"id": "kamera",
+"it": "camera"
 },
 "pos": "noun",
 "w": "camera",
@@ -8577,7 +9189,8 @@
 "m": {
 "es": "campamento; acampar",
 "ja": "キャンプ; キャンプ",
-"id": "kampung; beracampung"
+"id": "kampung; beracampung",
+"it": "campeggio; acampare"
 },
 "pos": "noun/verb",
 "w": "camp",
@@ -8591,7 +9204,8 @@
 "m": {
 "es": "coche",
 "ja": "車",
-"id": "mobil"
+"id": "mobil",
+"it": "auto"
 },
 "pos": "noun",
 "w": "car",
@@ -8605,7 +9219,8 @@
 "m": {
 "es": "tarjeta",
 "ja": "たてがみ",
-"id": "kartu"
+"id": "kartu",
+"it": "carta"
 },
 "pos": "noun",
 "w": "card",
@@ -8619,7 +9234,8 @@
 "m": {
 "es": "cuidado; importar",
 "ja": "ケア; 重要",
-"id": "perhatian; penting"
+"id": "perhatian; penting",
+"it": "attenzione; importanza"
 },
 "pos": "noun/verb",
 "w": "care",
@@ -8633,7 +9249,8 @@
 "m": {
 "es": "cuidadoso, prudente",
 "ja": "慎重、慎重な",
-"id": "cermat, berhati-hati"
+"id": "cermat, berhati-hati",
+"it": "attento, prudente"
 },
 "pos": "adjective",
 "w": "careful",
@@ -8647,7 +9264,8 @@
 "m": {
 "es": "con cuidado",
 "ja": "慎重に",
-"id": "dengan hati-hati"
+"id": "dengan hati-hati",
+"it": "con attenzione"
 },
 "pos": "adverb",
 "w": "carefully",
@@ -8661,7 +9279,8 @@
 "m": {
 "es": "llevar (cargando)",
 "ja": "llevar (cargando)",
-"id": "membawa (membawa beban)"
+"id": "membawa (membawa beban)",
+"it": "portare (carico)"
 },
 "pos": "verb",
 "w": "carry",
@@ -8675,7 +9294,8 @@
 "m": {
 "es": "dibujos animados; viñeta",
 "ja": "ドッジ; ビンテット",
-"id": "komik; kotak"
+"id": "komik; kotak",
+"it": "disegni animati; casella"
 },
 "pos": "noun",
 "w": "cartoon",
@@ -8689,7 +9309,8 @@
 "m": {
 "es": "caso; funda",
 "ja": "ケース; フンダ",
-"id": "kasus; casing"
+"id": "kasus; casing",
+"it": "caso; custodia"
 },
 "pos": "noun",
 "w": "case",
@@ -8703,7 +9324,8 @@
 "m": {
 "es": "gato",
 "ja": "猫",
-"id": "kucing"
+"id": "kucing",
+"it": "gatto"
 },
 "pos": "noun",
 "w": "cat",
@@ -8717,7 +9339,8 @@
 "m": {
 "es": "coger, atrapar",
 "ja": "とらえる, つかむ",
-"id": "mengambil, menangkap"
+"id": "mengambil, menangkap",
+"it": "prendere, catturare"
 },
 "pos": "noun/verb",
 "w": "catch",
@@ -8731,7 +9354,8 @@
 "m": {
 "es": "CD",
 "ja": "CD",
-"id": "CD"
+"id": "CD",
+"it": "CD"
 },
 "pos": "noun",
 "w": "CD",
@@ -8745,7 +9369,8 @@
 "m": {
 "es": "reproductor de CD",
 "ja": "CDプレーヤー",
-"id": "pengatur CD"
+"id": "pengatur CD",
+"it": "reproductore CD"
 },
 "pos": "noun",
 "w": "CD player",
@@ -8759,7 +9384,8 @@
 "m": {
 "es": "celebrar",
 "ja": "祝う",
-"id": "memperingati"
+"id": "memperingati",
+"it": "celebrare"
 },
 "pos": "verb",
 "w": "celebrate",
@@ -8773,7 +9399,8 @@
 "m": {
 "es": "celebración",
 "ja": "祝い事",
-"id": "perayaan"
+"id": "perayaan",
+"it": "celebrazione"
 },
 "pos": "noun",
 "w": "celebration",
@@ -8787,7 +9414,8 @@
 "m": {
 "es": "cambio; cambiar",
 "ja": "変化; 変える",
-"id": "perubahan; berubah"
+"id": "perubahan; berubah",
+"it": "cambio; cambiare"
 },
 "pos": "noun/verb",
 "w": "change",
@@ -8801,7 +9429,8 @@
 "m": {
 "es": "personaje; carácter",
 "ja": "キャラクター; 性格",
-"id": "tokoh; karakter"
+"id": "tokoh; karakter",
+"it": "personaggio; carattere"
 },
 "pos": "noun",
 "w": "character",
@@ -8815,7 +9444,8 @@
 "m": {
 "es": "comprobar; cuenta (EE. UU.)",
 "ja": "チェック; アカウント",
-"id": "memeriksa; jumlah (USA)"
+"id": "memeriksa; jumlah (USA)",
+"it": "verificare; conto (EE. UU.)"
 },
 "pos": "noun/verb",
 "w": "check",
@@ -8829,7 +9459,8 @@
 "m": {
 "es": "elegir",
 "ja": "選ぶ",
-"id": "memilih"
+"id": "memilih",
+"it": "scelgo"
 },
 "pos": "verb",
 "w": "choose",
@@ -8843,7 +9474,8 @@
 "m": {
 "es": "círculo",
 "ja": "円",
-"id": "lingkaran"
+"id": "lingkaran",
+"it": "cerchio"
 },
 "pos": "noun/verb",
 "w": "circle",
@@ -8857,7 +9489,8 @@
 "m": {
 "es": "clase",
 "ja": "クラス",
-"id": "kelas"
+"id": "kelas",
+"it": "classe"
 },
 "pos": "noun/verb",
 "w": "class",
@@ -8871,7 +9504,8 @@
 "m": {
 "es": "compañero de clase",
 "ja": "クラスメート",
-"id": "teman kelas"
+"id": "teman kelas",
+"it": "compagno di classe"
 },
 "pos": "noun",
 "w": "classmate",
@@ -8885,7 +9519,8 @@
 "m": {
 "es": "reloj (de pared)",
 "ja": "時計",
-"id": "jam (dinding)"
+"id": "jam (dinding)",
+"it": "orologio (da parete)"
 },
 "pos": "noun",
 "w": "clock",
@@ -8899,7 +9534,8 @@
 "m": {
 "es": "cerrado",
 "ja": "閉じた",
-"id": "tertutup"
+"id": "tertutup",
+"it": "chiuso"
 },
 "pos": "adjective",
 "w": "closed",
@@ -8913,7 +9549,8 @@
 "m": {
 "es": "tela; trapo",
 "ja": "布; タープ",
-"id": "kain; handuk"
+"id": "kain; handuk",
+"it": "tela; trapo"
 },
 "pos": "noun",
 "w": "cloth",
@@ -8927,7 +9564,8 @@
 "m": {
 "es": "club",
 "ja": "クラブ",
-"id": "klub"
+"id": "klub",
+"it": "club"
 },
 "pos": "noun",
 "w": "club",
@@ -8941,7 +9579,8 @@
 "m": {
 "es": "entrenador; autocar",
 "ja": "コーチ; 自動車",
-"id": "pelatih; bus"
+"id": "pelatih; bus",
+"it": "allenatore; autobus"
 },
 "pos": "noun/verb",
 "w": "coach",
@@ -8955,7 +9594,8 @@
 "m": {
 "es": "código",
 "ja": "コード",
-"id": "kode"
+"id": "kode",
+"it": "codice"
 },
 "pos": "noun",
 "w": "code",
@@ -8969,7 +9609,8 @@
 "m": {
 "es": "refresco de cola",
 "ja": "コカ cola",
-"id": "minuman cola"
+"id": "minuman cola",
+"it": "refreshment di cola"
 },
 "pos": "noun",
 "w": "coke",
@@ -8983,7 +9624,8 @@
 "m": {
 "es": "coleccionar; recoger",
 "ja": "集める; 収集する",
-"id": "mengumpulkan; mengambil"
+"id": "mengumpulkan; mengambil",
+"it": "raccolta; raccogliere"
 },
 "pos": "verb",
 "w": "collect",
@@ -8997,7 +9639,8 @@
 "m": {
 "es": "colección",
 "ja": "コレクション",
-"id": "koleksi"
+"id": "koleksi",
+"it": "collezione"
 },
 "pos": "noun",
 "w": "collection",
@@ -9011,7 +9654,8 @@
 "m": {
 "es": "universidad; centro de estudios",
 "ja": "大学; 学校",
-"id": "universitas; pusat pendidikan"
+"id": "universitas; pusat pendidikan",
+"it": "università; centro di studi"
 },
 "pos": "noun",
 "w": "college",
@@ -9025,7 +9669,8 @@
 "m": {
 "es": "concurso",
 "ja": "コンクール",
-"id": "lomba"
+"id": "lomba",
+"it": "concorso"
 },
 "pos": "noun/verb",
 "w": "contest",
@@ -9039,7 +9684,8 @@
 "m": {
 "es": "conversación",
 "ja": "会話",
-"id": "percakapan"
+"id": "percakapan",
+"it": "conversazione"
 },
 "pos": "noun",
 "w": "conversation",
@@ -9053,7 +9699,8 @@
 "m": {
 "es": "galleta (EE. UU.)",
 "ja": "クッキー",
-"id": "kue (AS)"
+"id": "kue (AS)",
+"it": "caramella (EE. UU.)"
 },
 "pos": "noun",
 "w": "cookie",
@@ -9067,7 +9714,8 @@
 "m": {
 "es": "poli (coloquial)",
 "ja": "警察 (カジュアル)",
-"id": "poli (kata benda kasual)"
+"id": "poli (kata benda kasual)",
+"it": "poli (colloquiale)"
 },
 "pos": "noun",
 "w": "cop",
@@ -9081,7 +9729,8 @@
 "m": {
 "es": "copia; copiar",
 "ja": "コピー; 複製",
-"id": "salinan; menyalin"
+"id": "salinan; menyalin",
+"it": "copia; copiare"
 },
 "pos": "noun/verb",
 "w": "copy",
@@ -9095,7 +9744,8 @@
 "m": {
 "es": "maíz",
 "ja": "コーン",
-"id": "maiz"
+"id": "maiz",
+"it": "maiz"
 },
 "pos": "noun",
 "w": "corn",
@@ -9109,7 +9759,8 @@
 "m": {
 "es": "correcto; corregir",
 "ja": "正しい; カルテ",
-"id": "benar; memperbaiki"
+"id": "benar; memperbaiki",
+"it": "corretto; correggere"
 },
 "pos": "adjective/verb",
 "w": "correct",
@@ -9123,7 +9774,8 @@
 "m": {
 "es": "sofá",
 "ja": "ソファ",
-"id": "sofa"
+"id": "sofa",
+"it": "divano"
 },
 "pos": "noun",
 "w": "couch",
@@ -9137,7 +9789,8 @@
 "m": {
 "es": "podía, podría",
 "ja": "できました、できました",
-"id": "bisa, bisa saja"
+"id": "bisa, bisa saja",
+"it": "poteva, potrebbe"
 },
 "pos": "modal auxiliary",
 "w": "could",
@@ -9151,7 +9804,8 @@
 "m": {
 "es": "curso; plato (de una comida)",
 "ja": "コース; プラト",
-"id": "kelas; piring (dalam makanan)"
+"id": "kelas; piring (dalam makanan)",
+"it": "corso; piatto (di un pasto)"
 },
 "pos": "noun",
 "w": "course",
@@ -9165,7 +9819,8 @@
 "m": {
 "es": "tapa, cubierta; cubrir",
 "ja": "蓋、カバー；覆う",
-"id": "penutup, tutupan; menutupi"
+"id": "penutup, tutupan; menutupi",
+"it": "tappo, copertura; coprire"
 },
 "pos": "noun/verb",
 "w": "cover",
@@ -9179,7 +9834,8 @@
 "m": {
 "es": "vaca",
 "ja": "牛",
-"id": "sapi"
+"id": "sapi",
+"it": "vacca"
 },
 "pos": "noun",
 "w": "cow",
@@ -9193,7 +9849,8 @@
 "m": {
 "es": "nata; crema",
 "ja": "クリーム",
-"id": "nata; krim"
+"id": "nata; krim",
+"it": "nata; crema"
 },
 "pos": "adjective/noun",
 "w": "cream",
@@ -9207,7 +9864,8 @@
 "m": {
 "es": "cultura",
 "ja": "文化",
-"id": "budaya"
+"id": "budaya",
+"it": "cultura"
 },
 "pos": "noun",
 "w": "culture",
@@ -9221,7 +9879,8 @@
 "m": {
 "es": "taza",
 "ja": "カップ",
-"id": "cangkir"
+"id": "cangkir",
+"it": "tazza"
 },
 "pos": "noun",
 "w": "cup",
@@ -9235,7 +9894,8 @@
 "m": {
 "es": "cortar; corte",
 "ja": "カット; カット",
-"id": "memotong; potongan"
+"id": "memotong; potongan",
+"it": "tagliare; taglio"
 },
 "pos": "noun/verb",
 "w": "cut",
@@ -9249,7 +9909,8 @@
 "m": {
 "es": "mono, adorable",
 "ja": "モンゴル、かわいらしい",
-"id": "baju pendek, adorabel"
+"id": "baju pendek, adorabel",
+"it": "mono, adorabile"
 },
 "pos": "adjective",
 "w": "cute",
@@ -9263,7 +9924,8 @@
 "m": {
 "es": "papi",
 "ja": "パパ",
-"id": "papai"
+"id": "papai",
+"it": "papi"
 },
 "pos": "noun",
 "w": "daddy",
@@ -9277,7 +9939,8 @@
 "m": {
 "es": "oscuro",
 "ja": "暗い",
-"id": "gelap"
+"id": "gelap",
+"it": "scuro"
 },
 "pos": "adjective",
 "w": "dark",
@@ -9291,7 +9954,8 @@
 "m": {
 "es": "querido",
 "ja": "親愛なる",
-"id": "sangat dicintai"
+"id": "sangat dicintai",
+"it": "caro"
 },
 "pos": "adjective/noun",
 "w": "dear",
@@ -9305,7 +9969,8 @@
 "m": {
 "es": "delicioso",
 "ja": "おいしい",
-"id": "lezat"
+"id": "lezat",
+"it": "delizioso"
 },
 "pos": "adjective",
 "w": "delicious",
@@ -9319,7 +9984,8 @@
 "m": {
 "es": "describir",
 "ja": "説明",
-"id": "mendeskripsikan"
+"id": "mendeskripsikan",
+"it": "descrivere"
 },
 "pos": "verb",
 "w": "describe",
@@ -9333,7 +9999,8 @@
 "m": {
 "es": "diseño; diseñar",
 "ja": "デザイン; 設計",
-"id": "desain; merancang"
+"id": "desain; merancang",
+"it": "design; disegnare"
 },
 "pos": "noun/verb",
 "w": "design",
@@ -9347,7 +10014,8 @@
 "m": {
 "es": "diferencia",
 "ja": "違い",
-"id": "perbedaan"
+"id": "perbedaan",
+"it": "differenza"
 },
 "pos": "noun",
 "w": "difference",
@@ -9361,7 +10029,8 @@
 "m": {
 "es": "diferente",
 "ja": "異なる",
-"id": "berbeda"
+"id": "berbeda",
+"it": "diverso"
 },
 "pos": "adjective",
 "w": "different",
@@ -9375,7 +10044,8 @@
 "m": {
 "es": "difícil",
 "ja": "難しい",
-"id": "sulit"
+"id": "sulit",
+"it": "difficile"
 },
 "pos": "adjective",
 "w": "difficult",
@@ -9389,7 +10059,8 @@
 "m": {
 "es": "cavar",
 "ja": "掘る",
-"id": "memborongi"
+"id": "memborongi",
+"it": "cavare"
 },
 "pos": "noun/verb",
 "w": "dig",
@@ -9403,7 +10074,8 @@
 "m": {
 "es": "sucio",
 "ja": "汚い",
-"id": "kotor"
+"id": "kotor",
+"it": "sporco"
 },
 "pos": "adjective",
 "w": "dirty",
@@ -9417,7 +10089,8 @@
 "m": {
 "es": "discutir, hablar de",
 "ja": "議論する、話す",
-"id": "memecah, berbicara tentang"
+"id": "memecah, berbicara tentang",
+"it": "discutere, parlare di"
 },
 "pos": "verb",
 "w": "discuss",
@@ -9431,7 +10104,8 @@
 "m": {
 "es": "plato (comida); plato hondo",
 "ja": "皿；深盤",
-"id": "piring (makanan); piring dalam"
+"id": "piring (makanan); piring dalam",
+"it": "piatto (cibo); piatto profondo"
 },
 "pos": "noun",
 "w": "dish",
@@ -9445,7 +10119,8 @@
 "m": {
 "es": "perro",
 "ja": "犬",
-"id": "anak anjing"
+"id": "anak anjing",
+"it": "cane"
 },
 "pos": "noun",
 "w": "dog",
@@ -9459,7 +10134,8 @@
 "m": {
 "es": "muñeca",
 "ja": "ぬいぐるみ",
-"id": "boneka"
+"id": "boneka",
+"it": "manina"
 },
 "pos": "noun",
 "w": "doll",
@@ -9473,7 +10149,8 @@
 "m": {
 "es": "dólar",
 "ja": "ドル",
-"id": "dolar"
+"id": "dolar",
+"it": "dólar"
 },
 "pos": "noun",
 "w": "dollar",
@@ -9487,7 +10164,8 @@
 "m": {
 "es": "abajo",
 "ja": "下",
-"id": "bawah"
+"id": "bawah",
+"it": "giù"
 },
 "pos": "adjective/adverb/preposition",
 "w": "down",
@@ -9501,7 +10179,8 @@
 "m": {
 "es": "teatro; drama",
 "ja": "ドラマ; 戯曲",
-"id": "teater; drama"
+"id": "teater; drama",
+"it": "teatro; dramma"
 },
 "pos": "noun",
 "w": "drama",
@@ -9515,7 +10194,8 @@
 "m": {
 "es": "dejar caer; gota",
 "ja": "ドロップ; ドロップ",
-"id": "melempar; tetesan"
+"id": "melempar; tetesan",
+"it": "lasciare cadere; goccia"
 },
 "pos": "noun/verb",
 "w": "drop",
@@ -9529,7 +10209,8 @@
 "m": {
 "es": "tambor; batería",
 "ja": "ドラム; バテリア",
-"id": "drum; baterai"
+"id": "drum; baterai",
+"it": "tamburo; batteria"
 },
 "pos": "noun",
 "w": "drum",
@@ -9543,7 +10224,8 @@
 "m": {
 "es": "previsto; que vence",
 "ja": "予定; 期限",
-"id": "diperkirakan; yang habis"
+"id": "diperkirakan; yang habis",
+"it": "previsto; che vence"
 },
 "pos": "adjective",
 "w": "due",
@@ -9556,7 +10238,8 @@
 "word": "DVD",
 "m": {
 "es": "DVD",
-"id": "DVD"
+"id": "DVD",
+"it": "DVD"
 },
 "pos": "noun",
 "w": "DVD",
@@ -9570,7 +10253,8 @@
 "m": {
 "es": "cada",
 "ja": "それぞれ",
-"id": "setiap"
+"id": "setiap",
+"it": "cada"
 },
 "pos": "determiner/pronoun",
 "w": "each",
@@ -9584,7 +10268,8 @@
 "m": {
 "es": "el uno al otro",
 "ja": "一つからもう一つへ",
-"id": "satu ke lainnya"
+"id": "satu ke lainnya",
+"it": "l'uno all'altro"
 },
 "pos": "pronoun",
 "w": "each other",
@@ -9598,7 +10283,8 @@
 "m": {
 "es": "fácil",
 "ja": "簡単",
-"id": "mudah"
+"id": "mudah",
+"it": "facile"
 },
 "pos": "adjective",
 "w": "easy",
@@ -9612,7 +10298,8 @@
 "m": {
 "es": "cualquiera de los dos; tampoco",
 "ja": "どちらか; どちらもなし",
-"id": "mana pun dari dua itu; tidak"
+"id": "mana pun dari dua itu; tidak",
+"it": "qualsiasi dei due; nemmeno"
 },
 "pos": "adverb/conjunction/determiner/pronoun",
 "w": "either",
@@ -9626,7 +10313,8 @@
 "m": {
 "es": "elemental, básico",
 "ja": "基本的, 要素的",
-"id": "elemental, dasar"
+"id": "elemental, dasar",
+"it": "elementare, basico"
 },
 "pos": "adjective",
 "w": "elementary",
@@ -9640,7 +10328,8 @@
 "m": {
 "es": "más; otro",
 "ja": "その他; 他",
-"id": "lebih; lain"
+"id": "lebih; lain",
+"it": "più; altro"
 },
 "pos": "adverb",
 "w": "else",
@@ -9654,7 +10343,8 @@
 "m": {
 "es": "fin, final; terminar",
 "ja": "エンド; 終わる",
-"id": "fin, akhir; selesai"
+"id": "fin, akhir; selesai",
+"it": "fine, finale; terminare"
 },
 "pos": "noun/verb",
 "w": "end",
@@ -9668,7 +10358,8 @@
 "m": {
 "es": "evento, acontecimiento",
 "ja": "イベント、出来事",
-"id": "kejadian, peristiwa"
+"id": "kejadian, peristiwa",
+"it": "evento, avvenimento"
 },
 "pos": "noun",
 "w": "event",
@@ -9682,7 +10373,8 @@
 "m": {
 "es": "todo el mundo",
 "ja": "みんな",
-"id": "semua orang"
+"id": "semua orang",
+"it": "tutto il mondo"
 },
 "pos": "pronoun",
 "w": "everybody",
@@ -9696,7 +10388,8 @@
 "m": {
 "es": "cotidiano",
 "ja": "毎日の",
-"id": "sehari-hari"
+"id": "sehari-hari",
+"it": "quotidiano"
 },
 "pos": "adjective",
 "w": "everyday",
@@ -9710,7 +10403,8 @@
 "m": {
 "es": "todo el mundo",
 "ja": "みんな",
-"id": "semua orang"
+"id": "semua orang",
+"it": "tutto il mondo"
 },
 "pos": "pronoun",
 "w": "everyone",
@@ -9724,7 +10418,8 @@
 "m": {
 "es": "todo",
 "ja": "すべて",
-"id": "semua"
+"id": "semua",
+"it": "tutto"
 },
 "pos": "pronoun",
 "w": "everything",
@@ -9738,7 +10433,8 @@
 "m": {
 "es": "en todas partes",
 "ja": "あちこち",
-"id": "di semua tempat"
+"id": "di semua tempat",
+"it": "in ogni posto"
 },
 "pos": "adverb",
 "w": "everywhere",
@@ -9752,7 +10448,8 @@
 "m": {
 "es": "ejemplo",
 "ja": "例",
-"id": "contoh"
+"id": "contoh",
+"it": "esempio"
 },
 "pos": "noun",
 "w": "example",
@@ -9766,7 +10463,8 @@
 "m": {
 "es": "excelente",
 "ja": "優れた",
-"id": "sangat baik"
+"id": "sangat baik",
+"it": "eccellente"
 },
 "pos": "adjective",
 "w": "excellent",
@@ -9780,7 +10478,8 @@
 "m": {
 "es": "emocionado, ilusionado",
 "ja": "興奮した, 愛着がある",
-"id": "bersemangat, berharap"
+"id": "bersemangat, berharap",
+"it": "emozionato, entusiasta"
 },
 "pos": "adjective",
 "w": "excited",
@@ -9794,7 +10493,8 @@
 "m": {
 "es": "emocionante",
 "ja": "エキシティング",
-"id": "menyenangkan"
+"id": "menyenangkan",
+"it": "emozionante"
 },
 "pos": "adjective",
 "w": "exciting",
@@ -9808,7 +10508,8 @@
 "m": {
 "es": "ejercicio",
 "ja": "練習",
-"id": "latihan"
+"id": "latihan",
+"it": "esercizio"
 },
 "pos": "noun/verb",
 "w": "exercise",
@@ -9822,7 +10523,8 @@
 "m": {
 "es": "justo; feria",
 "ja": "公正; ふair",
-"id": "tepat; pasar"
+"id": "tepat; pasar",
+"it": "giusto; fiera"
 },
 "pos": "adjective/noun",
 "w": "fair",
@@ -9836,7 +10538,8 @@
 "m": {
 "es": "hada",
 "ja": "アダ",
-"id": "peri"
+"id": "peri",
+"it": "fata"
 },
 "pos": "noun",
 "w": "fairy",
@@ -9850,7 +10553,8 @@
 "m": {
 "es": "falso",
 "ja": "偽の",
-"id": "salah"
+"id": "salah",
+"it": "falso"
 },
 "pos": "adjective",
 "w": "false",
@@ -9864,7 +10568,8 @@
 "m": {
 "es": "aficionado, fan; ventilador",
 "ja": "趣味好き、ファン；ファン",
-"id": "penggemar, fan; penghembus, ventilator"
+"id": "penggemar, fan; penghembus, ventilator",
+"it": "appassionato, fan; ventilatore"
 },
 "pos": "noun",
 "w": "fan",
@@ -9878,7 +10583,8 @@
 "m": {
 "es": "granja",
 "ja": "農場",
-"id": "peternakan"
+"id": "peternakan",
+"it": "fattoria"
 },
 "pos": "noun",
 "w": "farm",
@@ -9892,7 +10598,8 @@
 "m": {
 "es": "favorito (EE. UU.: favorite)",
 "ja": "お気に入り (EE. UU.: favorite)",
-"id": "favorit (AS: favorite)"
+"id": "favorit (AS: favorite)",
+"it": "preferito (Stati Uniti: favorite)"
 },
 "pos": "adjective/noun",
 "w": "favourite",
@@ -9907,7 +10614,8 @@
 "m": {
 "es": "dar de comer",
 "ja": "食べる",
-"id": "memberi makan"
+"id": "memberi makan",
+"it": "dare da mangiare"
 },
 "pos": "noun/verb",
 "w": "feed",
@@ -9921,7 +10629,8 @@
 "m": {
 "es": "sentir(se)",
 "ja": "感じる(se)",
-"id": "merasa"
+"id": "merasa",
+"it": "sentirsi"
 },
 "pos": "noun/verb",
 "w": "feel",
@@ -9935,7 +10644,8 @@
 "m": {
 "es": "sentimiento; sensación",
 "ja": "フィーリング; 感覚",
-"id": "perasaan; sensasi"
+"id": "perasaan; sensasi",
+"it": "sentimento; sensazione"
 },
 "pos": "noun",
 "w": "feeling",
@@ -9949,7 +10659,8 @@
 "m": {
 "es": "festival, fiesta",
 "ja": "祭り, フィエスタ",
-"id": "festival, pesta"
+"id": "festival, pesta",
+"it": "festival, festa"
 },
 "pos": "noun",
 "w": "festival",
@@ -9963,7 +10674,8 @@
 "m": {
 "es": "fiebre",
 "ja": "発熱",
-"id": "demam"
+"id": "demam",
+"it": "febbre"
 },
 "pos": "noun",
 "w": "fever",
@@ -9977,7 +10689,8 @@
 "m": {
 "es": "campo",
 "ja": "場",
-"id": "lapangan"
+"id": "lapangan",
+"it": "campo"
 },
 "pos": "noun",
 "w": "field",
@@ -9991,7 +10704,8 @@
 "m": {
 "es": "pelear; pelea",
 "ja": "戦う; 争い",
-"id": "berperang; pertandingan"
+"id": "berperang; pertandingan",
+"it": "combattere; combattimento"
 },
 "pos": "noun/verb",
 "w": "fight",
@@ -10005,7 +10719,8 @@
 "m": {
 "es": "archivo; carpeta",
 "ja": "ファイル；フォルダ",
-"id": "arsip; folder"
+"id": "arsip; folder",
+"it": "file; cartella"
 },
 "pos": "noun/verb",
 "w": "file",
@@ -10019,7 +10734,8 @@
 "m": {
 "es": "llenar; rellenar",
 "ja": "満たす; 製 filling",
-"id": "mengisi; mengisi"
+"id": "mengisi; mengisi",
+"it": "riempire; riempire"
 },
 "pos": "verb",
 "w": "fill",
@@ -10033,7 +10749,8 @@
 "m": {
 "es": "fuego; incendio",
 "ja": "火; 火災",
-"id": "api; kebakaran"
+"id": "api; kebakaran",
+"it": "fuoco; incendio"
 },
 "pos": "noun/verb",
 "w": "fire",
@@ -10047,7 +10764,8 @@
 "m": {
 "es": "pesca",
 "ja": "釣り",
-"id": "menangkap ikan"
+"id": "menangkap ikan",
+"it": "pescare"
 },
 "pos": "noun",
 "w": "fishing",
@@ -10061,7 +10779,8 @@
 "m": {
 "es": "flor",
 "ja": "花",
-"id": "bunga"
+"id": "bunga",
+"it": "fiori"
 },
 "pos": "noun",
 "w": "flower",
@@ -10075,7 +10794,8 @@
 "m": {
 "es": "volar; mosca",
 "ja": "フライ; モスカ",
-"id": "menero; serangga"
+"id": "menero; serangga",
+"it": "volare; mosca"
 },
 "pos": "noun/verb",
 "w": "fly",
@@ -10089,7 +10809,8 @@
 "m": {
 "es": "centrarse; enfoque",
 "ja": "集中；焦点",
-"id": "fokus; berpusat"
+"id": "fokus; berpusat",
+"it": "centrarsi; focus"
 },
 "pos": "noun/verb",
 "w": "focus",
@@ -10103,7 +10824,8 @@
 "m": {
 "es": "siguiente",
 "ja": "次の",
-"id": "selanjutnya"
+"id": "selanjutnya",
+"it": "successivo"
 },
 "pos": "adjective/preposition",
 "w": "following",
@@ -10117,7 +10839,8 @@
 "m": {
 "es": "para; durante",
 "ja": "ため; 期間",
-"id": "untuk; selama"
+"id": "untuk; selama",
+"it": "per; durante"
 },
 "pos": "conjunction/preposition",
 "w": "for",
@@ -10131,7 +10854,8 @@
 "m": {
 "es": "olvidar",
 "ja": "忘れる",
-"id": "melupakan"
+"id": "melupakan",
+"it": "dimenticare"
 },
 "pos": "verb",
 "w": "forget",
@@ -10145,7 +10869,8 @@
 "m": {
 "es": "formulario; forma",
 "ja": "フォーム; 形",
-"id": "formulir; bentuk"
+"id": "formulir; bentuk",
+"it": "formulare; forma"
 },
 "pos": "noun/verb",
 "w": "form",
@@ -10159,7 +10884,8 @@
 "m": {
 "es": "rana",
 "ja": "カエル",
-"id": "katak"
+"id": "katak",
+"it": "rana"
 },
 "pos": "noun",
 "w": "frog",
@@ -10173,7 +10899,8 @@
 "m": {
 "es": "lleno",
 "ja": "満たされた",
-"id": "penuh"
+"id": "penuh",
+"it": "pieno"
 },
 "pos": "adjective",
 "w": "full",
@@ -10187,7 +10914,8 @@
 "m": {
 "es": "divertido; diversión",
 "ja": "楽しい; お遊び",
-"id": "menyenangkan; hiburan"
+"id": "menyenangkan; hiburan",
+"it": "divertente; divertimento"
 },
 "pos": "adjective/noun",
 "w": "fun",
@@ -10201,7 +10929,8 @@
 "m": {
 "es": "fantasma",
 "ja": "幽霊",
-"id": "fantasya"
+"id": "fantasya",
+"it": "fantasma"
 },
 "pos": "noun",
 "w": "ghost",
@@ -10215,7 +10944,8 @@
 "m": {
 "es": "regalo",
 "ja": "ギフト",
-"id": "hadiah"
+"id": "hadiah",
+"it": "regalo"
 },
 "pos": "noun",
 "w": "gift",
@@ -10229,7 +10959,8 @@
 "m": {
 "es": "novia",
 "ja": "恋人",
-"id": "kekasih"
+"id": "kekasih",
+"it": "fidanzata"
 },
 "pos": "noun",
 "w": "girlfriend",
@@ -10243,7 +10974,8 @@
 "m": {
 "es": "contento",
 "ja": "嬉しい",
-"id": "senang"
+"id": "senang",
+"it": "contento"
 },
 "pos": "adjective",
 "w": "glad",
@@ -10257,7 +10989,8 @@
 "m": {
 "es": "vaso; cristal",
 "ja": "ガラス；水晶",
-"id": "vas; kaca"
+"id": "vas; kaca",
+"it": "vaso; vetro"
 },
 "pos": "noun",
 "w": "glass",
@@ -10271,7 +11004,8 @@
 "m": {
 "es": "gol; objetivo",
 "ja": "ゴール；ゴール",
-"id": "gol; target"
+"id": "gol; target",
+"it": "goal; gol"
 },
 "pos": "noun",
 "w": "goal",
@@ -10285,7 +11019,8 @@
 "m": {
 "es": "oro; dorado",
 "ja": "黄金；金色",
-"id": "emas; emas"
+"id": "emas; emas",
+"it": "oro; dorato"
 },
 "pos": "adjective/noun",
 "w": "gold",
@@ -10299,7 +11034,8 @@
 "m": {
 "es": "bueno",
 "ja": "良い",
-"id": "baik"
+"id": "baik",
+"it": "bene"
 },
 "pos": "adjective/noun",
 "w": "good",
@@ -10313,7 +11049,8 @@
 "m": {
 "es": "nota; curso (EE. UU.)",
 "ja": "評価; カース (EE. UU.)",
-"id": "catatan; kursus (Amerika Serikat)"
+"id": "catatan; kursus (Amerika Serikat)",
+"it": "nota; corso (Stati Uniti)"
 },
 "pos": "noun/verb",
 "w": "grade",
@@ -10327,7 +11064,8 @@
 "m": {
 "es": "gramática",
 "ja": "文法",
-"id": "tata bahasa"
+"id": "tata bahasa",
+"it": "grammatica"
 },
 "pos": "noun",
 "w": "grammar",
@@ -10341,7 +11079,8 @@
 "m": {
 "es": "abuela (coloq.)",
 "ja": "祖母 (coloq.)",
-"id": "kakek (kata baku)"
+"id": "kakek (kata baku)",
+"it": "nonna (colloq.)"
 },
 "pos": "noun",
 "w": "grandma",
@@ -10355,7 +11094,8 @@
 "m": {
 "es": "abuelo (coloq.)",
 "ja": "グランドパ",
-"id": "kakek (kata baku)"
+"id": "kakek (kata baku)",
+"it": "nonno (colloq.)"
 },
 "pos": "noun",
 "w": "grandpa",
@@ -10369,7 +11109,8 @@
 "m": {
 "es": "uva",
 "ja": "ウーバ",
-"id": "jeruk"
+"id": "jeruk",
+"it": "uvetta"
 },
 "pos": "noun",
 "w": "grape",
@@ -10383,7 +11124,8 @@
 "m": {
 "es": "hierba, césped",
 "ja": "芝生",
-"id": "tanaman, rumput"
+"id": "tanaman, rumput",
+"it": "erba, prato"
 },
 "pos": "noun",
 "w": "grass",
@@ -10397,7 +11139,8 @@
 "m": {
 "es": "saludar",
 "ja": "挨拶をする",
-"id": "menyapa"
+"id": "menyapa",
+"it": "salutare"
 },
 "pos": "verb",
 "w": "greet",
@@ -10411,7 +11154,8 @@
 "m": {
 "es": "suelo, tierra",
 "ja": "床, 土",
-"id": "lantai, tanah"
+"id": "lantai, tanah",
+"it": "soffitto, terra"
 },
 "pos": "noun/verb",
 "w": "ground",
@@ -10425,7 +11169,8 @@
 "m": {
 "es": "grupo",
 "ja": "グループ",
-"id": "kelompok"
+"id": "kelompok",
+"it": "gruppo"
 },
 "pos": "noun/verb",
 "w": "group",
@@ -10439,7 +11184,8 @@
 "m": {
 "es": "crecer; cultivar",
 "ja": "成長",
-"id": "tumbuh; budidaya"
+"id": "tumbuh; budidaya",
+"it": "crescere; coltivare"
 },
 "pos": "verb",
 "w": "grow",
@@ -10453,7 +11199,8 @@
 "m": {
 "es": "adivinar; suponer",
 "ja": "予想; 猜測",
-"id": "menebak; mengasumsikan"
+"id": "menebak; mengasumsikan",
+"it": "indovinare; supporre"
 },
 "pos": "noun/verb",
 "w": "guess",
@@ -10467,7 +11214,8 @@
 "m": {
 "es": "invitado, huésped",
 "ja": "ゲスト",
-"id": "undangan, tamu"
+"id": "undangan, tamu",
+"it": "ospite, ospite"
 },
 "pos": "noun",
 "w": "guest",
@@ -10481,7 +11229,8 @@
 "m": {
 "es": "tío, chico",
 "ja": "ガイ; おじさん",
-"id": "kakek, anak"
+"id": "kakek, anak",
+"it": "zio, ragazzo"
 },
 "pos": "noun",
 "w": "guy",
@@ -10495,7 +11244,8 @@
 "m": {
 "es": "costumbre, hábito",
 "ja": "ハビット",
-"id": "kebiasaan, kebiasaan"
+"id": "kebiasaan, kebiasaan",
+"it": "costumbre, abitudine"
 },
 "pos": "noun",
 "w": "habit",
@@ -10509,7 +11259,8 @@
 "m": {
 "es": "corte de pelo",
 "ja": "ヘアカット",
-"id": "potong rambut"
+"id": "potong rambut",
+"it": "taglio di capelli"
 },
 "pos": "noun",
 "w": "haircut",
@@ -10523,7 +11274,8 @@
 "m": {
 "es": "vestíbulo; sala",
 "ja": "hall: ホール; ハル",
-"id": "teras; ruang"
+"id": "teras; ruang",
+"it": "soglia; sala"
 },
 "pos": "noun",
 "w": "hall",
@@ -10537,7 +11289,8 @@
 "m": {
 "es": "hamburguesa",
 "ja": "ハンバーガー",
-"id": "burger"
+"id": "burger",
+"it": "hamburger"
 },
 "pos": "noun",
 "w": "hamburger",
@@ -10551,7 +11304,8 @@
 "m": {
 "es": "mano",
 "ja": "手",
-"id": "tangan"
+"id": "tangan",
+"it": "mano"
 },
 "pos": "noun/verb",
 "w": "hand",
@@ -10565,7 +11319,8 @@
 "m": {
 "es": "duro; difícil; mucho (trabajar)",
 "ja": "ハード；難しい；多くの（労働）",
-"id": "sulit; sulit; banyak (bekerja)"
+"id": "sulit; sulit; banyak (bekerja)",
+"it": "duro; difficile; molto (lavorare)"
 },
 "pos": "adjective/adverb",
 "w": "hard",
@@ -10579,7 +11334,8 @@
 "m": {
 "es": "tener que",
 "ja": "持っていかなきゃ",
-"id": "harus"
+"id": "harus",
+"it": "dovere"
 },
 "pos": "modal auxiliary",
 "w": "have to",
@@ -10593,7 +11349,8 @@
 "m": {
 "es": "cabeza",
 "ja": "頭",
-"id": "kepala"
+"id": "kepala",
+"it": "testa"
 },
 "pos": "noun/verb",
 "w": "head",
@@ -10607,7 +11364,8 @@
 "m": {
 "es": "dolor de cabeza",
 "ja": "頭痛",
-"id": "nyeri kepala"
+"id": "nyeri kepala",
+"it": "mal di testa"
 },
 "pos": "noun",
 "w": "headache",
@@ -10621,7 +11379,8 @@
 "m": {
 "es": "salud",
 "ja": "健康",
-"id": "sehat"
+"id": "sehat",
+"it": "salute"
 },
 "pos": "noun",
 "w": "health",
@@ -10635,7 +11394,8 @@
 "m": {
 "es": "sano",
 "ja": "健康",
-"id": "sehat"
+"id": "sehat",
+"it": "sano"
 },
 "pos": "adjective",
 "w": "healthy",
@@ -10649,7 +11409,8 @@
 "m": {
 "es": "oír",
 "ja": "耳をつける",
-"id": "mendengar"
+"id": "mendengar",
+"it": "ascoltare"
 },
 "pos": "verb",
 "w": "hear",
@@ -10663,7 +11424,8 @@
 "m": {
 "es": "corazón",
 "ja": "heart: ハート",
-"id": "jantung"
+"id": "jantung",
+"it": "cuore"
 },
 "pos": "noun",
 "w": "heart",
@@ -10677,7 +11439,8 @@
 "m": {
 "es": "pesado",
 "ja": "重い",
-"id": "berat"
+"id": "berat",
+"it": "pesante"
 },
 "pos": "adjective",
 "w": "heavy",
@@ -10691,7 +11454,8 @@
 "m": {
 "es": "suyo (de ella)",
 "ja": "彼女の",
-"id": "miliknya (dari dia)"
+"id": "miliknya (dari dia)",
+"it": "suo (della)"
 },
 "pos": "pronoun",
 "w": "hers",
@@ -10705,7 +11469,8 @@
 "m": {
 "es": "esconder(se)",
 "ja": "隠す",
-"id": "menyembunyikan (diri)"
+"id": "menyembunyikan (diri)",
+"it": "nascondersi"
 },
 "pos": "verb",
 "w": "hide",
@@ -10719,7 +11484,8 @@
 "m": {
 "es": "alto",
 "ja": "高い",
-"id": "tinggi"
+"id": "tinggi",
+"it": "alto"
 },
 "pos": "adjective/adverb",
 "w": "high",
@@ -10733,7 +11499,8 @@
 "m": {
 "es": "colina",
 "ja": "山",
-"id": "bukit"
+"id": "bukit",
+"it": "collina"
 },
 "pos": "noun",
 "w": "hill",
@@ -10747,7 +11514,8 @@
 "m": {
 "es": "historia",
 "ja": "歴史",
-"id": "sejarah"
+"id": "sejarah",
+"it": "storia"
 },
 "pos": "noun",
 "w": "history",
@@ -10761,7 +11529,8 @@
 "m": {
 "es": "sostener",
 "ja": "保持",
-"id": "mendukung"
+"id": "mendukung",
+"it": "sostenere"
 },
 "pos": "noun/verb",
 "w": "hold",
@@ -10775,7 +11544,8 @@
 "m": {
 "es": "agujero",
 "ja": "穴",
-"id": "sumur"
+"id": "sumur",
+"it": "buco"
 },
 "pos": "noun",
 "w": "hole",
@@ -10789,7 +11559,8 @@
 "m": {
 "es": "ciudad natal",
 "ja": "故郷",
-"id": "kota kelahiran"
+"id": "kota kelahiran",
+"it": "città natale"
 },
 "pos": "noun",
 "w": "hometown",
@@ -10803,7 +11574,8 @@
 "m": {
 "es": "deberes",
 "ja": "homework: 宿題",
-"id": "tugas"
+"id": "tugas",
+"it": "deberes"
 },
 "pos": "noun",
 "w": "homework",
@@ -10817,7 +11589,8 @@
 "m": {
 "es": "darse prisa; prisa",
 "ja": "急ぐ; 早急",
-"id": "berlari cepat; cepat"
+"id": "berlari cepat; cepat",
+"it": "darsi da fare; fretta"
 },
 "pos": "noun/verb",
 "w": "hurry",
@@ -10831,7 +11604,8 @@
 "m": {
 "es": "doler; hacer daño; herido",
 "ja": "傷つける; けがをする; 身体を傷つける",
-"id": "merasa sakit; menyebabkan kerusakan; terluka"
+"id": "merasa sakit; menyebabkan kerusakan; terluka",
+"it": "dolere; causare danno; ferito"
 },
 "pos": "adjective/verb",
 "w": "hurt",
@@ -10845,7 +11619,8 @@
 "m": {
 "es": "hielo",
 "ja": "氷",
-"id": "es"
+"id": "es",
+"it": "ghiaccio"
 },
 "pos": "noun",
 "w": "ice",
@@ -10859,7 +11634,8 @@
 "m": {
 "es": "helado",
 "ja": "アイスクリーム",
-"id": "es krim"
+"id": "es krim",
+"it": "gelato"
 },
 "pos": "noun",
 "w": "ice cream",
@@ -10873,7 +11649,8 @@
 "m": {
 "es": "ideal",
 "ja": "理想",
-"id": "ideals"
+"id": "ideals",
+"it": "ideale"
 },
 "pos": "adjective",
 "w": "ideal",
@@ -10887,7 +11664,8 @@
 "m": {
 "es": "si",
 "ja": "もし",
-"id": "ya"
+"id": "ya",
+"it": "sì"
 },
 "pos": "conjunction",
 "w": "if",
@@ -10901,7 +11679,8 @@
 "m": {
 "es": "imaginar",
 "ja": "想像",
-"id": "mimpi"
+"id": "mimpi",
+"it": "immaginare"
 },
 "pos": "verb",
 "w": "imagine",
@@ -10915,7 +11694,8 @@
 "m": {
 "es": "importante",
 "ja": "重要な",
-"id": "penting"
+"id": "penting",
+"it": "importante"
 },
 "pos": "adjective",
 "w": "important",
@@ -10929,7 +11709,8 @@
 "m": {
 "es": "información",
 "ja": "情報",
-"id": "informasi"
+"id": "informasi",
+"it": "informazione"
 },
 "pos": "noun",
 "w": "information",
@@ -10943,7 +11724,8 @@
 "m": {
 "es": "interesado",
 "ja": "interested: 興味がある",
-"id": "tertarik"
+"id": "tertarik",
+"it": "interessato"
 },
 "pos": "adjective",
 "w": "interested",
@@ -10957,7 +11739,8 @@
 "m": {
 "es": "interesante",
 "ja": "面白い",
-"id": "menarik"
+"id": "menarik",
+"it": "interessante"
 },
 "pos": "adjective",
 "w": "interesting",
@@ -10971,7 +11754,8 @@
 "m": {
 "es": "Internet",
 "ja": "インターネット",
-"id": "Internet"
+"id": "Internet",
+"it": "Internet"
 },
 "pos": "noun",
 "w": "Internet",
@@ -10985,7 +11769,8 @@
 "m": {
 "es": "entrevista",
 "ja": "インタビュー",
-"id": "wawancara"
+"id": "wawancara",
+"it": "intervista"
 },
 "pos": "noun/verb",
 "w": "interview",
@@ -10999,7 +11784,8 @@
 "m": {
 "es": "entrevistador",
 "ja": "インタビュー担当者",
-"id": "wawancuai"
+"id": "wawancuai",
+"it": "interrogatorio"
 },
 "pos": "noun",
 "w": "interviewer",
@@ -11013,7 +11799,8 @@
 "m": {
 "es": "en, dentro de (movimiento)",
 "ja": "中に、内部に（移動）",
-"id": "dalam, di dalam (pergerakan)"
+"id": "dalam, di dalam (pergerakan)",
+"it": "in, dentro (movimento)"
 },
 "pos": "preposition",
 "w": "into",
@@ -11027,7 +11814,8 @@
 "m": {
 "es": "presentar",
 "ja": "紹介する",
-"id": "menghadirkan"
+"id": "menghadirkan",
+"it": "presentare"
 },
 "pos": "verb",
 "w": "introduce",
@@ -11041,7 +11829,8 @@
 "m": {
 "es": "isla",
 "ja": "島",
-"id": "kota"
+"id": "kota",
+"it": "isola"
 },
 "pos": "noun",
 "w": "island",
@@ -11055,7 +11844,8 @@
 "m": {
 "es": "artículo, elemento",
 "ja": "項目、要素",
-"id": "barang, elemen"
+"id": "barang, elemen",
+"it": "articolo, elemento"
 },
 "pos": "noun",
 "w": "item",
@@ -11069,7 +11859,8 @@
 "m": {
 "es": "avión a reacción",
 "ja": "ジェット",
-"id": "pesawat terbang reaksi"
+"id": "pesawat terbang reaksi",
+"it": "aereo a reazione"
 },
 "pos": "noun",
 "w": "jet",
@@ -11083,7 +11874,8 @@
 "m": {
 "es": "joyas (EE. UU.: jewelry)",
 "ja": "jewellery: ジョヤリー (EE. UU.: jewelry)",
-"id": "perhiasan (EE. UU.: jewelry)"
+"id": "perhiasan (EE. UU.: jewelry)",
+"it": "gioielli (EE. UU.: jewelry)"
 },
 "pos": "noun",
 "w": "jewellery",
@@ -11098,7 +11890,8 @@
 "m": {
 "es": "unirse a",
 "ja": "参加する",
-"id": "menggabungkan diri dengan"
+"id": "menggabungkan diri dengan",
+"it": "unirsi a"
 },
 "pos": "verb",
 "w": "join",
@@ -11112,7 +11905,8 @@
 "m": {
 "es": "juez; juzgar",
 "ja": "裁判官; 裁きを下す",
-"id": "pengadil; menghukum"
+"id": "pengadil; menghukum",
+"it": "giudice; giudicare"
 },
 "pos": "noun/verb",
 "w": "judge",
@@ -11126,7 +11920,8 @@
 "m": {
 "es": "solo; justo; acabar de",
 "ja": "ただ；正しく；ちょうど終わり",
-"id": "hanya; tepat; selesai"
+"id": "hanya; tepat; selesai",
+"it": "solo; giusto; appena"
 },
 "pos": "adverb",
 "w": "just",
@@ -11140,7 +11935,8 @@
 "m": {
 "es": "guardar; seguir; mantener",
 "ja": "保管する；続ける；維持する",
-"id": "menyimpan; melanjutkan; mempertahankan"
+"id": "menyimpan; melanjutkan; mempertahankan",
+"it": "salvare; seguire; mantenere"
 },
 "pos": "verb",
 "w": "keep",
@@ -11154,7 +11950,8 @@
 "m": {
 "es": "dar una patada",
 "ja": "キックする",
-"id": "menendang"
+"id": "menendang",
+"it": "dare un calcio"
 },
 "pos": "noun/verb",
 "w": "kick",
@@ -11168,7 +11965,8 @@
 "m": {
 "es": "niño, crío",
 "ja": "子ども",
-"id": "anak, bayi"
+"id": "anak, bayi",
+"it": "bambino, piccolo"
 },
 "pos": "noun/verb",
 "w": "kid",
@@ -11182,7 +11980,8 @@
 "m": {
 "es": "matar",
 "ja": "殺す",
-"id": "bunuh"
+"id": "bunuh",
+"it": "morrere"
 },
 "pos": "verb",
 "w": "kill",
@@ -11196,7 +11995,8 @@
 "m": {
 "es": "rey",
 "ja": "王",
-"id": "raja"
+"id": "raja",
+"it": "re"
 },
 "pos": "noun",
 "w": "king",
@@ -11210,7 +12010,8 @@
 "m": {
 "es": "beso; besar",
 "ja": "キス",
-"id": "ciuman; besar"
+"id": "ciuman; besar",
+"it": "bacio; bacare"
 },
 "pos": "noun/verb",
 "w": "kiss",
@@ -11224,7 +12025,8 @@
 "m": {
 "es": "cometa",
 "ja": "kite: コメタ",
-"id": "balon"
+"id": "balon",
+"it": "cometa"
 },
 "pos": "noun",
 "w": "kite",
@@ -11238,7 +12040,8 @@
 "m": {
 "es": "rodilla",
 "ja": "膝",
-"id": "kembaran"
+"id": "kembaran",
+"it": "ginocchio"
 },
 "pos": "noun",
 "w": "knee",
@@ -11252,7 +12055,8 @@
 "m": {
 "es": "cuchillo",
 "ja": "ナイフ",
-"id": "pisau"
+"id": "pisau",
+"it": "coltello"
 },
 "pos": "noun",
 "w": "knife",
@@ -11266,7 +12070,8 @@
 "m": {
 "es": "saber; conocer",
 "ja": "知る；知っている",
-"id": "tahu; mengenal"
+"id": "tahu; mengenal",
+"it": "sapere; conoscere"
 },
 "pos": "verb",
 "w": "know",
@@ -11280,7 +12085,8 @@
 "m": {
 "es": "señora",
 "ja": "おばあさん",
-"id": "pembantu"
+"id": "pembantu",
+"it": "donna"
 },
 "pos": "noun",
 "w": "lady",
@@ -11294,7 +12100,8 @@
 "m": {
 "es": "grande",
 "ja": "大きい",
-"id": "besar"
+"id": "besar",
+"it": "grande"
 },
 "pos": "adjective",
 "w": "large",
@@ -11308,7 +12115,8 @@
 "m": {
 "es": "líder",
 "ja": "リーダー",
-"id": "pemimpin"
+"id": "pemimpin",
+"it": "leader"
 },
 "pos": "noun",
 "w": "leader",
@@ -11322,7 +12130,8 @@
 "m": {
 "es": "hoja (pl. leaves)",
 "ja": "葉 (複数: 葉)",
-"id": "daun (banyak daun)"
+"id": "daun (banyak daun)",
+"it": "foglia (pl. foglie)"
 },
 "pos": "noun",
 "w": "leaf",
@@ -11336,7 +12145,8 @@
 "m": {
 "es": "pierna",
 "ja": "足",
-"id": "kaki"
+"id": "kaki",
+"it": "gamba"
 },
 "pos": "noun",
 "w": "leg",
@@ -11350,7 +12160,8 @@
 "m": {
 "es": "lección, clase",
 "ja": "レッスン",
-"id": "pelajaran, kelas"
+"id": "pelajaran, kelas",
+"it": "lezione, classe"
 },
 "pos": "noun",
 "w": "lesson",
@@ -11364,7 +12175,8 @@
 "m": {
 "es": "carta; letra",
 "ja": "letter: カート; レタ",
-"id": "surat; huruf"
+"id": "surat; huruf",
+"it": "lettera; carta"
 },
 "pos": "noun",
 "w": "letter",
@@ -11378,7 +12190,8 @@
 "m": {
 "es": "vida",
 "ja": "人生",
-"id": "kehidupan"
+"id": "kehidupan",
+"it": "vita"
 },
 "pos": "noun",
 "w": "life",
@@ -11392,7 +12205,8 @@
 "m": {
 "es": "luz; ligero; claro",
 "ja": "光; 軽い; 明るい",
-"id": "cahaya; ringan; terang"
+"id": "cahaya; ringan; terang",
+"it": "luce; leggero; chiaro"
 },
 "pos": "adjective/noun/verb",
 "w": "light",
@@ -11406,7 +12220,8 @@
 "m": {
 "es": "lirio",
 "ja": "リリオ",
-"id": "bunga lili"
+"id": "bunga lili",
+"it": "lirio"
 },
 "pos": "noun",
 "w": "lily",
@@ -11420,7 +12235,8 @@
 "m": {
 "es": "línea; cola",
 "ja": "線; 階段",
-"id": "baris; antrian"
+"id": "baris; antrian",
+"it": "linea; coda"
 },
 "pos": "noun/verb",
 "w": "line",
@@ -11434,7 +12250,8 @@
 "m": {
 "es": "león",
 "ja": "ライオン",
-"id": "lion"
+"id": "lion",
+"it": "leone"
 },
 "pos": "noun",
 "w": "lion",
@@ -11448,7 +12265,8 @@
 "m": {
 "es": "lista",
 "ja": "リスト",
-"id": "siap"
+"id": "siap",
+"it": "elenco"
 },
 "pos": "noun/verb",
 "w": "list",
@@ -11462,7 +12280,8 @@
 "m": {
 "es": "pequeño; poco",
 "ja": "小さい; 少し",
-"id": "kecil; sedikit"
+"id": "kecil; sedikit",
+"it": "piccolo; poco"
 },
 "pos": "adjective/adverb/determiner/pronoun",
 "w": "little",
@@ -11476,7 +12295,8 @@
 "m": {
 "es": "vivo; forma de ganarse la vida",
 "ja": "生きる；生活",
-"id": "hidup; cara memperoleh penghasilan"
+"id": "hidup; cara memperoleh penghasilan",
+"it": "vivo; modo di guadagnarsi da vivere"
 },
 "pos": "adjective/noun",
 "w": "living",
@@ -11490,7 +12310,8 @@
 "m": {
 "es": "solo, solitario",
 "ja": "孤独",
-"id": "sendiri, sendirian"
+"id": "sendiri, sendirian",
+"it": "solo, solitario"
 },
 "pos": "adjective",
 "w": "lonely",
@@ -11504,7 +12325,8 @@
 "m": {
 "es": "(a lot) mucho",
 "ja": "lot: (a lot) たくさん",
-"id": "(banyak) banyak"
+"id": "(banyak) banyak",
+"it": "(tanto) molto"
 },
 "pos": "adverb/noun/pronoun",
 "w": "lot",
@@ -11518,7 +12340,8 @@
 "m": {
 "es": "encantador, precioso",
 "ja": "素晴らしい、美しい",
-"id": "menarik, indah"
+"id": "menarik, indah",
+"it": "incantevole, prezioso"
 },
 "pos": "adjective",
 "w": "lovely",
@@ -11532,7 +12355,8 @@
 "m": {
 "es": "suerte",
 "ja": "運",
-"id": "keberuntungan"
+"id": "keberuntungan",
+"it": "fortuna"
 },
 "pos": "noun",
 "w": "luck",
@@ -11546,7 +12370,8 @@
 "m": {
 "es": "afortunado",
 "ja": "運が良い",
-"id": "beruntung"
+"id": "beruntung",
+"it": "fortunato"
 },
 "pos": "adjective",
 "w": "lucky",
@@ -11560,7 +12385,8 @@
 "m": {
 "es": "máquina",
 "ja": "マシン",
-"id": "mesin"
+"id": "mesin",
+"it": "macchina"
 },
 "pos": "noun",
 "w": "machine",
@@ -11574,7 +12400,8 @@
 "m": {
 "es": "revista",
 "ja": "雑誌",
-"id": "magazin"
+"id": "magazin",
+"it": "rivista"
 },
 "pos": "noun",
 "w": "magazine",
@@ -11588,7 +12415,8 @@
 "m": {
 "es": "correo",
 "ja": "メール",
-"id": "surat"
+"id": "surat",
+"it": "corrispondenza"
 },
 "pos": "noun/verb",
 "w": "mail",
@@ -11602,7 +12430,8 @@
 "m": {
 "es": "partido; cerilla",
 "ja": "試合; 火縄",
-"id": "pertandingan; cerutu"
+"id": "pertandingan; cerutu",
+"it": "partito; ceretta"
 },
 "pos": "noun/verb",
 "w": "match",
@@ -11616,7 +12445,8 @@
 "m": {
 "es": "matemáticas (EE. UU.: math)",
 "ja": "数学",
-"id": "matematika (EE. UU.: math)"
+"id": "matematika (EE. UU.: math)",
+"it": "matematica (EE. UU.: math)"
 },
 "pos": "noun",
 "w": "maths",
@@ -11631,7 +12461,8 @@
 "m": {
 "es": "importar; asunto",
 "ja": "問題",
-"id": "penting; masalah"
+"id": "penting; masalah",
+"it": "importare; affare"
 },
 "pos": "noun/verb",
 "w": "matter",
@@ -11645,7 +12476,8 @@
 "m": {
 "es": "quizás",
 "ja": "maybe: おそらく",
-"id": "mungkin"
+"id": "mungkin",
+"it": "forse"
 },
 "pos": "adverb",
 "w": "maybe",
@@ -11659,7 +12491,8 @@
 "m": {
 "es": "comida (cada una del día)",
 "ja": "食事 (それぞれの日)",
-"id": "makanan (setiap hari)"
+"id": "makanan (setiap hari)",
+"it": "cibo (ciascuno del giorno)"
 },
 "pos": "noun",
 "w": "meal",
@@ -11673,7 +12506,8 @@
 "m": {
 "es": "significar; tacaño, malo",
 "ja": "意味する; こじらせた; 悪い",
-"id": "berarti; kikir, buruk"
+"id": "berarti; kikir, buruk",
+"it": "significare; risparmiatore, cattivo"
 },
 "pos": "adjective/noun/verb",
 "w": "mean",
@@ -11687,7 +12521,8 @@
 "m": {
 "es": "medicina",
 "ja": "薬",
-"id": "obat"
+"id": "obat",
+"it": "medicina"
 },
 "pos": "noun",
 "w": "medicine",
@@ -11701,7 +12536,8 @@
 "m": {
 "es": "reunión",
 "ja": "会議",
-"id": "pertemuan"
+"id": "pertemuan",
+"it": "riunione"
 },
 "pos": "noun",
 "w": "meeting",
@@ -11715,7 +12551,8 @@
 "m": {
 "es": "memoria; recuerdo",
 "ja": "記憶；思い出",
-"id": "memori; kenangan"
+"id": "memori; kenangan",
+"it": "memoria; ricordo"
 },
 "pos": "noun",
 "w": "memory",
@@ -11729,7 +12566,8 @@
 "m": {
 "es": "alegre (Merry Christmas)",
 "ja": "幸せな",
-"id": "alegre (Selamat Natal)"
+"id": "alegre (Selamat Natal)",
+"it": "alegre (Buon Natale)"
 },
 "pos": "adjective",
 "w": "merry",
@@ -11743,7 +12581,8 @@
 "m": {
 "es": "mensaje",
 "ja": "メッセージ",
-"id": "pesan"
+"id": "pesan",
+"it": "messaggio"
 },
 "pos": "noun",
 "w": "message",
@@ -11757,7 +12596,8 @@
 "m": {
 "es": "medio, centro",
 "ja": "中間、中心",
-"id": "tengah, pusat"
+"id": "tengah, pusat",
+"it": "medio, centro"
 },
 "pos": "adjective/noun",
 "w": "middle",
@@ -11771,7 +12611,8 @@
 "m": {
 "es": "mente; importar",
 "ja": "心",
-"id": "otak; penting"
+"id": "otak; penting",
+"it": "mente; importare"
 },
 "pos": "noun/verb",
 "w": "mind",
@@ -11785,7 +12626,8 @@
 "m": {
 "es": "mío",
 "ja": "mine: もの",
-"id": "milikku"
+"id": "milikku",
+"it": "mio"
 },
 "pos": "noun/pronoun",
 "w": "mine",
@@ -11799,7 +12641,8 @@
 "m": {
 "es": "móvil",
 "ja": "携帯電話",
-"id": "ponsel"
+"id": "ponsel",
+"it": "telefono"
 },
 "pos": "adjective/noun",
 "w": "mobile",
@@ -11813,7 +12656,8 @@
 "m": {
 "es": "teléfono móvil",
 "ja": "携帯電話",
-"id": "ponsel"
+"id": "ponsel",
+"it": "telefono cellulare"
 },
 "pos": "noun",
 "w": "mobile phone",
@@ -11827,7 +12671,8 @@
 "m": {
 "es": "mono",
 "ja": "モンキー",
-"id": "monyet"
+"id": "monyet",
+"it": "mono"
 },
 "pos": "noun",
 "w": "monkey",
@@ -11841,7 +12686,8 @@
 "m": {
 "es": "luna",
 "ja": "月",
-"id": "bulan"
+"id": "bulan",
+"it": "luna"
 },
 "pos": "noun",
 "w": "moon",
@@ -11855,7 +12701,8 @@
 "m": {
 "es": "más",
 "ja": "多い",
-"id": "lebih"
+"id": "lebih",
+"it": "più"
 },
 "pos": "adverb/determiner/pronoun",
 "w": "more",
@@ -11869,7 +12716,8 @@
 "m": {
 "es": "lo más; la mayoría",
 "ja": "最も；多数",
-"id": "yang paling; sebagian besar"
+"id": "yang paling; sebagian besar",
+"it": "il più; la maggior parte"
 },
 "pos": "adverb/determiner/pronoun",
 "w": "most",
@@ -11883,7 +12731,8 @@
 "m": {
 "es": "montaña",
 "ja": "山",
-"id": "gunung"
+"id": "gunung",
+"it": "montagna"
 },
 "pos": "noun",
 "w": "mountain",
@@ -11897,7 +12746,8 @@
 "m": {
 "es": "ratón (pl. mice)",
 "ja": "ネズミ（複数形：mice）",
-"id": "mice (banyak)"
+"id": "mice (banyak)",
+"it": "topo (pl. topi)"
 },
 "pos": "noun",
 "w": "mouse",
@@ -11911,7 +12761,8 @@
 "m": {
 "es": "moverse; mudarse",
 "ja": "移動",
-"id": "berpindah; pindah tempat"
+"id": "berpindah; pindah tempat",
+"it": "muoversi; traslocare"
 },
 "pos": "noun/verb",
 "w": "move",
@@ -11924,7 +12775,8 @@
 "word": "mummy",
 "m": {
 "es": "mami (EE. UU.: mommy)",
-"ja": "mummy: マミ (EE. UU.: mommy)"
+"ja": "mummy: マミ (EE. UU.: mommy)",
+"it": "mamma (EE. UU.: mommy)"
 },
 "pos": "noun",
 "w": "mummy",
@@ -11939,7 +12791,8 @@
 "m": {
 "es": "músico",
 "ja": "音楽家",
-"id": "musisi"
+"id": "musisi",
+"it": "musicista"
 },
 "pos": "noun",
 "w": "musician",
@@ -11953,7 +12806,8 @@
 "m": {
 "es": "deber, tener que",
 "ja": "べき; なければならない",
-"id": "harus, harus"
+"id": "harus, harus",
+"it": "dovere, dover"
 },
 "pos": "modal auxiliary",
 "w": "must",
@@ -11967,7 +12821,8 @@
 "m": {
 "es": "cuello",
 "ja": "首",
-"id": "leher"
+"id": "leher",
+"it": "collo"
 },
 "pos": "noun",
 "w": "neck",
@@ -11981,7 +12836,8 @@
 "m": {
 "es": "vecino (EE. UU.: neighbor)",
 "ja": "隣人（アメリカ英語：neighbor）",
-"id": "tetangga (EE. UU.: neighbor)"
+"id": "tetangga (EE. UU.: neighbor)",
+"it": "vicino (EE. UU.: vicino)"
 },
 "pos": "noun",
 "w": "neighbour",
@@ -11996,7 +12852,8 @@
 "m": {
 "es": "nuevo",
 "ja": "新しい",
-"id": "baru"
+"id": "baru",
+"it": "nuovo"
 },
 "pos": "adjective",
 "w": "new",
@@ -12010,7 +12867,8 @@
 "m": {
 "es": "noticias",
 "ja": "ニュース",
-"id": "berita"
+"id": "berita",
+"it": "notizie"
 },
 "pos": "noun",
 "w": "news",
@@ -12024,7 +12882,8 @@
 "m": {
 "es": "periódico",
 "ja": "新聞",
-"id": "surat kabar"
+"id": "surat kabar",
+"it": "periodico"
 },
 "pos": "noun",
 "w": "newspaper",
@@ -12038,7 +12897,8 @@
 "m": {
 "es": "no",
 "ja": "いいえ",
-"id": "tidak"
+"id": "tidak",
+"it": "no"
 },
 "pos": "adverb",
 "w": "not",
@@ -12052,7 +12912,8 @@
 "m": {
 "es": "nota, apunte",
 "ja": "ノート",
-"id": "catatan, catatan"
+"id": "catatan, catatan",
+"it": "nota, appunto"
 },
 "pos": "noun/verb",
 "w": "note",
@@ -12066,7 +12927,8 @@
 "m": {
 "es": "nada",
 "ja": "nothing: 何も",
-"id": "tidak ada"
+"id": "tidak ada",
+"it": "niente"
 },
 "pos": "pronoun",
 "w": "nothing",
@@ -12080,7 +12942,8 @@
 "m": {
 "es": "de",
 "ja": "の",
-"id": "dari"
+"id": "dari",
+"it": "di"
 },
 "pos": "preposition",
 "w": "of",
@@ -12094,7 +12957,8 @@
 "m": {
 "es": "apagado; fuera",
 "ja": "オフ; 外",
-"id": "mati; keluar"
+"id": "mati; keluar",
+"it": "spento; fuori"
 },
 "pos": "adjective/adverb/preposition",
 "w": "off",
@@ -12108,7 +12972,8 @@
 "m": {
 "es": "Juegos Olímpicos",
 "ja": "オリンピック",
-"id": "Olimpiade"
+"id": "Olimpiade",
+"it": "Olimpiadi"
 },
 "pos": "noun",
 "w": "Olympics",
@@ -12122,7 +12987,8 @@
 "m": {
 "es": "solo; único",
 "ja": "一人；唯一",
-"id": "sendiri; satu-satunya"
+"id": "sendiri; satu-satunya",
+"it": "solo; unico"
 },
 "pos": "adjective/adverb",
 "w": "only",
@@ -12136,7 +13002,8 @@
 "m": {
 "es": "ópera",
 "ja": "オペラ",
-"id": "operá"
+"id": "operá",
+"it": "opera"
 },
 "pos": "noun",
 "w": "opera",
@@ -12150,7 +13017,8 @@
 "m": {
 "es": "o",
 "ja": "または",
-"id": "atau"
+"id": "atau",
+"it": "o"
 },
 "pos": "conjunction",
 "w": "or",
@@ -12164,7 +13032,8 @@
 "m": {
 "es": "pedido; orden; pedir",
 "ja": "注文; 順序; 言う",
-"id": "pemesanan; pesanan; meminta"
+"id": "pemesanan; pesanan; meminta",
+"it": "ordine; ordine; chiedere"
 },
 "pos": "noun/verb",
 "w": "order",
@@ -12178,7 +13047,8 @@
 "m": {
 "es": "otro",
 "ja": "その他",
-"id": "lain"
+"id": "lain",
+"it": "un altro"
 },
 "pos": "determiner/pronoun",
 "w": "other",
@@ -12192,7 +13062,8 @@
 "m": {
 "es": "nuestro (el nuestro)",
 "ja": "私たちの",
-"id": "our (our)"
+"id": "our (our)",
+"it": "nostro (il nostro)"
 },
 "pos": "pronoun",
 "w": "ours",
@@ -12206,7 +13077,8 @@
 "m": {
 "es": "fuera",
 "ja": "out: 外",
-"id": "luar"
+"id": "luar",
+"it": "fuori"
 },
 "pos": "adverb",
 "w": "out",
@@ -12220,7 +13092,8 @@
 "m": {
 "es": "encima; terminado",
 "ja": "上; 終わった",
-"id": "di atas; selesai"
+"id": "di atas; selesai",
+"it": "sopra; finito"
 },
 "pos": "adverb/preposition",
 "w": "over",
@@ -12234,7 +13107,8 @@
 "m": {
 "es": "propio; poseer",
 "ja": "自分の",
-"id": "sendiri; memiliki"
+"id": "sendiri; memiliki",
+"it": "proprio; possedere"
 },
 "pos": "adjective/pronoun/verb",
 "w": "own",
@@ -12248,7 +13122,8 @@
 "m": {
 "es": "dueño",
 "ja": "所有者",
-"id": "pemilik"
+"id": "pemilik",
+"it": "proprietario"
 },
 "pos": "noun",
 "w": "owner",
@@ -12262,7 +13137,8 @@
 "m": {
 "es": "de la tarde/noche (p.m.)",
 "ja": "午後／夜 (p.m.)",
-"id": "pada siang hari/malam (setelah jam 12)"
+"id": "pada siang hari/malam (setelah jam 12)",
+"it": "dalla sera/sera (p.m.)"
 },
 "pos": "adverb",
 "w": "p.m.",
@@ -12276,7 +13152,8 @@
 "m": {
 "es": "página",
 "ja": "ページ",
-"id": "halaman"
+"id": "halaman",
+"it": "pagina"
 },
 "pos": "noun",
 "w": "page",
@@ -12290,7 +13167,8 @@
 "m": {
 "es": "pintura; pintar",
 "ja": "塗る；塗り",
-"id": "cat; mencat"
+"id": "cat; mencat",
+"it": "pittura; pittare"
 },
 "pos": "noun/verb",
 "w": "paint",
@@ -12304,7 +13182,8 @@
 "m": {
 "es": "cuadro, pintura",
 "ja": "絵画",
-"id": "gambar, lukisan"
+"id": "gambar, lukisan",
+"it": "quadro, pittura"
 },
 "pos": "noun",
 "w": "painting",
@@ -12318,7 +13197,8 @@
 "m": {
 "es": "par",
 "ja": "パール",
-"id": "par"
+"id": "par",
+"it": "par"
 },
 "pos": "noun",
 "w": "pair",
@@ -12332,7 +13212,8 @@
 "m": {
 "es": "palacio",
 "ja": "パレス",
-"id": "palembang"
+"id": "palembang",
+"it": "palazzo"
 },
 "pos": "noun",
 "w": "palace",
@@ -12346,7 +13227,8 @@
 "m": {
 "es": "pantalones (EE. UU.); calzoncillos (RU)",
 "ja": "pants: パンツ (EE. UU.); カルゾンチロ (RU)",
-"id": "celana (EE. UU.); celana dalam (RU)"
+"id": "celana (EE. UU.); celana dalam (RU)",
+"it": "pantaloncini (EE. UU.); calzoncini (RU)"
 },
 "pos": "noun",
 "w": "pants",
@@ -12360,7 +13242,8 @@
 "m": {
 "es": "papel",
 "ja": "紙",
-"id": "kertas"
+"id": "kertas",
+"it": "papel"
 },
 "pos": "noun",
 "w": "paper",
@@ -12374,7 +13257,8 @@
 "m": {
 "es": "párrafo",
 "ja": "段落",
-"id": "paragraf"
+"id": "paragraf",
+"it": "paragrafo"
 },
 "pos": "noun",
 "w": "paragraph",
@@ -12388,7 +13272,8 @@
 "m": {
 "es": "perdón (¿cómo?)",
 "ja": "許す（どうして？）",
-"id": "maaf (bagaimana?)"
+"id": "maaf (bagaimana?)",
+"it": "scusa (come?)"
 },
 "pos": "noun/verb",
 "w": "pardon",
@@ -12402,7 +13287,8 @@
 "m": {
 "es": "pareja; socio",
 "ja": "パートナー; パートナー",
-"id": "pasangan; mitra"
+"id": "pasangan; mitra",
+"it": "coppia; socio"
 },
 "pos": "noun",
 "w": "partner",
@@ -12416,7 +13302,8 @@
 "m": {
 "es": "paz",
 "ja": "平和",
-"id": "damai"
+"id": "damai",
+"it": "pace"
 },
 "pos": "noun",
 "w": "peace",
@@ -12430,7 +13317,8 @@
 "m": {
 "es": "período",
 "ja": "期間",
-"id": "periode"
+"id": "periode",
+"it": "periodo"
 },
 "pos": "noun",
 "w": "period",
@@ -12444,7 +13332,8 @@
 "m": {
 "es": "persona",
 "ja": "人物",
-"id": "orang"
+"id": "orang",
+"it": "persona"
 },
 "pos": "noun",
 "w": "person",
@@ -12458,7 +13347,8 @@
 "m": {
 "es": "personal",
 "ja": "個人の",
-"id": "pribadi"
+"id": "pribadi",
+"it": "personale"
 },
 "pos": "adjective",
 "w": "personal",
@@ -12472,7 +13362,8 @@
 "m": {
 "es": "mascota",
 "ja": "ペット",
-"id": "hewan peliharaan"
+"id": "hewan peliharaan",
+"it": "mascota"
 },
 "pos": "noun",
 "w": "pet",
@@ -12486,7 +13377,8 @@
 "m": {
 "es": "escoger; recoger",
 "ja": "pick: 選ぶ; 取る",
-"id": "memilih; mengumpulkan"
+"id": "memilih; mengumpulkan",
+"it": "scelgo; raccolgo"
 },
 "pos": "noun/verb",
 "w": "pick",
@@ -12500,7 +13392,8 @@
 "m": {
 "es": "picnic",
 "ja": "ピクニック",
-"id": "piknik"
+"id": "piknik",
+"it": "picnic"
 },
 "pos": "noun",
 "w": "picnic",
@@ -12514,7 +13407,8 @@
 "m": {
 "es": "trozo, pieza",
 "ja": "断片",
-"id": "potongan, bagian"
+"id": "potongan, bagian",
+"it": "tratto, pezzo"
 },
 "pos": "noun",
 "w": "piece",
@@ -12528,7 +13422,8 @@
 "m": {
 "es": "cerdo",
 "ja": "豚",
-"id": "babang"
+"id": "babang",
+"it": "maiale"
 },
 "pos": "noun",
 "w": "pig",
@@ -12542,7 +13437,8 @@
 "m": {
 "es": "pizza",
 "ja": "ピザ",
-"id": "pizza"
+"id": "pizza",
+"it": "pizza"
 },
 "pos": "noun",
 "w": "pizza",
@@ -12556,7 +13452,8 @@
 "m": {
 "es": "lugar",
 "ja": "場所",
-"id": "tempat"
+"id": "tempat",
+"it": "luogo"
 },
 "pos": "noun/verb",
 "w": "place",
@@ -12570,7 +13467,8 @@
 "m": {
 "es": "avión",
 "ja": "飛行機",
-"id": "pesawat"
+"id": "pesawat",
+"it": "aereo"
 },
 "pos": "noun",
 "w": "plane",
@@ -12585,7 +13483,8 @@
 "m": {
 "es": "avión",
 "ja": "飛行機",
-"id": "pesawat"
+"id": "pesawat",
+"it": "aereo"
 },
 "pos": "noun",
 "w": "plane",
@@ -12599,7 +13498,8 @@
 "m": {
 "es": "jugador",
 "ja": "プレイヤー",
-"id": "pemain"
+"id": "pemain",
+"it": "giocatore"
 },
 "pos": "noun",
 "w": "player",
@@ -12613,7 +13513,8 @@
 "m": {
 "es": "placer",
 "ja": "喜び",
-"id": "kesenangan"
+"id": "kesenangan",
+"it": "piacere"
 },
 "pos": "noun",
 "w": "pleasure",
@@ -12627,7 +13528,8 @@
 "m": {
 "es": "bolsillo",
 "ja": "ポケット",
-"id": "saku"
+"id": "saku",
+"it": "bolsillo"
 },
 "pos": "noun",
 "w": "pocket",
@@ -12641,7 +13543,8 @@
 "m": {
 "es": "poema",
 "ja": "詩",
-"id": "puitis"
+"id": "puitis",
+"it": "poema"
 },
 "pos": "noun",
 "w": "poem",
@@ -12655,7 +13558,8 @@
 "m": {
 "es": "punto; señalar",
 "ja": "ポイント; 指示",
-"id": "titik; menunjuk"
+"id": "titik; menunjuk",
+"it": "punto; indicare"
 },
 "pos": "noun/verb",
 "w": "point",
@@ -12669,7 +13573,8 @@
 "m": {
 "es": "contaminación",
 "ja": "汚染",
-"id": "kontaminasi"
+"id": "kontaminasi",
+"it": "inquinamento"
 },
 "pos": "noun",
 "w": "pollution",
@@ -12683,7 +13588,8 @@
 "m": {
 "es": "piscina",
 "ja": "プール",
-"id": "kolam renang"
+"id": "kolam renang",
+"it": "piscina"
 },
 "pos": "noun",
 "w": "pool",
@@ -12697,7 +13603,8 @@
 "m": {
 "es": "pobre",
 "ja": "貧しい",
-"id": "miskin"
+"id": "miskin",
+"it": "povero"
 },
 "pos": "adjective",
 "w": "poor",
@@ -12711,7 +13618,8 @@
 "m": {
 "es": "pop (música)",
 "ja": "ポップ（音楽）",
-"id": "pop (musik)"
+"id": "pop (musik)",
+"it": "pop (musica)"
 },
 "pos": "noun/verb",
 "w": "pop",
@@ -12725,7 +13633,8 @@
 "m": {
 "es": "correo; publicar",
 "ja": "ポスト；公開",
-"id": "surat; mempublikasikan"
+"id": "surat; mempublikasikan",
+"it": "corrispondenza; pubblicare"
 },
 "pos": "noun/verb",
 "w": "post",
@@ -12739,7 +13648,8 @@
 "m": {
 "es": "póster",
 "ja": "ポスター",
-"id": "sposter"
+"id": "sposter",
+"it": "poster"
 },
 "pos": "noun",
 "w": "poster",
@@ -12753,7 +13663,8 @@
 "m": {
 "es": "práctica (verbo en RU: practise)",
 "ja": "練習",
-"id": "latihan (kata kerja dalam bahasa RU: practise)"
+"id": "latihan (kata kerja dalam bahasa RU: practise)",
+"it": "pratica (verbo in RU: practise)"
 },
 "pos": "noun/verb",
 "w": "practice",
@@ -12767,7 +13678,8 @@
 "m": {
 "es": "rezar",
 "ja": "祈る",
-"id": "mengibadahi"
+"id": "mengibadahi",
+"it": "pregar"
 },
 "pos": "verb",
 "w": "pray",
@@ -12795,7 +13707,8 @@
 "m": {
 "es": "príncipe",
 "ja": "プリンス",
-"id": "raja"
+"id": "raja",
+"it": "principe"
 },
 "pos": "noun",
 "w": "prince",
@@ -12809,7 +13722,8 @@
 "m": {
 "es": "princesa",
 "ja": "プリンセス",
-"id": "prinses"
+"id": "prinses",
+"it": "principessa"
 },
 "pos": "noun",
 "w": "princess",
@@ -12823,7 +13737,8 @@
 "m": {
 "es": "problema",
 "ja": "問題",
-"id": "masalah"
+"id": "masalah",
+"it": "problema"
 },
 "pos": "noun",
 "w": "problem",
@@ -12837,7 +13752,8 @@
 "m": {
 "es": "programa (EE. UU.: program)",
 "ja": "プログラム",
-"id": "program (AS: program)"
+"id": "program (AS: program)",
+"it": "programma (EE. UU.: programma)"
 },
 "pos": "noun/verb",
 "w": "programme",
@@ -12852,7 +13768,8 @@
 "m": {
 "es": "empujar",
 "ja": "押す",
-"id": "mendorong"
+"id": "mendorong",
+"it": "spingere"
 },
 "pos": "noun/verb",
 "w": "push",
@@ -12866,7 +13783,8 @@
 "m": {
 "es": "poner",
 "ja": "置く",
-"id": "mengatur"
+"id": "mengatur",
+"it": "porre"
 },
 "pos": "verb",
 "w": "put",
@@ -12880,7 +13798,8 @@
 "m": {
 "es": "pregunta",
 "ja": "質問",
-"id": "pertanyaan"
+"id": "pertanyaan",
+"it": "domanda"
 },
 "pos": "noun/verb",
 "w": "question",
@@ -12894,7 +13813,8 @@
 "m": {
 "es": "rápidamente",
 "ja": "すぐに",
-"id": "cepat"
+"id": "cepat",
+"it": "rapidamente"
 },
 "pos": "adverb",
 "w": "quickly",
@@ -12908,7 +13828,8 @@
 "m": {
 "es": "conejo",
 "ja": "レインボー",
-"id": "kangguru"
+"id": "kangguru",
+"it": "coniglio"
 },
 "pos": "noun",
 "w": "rabbit",
@@ -12922,7 +13843,8 @@
 "m": {
 "es": "radio",
 "ja": "ラジオ",
-"id": "radio"
+"id": "radio",
+"it": "radio"
 },
 "pos": "noun",
 "w": "radio",
@@ -12936,7 +13858,8 @@
 "m": {
 "es": "rata",
 "ja": "ネズミ",
-"id": "rata"
+"id": "rata",
+"it": "ratta"
 },
 "pos": "noun",
 "w": "rat",
@@ -12950,7 +13873,8 @@
 "m": {
 "es": "lector",
 "ja": "読者",
-"id": "pembaca"
+"id": "pembaca",
+"it": "letore"
 },
 "pos": "noun",
 "w": "reader",
@@ -12964,7 +13888,8 @@
 "m": {
 "es": "real, auténtico",
 "ja": "リアル、本物",
-"id": "asli, autentik"
+"id": "asli, autentik",
+"it": "reale, autentico"
 },
 "pos": "adjective/adverb",
 "w": "real",
@@ -12978,7 +13903,8 @@
 "m": {
 "es": "realmente, de verdad",
 "ja": "本当に",
-"id": "benar-benar, sungguh-sungguh"
+"id": "benar-benar, sungguh-sungguh",
+"it": "veramente, di verità"
 },
 "pos": "adverb",
 "w": "really",
@@ -12992,7 +13918,8 @@
 "m": {
 "es": "razón, motivo",
 "ja": "理由, 原因",
-"id": "alasan, tujuan"
+"id": "alasan, tujuan",
+"it": "ragione, motivo"
 },
 "pos": "noun",
 "w": "reason",
@@ -13006,7 +13933,8 @@
 "m": {
 "es": "recordar, acordarse",
 "ja": "覚える",
-"id": "mengingat, mengingat kembali"
+"id": "mengingat, mengingat kembali",
+"it": "ricordare, ricordarsi"
 },
 "pos": "verb",
 "w": "remember",
@@ -13020,7 +13948,8 @@
 "m": {
 "es": "repetir",
 "ja": "繰り返す",
-"id": "mengulang"
+"id": "mengulang",
+"it": "ripetere"
 },
 "pos": "verb",
 "w": "repeat",
@@ -13034,7 +13963,8 @@
 "m": {
 "es": "reportero",
 "ja": "レポート者",
-"id": "jurnalis"
+"id": "jurnalis",
+"it": "reportero"
 },
 "pos": "noun",
 "w": "reporter",
@@ -13048,7 +13978,8 @@
 "m": {
 "es": "resultado",
 "ja": "結果",
-"id": "hasil"
+"id": "hasil",
+"it": "risultato"
 },
 "pos": "noun/verb",
 "w": "result",
@@ -13062,7 +13993,8 @@
 "m": {
 "es": "repaso; reseña",
 "ja": "レビュー; 評価",
-"id": "ulangan; ringkasan"
+"id": "ulangan; ringkasan",
+"it": "ripasso; riassunto"
 },
 "pos": "noun/verb",
 "w": "review",
@@ -13076,7 +14008,8 @@
 "m": {
 "es": "cinta",
 "ja": "リボン",
-"id": "pita"
+"id": "pita",
+"it": "cinta"
 },
 "pos": "noun",
 "w": "ribbon",
@@ -13090,7 +14023,8 @@
 "m": {
 "es": "rico",
 "ja": "豊か",
-"id": "kaya"
+"id": "kaya",
+"it": "ricco"
 },
 "pos": "adjective",
 "w": "rich",
@@ -13104,7 +14038,8 @@
 "m": {
 "es": "anillo; sonar; llamar",
 "ja": "リング；鳴らす；呼ぶ",
-"id": "cincin; berbunyi; memanggil"
+"id": "cincin; berbunyi; memanggil",
+"it": "anello; suonare; chiamare"
 },
 "pos": "noun/verb",
 "w": "ring",
@@ -13118,7 +14053,8 @@
 "m": {
 "es": "río",
 "ja": "川",
-"id": "sungai"
+"id": "sungai",
+"it": "fiume"
 },
 "pos": "noun",
 "w": "river",
@@ -13132,7 +14068,8 @@
 "m": {
 "es": "papel, función",
 "ja": "紙、関数",
-"id": "kertas, pertunjukan"
+"id": "kertas, pertunjukan",
+"it": "papel, funzione"
 },
 "pos": "noun",
 "w": "role",
@@ -13146,7 +14083,8 @@
 "m": {
 "es": "rosa (flor)",
 "ja": "バラ（花）",
-"id": "mawar (bunga)"
+"id": "mawar (bunga)",
+"it": "rosa (fiore)"
 },
 "pos": "noun",
 "w": "rose",
@@ -13160,7 +14098,8 @@
 "m": {
 "es": "fila",
 "ja": "行",
-"id": "baris"
+"id": "baris",
+"it": "fila"
 },
 "pos": "noun/verb",
 "w": "row",
@@ -13174,7 +14113,8 @@
 "m": {
 "es": "basura (EE. UU.: garbage)",
 "ja": "ゴミ",
-"id": "sampah (AS: garbage)"
+"id": "sampah (AS: garbage)",
+"it": "rifiuti (EE. UU.: garbage)"
 },
 "pos": "noun",
 "w": "rubbish",
@@ -13189,7 +14129,8 @@
 "m": {
 "es": "maleducado",
 "ja": "無礼な",
-"id": "tidak beretika"
+"id": "tidak beretika",
+"it": "male educato"
 },
 "pos": "adjective",
 "w": "rude",
@@ -13203,7 +14144,8 @@
 "m": {
 "es": "regla, norma",
 "ja": "ルール; 常識",
-"id": "aturan, norma"
+"id": "aturan, norma",
+"it": "regola, norma"
 },
 "pos": "noun/verb",
 "w": "rule",
@@ -13217,7 +14159,8 @@
 "m": {
 "es": "marinero",
 "ja": "セーラー",
-"id": "marinir"
+"id": "marinir",
+"it": "marinero"
 },
 "pos": "noun",
 "w": "sailor",
@@ -13231,7 +14174,8 @@
 "m": {
 "es": "venta; rebajas",
 "ja": "販売; リバース",
-"id": "penjualan; diskon"
+"id": "penjualan; diskon",
+"it": "vendita; sconti"
 },
 "pos": "noun",
 "w": "sale",
@@ -13245,7 +14189,8 @@
 "m": {
 "es": "mismo",
 "ja": "同じ",
-"id": "sama"
+"id": "sama",
+"it": "stesso"
 },
 "pos": "adjective/adverb/pronoun",
 "w": "same",
@@ -13259,7 +14204,8 @@
 "m": {
 "es": "ahorrar; salvar; guardar",
 "ja": "保存; 損失を防ぐ; 持つ",
-"id": "menghemat; menyelamatkan; menyimpan"
+"id": "menghemat; menyelamatkan; menyimpan",
+"it": "risparmiare; salvare; conservare"
 },
 "pos": "verb",
 "w": "save",
@@ -13273,7 +14219,8 @@
 "m": {
 "es": "sierra",
 "ja": "シーラー",
-"id": "sawah"
+"id": "sawah",
+"it": "sierra"
 },
 "pos": "noun/verb",
 "w": "saw",
@@ -13287,7 +14234,8 @@
 "m": {
 "es": "decir",
 "ja": "言う",
-"id": "mengatakan"
+"id": "mengatakan",
+"it": "dire"
 },
 "pos": "noun/verb",
 "w": "say",
@@ -13301,7 +14249,8 @@
 "m": {
 "es": "ciencia",
 "ja": "科学",
-"id": "ilmu"
+"id": "ilmu",
+"it": "scienza"
 },
 "pos": "noun",
 "w": "science",
@@ -13315,7 +14264,8 @@
 "m": {
 "es": "científico",
 "ja": "科学者",
-"id": "ilmuwan"
+"id": "ilmuwan",
+"it": "scientifico"
 },
 "pos": "noun",
 "w": "scientist",
@@ -13329,7 +14279,8 @@
 "m": {
 "es": "mar",
 "ja": "海",
-"id": "laut"
+"id": "laut",
+"it": "marzo"
 },
 "pos": "noun",
 "w": "sea",
@@ -13343,7 +14294,8 @@
 "m": {
 "es": "asiento",
 "ja": "座席",
-"id": "tempat duduk"
+"id": "tempat duduk",
+"it": "posto"
 },
 "pos": "noun",
 "w": "seat",
@@ -13357,7 +14309,8 @@
 "m": {
 "es": "sección",
 "ja": "セクション",
-"id": "bagian"
+"id": "bagian",
+"it": "sezione"
 },
 "pos": "noun",
 "w": "section",
@@ -13371,7 +14324,8 @@
 "m": {
 "es": "uno mismo",
 "ja": "自分",
-"id": "sama dengan diri sendiri"
+"id": "sama dengan diri sendiri",
+"it": "uno stesso"
 },
 "pos": "noun",
 "w": "self",
@@ -13385,7 +14339,8 @@
 "m": {
 "es": "frase, oración",
 "ja": "文",
-"id": "frasa, kalimat"
+"id": "frasa, kalimat",
+"it": "frase, oración"
 },
 "pos": "noun/verb",
 "w": "sentence",
@@ -13399,7 +14354,8 @@
 "m": {
 "es": "conjunto; poner; fijar",
 "ja": "セット; 設定; 固める",
-"id": "kumpulan; memasang; menetapkan"
+"id": "kumpulan; memasang; menetapkan",
+"it": "insieme; mettere; fissare"
 },
 "pos": "noun/verb",
 "w": "set",
@@ -13413,7 +14369,8 @@
 "m": {
 "es": "agitar; temblar",
 "ja": "シャケ; 振る",
-"id": "menggoyang; bergetar"
+"id": "menggoyang; bergetar",
+"it": "agitare; tremare"
 },
 "pos": "noun/verb",
 "w": "shake",
@@ -13427,7 +14384,8 @@
 "m": {
 "es": "compartir",
 "ja": "共有する",
-"id": "berbagi"
+"id": "berbagi",
+"it": "condividere"
 },
 "pos": "noun/verb",
 "w": "share",
@@ -13441,7 +14399,8 @@
 "m": {
 "es": "oveja (pl. sheep)",
 "ja": "羊 (複数)",
-"id": "kambing (banyak)"
+"id": "kambing (banyak)",
+"it": "agnello (pl. capra)"
 },
 "pos": "noun",
 "w": "sheep",
@@ -13455,7 +14414,8 @@
 "m": {
 "es": "barco",
 "ja": "船",
-"id": "kapal"
+"id": "kapal",
+"it": "barco"
 },
 "pos": "noun/verb",
 "w": "ship",
@@ -13469,7 +14429,8 @@
 "m": {
 "es": "debería",
 "ja": "べき",
-"id": "seharusnya"
+"id": "seharusnya",
+"it": "dovrebbe"
 },
 "pos": "modal auxiliary",
 "w": "should",
@@ -13483,7 +14444,8 @@
 "m": {
 "es": "hombro",
 "ja": "肩",
-"id": "bahu"
+"id": "bahu",
+"it": "omero"
 },
 "pos": "noun",
 "w": "shoulder",
@@ -13497,7 +14459,8 @@
 "m": {
 "es": "mostrar; espectáculo",
 "ja": "ショー; エンターテインメント",
-"id": "menunjukkan; pertunjukan"
+"id": "menunjukkan; pertunjukan",
+"it": "mostrar; spettacolo"
 },
 "pos": "noun/verb",
 "w": "show",
@@ -13511,7 +14474,8 @@
 "m": {
 "es": "enfermo",
 "ja": "病気",
-"id": "sakit"
+"id": "sakit",
+"it": "malato"
 },
 "pos": "adjective",
 "w": "sick",
@@ -13525,7 +14489,8 @@
 "m": {
 "es": "lado",
 "ja": "側面",
-"id": "sisi"
+"id": "sisi",
+"it": "lato"
 },
 "pos": "noun",
 "w": "side",
@@ -13539,7 +14504,8 @@
 "m": {
 "es": "vista",
 "ja": "景色",
-"id": "pemandangan"
+"id": "pemandangan",
+"it": "vista"
 },
 "pos": "noun",
 "w": "sight",
@@ -13553,7 +14519,8 @@
 "m": {
 "es": "señal, letrero; firmar",
 "ja": "サイン, レターレット; シン",
-"id": "tanda, spanduk; menandatangani"
+"id": "tanda, spanduk; menandatangani",
+"it": "segnaletica, cartello; firmare"
 },
 "pos": "noun/verb",
 "w": "sign",
@@ -13567,7 +14534,8 @@
 "m": {
 "es": "señor (tratamiento)",
 "ja": "さん (敬称)",
-"id": "tuan (penghargaan)"
+"id": "tuan (penghargaan)",
+"it": "signore (modo di trattamento)"
 },
 "pos": "noun",
 "w": "sir",
@@ -13581,7 +14549,8 @@
 "m": {
 "es": "sitio; lugar",
 "ja": "サイト; 場所",
-"id": "tempat; lokasi"
+"id": "tempat; lokasi",
+"it": "luogo; sito"
 },
 "pos": "noun",
 "w": "site",
@@ -13595,7 +14564,8 @@
 "m": {
 "es": "lento",
 "ja": "遅い",
-"id": "perlahan"
+"id": "perlahan",
+"it": "lento"
 },
 "pos": "adjective/adverb/verb",
 "w": "slow",
@@ -13609,7 +14579,8 @@
 "m": {
 "es": "listo; elegante",
 "ja": "賢明; エレガント",
-"id": "siap; elegan"
+"id": "siap; elegan",
+"it": "pronto; elegante"
 },
 "pos": "adjective",
 "w": "smart",
@@ -13623,7 +14594,8 @@
 "m": {
 "es": "oler; olor",
 "ja": "臭う; 香り",
-"id": "bau; bau"
+"id": "bau; bau",
+"it": "odorare; odore"
 },
 "pos": "noun/verb",
 "w": "smell",
@@ -13637,7 +14609,8 @@
 "m": {
 "es": "herrero",
 "ja": "スミス",
-"id": "tukang logam"
+"id": "tukang logam",
+"it": "ferraiolo"
 },
 "pos": "noun",
 "w": "smith",
@@ -13651,7 +14624,8 @@
 "m": {
 "es": "humo; fumar",
 "ja": "煙; 吸う",
-"id": "rokok; menghirup asap"
+"id": "rokok; menghirup asap",
+"it": "fumo; fumare"
 },
 "pos": "noun/verb",
 "w": "smoke",
@@ -13665,7 +14639,8 @@
 "m": {
 "es": "fumar (el hábito)",
 "ja": "喫煙（習慣）",
-"id": "merokok (kebiasaan)"
+"id": "merokok (kebiasaan)",
+"it": "fumare (l'abitudine)"
 },
 "pos": "noun",
 "w": "smoking",
@@ -13679,7 +14654,8 @@
 "m": {
 "es": "serpiente",
 "ja": "蛇",
-"id": "ular"
+"id": "ular",
+"it": "serpente"
 },
 "pos": "noun",
 "w": "snake",
@@ -13693,7 +14669,8 @@
 "m": {
 "es": "así; tan; así que",
 "ja": "そう; そうに; そうだから",
-"id": "seperti; begitu; jadi"
+"id": "seperti; begitu; jadi",
+"it": "così; tanto; così che"
 },
 "pos": "adverb/conjunction",
 "w": "so",
@@ -13707,7 +14684,8 @@
 "m": {
 "es": "fútbol (EE. UU.)",
 "ja": "フットボール（アメリカ）",
-"id": "sepak bola (Amerika Serikat)"
+"id": "sepak bola (Amerika Serikat)",
+"it": "calcio (Stati Uniti)"
 },
 "pos": "noun",
 "w": "soccer",
@@ -13721,7 +14699,8 @@
 "m": {
 "es": "social",
 "ja": "社会",
-"id": "sosial"
+"id": "sosial",
+"it": "sociale"
 },
 "pos": "adjective",
 "w": "social",
@@ -13735,7 +14714,8 @@
 "m": {
 "es": "resolver",
 "ja": "解決する",
-"id": "menyelesaikan"
+"id": "menyelesaikan",
+"it": "risolvere"
 },
 "pos": "verb",
 "w": "solve",
@@ -13749,7 +14729,8 @@
 "m": {
 "es": "alguien",
 "ja": "誰か",
-"id": "seseorang"
+"id": "seseorang",
+"it": "qualcuno"
 },
 "pos": "pronoun",
 "w": "someone",
@@ -13763,7 +14744,8 @@
 "m": {
 "es": "algo",
 "ja": "何か",
-"id": "sesuatu"
+"id": "sesuatu",
+"it": "qualcosa"
 },
 "pos": "pronoun",
 "w": "something",
@@ -13777,7 +14759,8 @@
 "m": {
 "es": "canción",
 "ja": "ソング",
-"id": "lagu"
+"id": "lagu",
+"it": "canzone"
 },
 "pos": "noun",
 "w": "song",
@@ -13791,7 +14774,8 @@
 "m": {
 "es": "especial",
 "ja": "特別",
-"id": "khusus"
+"id": "khusus",
+"it": "speciale"
 },
 "pos": "adjective",
 "w": "special",
@@ -13805,7 +14789,8 @@
 "m": {
 "es": "discurso",
 "ja": "スピーチ",
-"id": "pidato"
+"id": "pidato",
+"it": "discorso"
 },
 "pos": "noun",
 "w": "speech",
@@ -13819,7 +14804,8 @@
 "m": {
 "es": "gastar; pasar (tiempo)",
 "ja": "過ごす; 消費する",
-"id": "menghabiskan; menghabiskan waktu"
+"id": "menghabiskan; menghabiskan waktu",
+"it": "spendere; trascorrere (tempo)"
 },
 "pos": "verb",
 "w": "spend",
@@ -13833,7 +14819,8 @@
 "m": {
 "es": "mancha; lugar",
 "ja": "スポット;場所",
-"id": "titik; tempat"
+"id": "titik; tempat",
+"it": "mancha; luogo"
 },
 "pos": "noun/verb",
 "w": "spot",
@@ -13847,7 +14834,8 @@
 "m": {
 "es": "espía",
 "ja": "スパイ",
-"id": "pengintai"
+"id": "pengintai",
+"it": "spia"
 },
 "pos": "noun",
 "w": "spy",
@@ -13861,7 +14849,8 @@
 "m": {
 "es": "escenario; etapa",
 "ja": "ステージ; 階段",
-"id": "tempat; tahap"
+"id": "tempat; tahap",
+"it": "scenario; fase"
 },
 "pos": "noun",
 "w": "stage",
@@ -13875,7 +14864,8 @@
 "m": {
 "es": "estrella",
 "ja": "スター",
-"id": "bintang"
+"id": "bintang",
+"it": "stella"
 },
 "pos": "noun/verb",
 "w": "star",
@@ -13889,7 +14879,8 @@
 "m": {
 "es": "paso; escalón",
 "ja": "ステップ",
-"id": "langkah; tangga"
+"id": "langkah; tangga",
+"it": "passo; scalino"
 },
 "pos": "noun/verb",
 "w": "step",
@@ -13903,7 +14894,8 @@
 "m": {
 "es": "todavía; quieto",
 "ja": "まだ; 静か",
-"id": "masih; diam"
+"id": "masih; diam",
+"it": "ancora; quieto"
 },
 "pos": "adjective/adverb",
 "w": "still",
@@ -13917,7 +14909,8 @@
 "m": {
 "es": "piedra",
 "ja": "ストーン",
-"id": "batu"
+"id": "batu",
+"it": "pietra"
 },
 "pos": "noun",
 "w": "stone",
@@ -13931,7 +14924,8 @@
 "m": {
 "es": "tienda (EE. UU.); guardar",
 "ja": "店 (アメリカ); 保存",
-"id": "toko (AS); simpan"
+"id": "toko (AS); simpan",
+"it": "negozio (EE. UU.); conservare"
 },
 "pos": "noun/verb",
 "w": "store",
@@ -13945,7 +14939,8 @@
 "m": {
 "es": "historia, cuento",
 "ja": "物語",
-"id": "sejarah, cerita"
+"id": "sejarah, cerita",
+"it": "storia, racconto"
 },
 "pos": "noun",
 "w": "story",
@@ -13959,7 +14954,8 @@
 "m": {
 "es": "extraño",
 "ja": "奇妙な",
-"id": "aneh"
+"id": "aneh",
+"it": "straniero"
 },
 "pos": "adjective",
 "w": "strange",
@@ -13973,7 +14969,8 @@
 "m": {
 "es": "estricto",
 "ja": "厳しい",
-"id": "ketat"
+"id": "ketat",
+"it": "stretto"
 },
 "pos": "adjective",
 "w": "strict",
@@ -13987,7 +14984,8 @@
 "m": {
 "es": "fuerte",
 "ja": "強い",
-"id": "kuat"
+"id": "kuat",
+"it": "forte"
 },
 "pos": "adjective",
 "w": "strong",
@@ -14001,7 +14999,8 @@
 "m": {
 "es": "asignatura; tema",
 "ja": "科目; テーマ",
-"id": "mata pelajaran; topik"
+"id": "mata pelajaran; topik",
+"it": "materia; tema"
 },
 "pos": "noun",
 "w": "subject",
@@ -14015,7 +15014,8 @@
 "m": {
 "es": "metro (EE. UU.); paso subterráneo (RU)",
 "ja": "メトロ（アメリカ）；地下鉄（ロシア）",
-"id": "metro (AS); teras bawah (RU)"
+"id": "metro (AS); teras bawah (RU)",
+"it": "metro (EE. UU.); passaggio sotterraneo (RU)"
 },
 "pos": "noun",
 "w": "subway",
@@ -14029,7 +15029,8 @@
 "m": {
 "es": "exitoso",
 "ja": "成功した",
-"id": "berhasil"
+"id": "berhasil",
+"it": "exitoso"
 },
 "pos": "adjective",
 "w": "successful",
@@ -14043,7 +15044,8 @@
 "m": {
 "es": "sugerencia",
 "ja": "提案",
-"id": "saran"
+"id": "saran",
+"it": "suggestione"
 },
 "pos": "noun",
 "w": "suggestion",
@@ -14057,7 +15059,8 @@
 "m": {
 "es": "suma",
 "ja": "サム",
-"id": "jumlah"
+"id": "jumlah",
+"it": "somma"
 },
 "pos": "noun",
 "w": "sum",
@@ -14071,7 +15074,8 @@
 "m": {
 "es": "sol (luz del sol)",
 "ja": "太陽 (太陽の光)",
-"id": "sin (cahaya matahari)"
+"id": "sin (cahaya matahari)",
+"it": "sole (luce del sole)"
 },
 "pos": "noun",
 "w": "sunshine",
@@ -14085,7 +15089,8 @@
 "m": {
 "es": "súper, genial",
 "ja": "スーパービュー、素晴らしい",
-"id": "sangat baik, luar biasa"
+"id": "sangat baik, luar biasa",
+"it": "súper, genial"
 },
 "pos": "adjective",
 "w": "super",
@@ -14099,7 +15104,8 @@
 "m": {
 "es": "seguro",
 "ja": "確実に",
-"id": "aman"
+"id": "aman",
+"it": "sicuro"
 },
 "pos": "adjective/adverb",
 "w": "sure",
@@ -14113,7 +15119,8 @@
 "m": {
 "es": "hacer surf; navegar (por Internet)",
 "ja": "サーフィンをする；インターネットを navigar（ナビゲート）する",
-"id": "melakukan surf; mengunjungi (dalam internet)"
+"id": "melakukan surf; mengunjungi (dalam internet)",
+"it": "fare surf; navigare (in Internet)"
 },
 "pos": "noun/verb",
 "w": "surf",
@@ -14127,7 +15134,8 @@
 "m": {
 "es": "sorpresa; sorprender",
 "ja": "驚く；驚かせる",
-"id": "kejutan; mengejutkan"
+"id": "kejutan; mengejutkan",
+"it": "sorpresa; sorprendere"
 },
 "pos": "noun/verb",
 "w": "surprise",
@@ -14141,7 +15149,8 @@
 "m": {
 "es": "encuesta",
 "ja": "調査",
-"id": "survei"
+"id": "survei",
+"it": "indagine"
 },
 "pos": "noun",
 "w": "survey",
@@ -14155,7 +15164,8 @@
 "m": {
 "es": "dulce",
 "ja": "あまい",
-"id": "manis"
+"id": "manis",
+"it": "dolce"
 },
 "pos": "adjective/noun",
 "w": "sweet",
@@ -14169,7 +15179,8 @@
 "m": {
 "es": "caramelos, golosinas (EE. UU.: candy)",
 "ja": "スイーツ",
-"id": "permen, camilan (EE. UU.: candy)"
+"id": "permen, camilan (EE. UU.: candy)",
+"it": "caramelle, dolci (EE. UU.: candy)"
 },
 "pos": "noun",
 "w": "sweets",
@@ -14184,7 +15195,8 @@
 "m": {
 "es": "piscina",
 "ja": "プール",
-"id": "kolam renang"
+"id": "kolam renang",
+"it": "piscina"
 },
 "pos": "noun",
 "w": "swimming pool",
@@ -14198,7 +15210,8 @@
 "m": {
 "es": "enseñar",
 "ja": "ティーチ",
-"id": "mengajar"
+"id": "mengajar",
+"it": "insegnare"
 },
 "pos": "verb",
 "w": "teach",
@@ -14212,7 +15225,8 @@
 "m": {
 "es": "equipo",
 "ja": "チーム",
-"id": "tim"
+"id": "tim",
+"it": "equipo"
 },
 "pos": "noun",
 "w": "team",
@@ -14226,7 +15240,8 @@
 "m": {
 "es": "tecnología",
 "ja": "テクノロジー",
-"id": "teknologi"
+"id": "teknologi",
+"it": "tecnologia"
 },
 "pos": "noun",
 "w": "technology",
@@ -14240,7 +15255,8 @@
 "m": {
 "es": "teléfono",
 "ja": "電話",
-"id": "telepon"
+"id": "telepon",
+"it": "telefono"
 },
 "pos": "noun/verb",
 "w": "telephone",
@@ -14254,7 +15270,8 @@
 "m": {
 "es": "televisión",
 "ja": "テレビ",
-"id": "television"
+"id": "television",
+"it": "televisione"
 },
 "pos": "noun",
 "w": "television",
@@ -14268,7 +15285,8 @@
 "m": {
 "es": "decir; contar",
 "ja": "話す; 言う",
-"id": "katakan; ceritakan"
+"id": "katakan; ceritakan",
+"it": "dire; raccontare"
 },
 "pos": "verb",
 "w": "tell",
@@ -14282,7 +15300,8 @@
 "m": {
 "es": "templo",
 "ja": "寺",
-"id": "tempat ibadah"
+"id": "tempat ibadah",
+"it": "tempio"
 },
 "pos": "noun",
 "w": "temple",
@@ -14296,7 +15315,8 @@
 "m": {
 "es": "prueba, examen",
 "ja": "試験、検査",
-"id": "uji, pemeriksaan"
+"id": "uji, pemeriksaan",
+"it": "prova, esame"
 },
 "pos": "noun/verb",
 "w": "test",
@@ -14310,7 +15330,8 @@
 "m": {
 "es": "que (en comparaciones)",
 "ja": "より",
-"id": "yang (dalam perbandingan)"
+"id": "yang (dalam perbandingan)",
+"it": "che (in confronti)"
 },
 "pos": "conjunction/preposition",
 "w": "than",
@@ -14324,7 +15345,8 @@
 "m": {
 "es": "el, la, los, las",
 "ja": "the; el, la, los, las",
-"id": "dia, perempuan, hari, perempuan"
+"id": "dia, perempuan, hari, perempuan",
+"it": "el, la, gli, le"
 },
 "pos": "determiner",
 "w": "the",
@@ -14338,7 +15360,8 @@
 "m": {
 "es": "teatro (EE. UU.: theater)",
 "ja": "シアター (アメリカ式: テーテル)",
-"id": "teater (EE. UU.: theater)"
+"id": "teater (EE. UU.: theater)",
+"it": "teatro (Stati Uniti: teatro)"
 },
 "pos": "noun",
 "w": "theatre",
@@ -14353,7 +15376,8 @@
 "m": {
 "es": "grueso",
 "ja": "厚い",
-"id": "tebal"
+"id": "tebal",
+"it": "grasso"
 },
 "pos": "adjective",
 "w": "thick",
@@ -14367,7 +15391,8 @@
 "m": {
 "es": "pensar, creer",
 "ja": "考える、信じる",
-"id": "berpikir, percaya"
+"id": "berpikir, percaya",
+"it": "pensare, credere"
 },
 "pos": "verb",
 "w": "think",
@@ -14381,7 +15406,8 @@
 "m": {
 "es": "a través de",
 "ja": "通じて",
-"id": "melalui"
+"id": "melalui",
+"it": "attraverso"
 },
 "pos": "adverb/preposition",
 "w": "through",
@@ -14395,7 +15421,8 @@
 "m": {
 "es": "lanzar, tirar",
 "ja": "投げる、投下する",
-"id": "melempar, melempar"
+"id": "melempar, melempar",
+"it": "lanciare, gettare"
 },
 "pos": "noun/verb",
 "w": "throw",
@@ -14409,7 +15436,8 @@
 "m": {
 "es": "tigre",
 "ja": "タイガー",
-"id": "singa"
+"id": "singa",
+"it": "tigre"
 },
 "pos": "noun",
 "w": "tiger",
@@ -14423,7 +15451,8 @@
 "m": {
 "es": "ajustado, apretado",
 "ja": "緊張した, 紧い",
-"id": "disesuaikan, ketat"
+"id": "disesuaikan, ketat",
+"it": "ajustado, stretto"
 },
 "pos": "adjective/adverb",
 "w": "tight",
@@ -14437,7 +15466,8 @@
 "m": {
 "es": "también; demasiado",
 "ja": "ともに；あまりに",
-"id": "juga; terlalu banyak"
+"id": "juga; terlalu banyak",
+"it": "anche; troppo"
 },
 "pos": "adverb",
 "w": "too",
@@ -14451,7 +15481,8 @@
 "m": {
 "es": "herramienta",
 "ja": "ツール",
-"id": "alat"
+"id": "alat",
+"it": "strumento"
 },
 "pos": "noun",
 "w": "tool",
@@ -14465,7 +15496,8 @@
 "m": {
 "es": "diente (pl. teeth)",
 "ja": "歯 (複数: おしり)",
-"id": "gigi (banyak)"
+"id": "gigi (banyak)",
+"it": "dente (pl. denti)"
 },
 "pos": "noun",
 "w": "tooth",
@@ -14479,7 +15511,8 @@
 "m": {
 "es": "parte de arriba, cima",
 "ja": "トップ; 上部",
-"id": "bagian atas, atas"
+"id": "bagian atas, atas",
+"it": "parte superiore, cima"
 },
 "pos": "adjective/noun",
 "w": "top",
@@ -14493,7 +15526,8 @@
 "m": {
 "es": "tema",
 "ja": "テーマ",
-"id": "topik"
+"id": "topik",
+"it": "tema"
 },
 "pos": "noun",
 "w": "topic",
@@ -14507,7 +15541,8 @@
 "m": {
 "es": "tocar",
 "ja": "触る",
-"id": "memukul"
+"id": "memukul",
+"it": "tocare"
 },
 "pos": "noun/verb",
 "w": "touch",
@@ -14521,7 +15556,8 @@
 "m": {
 "es": "toalla",
 "ja": "タオル",
-"id": "handuk"
+"id": "handuk",
+"it": "toalla"
 },
 "pos": "noun",
 "w": "towel",
@@ -14535,7 +15571,8 @@
 "m": {
 "es": "torre",
 "ja": "タワー",
-"id": "menara"
+"id": "menara",
+"it": "torre"
 },
 "pos": "noun",
 "w": "tower",
@@ -14549,7 +15586,8 @@
 "m": {
 "es": "juguete",
 "ja": "おもちゃ",
-"id": "mainan"
+"id": "mainan",
+"it": "giocattolo"
 },
 "pos": "noun",
 "w": "toy",
@@ -14563,7 +15601,8 @@
 "m": {
 "es": "árbol",
 "ja": "木",
-"id": "pohon"
+"id": "pohon",
+"it": "albero"
 },
 "pos": "noun",
 "w": "tree",
@@ -14577,7 +15616,8 @@
 "m": {
 "es": "camión",
 "ja": "トラック",
-"id": "truk"
+"id": "truk",
+"it": "camion"
 },
 "pos": "noun",
 "w": "truck",
@@ -14591,7 +15631,8 @@
 "m": {
 "es": "verdadero",
 "ja": "真実",
-"id": "benar"
+"id": "benar",
+"it": "vero"
 },
 "pos": "adjective",
 "w": "true",
@@ -14605,7 +15646,8 @@
 "m": {
 "es": "tubo; metro de Londres",
 "ja": "チューブ; ロンドン地下鉄",
-"id": "tabung; meter London"
+"id": "tabung; meter London",
+"it": "tubo; metro di Londres"
 },
 "pos": "noun",
 "w": "tube",
@@ -14619,7 +15661,8 @@
 "m": {
 "es": "pavo",
 "ja": "トゥルキー",
-"id": "burung unta"
+"id": "burung unta",
+"it": "gallina"
 },
 "pos": "noun",
 "w": "turkey",
@@ -14633,7 +15676,8 @@
 "m": {
 "es": "tipo; escribir (a máquina)",
 "ja": "タイプ; 機械で書く",
-"id": "jenis; menulis (di mesin)"
+"id": "jenis; menulis (di mesin)",
+"it": "tipo; scrivere (a macchina)"
 },
 "pos": "noun/verb",
 "w": "type",
@@ -14647,7 +15691,8 @@
 "m": {
 "es": "subrayar",
 "ja": "下線を引く",
-"id": "tebalkan"
+"id": "tebalkan",
+"it": "sottolineare"
 },
 "pos": "noun/verb",
 "w": "underline",
@@ -14661,7 +15706,8 @@
 "m": {
 "es": "hasta (que)",
 "ja": "まで",
-"id": "hingga (ketika)"
+"id": "hingga (ketika)",
+"it": "fino a (che)"
 },
 "pos": "conjunction/preposition",
 "w": "until",
@@ -14675,7 +15721,8 @@
 "m": {
 "es": "vacaciones (EE. UU.)",
 "ja": "休み（アメリカ）",
-"id": "liburan (AS)"
+"id": "liburan (AS)",
+"it": "vacanze (Stati Uniti)"
 },
 "pos": "noun",
 "w": "vacation",
@@ -14689,7 +15736,8 @@
 "m": {
 "es": "jarrón",
 "ja": "ジャーナル",
-"id": "gelas"
+"id": "gelas",
+"it": "cratere"
 },
 "pos": "noun",
 "w": "vase",
@@ -14703,7 +15751,8 @@
 "m": {
 "es": "vídeo",
 "ja": "ビデオ",
-"id": "video"
+"id": "video",
+"it": "video"
 },
 "pos": "noun",
 "w": "video",
@@ -14717,7 +15766,8 @@
 "m": {
 "es": "voleibol",
 "ja": "バレーボール",
-"id": "volei"
+"id": "volei",
+"it": "voleibol"
 },
 "pos": "noun",
 "w": "volleyball",
@@ -14731,7 +15781,8 @@
 "m": {
 "es": "votar; voto",
 "ja": "投票；票",
-"id": "mengundurkan diri; suara"
+"id": "mengundurkan diri; suara",
+"it": "votare; voto"
 },
 "pos": "noun/verb",
 "w": "vote",
@@ -14745,7 +15796,8 @@
 "m": {
 "es": "guerra",
 "ja": "戦争",
-"id": "perang"
+"id": "perang",
+"it": "guerra"
 },
 "pos": "noun",
 "w": "war",
@@ -14759,7 +15811,8 @@
 "m": {
 "es": "camino; manera",
 "ja": "道; 方法",
-"id": "jalan; cara"
+"id": "jalan; cara",
+"it": "camino; modo"
 },
 "pos": "noun",
 "w": "way",
@@ -14773,7 +15826,8 @@
 "m": {
 "es": "rueda",
 "ja": "わheel",
-"id": "roda"
+"id": "roda",
+"it": "ruota"
 },
 "pos": "noun",
 "w": "wheel",
@@ -14787,7 +15841,8 @@
 "m": {
 "es": "cuándo; cuando",
 "ja": "いつ；とき",
-"id": "ketika; ketika"
+"id": "ketika; ketika",
+"it": "quando; quando"
 },
 "pos": "adverb/conjunction",
 "w": "when",
@@ -14801,7 +15856,8 @@
 "m": {
 "es": "cuál; que",
 "ja": "どの、どのか；どの",
-"id": "yang; yang"
+"id": "yang; yang",
+"it": "quale; che"
 },
 "pos": "determiner/pronoun",
 "w": "which",
@@ -14815,7 +15871,8 @@
 "m": {
 "es": "por qué",
 "ja": "なぜ",
-"id": "mengapa"
+"id": "mengapa",
+"it": "perché"
 },
 "pos": "adverb",
 "w": "why",
@@ -14829,7 +15886,8 @@
 "m": {
 "es": "(futuro); voluntad",
 "ja": "(未来形)；意志",
-"id": "(futuro); keinginan"
+"id": "(futuro); keinginan",
+"it": "(futuro); volontà"
 },
 "pos": "modal auxiliary/noun",
 "w": "will",
@@ -14843,7 +15901,8 @@
 "m": {
 "es": "ganar",
 "ja": "勝つ",
-"id": "mendapatkan"
+"id": "mendapatkan",
+"it": "vincere"
 },
 "pos": "noun/verb",
 "w": "win",
@@ -14857,7 +15916,8 @@
 "m": {
 "es": "con",
 "ja": "と",
-"id": "dengan"
+"id": "dengan",
+"it": "con"
 },
 "pos": "preposition",
 "w": "with",
@@ -14871,7 +15931,8 @@
 "m": {
 "es": "maravilloso",
 "ja": "素晴らしい",
-"id": "luar biasa"
+"id": "luar biasa",
+"it": "maraviglioso"
 },
 "pos": "adjective",
 "w": "wonderful",
@@ -14885,7 +15946,8 @@
 "m": {
 "es": "palabra",
 "ja": "言葉",
-"id": "kata"
+"id": "kata",
+"it": "parola"
 },
 "pos": "noun",
 "w": "word",
@@ -14899,7 +15961,8 @@
 "m": {
 "es": "preocuparse; preocupación",
 "ja": "心配する; 失望",
-"id": "mengkhawatirkan; kekhawatiran"
+"id": "mengkhawatirkan; kekhawatiran",
+"it": "preoccuparsi; preoccupazione"
 },
 "pos": "noun/verb",
 "w": "worry",
@@ -14913,7 +15976,8 @@
 "m": {
 "es": "equivocado, incorrecto",
 "ja": "間違っている, 間違い",
-"id": "salah, tidak benar"
+"id": "salah, tidak benar",
+"it": "equivocado, incorretto"
 },
 "pos": "adjective/adverb",
 "w": "wrong",
@@ -14927,7 +15991,8 @@
 "m": {
 "es": "patio; yarda (0,91 m)",
 "ja": "庭；庭（0.91 m）",
-"id": "taman; yarda (0,91 m)"
+"id": "taman; yarda (0,91 m)",
+"it": "giardino; yarda (0,91 m)"
 },
 "pos": "noun",
 "w": "yard",
@@ -14941,7 +16006,8 @@
 "m": {
 "es": "todavía; ya (en preguntas)",
 "ja": "まだ；すでに（質問時）",
-"id": "masih; sudah (dalam pertanyaan)"
+"id": "masih; sudah (dalam pertanyaan)",
+"it": "ancora; già (in domande)"
 },
 "pos": "adverb/conjunction",
 "w": "yet",
@@ -14955,7 +16021,8 @@
 "m": {
 "es": "yogur",
 "ja": "ヨーグルト",
-"id": "yogurt"
+"id": "yogurt",
+"it": "yogurt"
 },
 "pos": "noun",
 "w": "yoghurt",
@@ -14970,7 +16037,8 @@
 "m": {
 "es": "tuyo, vuestro",
 "ja": "あなたの、ご家族の",
-"id": "milikmu"
+"id": "milikmu",
+"it": "tuo, vostro"
 },
 "pos": "pronoun",
 "w": "yours",
@@ -14984,7 +16052,8 @@
 "m": {
 "es": "tú mismo, te",
 "ja": "自分自身",
-"id": "dirimu sendiri, kamu"
+"id": "dirimu sendiri, kamu",
+"it": "te stesso, te"
 },
 "pos": "pronoun",
 "w": "yourself",
@@ -14998,7 +16067,8 @@
 "m": {
 "es": "zoo",
 "ja": "動物園",
-"id": "zoo"
+"id": "zoo",
+"it": "zoo"
 },
 "pos": "noun",
 "w": "zoo",

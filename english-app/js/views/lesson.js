@@ -1,27 +1,27 @@
-import { adapt, easyOne, rememberMiss, forgetMiss } from '../../../idiomas/adaptive.js?v=202612100437';
-import { wordPic } from '../../../idiomas/wordimg.js?v=202612100437';
-import { CFG as WCFG } from '../app-config.js?v=202612100437';
-import { explainMistake, taskOf, plain, tutorBtn } from '../tutor.js?v=202612100437';
-import { S, completeUnit, completeSet, update } from '../state.js?v=202612100437';
-import { buildReview } from '../engine/review.js?v=202612100437';
-import { addCards } from '../engine/anki.js?v=202612100437';
-import { lives, loseLife, addGems, lifeIn, gems, earned, refillLives, REFILL_COST } from '../rewards.js?v=202612100437';
-import { cheer, boo, sfx, burst, shout, floatUp, lifeOf, lifeName, combo, comboFx, mochiEat, outOfLives } from '../../../idiomas/juice.js?v=202612100437';
-import { CFG as LCFG } from '../app-config.js?v=202612100437';
-import { conjExercises } from '../conjq.js?v=202612100437';
-import { register, go } from '../router.js?v=202612100437';
-import { loadUnit, loadVocab, loadExtra } from '../data.js?v=202612100437';
-import { generateExercises, unitVocab, reshuffle, tr, checkTyped } from '../engine/exercises.js?v=202612100437';
-import { ruby, pyReady, sylReady, fold } from '../es.js?v=202612100437';
-import { recordAnswer } from '../engine/srs.js?v=202612100437';
-import { progressBar } from '../ui/components.js?v=202612100437';
-import { icon } from '../ui/icons.js?v=202612100437';
-import { t } from '../i18n.js?v=202612100437';
-import { LEVELS } from '../levels.js?v=202612100437';
-import { installLessonHelpers } from '../../../idiomas/gloss.js?v=202612100437';
-import { speak, stop as stopAudio, SPEEDS, speed } from '../audio.js?v=202612100437';
-import { allHanzi } from './review.js?v=202612100437';
-import { wordSize } from '../chars.js?v=202612100437';
+import { adapt, easyOne, rememberMiss, forgetMiss } from '../../../idiomas/adaptive.js?v=202612110448';
+import { wordPic } from '../../../idiomas/wordimg.js?v=202612110448';
+import { CFG as WCFG } from '../app-config.js?v=202612110448';
+import { explainMistake, taskOf, plain, tutorBtn } from '../tutor.js?v=202612110448';
+import { S, completeUnit, completeSet, update } from '../state.js?v=202612110448';
+import { buildReview } from '../engine/review.js?v=202612110448';
+import { addCards } from '../engine/anki.js?v=202612110448';
+import { lives, loseLife, addGems, lifeIn, gems, earned, refillLives, REFILL_COST } from '../rewards.js?v=202612110448';
+import { cheer, boo, sfx, burst, shout, floatUp, lifeOf, lifeName, combo, comboFx, mochiEat, outOfLives } from '../../../idiomas/juice.js?v=202612110448';
+import { CFG as LCFG } from '../app-config.js?v=202612110448';
+import { conjExercises } from '../conjq.js?v=202612110448';
+import { register, go } from '../router.js?v=202612110448';
+import { loadUnit, loadVocab, loadExtra } from '../data.js?v=202612110448';
+import { generateExercises, unitVocab, reshuffle, tr, checkTyped } from '../engine/exercises.js?v=202612110448';
+import { ruby, pyReady, sylReady, fold } from '../es.js?v=202612110448';
+import { recordAnswer } from '../engine/srs.js?v=202612110448';
+import { progressBar } from '../ui/components.js?v=202612110448';
+import { icon } from '../ui/icons.js?v=202612110448';
+import { t } from '../i18n.js?v=202612110448';
+import { LEVELS } from '../levels.js?v=202612110448';
+import { installLessonHelpers } from '../../../idiomas/gloss.js?v=202612110448';
+import { speak, stop as stopAudio, SPEEDS, speed } from '../audio.js?v=202612110448';
+import { allHanzi } from './review.js?v=202612110448';
+import { wordSize } from '../chars.js?v=202612110448';
 
 const MAX_HEARTS = 5;
 
@@ -56,7 +56,7 @@ register('lesson', async (el, params) => {
   document.body.classList.toggle('candy', localStorage.getItem('idiomas_candy') === '1');
   // No lives left: a NEW lesson waits (review to earn one, refill with gems, or wait); finished ones can be redone.
   if (!params.review && lives() <= 0 && !(S.completed || {})[`${params.level}-${params.unit}`]) {
-    const lg = await import('../../../idiomas/lives.js?v=202612100437');
+    const lg = await import('../../../idiomas/lives.js?v=202612110448');
     el.innerHTML = '<div class="fade" style="padding:40px 0;text-align:center;font-size:48px">' + lifeOf(LCFG.id) + '</div>';
     lg.showGate({ lang: S.lang, icon: lifeOf(LCFG.id), name: lifeName(LCFG.id, S.lang), minutes: Math.ceil(lifeIn() / 60000), gems: gems(), cost: REFILL_COST, earned: earned(),
       onPractice: () => go('review'), onRefill: () => { if (!refillLives()) return false; sfx('win'); setTimeout(() => go('lesson', params), 300); return true; },
