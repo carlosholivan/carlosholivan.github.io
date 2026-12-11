@@ -7,7 +7,8 @@ on:
     inputs:
       app: { description: 'nihongo (→ko) or chino', required: true, default: nihongo }
       to: { description: 'language to add when the app gets several (chino: ja or ko)', required: false, default: '' }
-permissions: { contents: write }
+      queue: { description: 'jobs to run after this one, space-separated, app or app:to (a job that is not finished runs again first)', required: false, default: '' }
+permissions: { contents: write, actions: write }
 jobs:
   tr:
     runs-on: ubuntu-latest
@@ -37,3 +38,14 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .github/ml/tr idiomas/index.html && { [ -d '${{ inputs.app }}-app' ] && git add '${{ inputs.app }}-app' || true; } && git commit -qm "Machine translation: ${{ inputs.app }} ${{ inputs.to }}" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin master && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 15; done; exit 1
+      - name: Next job in the queue
+        if: ${{ !cancelled() && inputs.queue != '' }}
+        env: { GH_TOKEN: '${{ github.token }}', Q: '${{ inputs.queue }}', APP: '${{ inputs.app }}', TO: '${{ inputs.to }}' }
+        run: |
+          JOB="$APP${TO:+-$TO}"
+          LEFT=$(cd .github/ml && python3 -c "from common import strings; print(len(strings('$JOB')))" 2>/dev/null || echo 0)
+          echo "$JOB: $LEFT texts left"
+          if [ "$LEFT" -le 50 ]; then
+            set -- $Q; first=$1; shift; Q="$*"; APP=${first%%:*}; TO=""; [ "$first" != "$APP" ] && TO=${first#*:}
+          fi
+          gh workflow run translate.yml --ref master -f app="$APP" -f to="$TO" -f queue="$Q"
