@@ -4,7 +4,8 @@
 "m": {
 "es": "diplomacia",
 "ja": "diplomacy: ディプラマシー",
-"id": "diplomasi"
+"id": "diplomasi",
+"it": "diplomazia"
 },
 "pos": "",
 "w": "diplomacy",
@@ -18,7 +19,8 @@
 "m": {
 "es": "diplomático",
 "ja": "外交的",
-"id": "diplomat"
+"id": "diplomat",
+"it": "diplomatico"
 },
 "pos": "",
 "w": "diplomatic",
@@ -32,7 +34,8 @@
 "m": {
 "es": "cortés",
 "ja": "丁寧",
-"id": "sopan"
+"id": "sopan",
+"it": "cortese"
 },
 "pos": "",
 "w": "courteous",
@@ -46,7 +49,8 @@
 "m": {
 "es": "de forma provisional, con cautela",
 "ja": "暫定的に、慎重に",
-"id": "dengan cara sementara, dengan hati-hati"
+"id": "dengan cara sementara, dengan hati-hati",
+"it": "in modo provvisorio, con cautela"
 },
 "pos": "",
 "w": "tentatively",
@@ -60,7 +64,8 @@
 "m": {
 "es": "deferente, respetuoso",
 "ja": "礼儀正しい、尊敬する",
-"id": "tidak langsung, berperilaku sopan"
+"id": "tidak langsung, berperilaku sopan",
+"it": "deferente, rispettoso"
 },
 "pos": "",
 "w": "deferential",
@@ -74,7 +79,8 @@
 "m": {
 "es": "imposición",
 "ja": "強制",
-"id": "pajak"
+"id": "pajak",
+"it": "imposizione"
 },
 "pos": "noun",
 "w": "imposition",
@@ -115,7 +121,8 @@
 "m": {
 "es": "molestia, inconveniente",
 "ja": "不便",
-"id": "ketidaknyamanan, kesulitan"
+"id": "ketidaknyamanan, kesulitan",
+"it": "fastidio, inconveniente"
 },
 "pos": "",
 "w": "inconvenience",
@@ -129,7 +136,8 @@
 "m": {
 "es": "torpe, falto de tacto",
 "ja": "無知、 tact に欠ける",
-"id": "tak cermat, tidak berhati-hati"
+"id": "tak cermat, tidak berhati-hati",
+"it": "incerto, mancante di tatto"
 },
 "pos": "adjective",
 "w": "gauche",
@@ -143,7 +151,8 @@
 "m": {
 "es": "zalamero",
 "ja": "親しみを示す",
-"id": "suka menjilat"
+"id": "suka menjilat",
+"it": "zalamero"
 },
 "pos": "adjective",
 "w": "ingratiating",
@@ -157,7 +166,8 @@
 "m": {
 "es": "estipular",
 "ja": "定める",
-"id": "menetapkan"
+"id": "menetapkan",
+"it": "stipulare"
 },
 "pos": "verb",
 "w": "stipulate",
@@ -171,7 +181,8 @@
 "m": {
 "es": "estipulación",
 "ja": "条件",
-"id": "persyaratan"
+"id": "persyaratan",
+"it": "clausola"
 },
 "pos": "noun",
 "w": "stipulation",
@@ -185,7 +196,8 @@
 "m": {
 "es": "obligatorio",
 "ja": "必須の",
-"id": "wajib"
+"id": "wajib",
+"it": "obbligatorio"
 },
 "pos": "",
 "w": "mandatory",
@@ -199,7 +211,8 @@
 "m": {
 "es": "obligatorio",
 "ja": "義務的",
-"id": "wajib"
+"id": "wajib",
+"it": "obbligatorio"
 },
 "pos": "",
 "w": "obligatory",
@@ -213,7 +226,8 @@
 "m": {
 "es": "(at the behest of) a petición de",
 "ja": "(要請により) ある人の要請",
-"id": "(berdasarkan) permintaan dari"
+"id": "(berdasarkan) permintaan dari",
+"it": "(a richiesta di) una richiesta di"
 },
 "pos": "noun",
 "w": "behest",
@@ -227,7 +241,8 @@
 "m": {
 "es": "decreto; decretar",
 "ja": "presuntuoso, atrevido",
-"id": "perintah; memerintah"
+"id": "perintah; memerintah",
+"it": "decreto; decretare"
 },
 "pos": "",
 "w": "decree",
@@ -241,7 +256,8 @@
 "m": {
 "es": "ordenar (sacerdote); decretar",
 "ja": "（司教）を命令する；決定する",
-"id": "mengatur (sacerdote); memerintahkan"
+"id": "mengatur (sacerdote); memerintahkan",
+"it": "ordinare (sacerdote); decretare"
 },
 "pos": "verb",
 "w": "ordain",
@@ -255,7 +271,8 @@
 "m": {
 "es": "adherirse",
 "ja": "不快, 不便",
-"id": "mengikuti"
+"id": "mengikuti",
+"it": "adattarsi"
 },
 "pos": "verb",
 "w": "adhere",
@@ -269,7 +286,8 @@
 "m": {
 "es": "vinculante",
 "ja": "拘束的",
-"id": "memiliki kekuatan hukum"
+"id": "memiliki kekuatan hukum",
+"it": "vincolante"
 },
 "pos": "",
 "w": "binding",
@@ -283,7 +301,8 @@
 "m": {
 "es": "contractual",
 "ja": "契約的",
-"id": "kontraktual"
+"id": "kontraktual",
+"it": "contrattuale"
 },
 "pos": "adjective",
 "w": "contractual",
@@ -297,7 +316,8 @@
 "m": {
 "es": "inequívoco",
 "ja": "明確な",
-"id": "tidak diragukan lagi"
+"id": "tidak diragukan lagi",
+"it": "inequivocabile"
 },
 "pos": "adjective",
 "w": "unequivocal",
@@ -311,7 +331,8 @@
 "m": {
 "es": "inequívocamente",
 "ja": "明確に",
-"id": "tidak diragukan lagi"
+"id": "tidak diragukan lagi",
+"it": "inequivocabilmente"
 },
 "pos": "adverb",
 "w": "unequivocally",
@@ -325,7 +346,8 @@
 "m": {
 "es": "primordial",
 "ja": "原始的",
-"id": "utama"
+"id": "utama",
+"it": "primordiale"
 },
 "pos": "adjective",
 "w": "paramount",
@@ -339,7 +361,8 @@
 "m": {
 "es": "riguroso",
 "ja": "厳しい",
-"id": "ketat"
+"id": "ketat",
+"it": "rigoroso"
 },
 "pos": "adjective",
 "w": "stringent",
@@ -353,7 +376,8 @@
 "m": {
 "es": "inversión",
 "ja": "インバースョン",
-"id": "investasi"
+"id": "investasi",
+"it": "investimento"
 },
 "pos": "",
 "w": "inversion",
@@ -367,7 +391,8 @@
 "m": {
 "es": "retórica",
 "ja": "decreto; decretar",
-"id": "retorika"
+"id": "retorika",
+"it": "retorica"
 },
 "pos": "noun",
 "w": "rhetoric",
@@ -381,7 +406,8 @@
 "m": {
 "es": "retórico",
 "ja": "修辞的",
-"id": "retorik"
+"id": "retorik",
+"it": "retorico"
 },
 "pos": "adjective",
 "w": "rhetorical",
@@ -395,7 +421,8 @@
 "m": {
 "es": "consternación",
 "ja": "付着する",
-"id": "kekecewaan"
+"id": "kekecewaan",
+"it": "dispiacere"
 },
 "pos": "noun",
 "w": "consternation",
@@ -409,7 +436,8 @@
 "m": {
 "es": "alboroto, escándalo",
 "ja": "騒ぎ、スキャンダル",
-"id": "kebisingan, kekacauan"
+"id": "kebisingan, kekacauan",
+"it": "alboroto, scandalo"
 },
 "pos": "",
 "w": "uproar",
@@ -423,7 +451,8 @@
 "m": {
 "es": "tumulto",
 "ja": "騒ぎ",
-"id": "kerusuhan"
+"id": "kerusuhan",
+"it": "tumulto"
 },
 "pos": "",
 "w": "tumult",
@@ -437,7 +466,8 @@
 "m": {
 "es": "estruendo",
 "ja": "爆音",
-"id": "bunyi tiba-tiba"
+"id": "bunyi tiba-tiba",
+"it": "frastuono"
 },
 "pos": "",
 "w": "din",
@@ -451,7 +481,8 @@
 "m": {
 "es": "ensordecedor",
 "ja": "耳をつんざくような",
-"id": "mengganggu telinga"
+"id": "mengganggu telinga",
+"it": "ensordecedore"
 },
 "pos": "",
 "w": "deafening",
@@ -465,7 +496,8 @@
 "m": {
 "es": "incredulidad",
 "ja": "不信",
-"id": "ketidakpercayaan"
+"id": "ketidakpercayaan",
+"it": "incredulità"
 },
 "pos": "",
 "w": "incredulity",
@@ -479,7 +511,8 @@
 "m": {
 "es": "horrorizado",
 "ja": "恐怖に満ちている",
-"id": "terkejut"
+"id": "terkejut",
+"it": "spaventato"
 },
 "pos": "adjective",
 "w": "aghast",
@@ -493,7 +526,8 @@
 "m": {
 "es": "eufórico",
 "ja": "喜びに満ちた",
-"id": "bersemangat"
+"id": "bersemangat",
+"it": "euforico"
 },
 "pos": "adjective",
 "w": "elated",
@@ -507,7 +541,8 @@
 "m": {
 "es": "jubiloso",
 "ja": "jubiloso",
-"id": "bersemangat"
+"id": "bersemangat",
+"it": "giubiloso"
 },
 "pos": "",
 "w": "jubilant",
@@ -521,7 +556,8 @@
 "m": {
 "es": "seguir, resultar",
 "ja": "続く、結果になる",
-"id": "melanjutkan, menghasilkan"
+"id": "melanjutkan, menghasilkan",
+"it": "seguire, risultare"
 },
 "pos": "",
 "w": "ensue",
@@ -535,7 +571,8 @@
 "m": {
 "es": "desconcertado",
 "ja": "驚き",
-"id": "terkejut"
+"id": "terkejut",
+"it": "desconcertato"
 },
 "pos": "",
 "w": "bewildered",
@@ -549,7 +586,8 @@
 "m": {
 "es": "hasta ahora",
 "ja": "これまで",
-"id": "hingga kini"
+"id": "hingga kini",
+"it": "fino ad ora"
 },
 "pos": "adverb",
 "w": "hitherto",
@@ -563,7 +601,8 @@
 "m": {
 "es": "tras lo cual",
 "ja": "その結果として",
-"id": "setelah itu"
+"id": "setelah itu",
+"it": "dopo di che"
 },
 "pos": "",
 "w": "whereupon",
@@ -577,7 +616,8 @@
 "m": {
 "es": "de inmediato",
 "ja": "すぐに",
-"id": "segera"
+"id": "segera",
+"it": "immediatamente"
 },
 "pos": "",
 "w": "forthwith",
@@ -591,7 +631,8 @@
 "m": {
 "es": "de ahora en adelante",
 "ja": "から、以降",
-"id": "dari sekarang ke depan"
+"id": "dari sekarang ke depan",
+"it": "da ora in avanti"
 },
 "pos": "",
 "w": "henceforth",
@@ -605,7 +646,8 @@
 "m": {
 "es": "aplazar, levantar (la sesión)",
 "ja": "延期する、会議を再開する",
-"id": "menunda, memulai (sessi)"
+"id": "menunda, memulai (sessi)",
+"it": "posticipare, sospettare (la sessione)"
 },
 "pos": "",
 "w": "adjourn",
@@ -619,7 +661,8 @@
 "m": {
 "es": "deliberación",
 "ja": "慎重な判断",
-"id": "pertimbangan"
+"id": "pertimbangan",
+"it": "deliberazione"
 },
 "pos": "",
 "w": "deliberation",
@@ -633,7 +676,8 @@
 "m": {
 "es": "densidad",
 "ja": "密度",
-"id": "kepadatan"
+"id": "kepadatan",
+"it": "densità"
 },
 "pos": "",
 "w": "density",
@@ -647,7 +691,8 @@
 "m": {
 "es": "atrasado, vencido; muy esperado",
 "ja": "atrasado, vencido; muy esperado",
-"id": "terlambat, sudah kadaluwarsa; sangat ditunggu"
+"id": "terlambat, sudah kadaluwarsa; sangat ditunggu",
+"it": "ritardato, vinto; molto atteso"
 },
 "pos": "",
 "w": "overdue",
@@ -661,7 +706,8 @@
 "m": {
 "es": "de larga data",
 "ja": "長年の",
-"id": "selama bertahun-tahun"
+"id": "selama bertahun-tahun",
+"it": "da lungo tempo"
 },
 "pos": "",
 "w": "long-standing",
@@ -675,7 +721,8 @@
 "m": {
 "es": "de gran alcance",
 "ja": "広範な",
-"id": "dengan cakupan besar"
+"id": "dengan cakupan besar",
+"it": "di grande raggio"
 },
 "pos": "",
 "w": "far-reaching",
@@ -689,7 +736,8 @@
 "m": {
 "es": "muy arraigado",
 "ja": "根深い",
-"id": "sangat kuat"
+"id": "sangat kuat",
+"it": "molto radicato"
 },
 "pos": "",
 "w": "deep-rooted",
@@ -703,7 +751,8 @@
 "m": {
 "es": "amplio, variado",
 "ja": "広範な",
-"id": "luas, beragam"
+"id": "luas, beragam",
+"it": "ampio, variato"
 },
 "pos": "",
 "w": "wide-ranging",
@@ -717,7 +766,8 @@
 "m": {
 "es": "desacertado, imprudente",
 "ja": "悪意のある、不適切な",
-"id": "salah, berani"
+"id": "salah, berani",
+"it": "sbagliato, imprudente"
 },
 "pos": "",
 "w": "ill-advised",
@@ -731,7 +781,8 @@
 "m": {
 "es": "fundado",
 "ja": "根拠のある",
-"id": "didirikan"
+"id": "didirikan",
+"it": "fondato"
 },
 "pos": "",
 "w": "well-founded",
@@ -745,7 +796,8 @@
 "m": {
 "es": "conseguido con esfuerzo",
 "ja": "苦労して達成した",
-"id": "diperoleh dengan usaha"
+"id": "diperoleh dengan usaha",
+"it": "conseguito con fatica"
 },
 "pos": "",
 "w": "hard-won",
@@ -759,7 +811,8 @@
 "m": {
 "es": "efímero",
 "ja": "短命の",
-"id": "sementara"
+"id": "sementara",
+"it": "efimero"
 },
 "pos": "",
 "w": "short-lived",
@@ -773,7 +826,8 @@
 "m": {
 "es": "que invita a reflexionar",
 "ja": "考えを呼び起こすもの",
-"id": "yang mengundang refleksi"
+"id": "yang mengundang refleksi",
+"it": "che invita a riflettere"
 },
 "pos": "",
 "w": "thought-provoking",
@@ -787,7 +841,8 @@
 "m": {
 "es": "que lleva mucho tiempo",
 "ja": "que lleva mucho tiempo",
-"id": "yang telah lama"
+"id": "yang telah lama",
+"it": "che tiene molto tempo"
 },
 "pos": "",
 "w": "time-consuming",
@@ -801,7 +856,8 @@
 "m": {
 "es": "llamativo",
 "ja": "目立つ",
-"id": "menarik perhatian"
+"id": "menarik perhatian",
+"it": "attraente"
 },
 "pos": "",
 "w": "eye-catching",
@@ -815,7 +871,8 @@
 "m": {
 "es": "récord, que bate récords",
 "ja": "記録を破る",
-"id": "rekor, yang mencatat rekor"
+"id": "rekor, yang mencatat rekor",
+"it": "record, che batte record"
 },
 "pos": "",
 "w": "record-breaking",
@@ -829,7 +886,8 @@
 "m": {
 "es": "autobombo",
 "ja": "オートボンボ",
-"id": "membanggakan diri"
+"id": "membanggakan diri",
+"it": "autobombo"
 },
 "pos": "noun",
 "w": "self-aggrandizement",
@@ -843,7 +901,8 @@
 "m": {
 "es": "global, que lo abarca todo",
 "ja": "全体的な",
-"id": "global, mencakup semuanya"
+"id": "global, mencakup semuanya",
+"it": "globale, che ne comprende tutto"
 },
 "pos": "adjective",
 "w": "all-encompassing",
@@ -857,7 +916,8 @@
 "m": {
 "es": "muy musculoso",
 "ja": "筋肉質の",
-"id": "sangat otot"
+"id": "sangat otot",
+"it": "molto muscoloso"
 },
 "pos": "adjective",
 "w": "muscle-bound",
@@ -871,7 +931,8 @@
 "m": {
 "es": "sincero, de corazón",
 "ja": "本気で、心から",
-"id": "jujur, dari hati"
+"id": "jujur, dari hati",
+"it": "sincero, dal cuore"
 },
 "pos": "",
 "w": "heartfelt",
@@ -885,7 +946,8 @@
 "m": {
 "es": "en curso",
 "ja": "進行中",
-"id": "dalam proses"
+"id": "dalam proses",
+"it": "in corso"
 },
 "pos": "",
 "w": "ongoing",
@@ -899,7 +961,8 @@
 "m": {
 "es": "pretender (ser), dar a entender",
 "ja": "（あるように）見せかける、暗示する",
-"id": "mengharapkan (menjadi), menyampaikan maksud"
+"id": "mengharapkan (menjadi), menyampaikan maksud",
+"it": "pretendere (essere), dare a intendere"
 },
 "pos": "",
 "w": "purport",
@@ -913,7 +976,8 @@
 "m": {
 "es": "sostener, afirmar; competir",
 "ja": "主張する、主張する；競う",
-"id": "mendukung, mengatakan; bersaing"
+"id": "mendukung, mengatakan; bersaing",
+"it": "sostenere, affermare; competere"
 },
 "pos": "",
 "w": "contend",
@@ -927,7 +991,8 @@
 "m": {
 "es": "insinuar",
 "ja": "insinuar",
-"id": "mengungkapkan secara tidak langsung"
+"id": "mengungkapkan secara tidak langsung",
+"it": "insinuare"
 },
 "pos": "",
 "w": "insinuate",
@@ -941,7 +1006,8 @@
 "m": {
 "es": "rebatir",
 "ja": "反論する",
-"id": "menentang"
+"id": "menentang",
+"it": "contraddire"
 },
 "pos": "",
 "w": "rebut",
@@ -955,7 +1021,8 @@
 "m": {
 "es": "revelar, divulgar",
 "ja": "明らかにする",
-"id": "mengungkapkan, menyebarkan"
+"id": "mengungkapkan, menyebarkan",
+"it": "rivelare, diffondere"
 },
 "pos": "",
 "w": "disclose",
@@ -969,7 +1036,8 @@
 "m": {
 "es": "divulgar, revelar",
 "ja": "漏らす",
-"id": "menyebarluaskan, mengungkapkan"
+"id": "menyebarluaskan, mengungkapkan",
+"it": "divulgare, rivelare"
 },
 "pos": "",
 "w": "divulge",
@@ -983,7 +1051,8 @@
 "m": {
 "es": "reiterar",
 "ja": "繰り返す",
-"id": "mengulang"
+"id": "mengulang",
+"it": "ripetere"
 },
 "pos": "",
 "w": "reiterate",
@@ -997,7 +1066,8 @@
 "m": {
 "es": "retractarse de",
 "ja": "撤回する",
-"id": "mengundurkan diri"
+"id": "mengundurkan diri",
+"it": "retrarvisi da"
 },
 "pos": "",
 "w": "retract",
@@ -1011,7 +1081,8 @@
 "m": {
 "es": "denunciar",
 "ja": "非難する",
-"id": "melaporkan"
+"id": "melaporkan",
+"it": "denunciare"
 },
 "pos": "verb",
 "w": "denounce",
@@ -1025,7 +1096,8 @@
 "m": {
 "es": "reprender; reprimenda",
 "ja": "怒らせる；叱る",
-"id": "menghukum; teguran"
+"id": "menghukum; teguran",
+"it": "reprimere; reprimenda"
 },
 "pos": "verb/noun",
 "w": "rebuke",
@@ -1039,7 +1111,8 @@
 "m": {
 "es": "menospreciar",
 "ja": "軽視する",
-"id": "menganggap rendah"
+"id": "menganggap rendah",
+"it": "menzionare con disprezzo"
 },
 "pos": "verb",
 "w": "disparage",
@@ -1053,7 +1126,8 @@
 "m": {
 "es": "alabar",
 "ja": "称賛する",
-"id": "mengagungkan"
+"id": "mengagungkan",
+"it": "elogiare"
 },
 "pos": "verb",
 "w": "laud",
@@ -1067,7 +1141,8 @@
 "m": {
 "es": "ensalzar",
 "ja": "ensalzar",
-"id": "menaikkan"
+"id": "menaikkan",
+"it": "elogiare"
 },
 "pos": "",
 "w": "extol",
@@ -1081,7 +1156,8 @@
 "m": {
 "es": "censurar, condenar",
 "ja": "規制する、処罰する",
-"id": "menghukum, memutuskan"
+"id": "menghukum, memutuskan",
+"it": "censurare, condannare"
 },
 "pos": "",
 "w": "decry",
@@ -1095,7 +1171,8 @@
 "m": {
 "es": "informante",
 "ja": "情報源",
-"id": "saksi"
+"id": "saksi",
+"it": "informante"
 },
 "pos": "noun",
 "w": "informant",
@@ -1109,7 +1186,8 @@
 "m": {
 "es": "rumores, habladurías",
 "ja": "噂、噂",
-"id": "berita bohong, berita omong kosong"
+"id": "berita bohong, berita omong kosong",
+"it": "rumori, chiacchiere"
 },
 "pos": "",
 "w": "hearsay",
@@ -1123,7 +1201,8 @@
 "m": {
 "es": "palabra por palabra",
 "ja": "原文通り",
-"id": "kata per kata"
+"id": "kata per kata",
+"it": "parola per parola"
 },
 "pos": "adjective/adverb",
 "w": "verbatim",
@@ -1137,7 +1216,8 @@
 "m": {
 "es": "(in lieu of) en lugar de",
 "ja": "(in lieu of) 代わりに",
-"id": "(sebagai ganti) sebagai ganti dari"
+"id": "(sebagai ganti) sebagai ganti dari",
+"it": "(in lieu of) in luogo di"
 },
 "pos": "",
 "w": "lieu",
@@ -1151,7 +1231,8 @@
 "m": {
 "es": "borde (on the verge of)",
 "ja": "危機の境目（のべの）",
-"id": "batas (dalam keadaan mendekati)"
+"id": "batas (dalam keadaan mendekati)",
+"it": "borde (all'orlo di)"
 },
 "pos": "",
 "w": "verge",
@@ -1165,7 +1246,8 @@
 "m": {
 "es": "borde (on the brink of)",
 "ja": "危機に瀕している（ brink に達している）",
-"id": "batas (di tepi kegagalan)"
+"id": "batas (di tepi kegagalan)",
+"it": "borde (sul punto di)"
 },
 "pos": "noun",
 "w": "brink",
@@ -1179,7 +1261,8 @@
 "m": {
 "es": "(in accordance with) de conformidad con",
 "ja": "(in accordance with) に従って",
-"id": "(sesuai dengan) sesuai dengan"
+"id": "(sesuai dengan) sesuai dengan",
+"it": "(in accordance with) in conformità con"
 },
 "pos": "",
 "w": "accordance",
@@ -1193,7 +1276,8 @@
 "m": {
 "es": "reacio",
 "ja": "レアシオ",
-"id": "tolak"
+"id": "tolak",
+"it": "reacio"
 },
 "pos": "adjective",
 "w": "averse",
@@ -1207,7 +1291,8 @@
 "m": {
 "es": "propicio (conducive to)",
 "ja": "propicio (conducive to)",
-"id": "memungkinkan (membawa ke)"
+"id": "memungkinkan (membawa ke)",
+"it": "propizio (conducive to)"
 },
 "pos": "",
 "w": "conducive",
@@ -1221,7 +1306,8 @@
 "m": {
 "es": "proporcional (commensurate with)",
 "ja": "比例する（対応する）",
-"id": "sebanding (sebanding dengan)"
+"id": "sebanding (sebanding dengan)",
+"it": "proporzionale (commensurato con)"
 },
 "pos": "adjective",
 "w": "commensurate",
@@ -1235,7 +1321,8 @@
 "m": {
 "es": "en sintonía (attuned to)",
 "ja": "調和している",
-"id": "dalam kekonsistenan (sama frekuensi)"
+"id": "dalam kekonsistenan (sama frekuensi)",
+"it": "in sintonia (in sintonia con)"
 },
 "pos": "adjective",
 "w": "attuned",
@@ -1249,7 +1336,8 @@
 "m": {
 "es": "propenso",
 "ja": "傾向がある",
-"id": "cenderung"
+"id": "cenderung",
+"it": "propenso"
 },
 "pos": "adjective",
 "w": "prone",
@@ -1263,7 +1351,8 @@
 "m": {
 "es": "susceptible, propenso",
 "ja": "感受性のある",
-"id": "terbuka, rentan"
+"id": "terbuka, rentan",
+"it": "suscettibile, propenso"
 },
 "pos": "",
 "w": "susceptible",
@@ -1277,7 +1366,8 @@
 "m": {
 "es": "parecido (akin to)",
 "ja": " 類似（akin to）",
-"id": "sama (sejenis dengan)"
+"id": "sama (sejenis dengan)",
+"it": "simile (akin to)"
 },
 "pos": "",
 "w": "akin",
@@ -1291,7 +1381,8 @@
 "m": {
 "es": "ajeno, inconsciente (oblivious to)",
 "ja": "無知の,無意識の",
-"id": "yang tidak terkait, tidak sadar (tidak menyadari)"
+"id": "yang tidak terkait, tidak sadar (tidak menyadari)",
+"it": "estraneo, inconsapevole (inconsapevole di)"
 },
 "pos": "",
 "w": "oblivious",
@@ -1305,7 +1396,8 @@
 "m": {
 "es": "contiguo, adyacente",
 "ja": "隣接する、接続する",
-"id": "bersebelahan, berdampingan"
+"id": "bersebelahan, berdampingan",
+"it": "contiguo, adiacente"
 },
 "pos": "",
 "w": "adjacent",
@@ -1319,7 +1411,8 @@
 "m": {
 "es": "relativo a (pertaining to)",
 "ja": "関連する（pertaining to）",
-"id": "mengenai (yang berkaitan dengan)"
+"id": "mengenai (yang berkaitan dengan)",
+"it": "relativo a (pertinente a)"
 },
 "pos": "",
 "w": "pertaining",
@@ -1333,7 +1426,8 @@
 "m": {
 "es": "con respecto a",
 "ja": "関する",
-"id": "mengenai"
+"id": "mengenai",
+"it": "in relazione a"
 },
 "pos": "preposition",
 "w": "vis-a-vis",
@@ -1347,7 +1441,8 @@
 "m": {
 "es": "pendiente; a la espera de",
 "ja": "pendiente; a la espera de",
-"id": "sudah menunggu; menunggu"
+"id": "sudah menunggu; menunggu",
+"it": "inclinato; in attesa di"
 },
 "pos": "",
 "w": "pending",
@@ -1361,7 +1456,8 @@
 "m": {
 "es": "salvo, excepto",
 "ja": "除く、除外",
-"id": "kecuali, selain"
+"id": "kecuali, selain",
+"it": "salvo, eccetto"
 },
 "pos": "",
 "w": "barring",
@@ -1375,7 +1471,8 @@
 "m": {
 "es": "atenuación, eufemismo (decir menos de lo que es)",
 "ja": "軽視",
-"id": "penurunan, eufemisme (mengatakan kurang dari kenyataan)"
+"id": "penurunan, eufemisme (mengatakan kurang dari kenyataan)",
+"it": "attenuazione, eufemismo (dire meno di ciò che è)"
 },
 "pos": "",
 "w": "understatement",
@@ -1389,7 +1486,8 @@
 "m": {
 "es": "eufemismo",
 "ja": "エウフェミズム",
-"id": "eufemisme"
+"id": "eufemisme",
+"it": "eufemismo"
 },
 "pos": "noun",
 "w": "euphemism",
@@ -1403,7 +1501,8 @@
 "m": {
 "es": "eufemístico",
 "ja": "言い換えの意図のある",
-"id": "eufemisme"
+"id": "eufemisme",
+"it": "eufemistico"
 },
 "pos": "adjective",
 "w": "euphemistic",
@@ -1417,7 +1516,8 @@
 "m": {
 "es": "eufemísticamente",
 "ja": "ユーフェミスティカルに",
-"id": "secara eufemistik"
+"id": "secara eufemistik",
+"it": "eufemistico"
 },
 "pos": "adverb",
 "w": "euphemistically",
@@ -1430,7 +1530,8 @@
 "word": "ironic",
 "m": {
 "es": "irónico",
-"id": "ironis"
+"id": "ironis",
+"it": "ironico"
 },
 "pos": "adjective",
 "w": "ironic",
@@ -1444,7 +1545,8 @@
 "m": {
 "es": "irónico, en broma",
 "ja": "舌を出している、ironico, in broma",
-"id": "ironis, sebagai bercanda"
+"id": "ironis, sebagai bercanda",
+"it": "ironico, in modo scherzoso"
 },
 "pos": "",
 "w": "tongue-in-cheek",
@@ -1458,7 +1560,8 @@
 "m": {
 "es": "impasible, inexpresivo",
 "ja": "無感情、表情のない",
-"id": "tidak terpengaruh, tidak menunjukkan emosi"
+"id": "tidak terpengaruh, tidak menunjukkan emosi",
+"it": "imperscrutabile, inespressivo"
 },
 "pos": "",
 "w": "deadpan",
@@ -1472,7 +1575,8 @@
 "m": {
 "es": "gracioso, socarrón",
 "ja": "面白い、いじめている",
-"id": "menyenangkan, licin"
+"id": "menyenangkan, licin",
+"it": "gioviale, scherzoso"
 },
 "pos": "",
 "w": "droll",
@@ -1486,7 +1590,8 @@
 "m": {
 "es": "insinuación",
 "ja": "insinuación",
-"id": "implikasi"
+"id": "implikasi",
+"it": "insinuazione"
 },
 "pos": "noun",
 "w": "innuendo",
@@ -1500,7 +1605,8 @@
 "m": {
 "es": "connotación",
 "ja": "連想",
-"id": "konotasi"
+"id": "konotasi",
+"it": "connotazione"
 },
 "pos": "noun",
 "w": "connotation",
@@ -1514,7 +1620,8 @@
 "m": {
 "es": "connotar",
 "ja": "連想する",
-"id": "menyiratkan"
+"id": "menyiratkan",
+"it": "connotare"
 },
 "pos": "verb",
 "w": "connote",
@@ -1528,7 +1635,8 @@
 "m": {
 "es": "denotar",
 "ja": "表す",
-"id": "menunjukkan"
+"id": "menunjukkan",
+"it": "denotare"
 },
 "pos": "verb",
 "w": "denote",
@@ -1542,7 +1650,8 @@
 "m": {
 "es": "ligeramente",
 "ja": "軽く",
-"id": "sedikit"
+"id": "sedikit",
+"it": "leggermente"
 },
 "pos": "",
 "w": "mildly",
@@ -1556,7 +1665,8 @@
 "m": {
 "es": "metafórico",
 "ja": "比喩的",
-"id": "metaforis"
+"id": "metaforis",
+"it": "metaforico"
 },
 "pos": "",
 "w": "metaphorical",
@@ -1570,7 +1680,8 @@
 "m": {
 "es": "en sentido figurado",
 "ja": "比喩的に",
-"id": "dalam arti metaforis"
+"id": "dalam arti metaforis",
+"it": "in senso figurato"
 },
 "pos": "adverb",
 "w": "figuratively",
@@ -1584,7 +1695,8 @@
 "m": {
 "es": "símil",
 "ja": "類比",
-"id": "sama"
+"id": "sama",
+"it": "símil"
 },
 "pos": "",
 "w": "simile",
@@ -1598,7 +1710,8 @@
 "m": {
 "es": "dispararse",
 "ja": "自分自身に攻撃を加える",
-"id": "menembak diri sendiri"
+"id": "menembak diri sendiri",
+"it": "dispararsi"
 },
 "pos": "",
 "w": "skyrocket",
@@ -1612,7 +1725,8 @@
 "m": {
 "es": "menguar, disminuir",
 "ja": "減る、減少する",
-"id": "mengurangi, menurunkan"
+"id": "mengurangi, menurunkan",
+"it": "menguare, diminuire"
 },
 "pos": "",
 "w": "dwindle",
@@ -1626,7 +1740,8 @@
 "m": {
 "es": "menguar",
 "ja": "menguar",
-"id": "menyusut"
+"id": "menyusut",
+"it": "menguar"
 },
 "pos": "verb",
 "w": "wane",
@@ -1640,7 +1755,8 @@
 "m": {
 "es": "reflujo; decaer (ebb and flow)",
 "ja": "逆流；減衰（潮の流れ）",
-"id": "pengaliran; menurun (naik turun)"
+"id": "pengaliran; menurun (naik turun)",
+"it": "reflusso; degradazione (ebb e flow)"
 },
 "pos": "verb",
 "w": "ebb",
@@ -1654,7 +1770,8 @@
 "m": {
 "es": "destello; rayo (de esperanza)",
 "ja": "光る; 希望の光",
-"id": "destello; sinar (harapan)"
+"id": "destello; sinar (harapan)",
+"it": "sfavillio; fulmine (di speranza)"
 },
 "pos": "",
 "w": "glimmer",
@@ -1668,7 +1785,8 @@
 "m": {
 "es": "encender, prender",
 "ja": "点灯する、点ける",
-"id": "menyalakan, memadamkan"
+"id": "menyalakan, memadamkan",
+"it": "accendere, accendere"
 },
 "pos": "",
 "w": "ignite",
@@ -1682,7 +1800,8 @@
 "m": {
 "es": "avivar, encender",
 "ja": "点火する",
-"id": "memperkuat, menyala"
+"id": "memperkuat, menyala",
+"it": "accendere, accendere"
 },
 "pos": "",
 "w": "kindle",
@@ -1696,7 +1815,8 @@
 "m": {
 "es": "a medio cocer, mal pensado",
 "ja": "半生で、悪く考えられている",
-"id": "setengah matang, kurang berpikir"
+"id": "setengah matang, kurang berpikir",
+"it": "a metà di cottura, mal pensato"
 },
 "pos": "",
 "w": "half-baked",
@@ -1710,7 +1830,8 @@
 "m": {
 "es": "sabroso; aceptable",
 "ja": "おいしい；受け入れ可能",
-"id": "enak; memenuhi"
+"id": "enak; memenuhi",
+"it": "saporito; accettabile"
 },
 "pos": "adjective",
 "w": "palatable",
@@ -1724,7 +1845,8 @@
 "m": {
 "es": "desagradable; difícil de aceptar",
 "ja": "不味い; 受け入れがたい",
-"id": "tidak menyenangkan; sulit diterima"
+"id": "tidak menyenangkan; sulit diterima",
+"it": "sgradevole; difficile da accettare"
 },
 "pos": "",
 "w": "unpalatable",
@@ -1738,7 +1860,8 @@
 "m": {
 "es": "proverbial",
 "ja": "プロピオン",
-"id": "proverbial"
+"id": "proverbial",
+"it": "proverbiale"
 },
 "pos": "adjective",
 "w": "proverbial",
@@ -1752,7 +1875,8 @@
 "m": {
 "es": "alusión",
 "ja": "比喩",
-"id": "sebutan"
+"id": "sebutan",
+"it": "allusione"
 },
 "pos": "noun",
 "w": "allusion",
@@ -1766,7 +1890,8 @@
 "m": {
 "es": "aludir",
 "ja": "aludir",
-"id": "mengacu"
+"id": "mengacu",
+"it": "alludere"
 },
 "pos": "verb",
 "w": "allude",
@@ -1780,7 +1905,8 @@
 "m": {
 "es": "forro (silver lining: lado bueno)",
 "ja": "内側 (銀の層：良い側面)",
-"id": "lapisan (sisi positif: sisi baik)"
+"id": "lapisan (sisi positif: sisi baik)",
+"it": "forro (silver lining: lato positivo)"
 },
 "pos": "",
 "w": "lining",
@@ -1794,7 +1920,8 @@
 "m": {
 "es": "pajar (needle in a haystack)",
 "ja": "ほこりの山",
-"id": "pajar (jarum dalam tas berisi berbagai benda)"
+"id": "pajar (jarum dalam tas berisi berbagai benda)",
+"it": "pajar (spillo in un mucchio)"
 },
 "pos": "",
 "w": "haystack",
@@ -1808,7 +1935,8 @@
 "m": {
 "es": "(on the grapevine) por rumores",
 "ja": "(噂として) ルーミンズ",
-"id": "(di antara orang-orang) melalui berita-berita"
+"id": "(di antara orang-orang) melalui berita-berita",
+"it": "(su la vite) per rumori"
 },
 "pos": "",
 "w": "grapevine",
@@ -1822,7 +1950,8 @@
 "m": {
 "es": "defensor; abogar por",
 "ja": "支持する; 支持する",
-"id": "pendukung; berjuang demi"
+"id": "pendukung; berjuang demi",
+"it": "difensore; difendere"
 },
 "pos": "",
 "w": "advocate",
@@ -1836,7 +1965,8 @@
 "m": {
 "es": "convincente",
 "ja": "信頼に値する",
-"id": "menarik"
+"id": "menarik",
+"it": "convincendo"
 },
 "pos": "adjective",
 "w": "cogent",
@@ -1850,7 +1980,8 @@
 "m": {
 "es": "convincente, irresistible",
 "ja": "信頼できる、無敵の",
-"id": "menarik, tak terkalahkan"
+"id": "menarik, tak terkalahkan",
+"it": "convinciente, inafferrabile"
 },
 "pos": "",
 "w": "compelling",
@@ -1864,7 +1995,8 @@
 "m": {
 "es": "espurio, falso",
 "ja": "偽の、誤った",
-"id": "tidak valid, palsu"
+"id": "tidak valid, palsu",
+"it": "espurio, falso"
 },
 "pos": "adjective",
 "w": "spurious",
@@ -1878,7 +2010,8 @@
 "m": {
 "es": "insostenible",
 "ja": "持続不可能",
-"id": "tidak dapat dipertahankan"
+"id": "tidak dapat dipertahankan",
+"it": "insostenibile"
 },
 "pos": "",
 "w": "untenable",
@@ -1892,7 +2025,8 @@
 "m": {
 "es": "tenue, endeble",
 "ja": "弱い、脆弱な",
-"id": "ringan, lemah"
+"id": "ringan, lemah",
+"it": "tenue, debole"
 },
 "pos": "",
 "w": "tenuous",
@@ -1906,7 +2040,8 @@
 "m": {
 "es": "defectuoso, con fallos",
 "ja": "defectuoso, con fallos",
-"id": "defektif, dengan kekurangan"
+"id": "defektif, dengan kekurangan",
+"it": "defettivo, con difetti"
 },
 "pos": "",
 "w": "flawed",
@@ -1920,7 +2055,8 @@
 "m": {
 "es": "falacia",
 "ja": "誤謬",
-"id": "falasi"
+"id": "falasi",
+"it": "falacia"
 },
 "pos": "noun",
 "w": "fallacy",
@@ -1933,7 +2069,8 @@
 "word": "oversimplify",
 "m": {
 "es": "simplificar en exceso",
-"ja": "過度に簡略化する"
+"ja": "過度に簡略化する",
+"it": "semplificare eccessivamente"
 },
 "pos": "",
 "w": "oversimplify",
@@ -1947,7 +2084,8 @@
 "m": {
 "es": "mezclar, confundir (dos cosas)",
 "ja": "混ぜる、混同する（二つの物）",
-"id": "menggabungkan, membingungkan (dua hal)"
+"id": "menggabungkan, membingungkan (dua hal)",
+"it": "mescolare, confondere (due cose)"
 },
 "pos": "",
 "w": "conflate",
@@ -1961,7 +2099,8 @@
 "m": {
 "es": "mérito; merecer",
 "ja": "価値",
-"id": "keberhasilan; layak"
+"id": "keberhasilan; layak",
+"it": "merito; meritare"
 },
 "pos": "noun/verb",
 "w": "merit",
@@ -1975,7 +2114,8 @@
 "m": {
 "es": "fundamentar, probar",
 "ja": "根拠をもつ, 証明する",
-"id": "mendukung, membuktikan"
+"id": "mendukung, membuktikan",
+"it": "fondare, dimostrare"
 },
 "pos": "verb",
 "w": "substantiate",
@@ -1989,7 +2129,8 @@
 "m": {
 "es": "corroborar",
 "ja": "確認する",
-"id": "mendukung"
+"id": "mendukung",
+"it": "corroborare"
 },
 "pos": "",
 "w": "corroborate",
@@ -2003,7 +2144,8 @@
 "m": {
 "es": "socavar",
 "ja": "根底を弱める",
-"id": "melemahkan"
+"id": "melemahkan",
+"it": "sospendere"
 },
 "pos": "",
 "w": "undermine",
@@ -2017,7 +2159,8 @@
 "m": {
 "es": "contraargumento",
 "ja": "反論",
-"id": "kontraargumen"
+"id": "kontraargumen",
+"it": "contrargomento"
 },
 "pos": "",
 "w": "counterargument",
@@ -2031,7 +2174,8 @@
 "m": {
 "es": "refutación",
 "ja": "反証",
-"id": "penyangkalan"
+"id": "penyangkalan",
+"it": "refutazione"
 },
 "pos": "",
 "w": "rebuttal",
@@ -2045,7 +2189,8 @@
 "m": {
 "es": "matizado",
 "ja": "matizado",
-"id": "penyempurnaan"
+"id": "penyempurnaan",
+"it": "matizzato"
 },
 "pos": "",
 "w": "nuanced",
@@ -2059,7 +2204,8 @@
 "m": {
 "es": "axioma",
 "ja": "公理",
-"id": "aksioma"
+"id": "aksioma",
+"it": "assioma"
 },
 "pos": "noun",
 "w": "axiom",
@@ -2073,7 +2219,8 @@
 "m": {
 "es": "axiomático",
 "ja": "自明の",
-"id": "axiomatis"
+"id": "axiomatis",
+"it": "axiomatico"
 },
 "pos": "adjective",
 "w": "axiomatic",
@@ -2087,7 +2234,8 @@
 "m": {
 "es": "presuponer",
 "ja": "前提とする",
-"id": "mengasumsikan"
+"id": "mengasumsikan",
+"it": "supporre"
 },
 "pos": "verb",
 "w": "presuppose",
@@ -2101,7 +2249,8 @@
 "m": {
 "es": "presuposición",
 "ja": "前提",
-"id": "presumpsi"
+"id": "presumpsi",
+"it": "presupposizione"
 },
 "pos": "noun",
 "w": "presupposition",
@@ -2115,7 +2264,8 @@
 "m": {
 "es": "anecdótico",
 "ja": "話題の話",
-"id": "anekdotik"
+"id": "anekdotik",
+"it": "aneddotico"
 },
 "pos": "",
 "w": "anecdotal",
@@ -2129,7 +2279,8 @@
 "m": {
 "es": "empírico",
 "ja": "経験的",
-"id": "empiris"
+"id": "empiris",
+"it": "empirico"
 },
 "pos": "",
 "w": "empirical",
@@ -2143,7 +2294,8 @@
 "m": {
 "es": "esbelto",
 "ja": "細い",
-"id": "tinggi dan ramping"
+"id": "tinggi dan ramping",
+"it": "sottile"
 },
 "pos": "",
 "w": "slender",
@@ -2157,7 +2309,8 @@
 "m": {
 "es": "flaco",
 "ja": "細い（体）",
-"id": "tipis"
+"id": "tipis",
+"it": "flacco"
 },
 "pos": "",
 "w": "skinny",
@@ -2171,7 +2324,8 @@
 "m": {
 "es": "esquelético, escuálido",
 "ja": "骨の多い、細い",
-"id": "sangat ringkas, sangat tipis"
+"id": "sangat ringkas, sangat tipis",
+"it": "esquemico, magro"
 },
 "pos": "",
 "w": "scrawny",
@@ -2185,7 +2339,8 @@
 "m": {
 "es": "tenaz",
 "ja": "強い",
-"id": "gigih"
+"id": "gigih",
+"it": "tenace"
 },
 "pos": "adjective",
 "w": "tenacious",
@@ -2199,7 +2354,8 @@
 "m": {
 "es": "obstinado",
 "ja": "固執する",
-"id": "berani"
+"id": "berani",
+"it": "obstinato"
 },
 "pos": "",
 "w": "obstinate",
@@ -2213,7 +2369,8 @@
 "m": {
 "es": "ahorrador",
 "ja": "節約する",
-"id": "menghemat"
+"id": "menghemat",
+"it": "ahorrador"
 },
 "pos": "",
 "w": "thrifty",
@@ -2227,7 +2384,8 @@
 "m": {
 "es": "tacaño, mezquino",
 "ja": "むさぼり、めざましい",
-"id": "kikir, kecil hati"
+"id": "kikir, kecil hati",
+"it": "rinchiuso, misero"
 },
 "pos": "",
 "w": "miserly",
@@ -2255,7 +2413,8 @@
 "m": {
 "es": "cotilla, entrometido",
 "ja": "噂を好む、邪魔をする",
-"id": "suka berisik, mengganggu"
+"id": "suka berisik, mengganggu",
+"it": "cotilla, intrusivo"
 },
 "pos": "",
 "w": "nosy",
@@ -2269,7 +2428,8 @@
 "m": {
 "es": "asertivo, seguro de sí",
 "ja": "主張する, 自信のある",
-"id": "asertif, yakin diri"
+"id": "asertif, yakin diri",
+"it": "assertivo, sicuro di sé"
 },
 "pos": "",
 "w": "assertive",
@@ -2283,7 +2443,8 @@
 "m": {
 "es": "avasallador, insistente",
 "ja": "支配的、強引な",
-"id": "penindas, berkeberlanjutan"
+"id": "penindas, berkeberlanjutan",
+"it": "avasallatore, insistente"
 },
 "pos": "",
 "w": "pushy",
@@ -2297,7 +2458,8 @@
 "m": {
 "es": "aborrecer",
 "ja": "嫌う",
-"id": "menghindari"
+"id": "menghindari",
+"it": "odiar"
 },
 "pos": "verb",
 "w": "abhor",
@@ -2311,7 +2473,8 @@
 "m": {
 "es": "detestar",
 "ja": "嫌う",
-"id": "menghina"
+"id": "menghina",
+"it": "detestare"
 },
 "pos": "",
 "w": "loathe",
@@ -2325,7 +2488,8 @@
 "m": {
 "es": "pasear; paseo",
 "ja": "ストロール; パセオ",
-"id": "berjalan; jalan-jalan"
+"id": "berjalan; jalan-jalan",
+"it": "passeggiare; passeggiata"
 },
 "pos": "",
 "w": "stroll",
@@ -2339,7 +2503,8 @@
 "m": {
 "es": "deambular, andar sin prisa",
 "ja": "deambular, andar sin prisa",
-"id": "berjalan, berjalan perlahan"
+"id": "berjalan, berjalan perlahan",
+"it": "deambulare, camminare senza fretta"
 },
 "pos": "",
 "w": "amble",
@@ -2353,7 +2518,8 @@
 "m": {
 "es": "caminar penosamente",
 "ja": "penosamente caminar",
-"id": "berjalan dengan kesulitan"
+"id": "berjalan dengan kesulitan",
+"it": "camminare con fatica"
 },
 "pos": "",
 "w": "trudge",
@@ -2367,7 +2533,8 @@
 "m": {
 "es": "pasearse despreocupadamente",
 "ja": "ゆらゆらと歩く",
-"id": "berjalan-jalan dengan tenang"
+"id": "berjalan-jalan dengan tenang",
+"it": "passeggiare indisturbato"
 },
 "pos": "",
 "w": "saunter",
@@ -2381,7 +2548,8 @@
 "m": {
 "es": "balbucear, parlotear",
 "ja": "つぶやく、しゃべる",
-"id": "berbicara berantakan, berbincang-bincang"
+"id": "berbicara berantakan, berbincang-bincang",
+"it": "balbuziare, parlotare"
 },
 "pos": "verb",
 "w": "babble",
@@ -2395,7 +2563,8 @@
 "m": {
 "es": "dar largas, quitarse de encima",
 "ja": "長く放置する、離れてしまう",
-"id": "mengambil jalan panjang, melepaskan diri dari atas"
+"id": "mengambil jalan panjang, melepaskan diri dari atas",
+"it": "dare larghe, togliersi di torno"
 },
 "pos": "",
 "w": "fob off",
@@ -2409,7 +2578,8 @@
 "m": {
 "es": "irse apagando",
 "ja": "消える, 消え去る",
-"id": "menurun perlahan"
+"id": "menurun perlahan",
+"it": "andare spegnendosi"
 },
 "pos": "",
 "w": "peter out",
@@ -2423,7 +2593,8 @@
 "m": {
 "es": "incitar, azuzar",
 "ja": "卵を、incitar, azuzar",
-"id": "mendorong, memancing"
+"id": "mendorong, memancing",
+"it": "incitare, azuzzare"
 },
 "pos": "",
 "w": "egg on",
@@ -2437,7 +2608,8 @@
 "m": {
 "es": "pasar por alto, disimular",
 "ja": "無視する、隠す",
-"id": "melewatkan, menyembunyikan"
+"id": "melewatkan, menyembunyikan",
+"it": "trascurare, nascondere"
 },
 "pos": "",
 "w": "gloss over",
@@ -2451,7 +2623,8 @@
 "m": {
 "es": "hacer la pelota",
 "ja": "ボールを投げる",
-"id": "melakukan bola"
+"id": "melakukan bola",
+"it": "fare la palla"
 },
 "pos": "",
 "w": "butter up",
@@ -2465,7 +2638,8 @@
 "m": {
 "es": "darle vueltas a",
 "ja": "考える",
-"id": "memberi putaran ke"
+"id": "memberi putaran ke",
+"it": "dare la caccia a"
 },
 "pos": "verb",
 "w": "mull over",
@@ -2479,7 +2653,8 @@
 "m": {
 "es": "estirar (recursos)",
 "ja": "資源を伸ばす",
-"id": "memanjangkan (sumber daya)"
+"id": "memanjangkan (sumber daya)",
+"it": "estendere (risorse)"
 },
 "pos": "verb",
 "w": "eke out",
@@ -2493,7 +2668,8 @@
 "m": {
 "es": "repartir",
 "ja": "repartir",
-"id": "mengatur distribusi"
+"id": "mengatur distribusi",
+"it": "repartire"
 },
 "pos": "verb",
 "w": "dole out",
@@ -2507,7 +2683,8 @@
 "m": {
 "es": "esquivar",
 "ja": "すり抜ける",
-"id": "menghindari"
+"id": "menghindari",
+"it": "evitare"
 },
 "pos": "verb",
 "w": "side-step",
@@ -2521,7 +2698,8 @@
 "m": {
 "es": "liar (a alguien para que ayude)",
 "ja": "誰かを欺く（助けるように）",
-"id": "menipu seseorang agar membantu"
+"id": "menipu seseorang agar membantu",
+"it": "ingannare (qualcuno perché aiuti)"
 },
 "pos": "",
 "w": "rope in",
@@ -2535,7 +2713,8 @@
 "m": {
 "es": "tirar la casa por la ventana",
 "ja": "家をすべて投げ捨てること",
-"id": "melempar rumah ke luar jendela"
+"id": "melempar rumah ke luar jendela",
+"it": "tirare la casa per la finestra"
 },
 "pos": "",
 "w": "splash out",
@@ -2549,7 +2728,8 @@
 "m": {
 "es": "malgastar",
 "ja": "無駄に使う",
-"id": "menghabiskan"
+"id": "menghabiskan",
+"it": "spendere in modo inutile"
 },
 "pos": "",
 "w": "fritter away",
@@ -2563,7 +2743,8 @@
 "m": {
 "es": "estudiar detenidamente",
 "ja": "じっくり調べる",
-"id": "mengajari secara cermat"
+"id": "mengajari secara cermat",
+"it": "studiar attentamente"
 },
 "pos": "",
 "w": "pore over",
@@ -2577,7 +2758,8 @@
 "m": {
 "es": "mantener a raya",
 "ja": "押さえる",
-"id": "mengendalikan"
+"id": "mengendalikan",
+"it": "tenere a freno"
 },
 "pos": "",
 "w": "stave off",
@@ -2591,7 +2773,8 @@
 "m": {
 "es": "sacar del apuro",
 "ja": "危機から脱出する",
-"id": "mengeluarkan dari kesulitan"
+"id": "mengeluarkan dari kesulitan",
+"it": "estrarre dal pericolo"
 },
 "pos": "",
 "w": "tide over",
@@ -2605,7 +2788,8 @@
 "m": {
 "es": "matar (el tiempo)",
 "ja": "時間を過ごす",
-"id": "membunuh (waktu)"
+"id": "membunuh (waktu)",
+"it": "trascorrere il tempo"
 },
 "pos": "",
 "w": "while away",
@@ -2619,7 +2803,8 @@
 "m": {
 "es": "decepción",
 "ja": "失望",
-"id": "kekecewaan"
+"id": "kekecewaan",
+"it": "disillusione"
 },
 "pos": "",
 "w": "let-down",
@@ -2633,7 +2818,8 @@
 "m": {
 "es": "siniestro total; pérdida total",
 "ja": "全損；完全な損失",
-"id": "kerusakan total; kehilangan total"
+"id": "kerusakan total; kehilangan total",
+"it": "siniestro totale; perdita totale"
 },
 "pos": "",
 "w": "write-off",
@@ -2647,7 +2833,8 @@
 "m": {
 "es": "arrebato",
 "ja": "爆発",
-"id": "kegilaan"
+"id": "kegilaan",
+"it": "arrebato"
 },
 "pos": "",
 "w": "outburst",
@@ -2661,7 +2848,8 @@
 "m": {
 "es": "protesta, clamor",
 "ja": "抗議、騒ぎ",
-"id": "protes, kebisingan"
+"id": "protes, kebisingan",
+"it": "protesta, clamore"
 },
 "pos": "",
 "w": "outcry",
@@ -2675,7 +2863,8 @@
 "m": {
 "es": "mantenimiento",
 "ja": "メンテナンス",
-"id": "pemeliharaan"
+"id": "pemeliharaan",
+"it": "manutenzione"
 },
 "pos": "",
 "w": "upkeep",
@@ -2689,7 +2878,8 @@
 "m": {
 "es": "resultado",
 "ja": "結果",
-"id": "hasil"
+"id": "hasil",
+"it": "risultato"
 },
 "pos": "",
 "w": "upshot",
@@ -2703,7 +2893,8 @@
 "m": {
 "es": "comienzo, aparición",
 "ja": "始まり、出現",
-"id": "awal, munculnya"
+"id": "awal, munculnya",
+"it": "inizio, apparizione"
 },
 "pos": "",
 "w": "onset",
@@ -2717,7 +2908,8 @@
 "m": {
 "es": "inconveniente, desventaja",
 "ja": "欠点、不利",
-"id": "kekurangan, kelemahan"
+"id": "kekurangan, kelemahan",
+"it": "inconveniente, svantaggio"
 },
 "pos": "noun",
 "w": "drawback",
@@ -2731,7 +2923,8 @@
 "m": {
 "es": "retraso; atraco",
 "ja": "遅延；盗難",
-"id": "keterlambatan; pencurian"
+"id": "keterlambatan; pencurian",
+"it": "ritardo; furto"
 },
 "pos": "",
 "w": "hold-up",
@@ -2745,7 +2938,8 @@
 "m": {
 "es": "aliteración",
 "ja": "音の繰り返し",
-"id": "pengulangan suara"
+"id": "pengulangan suara",
+"it": "allitterazione"
 },
 "pos": "",
 "w": "alliteration",
@@ -2759,7 +2953,8 @@
 "m": {
 "es": "cadencia",
 "ja": "cadencia",
-"id": "irama"
+"id": "irama",
+"it": "cadenza"
 },
 "pos": "",
 "w": "cadence",
@@ -2773,7 +2968,8 @@
 "m": {
 "es": "asonancia",
 "ja": "アソナント",
-"id": "asosiasi"
+"id": "asosiasi",
+"it": "asonanza"
 },
 "pos": "",
 "w": "assonance",
@@ -2787,7 +2983,8 @@
 "m": {
 "es": "paralelismo",
 "ja": "平行性",
-"id": "paralelisme"
+"id": "paralelisme",
+"it": "parallelismo"
 },
 "pos": "",
 "w": "parallelism",
@@ -2801,7 +2998,8 @@
 "m": {
 "es": "antítesis",
 "ja": "反対",
-"id": "antitesis"
+"id": "antitesis",
+"it": "antitesi"
 },
 "pos": "noun",
 "w": "antithesis",
@@ -2815,7 +3013,8 @@
 "m": {
 "es": "antitético",
 "ja": "反対の、対照的な",
-"id": "bertentangan"
+"id": "bertentangan",
+"it": "antitetico"
 },
 "pos": "adjective",
 "w": "antithetical",
@@ -2829,7 +3028,8 @@
 "m": {
 "es": "quiasmo",
 "ja": "クイアスモ",
-"id": "kiasmus"
+"id": "kiasmus",
+"it": "quiasmo"
 },
 "pos": "",
 "w": "chiasmus",
@@ -2843,7 +3043,8 @@
 "m": {
 "es": "arcaico",
 "ja": "古風な",
-"id": "kuno"
+"id": "kuno",
+"it": "arcaico"
 },
 "pos": "",
 "w": "archaic",
@@ -2857,7 +3058,8 @@
 "m": {
 "es": "arcaísmo",
 "ja": "古語",
-"id": "arkaisme"
+"id": "arkaisme",
+"it": "arcaismo"
 },
 "pos": "",
 "w": "archaism",
@@ -2871,7 +3073,8 @@
 "m": {
 "es": "lírico",
 "ja": "詩的",
-"id": "lirik"
+"id": "lirik",
+"it": "lyrico"
 },
 "pos": "adjective",
 "w": "lyrical",
@@ -2885,7 +3088,8 @@
 "m": {
 "es": "líricamente",
 "ja": "リリックに",
-"id": "secara lirik"
+"id": "secara lirik",
+"it": "liricamente"
 },
 "pos": "adverb",
 "w": "lyrically",
@@ -2899,7 +3103,8 @@
 "m": {
 "es": "poético",
 "ja": "詩的",
-"id": "puitis"
+"id": "puitis",
+"it": "poetico"
 },
 "pos": "",
 "w": "poetic",
@@ -2913,7 +3118,8 @@
 "m": {
 "es": "evocador",
 "ja": "誘発的な",
-"id": "menyentuh imajinasi"
+"id": "menyentuh imajinasi",
+"it": "evocatore"
 },
 "pos": "",
 "w": "evocative",
@@ -2927,7 +3133,8 @@
 "m": {
 "es": "melancolía",
 "ja": "憂鬱",
-"id": "melankolia"
+"id": "melankolia",
+"it": "melancolia"
 },
 "pos": "noun/adjective",
 "w": "melancholy",
@@ -2941,7 +3148,8 @@
 "m": {
 "es": "nostálgico, melancólico",
 "ja": "懐かしく、悲しみの感情",
-"id": "nostalgis, melankolis"
+"id": "nostalgis, melankolis",
+"it": "nostalgico, melancolico"
 },
 "pos": "adjective",
 "w": "wistful",
@@ -2955,7 +3163,8 @@
 "m": {
 "es": "con nostalgia",
 "ja": "懐かしさを含む",
-"id": "dengan rasa kenangan"
+"id": "dengan rasa kenangan",
+"it": "con nostalgia"
 },
 "pos": "adverb",
 "w": "wistfully",
@@ -2969,7 +3178,8 @@
 "m": {
 "es": "sublime",
 "ja": "崇高な",
-"id": "sublime"
+"id": "sublime",
+"it": "sublime"
 },
 "pos": "",
 "w": "sublime",
@@ -2983,7 +3193,8 @@
 "m": {
 "es": "etéreo",
 "ja": "エレガント",
-"id": "eternal"
+"id": "eternal",
+"it": "etereo"
 },
 "pos": "",
 "w": "ethereal",
@@ -2997,7 +3208,8 @@
 "m": {
 "es": "recargado, ornamentado",
 "ja": "装飾的、華やか",
-"id": "penuh, berhias"
+"id": "penuh, berhias",
+"it": "recargato, ornato"
 },
 "pos": "adjective",
 "w": "ornate",
@@ -3011,7 +3223,8 @@
 "m": {
 "es": "austero",
 "ja": "厳しくなる",
-"id": "bersahaja"
+"id": "bersahaja",
+"it": "austero"
 },
 "pos": "adjective",
 "w": "austere",
@@ -3025,7 +3238,8 @@
 "m": {
 "es": "brevedad",
 "ja": "短さ",
-"id": "kecepatan"
+"id": "kecepatan",
+"it": "brevedad"
 },
 "pos": "noun",
 "w": "brevity",
@@ -3039,7 +3253,8 @@
 "m": {
 "es": "prolijo, verboso",
 "ja": "冗長な",
-"id": "panjang, berlebihan"
+"id": "panjang, berlebihan",
+"it": "prolixo, verboso"
 },
 "pos": "",
 "w": "verbose",
@@ -3053,7 +3268,8 @@
 "m": {
 "es": "en verdad (arcaico)",
 "ja": "確かに（古語）",
-"id": "secara benar (kuno)"
+"id": "secara benar (kuno)",
+"it": "in verità (arcaico)"
 },
 "pos": "adverb",
 "w": "verily",
@@ -3067,7 +3283,8 @@
 "m": {
 "es": "aberración",
 "ja": "異常",
-"id": "keanehan"
+"id": "keanehan",
+"it": "aberrazione"
 },
 "pos": "noun",
 "w": "aberration",
@@ -3081,7 +3298,8 @@
 "m": {
 "es": "aborrecible",
 "ja": "嫌悪する",
-"id": "tidak disukai"
+"id": "tidak disukai",
+"it": "insopportabile"
 },
 "pos": "adjective",
 "w": "abhorrent",
@@ -3095,7 +3313,8 @@
 "m": {
 "es": "aborreciblemente",
 "ja": "嫌悪的に",
-"id": "secara sangat tidak disukai"
+"id": "secara sangat tidak disukai",
+"it": "aborrendentemente"
 },
 "pos": "adverb",
 "w": "abhorrently",
@@ -3109,7 +3328,8 @@
 "m": {
 "es": "absoluto, abyecto (abject poverty)",
 "ja": "絶望的な, 絶対的な",
-"id": "mutlak, terendah (kekurangan ekonomi yang parah)"
+"id": "mutlak, terendah (kekurangan ekonomi yang parah)",
+"it": "assoluto, abieto (povertà estrema)"
 },
 "pos": "adjective",
 "w": "abject",
@@ -3123,7 +3343,8 @@
 "m": {
 "es": "abundantemente (abundantly clear)",
 "ja": "豊富に",
-"id": "secara kaya (secara kaya jelas)"
+"id": "secara kaya (secara kaya jelas)",
+"it": "abbondantemente (abbondantemente chiaro)"
 },
 "pos": "adverb",
 "w": "abundantly",
@@ -3137,7 +3358,8 @@
 "m": {
 "es": "responsabilidad, rendición de cuentas",
 "ja": "責任、報告義務",
-"id": "tanggung jawab, laporan keuangan"
+"id": "tanggung jawab, laporan keuangan",
+"it": "responsabilità, rendicontazione"
 },
 "pos": "noun",
 "w": "accountability",
@@ -3151,7 +3373,8 @@
 "m": {
 "es": "acumularse",
 "ja": "accumulate",
-"id": "menumpuk"
+"id": "menumpuk",
+"it": "accumularsi"
 },
 "pos": "verb",
 "w": "accrue",
@@ -3165,7 +3388,8 @@
 "m": {
 "es": "superficie (en acres)",
 "ja": "面積（アクス）",
-"id": "permukaan (dalam acre)"
+"id": "permukaan (dalam acre)",
+"it": "superficie (in acri)"
 },
 "pos": "noun",
 "w": "acreage",
@@ -3179,7 +3403,8 @@
 "m": {
 "es": "acrobático",
 "ja": "アクリバティック",
-"id": "acrobatis"
+"id": "acrobatis",
+"it": "acrobatico"
 },
 "pos": "adjective",
 "w": "acrobatic",
@@ -3193,7 +3418,8 @@
 "m": {
 "es": "acrobáticamente",
 "ja": "アクロバティカルに",
-"id": "acrobatis"
+"id": "acrobatis",
+"it": "acrobaticamente"
 },
 "pos": "adverb",
 "w": "acrobatically",
@@ -3207,7 +3433,8 @@
 "m": {
 "es": "acrobacias",
 "ja": "アクリバティクス",
-"id": "acrobaticas"
+"id": "acrobaticas",
+"it": "acrobazie"
 },
 "pos": "noun",
 "w": "acrobatics",
@@ -3221,7 +3448,8 @@
 "m": {
 "es": "improvisando",
 "ja": "即興で",
-"id": "mengimprovisasi"
+"id": "mengimprovisasi",
+"it": "improvvisando"
 },
 "pos": "adjective",
 "w": "ad lib",
@@ -3235,7 +3463,8 @@
 "m": {
 "es": "aditivo",
 "ja": "補助語",
-"id": "penambah"
+"id": "penambah",
+"it": "aditivo"
 },
 "pos": "noun/adjective",
 "w": "additive",
@@ -3249,7 +3478,8 @@
 "m": {
 "es": "experto, hábil",
 "ja": "熟練した, 能力のある",
-"id": "ahli, terampil"
+"id": "ahli, terampil",
+"it": "esperto, abile"
 },
 "pos": "adjective/noun",
 "w": "adept",
@@ -3263,7 +3493,8 @@
 "m": {
 "es": "adhesión",
 "ja": "接着性",
-"id": "persetujuan"
+"id": "persetujuan",
+"it": "adhesione"
 },
 "pos": "noun",
 "w": "adhesion",
@@ -3277,7 +3508,8 @@
 "m": {
 "es": "adorno",
 "ja": "装飾",
-"id": "hiasan"
+"id": "hiasan",
+"it": "decoro"
 },
 "pos": "noun",
 "w": "adornment",
@@ -3291,7 +3523,8 @@
 "m": {
 "es": "adulterar",
 "ja": "偽りを加える",
-"id": "mengadul"
+"id": "mengadul",
+"it": "adulterare"
 },
 "pos": "verb",
 "w": "adulterate",
@@ -3305,7 +3538,8 @@
 "m": {
 "es": "afectación",
 "ja": "影響",
-"id": "pengaruh"
+"id": "pengaruh",
+"it": "affezione"
 },
 "pos": "noun",
 "w": "affectation",
@@ -3319,7 +3553,8 @@
 "m": {
 "es": "ágil",
 "ja": "敏捷",
-"id": "cepat"
+"id": "cepat",
+"it": "agile"
 },
 "pos": "adjective",
 "w": "agile",
@@ -3333,7 +3568,8 @@
 "m": {
 "es": "agilidad",
 "ja": "敏捷性",
-"id": "kecepatan"
+"id": "kecepatan",
+"it": "agilità"
 },
 "pos": "noun",
 "w": "agility",
@@ -3347,7 +3583,8 @@
 "m": {
 "es": "alegórico",
 "ja": "寓話的",
-"id": "alokatif"
+"id": "alokatif",
+"it": "alegorico"
 },
 "pos": "adjective",
 "w": "allegorical",
@@ -3361,7 +3598,8 @@
 "m": {
 "es": "alegoría",
 "ja": "寓話",
-"id": "metafora"
+"id": "metafora",
+"it": "alegoria"
 },
 "pos": "noun",
 "w": "allegory",
@@ -3375,7 +3613,8 @@
 "m": {
 "es": "asignar",
 "ja": "割り当てる",
-"id": "mengatur"
+"id": "mengatur",
+"it": "assegnare"
 },
 "pos": "verb",
 "w": "allot",
@@ -3389,7 +3628,8 @@
 "m": {
 "es": "asignación; huerto urbano (RU)",
 "ja": "割り当て; 市街地の庭",
-"id": "tugas; taman kota (RU)"
+"id": "tugas; taman kota (RU)",
+"it": "assegnazione; orto urbano (RU)"
 },
 "pos": "noun",
 "w": "allotment",
@@ -3403,7 +3643,8 @@
 "m": {
 "es": "amorfo",
 "ja": "アンモルフ",
-"id": "tanpa bentuk"
+"id": "tanpa bentuk",
+"it": "amorfo"
 },
 "pos": "adjective",
 "w": "amorphous",
@@ -3417,7 +3658,8 @@
 "m": {
 "es": "de forma amorfa",
 "ja": "形が無秩序なように",
-"id": "dengan bentuk tidak berbentuk"
+"id": "dengan bentuk tidak berbentuk",
+"it": "in forma amorfa"
 },
 "pos": "adverb",
 "w": "amorphously",
@@ -3431,7 +3673,8 @@
 "m": {
 "es": "anárquico",
 "ja": "アンアーキック",
-"id": "anarkis"
+"id": "anarkis",
+"it": "anarchico"
 },
 "pos": "adjective",
 "w": "anarchic",
@@ -3445,7 +3688,8 @@
 "m": {
 "es": "angustia existencial",
 "ja": "存在的不安",
-"id": "kecemasan eksistensial"
+"id": "kecemasan eksistensial",
+"it": "angoscia esistenziale"
 },
 "pos": "noun",
 "w": "angst",
@@ -3459,7 +3703,8 @@
 "m": {
 "es": "angustiado (coloq.)",
 "ja": "気の抜けた (coloq.)",
-"id": "terganggu (kata kata sehari-hari)"
+"id": "terganggu (kata kata sehari-hari)",
+"it": "angustiato (colloq.)"
 },
 "pos": "adjective",
 "w": "angsty",
@@ -3473,7 +3718,8 @@
 "m": {
 "es": "anguloso",
 "ja": "角のある",
-"id": "berbentuk sudut"
+"id": "berbentuk sudut",
+"it": "angoloso"
 },
 "pos": "adjective",
 "w": "angular",
@@ -3487,7 +3733,8 @@
 "m": {
 "es": "angulosidad",
 "ja": "角の鋭さ",
-"id": "keangguan"
+"id": "keangguan",
+"it": "angulosità"
 },
 "pos": "noun",
 "w": "angularity",
@@ -3501,7 +3748,8 @@
 "m": {
 "es": "anexionar; anexo",
 "ja": "付属; 付属",
-"id": "mengakuisisi; anexo"
+"id": "mengakuisisi; anexo",
+"it": "annexare; annesso"
 },
 "pos": "noun/verb",
 "w": "annex",
@@ -3515,7 +3763,8 @@
 "m": {
 "es": "anonimato",
 "ja": "匿名性",
-"id": "keamanan anonim"
+"id": "keamanan anonim",
+"it": "anonimato"
 },
 "pos": "noun",
 "w": "anonymity",
@@ -3529,7 +3778,8 @@
 "m": {
 "es": "antediluviano",
 "ja": "前洪水時代の",
-"id": "dari zaman sebelum zaman kiamat"
+"id": "dari zaman sebelum zaman kiamat",
+"it": "antediluviano"
 },
 "pos": "adjective",
 "w": "antediluvian",
@@ -3543,7 +3793,8 @@
 "m": {
 "es": "antología",
 "ja": "アンソロジー",
-"id": "kumpulan karya"
+"id": "kumpulan karya",
+"it": "antologia"
 },
 "pos": "noun",
 "w": "anthology",
@@ -3557,7 +3808,8 @@
 "m": {
 "es": "antropológico",
 "ja": "人間学的",
-"id": "antropologis"
+"id": "antropologis",
+"it": "antropologico"
 },
 "pos": "adjective",
 "w": "anthropological",
@@ -3571,7 +3823,8 @@
 "m": {
 "es": "antropológicamente",
 "ja": "人間学的に",
-"id": "dari sudut pandang antropologi"
+"id": "dari sudut pandang antropologi",
+"it": "antropologicamente"
 },
 "pos": "adverb",
 "w": "anthropologically",
@@ -3585,7 +3838,8 @@
 "m": {
 "es": "de forma decepcionante",
 "ja": "非常に失望の様子で",
-"id": "dengan cara mengecewakan"
+"id": "dengan cara mengecewakan",
+"it": "in modo deludente"
 },
 "pos": "adverb",
 "w": "anticlimactically",
@@ -3599,7 +3853,8 @@
 "m": {
 "es": "antídoto",
 "ja": "抗生物質",
-"id": "antibiotik"
+"id": "antibiotik",
+"it": "antidoto"
 },
 "pos": "noun",
 "w": "antidote",
@@ -3613,7 +3868,8 @@
 "m": {
 "es": "apóstol",
 "ja": "使徒",
-"id": "pendeta"
+"id": "pendeta",
+"it": "apostolo"
 },
 "pos": "noun",
 "w": "apostle",
@@ -3627,7 +3883,8 @@
 "m": {
 "es": "detener; comprender",
 "ja": "抑える；理解する",
-"id": "menghentikan; memahami"
+"id": "menghentikan; memahami",
+"it": "fermare; capire"
 },
 "pos": "verb",
 "w": "apprehend",
@@ -3641,7 +3898,8 @@
 "m": {
 "es": "aptitud",
 "ja": "適性",
-"id": "kemampuan"
+"id": "kemampuan",
+"it": "abilità"
 },
 "pos": "noun",
 "w": "aptitude",
@@ -3669,7 +3927,8 @@
 "m": {
 "es": "misteriosamente",
 "ja": "謎めいて",
-"id": "misterius"
+"id": "misterius",
+"it": "misteriosamente"
 },
 "pos": "adverb",
 "w": "arcanely",
@@ -3683,7 +3942,8 @@
 "m": {
 "es": "arquetípico",
 "ja": "アーキタイプ",
-"id": "arke-tipis"
+"id": "arke-tipis",
+"it": "arquetipico"
 },
 "pos": "adjective",
 "w": "archetypal",
@@ -3697,7 +3957,8 @@
 "m": {
 "es": "arquetipo",
 "ja": "原型",
-"id": "arke tip"
+"id": "arke tip",
+"it": "archetipo"
 },
 "pos": "noun",
 "w": "archetype",
@@ -3711,7 +3972,8 @@
 "m": {
 "es": "de archivo",
 "ja": "アーカイブの",
-"id": "dari arsip"
+"id": "dari arsip",
+"it": "di file"
 },
 "pos": "adjective",
 "w": "archival",
@@ -3725,7 +3987,8 @@
 "m": {
 "es": "ardor",
 "ja": "熱意",
-"id": "semangat"
+"id": "semangat",
+"it": "ardore"
 },
 "pos": "noun",
 "w": "ardour",
@@ -3740,7 +4003,8 @@
 "m": {
 "es": "arduo",
 "ja": "困難な",
-"id": "sulit"
+"id": "sulit",
+"it": "arduo"
 },
 "pos": "adjective",
 "w": "arduous",
@@ -3754,7 +4018,8 @@
 "m": {
 "es": "arduamente",
 "ja": "arduamente",
-"id": "dengan kesabaran"
+"id": "dengan kesabaran",
+"it": "arduamente"
 },
 "pos": "adverb",
 "w": "arduously",
@@ -3768,7 +4033,8 @@
 "m": {
 "es": "arsenal",
 "ja": "兵器庫",
-"id": "arsenal"
+"id": "arsenal",
+"it": "arsenale"
 },
 "pos": "noun",
 "w": "armoury",
@@ -3783,7 +4049,8 @@
 "m": {
 "es": "artefacto, objeto",
 "ja": "道具、物体",
-"id": "benda, objek"
+"id": "benda, objek",
+"it": "oggetto, artefatto"
 },
 "pos": "noun",
 "w": "artefact",
@@ -3798,7 +4065,8 @@
 "m": {
 "es": "articulación, expresión",
 "ja": "articulación, 表現",
-"id": "pengucapan, ekspresi"
+"id": "pengucapan, ekspresi",
+"it": "articolazione, espressione"
 },
 "pos": "noun",
 "w": "articulation",
@@ -3812,7 +4080,8 @@
 "m": {
 "es": "artificio",
 "ja": "トリック",
-"id": "kebohongan"
+"id": "kebohongan",
+"it": "artificio"
 },
 "pos": "noun",
 "w": "artifice",
@@ -3826,7 +4095,8 @@
 "m": {
 "es": "asimilar",
 "ja": "同化する",
-"id": "mengasimilasi"
+"id": "mengasimilasi",
+"it": "assimilare"
 },
 "pos": "verb",
 "w": "assimilate",
@@ -3840,7 +4110,8 @@
 "m": {
 "es": "asimilación",
 "ja": "吸収",
-"id": "asimilasi"
+"id": "asimilasi",
+"it": "assimilazione"
 },
 "pos": "noun",
 "w": "assimilation",
@@ -3854,7 +4125,8 @@
 "m": {
 "es": "astringente",
 "ja": "収縮性のある（強い）",
-"id": "mengeras"
+"id": "mengeras",
+"it": "astringente"
 },
 "pos": "noun",
 "w": "astringent",
@@ -3868,7 +4140,8 @@
 "m": {
 "es": "atletismo, forma física",
 "ja": "アスリート、身体的形態",
-"id": "atletisme, kebugaran tubuh"
+"id": "atletisme, kebugaran tubuh",
+"it": "atletismo, forma fisica"
 },
 "pos": "noun",
 "w": "athleticism",
@@ -3882,7 +4155,8 @@
 "m": {
 "es": "atributivo",
 "ja": "属性の",
-"id": "yang ditetapkan"
+"id": "yang ditetapkan",
+"it": "attributivo"
 },
 "pos": "adjective",
 "w": "attributive",
@@ -3896,7 +4170,8 @@
 "m": {
 "es": "desgaste",
 "ja": "消耗",
-"id": "pengikisan"
+"id": "pengikisan",
+"it": "usura"
 },
 "pos": "noun",
 "w": "attrition",
@@ -3910,7 +4185,8 @@
 "m": {
 "es": "austeramente",
 "ja": "厳格に",
-"id": "secara sederhana"
+"id": "secara sederhana",
+"it": "austeramente"
 },
 "pos": "adverb",
 "w": "austerely",
@@ -3924,7 +4200,8 @@
 "m": {
 "es": "austeridad",
 "ja": "厳しさ",
-"id": "kesederhanaan"
+"id": "kesederhanaan",
+"it": "austerità"
 },
 "pos": "noun",
 "w": "austerity",
@@ -3938,7 +4215,8 @@
 "m": {
 "es": "autenticidad",
 "ja": "本物のもの",
-"id": "keaslian"
+"id": "keaslian",
+"it": "autenticità"
 },
 "pos": "noun",
 "w": "authenticity",
@@ -3952,7 +4230,8 @@
 "m": {
 "es": "automatizar",
 "ja": "自動化する",
-"id": "mengotomatisasi"
+"id": "mengotomatisasi",
+"it": "automatizzare"
 },
 "pos": "verb",
 "w": "automate",
@@ -3966,7 +4245,8 @@
 "m": {
 "es": "autónomo",
 "ja": "自主的",
-"id": "mandiri"
+"id": "mandiri",
+"it": "autonomo"
 },
 "pos": "adjective",
 "w": "autonomous",
@@ -3980,7 +4260,8 @@
 "m": {
 "es": "de forma autónoma",
 "ja": "自立して",
-"id": "dengan bentuk mandiri"
+"id": "dengan bentuk mandiri",
+"it": "in modo autonomo"
 },
 "pos": "adverb",
 "w": "autonomously",
@@ -3994,7 +4275,8 @@
 "m": {
 "es": "piloto automático",
 "ja": "オートパイロット",
-"id": "pilot otomatis"
+"id": "pilot otomatis",
+"it": "pilota automatico"
 },
 "pos": "noun",
 "w": "autopilot",
@@ -4008,7 +4290,8 @@
 "m": {
 "es": "aviar",
 "ja": "飛ばす",
-"id": "mengangkat burung"
+"id": "mengangkat burung",
+"it": "aviare"
 },
 "pos": "adjective",
 "w": "avian",
@@ -4022,7 +4305,8 @@
 "m": {
 "es": "desterrar",
 "ja": "追い出す",
-"id": "mengusir ke luar negeri"
+"id": "mengusir ke luar negeri",
+"it": "escludere"
 },
 "pos": "verb",
 "w": "banish",
@@ -4036,7 +4320,8 @@
 "m": {
 "es": "destierro",
 "ja": "放逐",
-"id": "pengasingan"
+"id": "pengasingan",
+"it": "destierro"
 },
 "pos": "noun",
 "w": "banishment",
@@ -4050,7 +4335,8 @@
 "m": {
 "es": "barroco",
 "ja": "バロコ",
-"id": "baroko"
+"id": "baroko",
+"it": "barocco"
 },
 "pos": "adjective",
 "w": "baroque",
@@ -4064,7 +4350,8 @@
 "m": {
 "es": "baratija; bola (de Navidad)",
 "ja": "偽物；クリスマスのボール",
-"id": "bola; bola (lebar hari)"
+"id": "bola; bola (lebar hari)",
+"it": "baratija; pallina (di Natale)"
 },
 "pos": "noun",
 "w": "bauble",
@@ -4078,7 +4365,8 @@
 "m": {
 "es": "beligerancia",
 "ja": "貪欲性",
-"id": "keberanian bersikap, keberanian bersikap"
+"id": "keberanian bersikap, keberanian bersikap",
+"it": "beligeranza"
 },
 "pos": "noun",
 "w": "belligerence",
@@ -4092,7 +4380,8 @@
 "m": {
 "es": "beligerante",
 "ja": "戦意に満ちた",
-"id": "berperang"
+"id": "berperang",
+"it": "bellicoso"
 },
 "pos": "adjective",
 "w": "belligerent",
@@ -4106,7 +4395,8 @@
 "m": {
 "es": "beneficiario",
 "ja": "受益者",
-"id": "penerima manfaat"
+"id": "penerima manfaat",
+"it": "beneficiario"
 },
 "pos": "noun",
 "w": "beneficiary",
@@ -4120,7 +4410,8 @@
 "m": {
 "es": "desprovisto, desconsolado",
 "ja": "失った、悲しみに満ちた",
-"id": "tanpa sesuatu, sedih"
+"id": "tanpa sesuatu, sedih",
+"it": "senza, disconsolato"
 },
 "pos": "adjective",
 "w": "bereft",
@@ -4134,7 +4425,8 @@
 "m": {
 "es": "asediar",
 "ja": "襲う（攻撃する）",
-"id": "mengasihkan rasa sakit"
+"id": "mengasihkan rasa sakit",
+"it": "assediar"
 },
 "pos": "verb",
 "w": "besiege",
@@ -4148,7 +4440,8 @@
 "m": {
 "es": "halago, zalamería",
 "ja": "賛辞、賛美",
-"id": "pujian, kelembutan"
+"id": "pujian, kelembutan",
+"it": "elogio, zalmieria"
 },
 "pos": "noun",
 "w": "blandishment",
@@ -4162,7 +4455,8 @@
 "m": {
 "es": "plaga; arruinar",
 "ja": "害; 破壊",
-"id": "penyakit; menghancurkan"
+"id": "penyakit; menghancurkan",
+"it": "malattia; danneggiare"
 },
 "pos": "noun/verb",
 "w": "blight",
@@ -4176,7 +4470,8 @@
 "m": {
 "es": "bombardeo; ofensiva intensa",
 "ja": "ブリッツ；強力な攻撃",
-"id": "serangan; offensif kuat"
+"id": "serangan; offensif kuat",
+"it": "bombardamento; offensiva intensa"
 },
 "pos": "verb/noun",
 "w": "blitz",
@@ -4190,7 +4485,8 @@
 "m": {
 "es": "grasa de ballena; lloriquear",
 "ja": "脂；泣きつける",
-"id": "lemak balen; menangis"
+"id": "lemak balen; menangis",
+"it": "grasa di balena; piangere"
 },
 "pos": "noun",
 "w": "blubber",
@@ -4204,7 +4500,8 @@
 "m": {
 "es": "gordo, fofo",
 "ja": "太い、ふわふわ",
-"id": "gemuk, gemuk"
+"id": "gemuk, gemuk",
+"it": "gordo, fofo"
 },
 "pos": "adjective",
 "w": "blubbery",
@@ -4218,7 +4515,8 @@
 "m": {
 "es": "texto promocional (contraportada)",
 "ja": "プロモーションテキスト（裏表）",
-"id": "teks promosi (halaman belakang)"
+"id": "teks promosi (halaman belakang)",
+"it": "testo promozionale (contraportata)"
 },
 "pos": "noun",
 "w": "blurb",
@@ -4232,7 +4530,8 @@
 "m": {
 "es": "falso",
 "ja": "偽の",
-"id": "salah"
+"id": "salah",
+"it": "falso"
 },
 "pos": "adjective",
 "w": "bogus",
@@ -4246,7 +4545,8 @@
 "m": {
 "es": "auténtico, de buena fe",
 "ja": "本物の、誠実な",
-"id": "autentik, jujur"
+"id": "autentik, jujur",
+"it": "autentico, di buona fede"
 },
 "pos": "adjective",
 "w": "bona fide",
@@ -4260,7 +4560,8 @@
 "m": {
 "es": "ataque (de tos); combate",
 "ja": "攻撃（咳）；戦い",
-"id": "serangan (batuk); pertarungan"
+"id": "serangan (batuk); pertarungan",
+"it": "attacco (di tosse); combattimento"
 },
 "pos": "noun",
 "w": "bout",
@@ -4274,7 +4575,8 @@
 "m": {
 "es": "blandir",
 "ja": "ふるう",
-"id": "menggoyangkan"
+"id": "menggoyangkan",
+"it": "blandire"
 },
 "pos": "verb",
 "w": "brandish",
@@ -4288,7 +4590,8 @@
 "m": {
 "es": "sostén de la familia",
 "ja": "breadwinner: 家族の生活を支える者",
-"id": "dukungan keluarga"
+"id": "dukungan keluarga",
+"it": "sostegno della famiglia"
 },
 "pos": "noun",
 "w": "breadwinner",
@@ -4302,7 +4605,8 @@
 "m": {
 "es": "ala (de sombrero); borde",
 "ja": "ブラム；縁",
-"id": "ala (dari sombrero); tepi"
+"id": "ala (dari sombrero); tepi",
+"it": "ala (di berretto); bordo"
 },
 "pos": "verb",
 "w": "brim",
@@ -4316,7 +4620,8 @@
 "m": {
 "es": "azufre (fire and brimstone)",
 "ja": "硫黄（火と硫黄）",
-"id": "sulfur (api dan api bercampur)"
+"id": "sulfur (api dan api bercampur)",
+"it": "zolfo (fuoco e brace)"
 },
 "pos": "noun",
 "w": "brimstone",
@@ -4330,7 +4635,8 @@
 "m": {
 "es": "rumiar, darle vueltas; nidada",
 "ja": "brood, 調子をまとめる, ニダダ",
-"id": "menggoda, memutar; tempat bertelur"
+"id": "menggoda, memutar; tempat bertelur",
+"it": "rumiare, darle voltate; nidificato"
 },
 "pos": "verb/noun",
 "w": "brood",
@@ -4344,7 +4650,8 @@
 "m": {
 "es": "revuelo",
 "ja": "騒ぎ",
-"id": "kehebohan"
+"id": "kehebohan",
+"it": "revolo"
 },
 "pos": "noun",
 "w": "brouhaha",
@@ -4358,7 +4665,8 @@
 "m": {
 "es": "bucanero",
 "ja": "バクーンァー",
-"id": "bajak laut (bukanir)"
+"id": "bajak laut (bukanir)",
+"it": "bucanero"
 },
 "pos": "verb/noun",
 "w": "buccaneer",
@@ -4372,7 +4680,8 @@
 "m": {
 "es": "payasadas",
 "ja": "冗談",
-"id": "cerita lucu"
+"id": "cerita lucu",
+"it": "payasadas"
 },
 "pos": "noun",
 "w": "buffoonery",
@@ -4386,7 +4695,8 @@
 "m": {
 "es": "floreciente",
 "ja": "勃発する",
-"id": "berbunga"
+"id": "berbunga",
+"it": "fiorito"
 },
 "pos": "adjective",
 "w": "burgeoning",
@@ -4400,7 +4710,8 @@
 "m": {
 "es": "cafeinar",
 "ja": "カフェイン化",
-"id": "membuat kafein"
+"id": "membuat kafein",
+"it": "cafeinare"
 },
 "pos": "verb",
 "w": "caffeinate",
@@ -4414,7 +4725,8 @@
 "m": {
 "es": "calamitoso",
 "ja": "災いの多い",
-"id": "sangat buruk"
+"id": "sangat buruk",
+"it": "calamitoso"
 },
 "pos": "adjective",
 "w": "calamitous",
@@ -4428,7 +4740,8 @@
 "m": {
 "es": "calamitosamente",
 "ja": "calamitously: カラミトスに",
-"id": "dengan keadaan yang sangat buruk"
+"id": "dengan keadaan yang sangat buruk",
+"it": "calamitosamente"
 },
 "pos": "adverb",
 "w": "calamitously",
@@ -4442,7 +4755,8 @@
 "m": {
 "es": "calamidad",
 "ja": "災難",
-"id": "kiamat"
+"id": "kiamat",
+"it": "calamità"
 },
 "pos": "noun",
 "w": "calamity",
@@ -4456,7 +4770,8 @@
 "m": {
 "es": "insensible, cruel",
 "ja": "無感覚、残酷な",
-"id": "tidak sensitif, berdarah"
+"id": "tidak sensitif, berdarah",
+"it": "insensibile, crudele"
 },
 "pos": "adjective",
 "w": "callous",
@@ -4470,7 +4785,8 @@
 "m": {
 "es": "cruelmente",
 "ja": "callously, 悪意を持って",
-"id": "sangat kasar"
+"id": "sangat kasar",
+"it": "cruelmente"
 },
 "pos": "adverb",
 "w": "callously",
@@ -4484,7 +4800,8 @@
 "m": {
 "es": "calórico",
 "ja": "カロリック",
-"id": "mengandung kalori"
+"id": "mengandung kalori",
+"it": "calorico"
 },
 "pos": "adjective",
 "w": "calorific",
@@ -4498,7 +4815,8 @@
 "m": {
 "es": "espacioso, amplio",
 "ja": "広い、大きな",
-"id": "luas, besar"
+"id": "luas, besar",
+"it": "spazioso, ampio"
 },
 "pos": "adjective",
 "w": "capacious",
@@ -4512,7 +4830,8 @@
 "m": {
 "es": "carbonizar",
 "ja": "炭化する",
-"id": "membakar menjadi abu"
+"id": "membakar menjadi abu",
+"it": "carbonizzare"
 },
 "pos": "verb",
 "w": "carbonize",
@@ -4526,7 +4845,8 @@
 "m": {
 "es": "catastróficamente",
 "ja": "災害的に",
-"id": "secara kacau"
+"id": "secara kacau",
+"it": "catastroficamente"
 },
 "pos": "adverb",
 "w": "catastrophically",
@@ -4540,7 +4860,8 @@
 "m": {
 "es": "centralizado",
 "ja": "中央化",
-"id": "terpusat"
+"id": "terpusat",
+"it": "centralizzato"
 },
 "pos": "adjective",
 "w": "centralised",
@@ -4555,7 +4876,8 @@
 "m": {
 "es": "coreográfico",
 "ja": "コアグラフィック",
-"id": "berbasis tata cara tari"
+"id": "berbasis tata cara tari",
+"it": "coreografico"
 },
 "pos": "adjective",
 "w": "choreographical",
@@ -4569,7 +4891,8 @@
 "m": {
 "es": "coreografía",
 "ja": "choreography: コアオグラフィー",
-"id": "coreografi"
+"id": "coreografi",
+"it": "coreografia"
 },
 "pos": "noun",
 "w": "choreography",
@@ -4583,7 +4906,8 @@
 "m": {
 "es": "cronológicamente",
 "ja": "時系列的に",
-"id": "secara kronologis"
+"id": "secara kronologis",
+"it": "cronologicamente"
 },
 "pos": "adverb",
 "w": "chronologically",
@@ -4597,7 +4921,8 @@
 "m": {
 "es": "cronología",
 "ja": "時系列",
-"id": "urutan waktu"
+"id": "urutan waktu",
+"it": "cronologia"
 },
 "pos": "noun",
 "w": "chronology",
@@ -4611,7 +4936,8 @@
 "m": {
 "es": "crisálida",
 "ja": "chrysalis, クリスアルイダ",
-"id": "krisalida"
+"id": "krisalida",
+"it": "crisalide"
 },
 "pos": "noun",
 "w": "chrysalis",
@@ -4625,7 +4951,8 @@
 "m": {
 "es": "director de fotografía",
 "ja": "撮影監督",
-"id": "direktur fotografi"
+"id": "direktur fotografi",
+"it": "direttore della fotografia"
 },
 "pos": "noun",
 "w": "cinematographer",
@@ -4639,7 +4966,8 @@
 "m": {
 "es": "fotografía (cine)",
 "ja": "映画撮影",
-"id": "foto (dalam film)"
+"id": "foto (dalam film)",
+"it": "fotografia (cinema)"
 },
 "pos": "noun",
 "w": "cinematography",
@@ -4653,7 +4981,8 @@
 "m": {
 "es": "circunnavegar",
 "ja": "周囲を回る",
-"id": "melintasi permukaan"
+"id": "melintasi permukaan",
+"it": "circunnavigare"
 },
 "pos": "verb",
 "w": "circumnavigate",
@@ -4667,7 +4996,8 @@
 "m": {
 "es": "circunnavegación",
 "ja": "周回航行",
-"id": "perjalanan melingkar"
+"id": "perjalanan melingkar",
+"it": "circunnavigazione"
 },
 "pos": "noun",
 "w": "circumnavigation",
@@ -4681,7 +5011,8 @@
 "m": {
 "es": "cerrar (un trato); asegurar",
 "ja": "閉じる (契約); 確実に確保する",
-"id": "menutup (negosiasi); memastikan"
+"id": "menutup (negosiasi); memastikan",
+"it": "chiudere (un accordo); assicurare"
 },
 "pos": "verb",
 "w": "clinch",
@@ -4695,7 +5026,8 @@
 "m": {
 "es": "claustro",
 "ja": "クラストロ",
-"id": "ruang klas"
+"id": "ruang klas",
+"it": "claustro"
 },
 "pos": "noun",
 "w": "cloister",
@@ -4709,7 +5041,8 @@
 "m": {
 "es": "enclaustrado",
 "ja": "cloistered: クロイスタード",
-"id": "terjebak"
+"id": "terjebak",
+"it": "enclaustrato"
 },
 "pos": "adjective",
 "w": "cloistered",
@@ -4723,7 +5056,8 @@
 "m": {
 "es": "persuadir con mimo",
 "ja": "誘う",
-"id": "mengubah dengan kelembutan"
+"id": "mengubah dengan kelembutan",
+"it": "convincere con mimetismo"
 },
 "pos": "verb",
 "w": "coax",
@@ -4737,7 +5071,8 @@
 "m": {
 "es": "capullo",
 "ja": "外皮",
-"id": "bentuk awal"
+"id": "bentuk awal",
+"it": "pelo"
 },
 "pos": "verb",
 "w": "cocoon",
@@ -4751,7 +5086,8 @@
 "m": {
 "es": "de forma convincente",
 "ja": "cogently, しっかりとした形で",
-"id": "dengan cara yang meyakinkan"
+"id": "dengan cara yang meyakinkan",
+"it": "in maniera convinta"
 },
 "pos": "adverb",
 "w": "cogently",
@@ -4765,7 +5101,8 @@
 "m": {
 "es": "cognitivo",
 "ja": "認知の",
-"id": "yang berkaitan dengan pikiran"
+"id": "yang berkaitan dengan pikiran",
+"it": "cognitivo"
 },
 "pos": "adjective",
 "w": "cognitive",
@@ -4779,7 +5116,8 @@
 "m": {
 "es": "chocar",
 "ja": "衝突する",
-"id": "bertabrakan"
+"id": "bertabrakan",
+"it": "colpire"
 },
 "pos": "verb",
 "w": "collide",
@@ -4793,7 +5131,8 @@
 "m": {
 "es": "colisionador",
 "ja": "衝突するもの",
-"id": "penyebab tabrakan"
+"id": "penyebab tabrakan",
+"it": "colisionatore"
 },
 "pos": "noun",
 "w": "collider",
@@ -4807,7 +5146,8 @@
 "m": {
 "es": "coloquial",
 "ja": "口语的",
-"id": "kata-kata kasual"
+"id": "kata-kata kasual",
+"it": "coloquiale"
 },
 "pos": "adjective",
 "w": "colloquial",
@@ -4821,7 +5161,8 @@
 "m": {
 "es": "coloquialmente",
 "ja": "口語的に",
-"id": "secara kasual"
+"id": "secara kasual",
+"it": "coloquialmente"
 },
 "pos": "adverb",
 "w": "colloquially",
@@ -4835,7 +5176,8 @@
 "m": {
 "es": "coloquio",
 "ja": "コロキウム",
-"id": "diskusi"
+"id": "diskusi",
+"it": "colloquio"
 },
 "pos": "noun",
 "w": "colloquium",
@@ -4849,7 +5191,8 @@
 "m": {
 "es": "combustión",
 "ja": "combustion: コンブステーション",
-"id": "pembakaran"
+"id": "pembakaran",
+"it": "combustione"
 },
 "pos": "noun",
 "w": "combustion",
@@ -4863,7 +5206,8 @@
 "m": {
 "es": "proporcionalmente",
 "ja": "比例して",
-"id": "secara proporsional"
+"id": "secara proporsional",
+"it": "proporzionalmente"
 },
 "pos": "adverb",
 "w": "commensurately",
@@ -4877,7 +5221,8 @@
 "m": {
 "es": "cómoda; silla con orinal",
 "ja": "コンモッド；オーリナル付きソファ",
-"id": "nyaman; kursi dengan tempat buang air"
+"id": "nyaman; kursi dengan tempat buang air",
+"it": "comoda; sedia con orinale"
 },
 "pos": "noun",
 "w": "commode",
@@ -4891,7 +5236,8 @@
 "m": {
 "es": "materia prima, bien",
 "ja": "commodity, 原材料, 財産",
-"id": "bahan baku, barang"
+"id": "bahan baku, barang",
+"it": "materia prima, bene"
 },
 "pos": "noun",
 "w": "commodity",
@@ -4905,7 +5251,8 @@
 "m": {
 "es": "de forma convincente",
 "ja": "信頼できる形で",
-"id": "dengan cara yang meyakinkan"
+"id": "dengan cara yang meyakinkan",
+"it": "in maniera convinta"
 },
 "pos": "adverb",
 "w": "compellingly",
@@ -4919,7 +5266,8 @@
 "m": {
 "es": "informatizar",
 "ja": "コンピュータ化する",
-"id": "digitalisasi"
+"id": "digitalisasi",
+"it": "informatizzare"
 },
 "pos": "verb",
 "w": "computerize",
@@ -4933,7 +5281,8 @@
 "m": {
 "es": "conciliación",
 "ja": "調整",
-"id": "konsiliasi"
+"id": "konsiliasi",
+"it": "conciliazione"
 },
 "pos": "noun",
 "w": "conciliation",
@@ -4947,7 +5296,8 @@
 "m": {
 "es": "conciliador",
 "ja": "和解的な",
-"id": "penyelesaian konflik"
+"id": "penyelesaian konflik",
+"it": "conciliatore"
 },
 "pos": "adjective",
 "w": "conciliatory",
@@ -4961,7 +5311,8 @@
 "m": {
 "es": "coincidencia, acuerdo",
 "ja": "合意、一致",
-"id": "kesepakatan, kecocokan"
+"id": "kesepakatan, kecocokan",
+"it": "coincidenza, accordo"
 },
 "pos": "noun",
 "w": "concurrence",
@@ -4975,7 +5326,8 @@
 "m": {
 "es": "condensación",
 "ja": "凝縮",
-"id": "pengendapan"
+"id": "pengendapan",
+"it": "condensazione"
 },
 "pos": "noun",
 "w": "condensation",
@@ -4989,7 +5341,8 @@
 "m": {
 "es": "tolerar, consentir",
 "ja": "condone: タンデンド",
-"id": "menerima, mengizinkan"
+"id": "menerima, mengizinkan",
+"it": "tolerare, consentire"
 },
 "pos": "verb",
 "w": "condone",
@@ -5003,7 +5356,8 @@
 "m": {
 "es": "conducto",
 "ja": "導管",
-"id": "saluran"
+"id": "saluran",
+"it": "condotto"
 },
 "pos": "noun",
 "w": "conduit",
@@ -5017,7 +5371,8 @@
 "m": {
 "es": "fabular",
 "ja": "話す、物語を作る",
-"id": "menceritakan secara fiksi"
+"id": "menceritakan secara fiksi",
+"it": "fabulare"
 },
 "pos": "verb",
 "w": "confabulate",
@@ -5031,7 +5386,8 @@
 "m": {
 "es": "confabulación",
 "ja": "confabulation, 誤認",
-"id": "pengobatan berdasarkan kebohongan"
+"id": "pengobatan berdasarkan kebohongan",
+"it": "confabulazione"
 },
 "pos": "noun",
 "w": "confabulation",
@@ -5045,7 +5401,8 @@
 "m": {
 "es": "dulce",
 "ja": "甘いもの",
-"id": "manis"
+"id": "manis",
+"it": "dolce"
 },
 "pos": "noun",
 "w": "confection",
@@ -5059,7 +5416,8 @@
 "m": {
 "es": "conflictivo",
 "ja": "対立的な",
-"id": "konflik"
+"id": "konflik",
+"it": "conflictivo"
 },
 "pos": "adjective",
 "w": "confrontational",
@@ -5073,7 +5431,8 @@
 "m": {
 "es": "de forma conflictiva",
 "ja": "衝突的な形で",
-"id": "dengan cara konflik"
+"id": "dengan cara konflik",
+"it": "in modo conflittuale"
 },
 "pos": "adverb",
 "w": "confrontationally",
@@ -5087,7 +5446,8 @@
 "m": {
 "es": "conglomerado",
 "ja": "凝集体",
-"id": "konglomerat"
+"id": "konglomerat",
+"it": "conglomerato"
 },
 "pos": "noun",
 "w": "conglomerate",
@@ -5101,7 +5461,8 @@
 "m": {
 "es": "conjetura",
 "ja": "推測",
-"id": "dugaan"
+"id": "dugaan",
+"it": "congettura"
 },
 "pos": "verb/noun",
 "w": "conjecture",
@@ -5115,7 +5476,8 @@
 "m": {
 "es": "relegar; enviar",
 "ja": "譲る；送る",
-"id": "mengirimkan; menurunkan"
+"id": "mengirimkan; menurunkan",
+"it": "relegare; inviare"
 },
 "pos": "verb",
 "w": "consign",
@@ -5129,7 +5491,8 @@
 "m": {
 "es": "remesa, envío",
 "ja": "consignment: レメサ, エンビョ",
-"id": "pengiriman, pengiriman"
+"id": "pengiriman, pengiriman",
+"it": "rimessa, invio"
 },
 "pos": "noun",
 "w": "consignment",
@@ -5143,7 +5506,8 @@
 "m": {
 "es": "limitado, forzado",
 "ja": "制限された；強制された",
-"id": "terbatas, terpaksa"
+"id": "terbatas, terpaksa",
+"it": "limitato, forzato"
 },
 "pos": "adjective",
 "w": "constrained",
@@ -5157,7 +5521,8 @@
 "m": {
 "es": "contagio",
 "ja": "感染",
-"id": "penyebaran"
+"id": "penyebaran",
+"it": "contagio"
 },
 "pos": "noun",
 "w": "contagion",
@@ -5171,7 +5536,8 @@
 "m": {
 "es": "despectivo",
 "ja": "contemptuous, 軽蔑する",
-"id": "despektif"
+"id": "despektif",
+"it": "desprezziativo"
 },
 "pos": "adjective",
 "w": "contemptuous",
@@ -5185,7 +5551,8 @@
 "m": {
 "es": "despectivamente",
 "ja": "不敬に",
-"id": "dengan sikap tidak menghormati"
+"id": "dengan sikap tidak menghormati",
+"it": "despectivamente"
 },
 "pos": "adverb",
 "w": "contemptuously",
@@ -5199,7 +5566,8 @@
 "m": {
 "es": "contractualmente",
 "ja": "契約的に",
-"id": "secara kontrak"
+"id": "secara kontrak",
+"it": "contrattualmente"
 },
 "pos": "adverb",
 "w": "contractually",
@@ -5213,7 +5581,8 @@
 "m": {
 "es": "artilugio",
 "ja": "人工装置",
-"id": "penipuan"
+"id": "penipuan",
+"it": "artificio"
 },
 "pos": "noun",
 "w": "contraption",
@@ -5227,7 +5596,8 @@
 "m": {
 "es": "idear, ingeniárselas",
 "ja": "思いつく",
-"id": "mengidam, menciptakan solusi"
+"id": "mengidam, menciptakan solusi",
+"it": "ideare, ingegnarsi"
 },
 "pos": "verb",
 "w": "contrive",
@@ -5241,7 +5611,8 @@
 "m": {
 "es": "cordón (policial)",
 "ja": "警備線 (警察)",
-"id": "kawat (polisi)"
+"id": "kawat (polisi)",
+"it": "cordone (poliziale)"
 },
 "pos": "verb",
 "w": "cordon",
@@ -5255,7 +5626,8 @@
 "m": {
 "es": "cadáver",
 "ja": "遺体",
-"id": "jenazah"
+"id": "jenazah",
+"it": "cadavere"
 },
 "pos": "noun",
 "w": "corpse",
@@ -5269,7 +5641,8 @@
 "m": {
 "es": "corpus",
 "ja": "corpus: コルパス",
-"id": "korpus"
+"id": "korpus",
+"it": "corpus"
 },
 "pos": "noun",
 "w": "corpus",
@@ -5283,7 +5656,8 @@
 "m": {
 "es": "correlacionar",
 "ja": "相関させる",
-"id": "menghubungkan secara korelasional"
+"id": "menghubungkan secara korelasional",
+"it": "correlazionare"
 },
 "pos": "noun/verb",
 "w": "correlate",
@@ -5297,7 +5671,8 @@
 "m": {
 "es": "correlación",
 "ja": "相関",
-"id": "korelasi"
+"id": "korelasi",
+"it": "correlazione"
 },
 "pos": "noun",
 "w": "correlation",
@@ -5311,7 +5686,8 @@
 "m": {
 "es": "cósmico",
 "ja": "cosmic, 宇宙的",
-"id": "kosmik"
+"id": "kosmik",
+"it": "cosmico"
 },
 "pos": "adjective",
 "w": "cosmic",
@@ -5325,7 +5701,8 @@
 "m": {
 "es": "mimar",
 "ja": "慕う",
-"id": "menggoda"
+"id": "menggoda",
+"it": "mimare"
 },
 "pos": "verb",
 "w": "cosset",
@@ -5339,7 +5716,8 @@
 "m": {
 "es": "aconsejar; consejo",
 "ja": "アドバイスする；アドバイス",
-"id": "mengadvisi; saran"
+"id": "mengadvisi; saran",
+"it": "consigliare; consiglio"
 },
 "pos": "noun",
 "w": "counsel",
@@ -5353,7 +5731,8 @@
 "m": {
 "es": "de forma contraproducente",
 "ja": "反産業的な形で",
-"id": "dengan cara tidak menghasilkan hasil yang diinginkan"
+"id": "dengan cara tidak menghasilkan hasil yang diinginkan",
+"it": "in modo contraproduttivo"
 },
 "pos": "adverb",
 "w": "counterproductively",
@@ -5367,7 +5746,8 @@
 "m": {
 "es": "paralizante",
 "ja": "瘫痪する",
-"id": "menyebabkan keparalisis"
+"id": "menyebabkan keparalisis",
+"it": "paralizzante"
 },
 "pos": "adjective",
 "w": "crippling",
@@ -5381,7 +5761,8 @@
 "m": {
 "es": "compinche",
 "ja": "親友",
-"id": "penyokong"
+"id": "penyokong",
+"it": "compinche"
 },
 "pos": "noun",
 "w": "crony",
@@ -5395,7 +5776,8 @@
 "m": {
 "es": "cristalización",
 "ja": "結晶化",
-"id": "kristalisasi"
+"id": "kristalisasi",
+"it": "crystalizzazione"
 },
 "pos": "noun",
 "w": "crystallization",
@@ -5409,7 +5791,8 @@
 "m": {
 "es": "sacrificio selectivo",
 "ja": "cull: サクシフィシオ",
-"id": "sacrifice selektif"
+"id": "sacrifice selektif",
+"it": "sacrificio selettivo"
 },
 "pos": "verb",
 "w": "cull",
@@ -5423,7 +5806,8 @@
 "m": {
 "es": "sectario; de culto",
 "ja": "カルチッシュ；宗教的",
-"id": "sekretaris; berhubungan dengan ibadah"
+"id": "sekretaris; berhubungan dengan ibadah",
+"it": "sectario; di culto"
 },
 "pos": "adjective",
 "w": "cultish",
@@ -5437,7 +5821,8 @@
 "m": {
 "es": "comisariar (una exposición)",
 "ja": "展覧会を委任する",
-"id": "mengatur pameran (sebuah pameran)"
+"id": "mengatur pameran (sebuah pameran)",
+"it": "comisariare (una mostra)"
 },
 "pos": "verb",
 "w": "curate",
@@ -5451,7 +5836,8 @@
 "m": {
 "es": "comisario, conservador (de museo)",
 "ja": "curator, コミサリオ, 保存者 (博物館)",
-"id": "komisaris, pengawas (dari museum)"
+"id": "komisaris, pengawas (dari museum)",
+"it": "commissario, conservatore (di museo)"
 },
 "pos": "noun",
 "w": "curator",
@@ -5465,7 +5851,8 @@
 "m": {
 "es": "humedecer; apagar (entusiasmo)",
 "ja": "湿らせる; うるさくする",
-"id": "membasahi; mematikan (kegembiraan)"
+"id": "membasahi; mematikan (kegembiraan)",
+"it": "umidire; spegnere (l'entusiasmo)"
 },
 "pos": "verb",
 "w": "dampen",
@@ -5479,7 +5866,8 @@
 "m": {
 "es": "amortiguar",
 "ja": "弱める",
-"id": "mengurangi"
+"id": "mengurangi",
+"it": "amortiguar"
 },
 "pos": "verb",
 "w": "deaden",
@@ -5493,7 +5881,8 @@
 "m": {
 "es": "descentralizar",
 "ja": "デセンタライズ",
-"id": "didesentralisasi"
+"id": "didesentralisasi",
+"it": "decentralizzare"
 },
 "pos": "verb",
 "w": "decentralize",
@@ -5507,7 +5896,8 @@
 "m": {
 "es": "declinación",
 "ja": "減少",
-"id": "penurunan bentuk"
+"id": "penurunan bentuk",
+"it": "declinazione"
 },
 "pos": "noun",
 "w": "declination",
@@ -5521,7 +5911,8 @@
 "m": {
 "es": "deficiente",
 "ja": "欠陥のある",
-"id": "kurang"
+"id": "kurang",
+"it": "deficiente"
 },
 "pos": "adjective",
 "w": "deficient",
@@ -5535,7 +5926,8 @@
 "m": {
 "es": "deficientemente",
 "ja": "不十分に",
-"id": "secara tidak memadai"
+"id": "secara tidak memadai",
+"it": "deficientemente"
 },
 "pos": "adverb",
 "w": "deficiently",
@@ -5549,7 +5941,8 @@
 "m": {
 "es": "charcutería selecta",
 "ja": "delicatessen: デリカテセッセン",
-"id": "daging khusus"
+"id": "daging khusus",
+"it": "carcuteria selecta"
 },
 "pos": "noun",
 "w": "delicatessen",
@@ -5563,7 +5956,8 @@
 "m": {
 "es": "desmitificación",
 "ja": "解説",
-"id": "pembenaran mitos"
+"id": "pembenaran mitos",
+"it": "desmitificazione"
 },
 "pos": "noun",
 "w": "demystification",
@@ -5577,7 +5971,8 @@
 "m": {
 "es": "desmitificar",
 "ja": "誤解を解く",
-"id": "membantah mitos"
+"id": "membantah mitos",
+"it": "dismantolare"
 },
 "pos": "verb",
 "w": "demystify",
@@ -5591,7 +5986,8 @@
 "m": {
 "es": "denotación",
 "ja": "denotation, 意味",
-"id": "penunjukan makna"
+"id": "penunjukan makna",
+"it": "denotazione"
 },
 "pos": "noun",
 "w": "denotation",
@@ -5605,7 +6001,8 @@
 "m": {
 "es": "denuncia",
 "ja": "告発",
-"id": "laporan"
+"id": "laporan",
+"it": "denuncia"
 },
 "pos": "noun",
 "w": "denunciation",
@@ -5619,7 +6016,8 @@
 "m": {
 "es": "depravado",
 "ja": "卑しい",
-"id": "teroris"
+"id": "teroris",
+"it": "depravato"
 },
 "pos": "adjective",
 "w": "depraved",
@@ -5633,7 +6031,8 @@
 "m": {
 "es": "depravación",
 "ja": "堕落",
-"id": "penghancuran akhlak"
+"id": "penghancuran akhlak",
+"it": "depravazione"
 },
 "pos": "noun",
 "w": "depravity",
@@ -5647,7 +6046,8 @@
 "m": {
 "es": "desaprobar",
 "ja": "反対する",
-"id": "menggagalkan"
+"id": "menggagalkan",
+"it": "rifiutare"
 },
 "pos": "verb",
 "w": "deprecate",
@@ -5661,7 +6061,8 @@
 "m": {
 "es": "con desaprobación",
 "ja": "不満に満ちて",
-"id": "dengan ketidaksetujuan"
+"id": "dengan ketidaksetujuan",
+"it": "con disapprovazione"
 },
 "pos": "adverb",
 "w": "deprecatingly",
@@ -5675,7 +6076,8 @@
 "m": {
 "es": "depresivo",
 "ja": "抑うつ",
-"id": "depresif"
+"id": "depresif",
+"it": "depressivo"
 },
 "pos": "adjective",
 "w": "depressive",
@@ -5689,7 +6091,8 @@
 "m": {
 "es": "abandonado, en ruinas",
 "ja": "derelict: デレリクト",
-"id": "ditinggalkan, runtuh"
+"id": "ditinggalkan, runtuh",
+"it": "abbandonato, in rovina"
 },
 "pos": "adjective/noun",
 "w": "derelict",
@@ -5703,7 +6106,8 @@
 "m": {
 "es": "burla",
 "ja": "軽蔑",
-"id": "ejekan"
+"id": "ejekan",
+"it": "buffa"
 },
 "pos": "noun",
 "w": "derision",
@@ -5717,7 +6121,8 @@
 "m": {
 "es": "burlón",
 "ja": "バールロン",
-"id": "bodoh"
+"id": "bodoh",
+"it": "beffardo"
 },
 "pos": "adjective",
 "w": "derisive",
@@ -5731,7 +6136,8 @@
 "m": {
 "es": "burlonamente",
 "ja": "derisively, 軽蔑的に",
-"id": "secara tidak serius"
+"id": "secara tidak serius",
+"it": "burlonamente"
 },
 "pos": "adverb",
 "w": "derisively",
@@ -5745,7 +6151,8 @@
 "m": {
 "es": "elemento disuasorio",
 "ja": "抑止要因",
-"id": "elemen penahan"
+"id": "elemen penahan",
+"it": "elemento dissuasivo"
 },
 "pos": "noun",
 "w": "deterrent",
@@ -5759,7 +6166,8 @@
 "m": {
 "es": "restar valor (detract from)",
 "ja": "価値を引く",
-"id": "mengurangi nilai (mengurangi)"
+"id": "mengurangi nilai (mengurangi)",
+"it": "rimuovere valore (detrarre)"
 },
 "pos": "verb",
 "w": "detract",
@@ -5773,7 +6181,8 @@
 "m": {
 "es": "desviado, anómalo",
 "ja": "異常な, 偏り",
-"id": "disebabkan keluar dari norma, tidak biasa"
+"id": "disebabkan keluar dari norma, tidak biasa",
+"it": "desequilibrio, anomalo"
 },
 "pos": "noun/adjective",
 "w": "deviant",
@@ -5787,7 +6196,8 @@
 "m": {
 "es": "difuso; difundir",
 "ja": "広がる; 広める",
-"id": "difus; menyebar"
+"id": "difus; menyebar",
+"it": "diffuso; diffondere"
 },
 "pos": "adjective/verb",
 "w": "diffuse",
@@ -5801,7 +6211,8 @@
 "m": {
 "es": "con diligencia",
 "ja": "丁寧に",
-"id": "dengan ketekunan"
+"id": "dengan ketekunan",
+"it": "con diligenza"
 },
 "pos": "adverb",
 "w": "diligently",
@@ -5815,7 +6226,8 @@
 "m": {
 "es": "disminuir",
 "ja": "減らす",
-"id": "menurunkan"
+"id": "menurunkan",
+"it": "ridurre"
 },
 "pos": "verb",
 "w": "diminish",
@@ -5829,7 +6241,8 @@
 "m": {
 "es": "desdeñoso",
 "ja": "disdainful: デスデインフル",
-"id": "sombong"
+"id": "sombong",
+"it": "desprezziato"
 },
 "pos": "adjective",
 "w": "disdainful",
@@ -5843,7 +6256,8 @@
 "m": {
 "es": "menosprecio",
 "ja": "軽視",
-"id": "penyangkalan"
+"id": "penyangkalan",
+"it": "menopiego"
 },
 "pos": "noun",
 "w": "disparagement",
@@ -5857,7 +6271,8 @@
 "m": {
 "es": "despectivo",
 "ja": "不敬な",
-"id": "despektif"
+"id": "despektif",
+"it": "desprezziativo"
 },
 "pos": "adjective",
 "w": "disparaging",
@@ -5871,7 +6286,8 @@
 "m": {
 "es": "despectivamente",
 "ja": "disparagingly, 軽視的に",
-"id": "dengan sikap tidak menghormati"
+"id": "dengan sikap tidak menghormati",
+"it": "despectivamente"
 },
 "pos": "adverb",
 "w": "disparagingly",
@@ -5885,7 +6301,8 @@
 "m": {
 "es": "dispersión",
 "ja": "分散",
-"id": "penyebaran"
+"id": "penyebaran",
+"it": "dispersione"
 },
 "pos": "noun",
 "w": "dispersal",
@@ -5899,7 +6316,8 @@
 "m": {
 "es": "dispersar",
 "ja": "分散する",
-"id": "menyebar"
+"id": "menyebar",
+"it": "dispersare"
 },
 "pos": "verb",
 "w": "disperse",
@@ -5913,7 +6331,8 @@
 "m": {
 "es": "disimular",
 "ja": "隠す",
-"id": "menyembunyikan"
+"id": "menyembunyikan",
+"it": "nascondersi"
 },
 "pos": "verb",
 "w": "dissemble",
@@ -5927,7 +6346,8 @@
 "m": {
 "es": "difundir",
 "ja": "広める",
-"id": "menyebarluaskan"
+"id": "menyebarluaskan",
+"it": "diffondere"
 },
 "pos": "verb",
 "w": "disseminate",
@@ -5941,7 +6361,8 @@
 "m": {
 "es": "difusión",
 "ja": "拡散",
-"id": "penyebaran"
+"id": "penyebaran",
+"it": "diffusione"
 },
 "pos": "noun",
 "w": "dissemination",
@@ -5955,7 +6376,8 @@
 "m": {
 "es": "disensión",
 "ja": "対立",
-"id": "perbedaan"
+"id": "perbedaan",
+"it": "dissenzione"
 },
 "pos": "noun",
 "w": "dissension",
@@ -5969,7 +6391,8 @@
 "m": {
 "es": "destilar",
 "ja": "distil: デスチル",
-"id": "menguapkan"
+"id": "menguapkan",
+"it": "destillare"
 },
 "pos": "verb",
 "w": "distil",
@@ -5984,7 +6407,8 @@
 "m": {
 "es": "destilación",
 "ja": "蒸留",
-"id": "pembuatan murni"
+"id": "pembuatan murni",
+"it": "distillazione"
 },
 "pos": "noun",
 "w": "distillation",
@@ -5998,7 +6422,8 @@
 "m": {
 "es": "adivinación",
 "ja": "占い",
-"id": "tebakan"
+"id": "tebakan",
+"it": "indovinare"
 },
 "pos": "noun",
 "w": "divination",
@@ -6012,7 +6437,8 @@
 "m": {
 "es": "vida doméstica",
 "ja": "domesticity, 家庭生活",
-"id": "kehidupan rumah tangga"
+"id": "kehidupan rumah tangga",
+"it": "vita domestica"
 },
 "pos": "noun",
 "w": "domesticity",
@@ -6025,7 +6451,8 @@
 "word": "drabness",
 "m": {
 "es": "monotonía, grisura",
-"ja": "モノトニウス、グリズル"
+"ja": "モノトニウス、グリズル",
+"it": "monotonia, grisura"
 },
 "pos": "noun",
 "w": "drabness",
@@ -6039,7 +6466,8 @@
 "m": {
 "es": "babear; regatear (balón)",
 "ja": "ボールをババえる；リバーブする",
-"id": "menggoda; bernegosiasi (bola)"
+"id": "menggoda; bernegosiasi (bola)",
+"it": "babare; regateare (palla)"
 },
 "pos": "verb/noun",
 "w": "dribble",
@@ -6053,7 +6481,8 @@
 "m": {
 "es": "trabajo pesado y monótono",
 "ja": "重いとつまらない仕事",
-"id": "kerja berat dan monoton"
+"id": "kerja berat dan monoton",
+"it": "lavoro pesante e monotono"
 },
 "pos": "noun",
 "w": "drudgery",
@@ -6067,7 +6496,8 @@
 "m": {
 "es": "dudosamente",
 "ja": "疑い深い",
-"id": "dengan keraguan"
+"id": "dengan keraguan",
+"it": "dubitativamente"
 },
 "pos": "adverb",
 "w": "dubiously",
@@ -6081,7 +6511,8 @@
 "m": {
 "es": "enanismo",
 "ja": "矮小症",
-"id": "kecenderungan kecil"
+"id": "kecenderungan kecil",
+"it": "enano"
 },
 "pos": "noun",
 "w": "dwarfism",
@@ -6095,7 +6526,8 @@
 "m": {
 "es": "excentricidad",
 "ja": "異常性",
-"id": "keanehan"
+"id": "keanehan",
+"it": "escentricità"
 },
 "pos": "noun",
 "w": "eccentricity",
@@ -6109,7 +6541,8 @@
 "m": {
 "es": "eco; hacerse eco de",
 "ja": "echo: エコ; する",
-"id": "eco; menggema"
+"id": "eco; menggema",
+"it": "eco; fare eco di"
 },
 "pos": "noun/verb",
 "w": "echo",
@@ -6123,7 +6556,8 @@
 "m": {
 "es": "ecolocalizar",
 "ja": "エコロケート",
-"id": "mencari lokasi secara ekologis"
+"id": "mencari lokasi secara ekologis",
+"it": "ecolocalizzare"
 },
 "pos": "verb",
 "w": "echolocate",
@@ -6137,7 +6571,8 @@
 "m": {
 "es": "ecolocalización",
 "ja": "生態的定位",
-"id": "ekolokalisasi"
+"id": "ekolokalisasi",
+"it": "ecolocalizzazione"
 },
 "pos": "noun",
 "w": "echolocation",
@@ -6151,7 +6586,8 @@
 "m": {
 "es": "economizar",
 "ja": "economise, 経済的に使う",
-"id": "menghemat"
+"id": "menghemat",
+"it": "economizzare"
 },
 "pos": "verb",
 "w": "economise",
@@ -6166,7 +6602,8 @@
 "m": {
 "es": "ecoturismo",
 "ja": "エコツーリズム",
-"id": "ekoturisme"
+"id": "ekoturisme",
+"it": "ecoturismo"
 },
 "pos": "noun",
 "w": "ecotourism",
@@ -6180,7 +6617,8 @@
 "m": {
 "es": "edificación",
 "ja": "教育的成果",
-"id": "bangunan"
+"id": "bangunan",
+"it": "edificazione"
 },
 "pos": "noun",
 "w": "edification",
@@ -6194,7 +6632,8 @@
 "m": {
 "es": "edificio, construcción",
 "ja": "建物、構造物",
-"id": "bangunan, konstruksi"
+"id": "bangunan, konstruksi",
+"it": "edificio, costruzione"
 },
 "pos": "noun",
 "w": "edifice",
@@ -6208,7 +6647,8 @@
 "m": {
 "es": "edificar, instruir",
 "ja": "教育する, 指導する",
-"id": "membangun, memberi pelajaran"
+"id": "membangun, memberi pelajaran",
+"it": "edificare, istruire"
 },
 "pos": "verb",
 "w": "edify",
@@ -6222,7 +6662,8 @@
 "m": {
 "es": "igualitario",
 "ja": "平等主義的",
-"id": "setara"
+"id": "setara",
+"it": "egualitario"
 },
 "pos": "adjective/noun",
 "w": "egalitarian",
@@ -6236,7 +6677,8 @@
 "m": {
 "es": "elasticidad",
 "ja": "弾性",
-"id": "keelastikan"
+"id": "keelastikan",
+"it": "elasticità"
 },
 "pos": "noun",
 "w": "elasticity",
@@ -6250,7 +6692,8 @@
 "m": {
 "es": "euforia",
 "ja": "elation: エレーティオン",
-"id": "antusiasme"
+"id": "antusiasme",
+"it": "euforia"
 },
 "pos": "noun",
 "w": "elation",
@@ -6264,7 +6707,8 @@
 "m": {
 "es": "electrodo",
 "ja": "電極",
-"id": "elektroda"
+"id": "elektroda",
+"it": "elettrodo"
 },
 "pos": "noun",
 "w": "electrode",
@@ -6278,7 +6722,8 @@
 "m": {
 "es": "elefantiásico",
 "ja": "象徴的な",
-"id": "elefantisik"
+"id": "elefantisik",
+"it": "elefantiasiaco"
 },
 "pos": "adjective",
 "w": "elephantine",
@@ -6292,7 +6737,8 @@
 "m": {
 "es": "incrustar, integrar",
 "ja": "embed, 嵌める, 組み込む",
-"id": "menggabungkan, mengintegrasikan"
+"id": "menggabungkan, mengintegrasikan",
+"it": "incrustare, integrare"
 },
 "pos": "verb",
 "w": "embed",
@@ -6306,7 +6752,8 @@
 "m": {
 "es": "encarnación",
 "ja": "体現",
-"id": "wujud nyata"
+"id": "wujud nyata",
+"it": "incarnazione"
 },
 "pos": "noun",
 "w": "embodiment",
@@ -6320,7 +6767,8 @@
 "m": {
 "es": "encarnar",
 "ja": "体現する",
-"id": "menyamarkan"
+"id": "menyamarkan",
+"it": "incarnare"
 },
 "pos": "verb",
 "w": "embody",
@@ -6334,7 +6782,8 @@
 "m": {
 "es": "eminencia",
 "ja": "エミネンス",
-"id": "keagungan"
+"id": "keagungan",
+"it": "eminenza"
 },
 "pos": "noun",
 "w": "eminence",
@@ -6348,7 +6797,8 @@
 "m": {
 "es": "eminente",
 "ja": "優れた",
-"id": "hebat"
+"id": "hebat",
+"it": "eminente"
 },
 "pos": "adjective",
 "w": "eminent",
@@ -6362,7 +6812,8 @@
 "m": {
 "es": "emolumento",
 "ja": "報酬",
-"id": "penghasilan tambahan"
+"id": "penghasilan tambahan",
+"it": "emolumento"
 },
 "pos": "noun",
 "w": "emolument",
@@ -6376,7 +6827,8 @@
 "m": {
 "es": "emular",
 "ja": "模倣する",
-"id": "mengikuti"
+"id": "mengikuti",
+"it": "emulare"
 },
 "pos": "verb",
 "w": "emulate",
@@ -6390,7 +6842,8 @@
 "m": {
 "es": "emulación",
 "ja": "うらやみ",
-"id": "emulasi"
+"id": "emulasi",
+"it": "emulazione"
 },
 "pos": "noun",
 "w": "emulation",
@@ -6404,7 +6857,8 @@
 "m": {
 "es": "emulsión",
 "ja": "エマルジョン化",
-"id": "emulsif"
+"id": "emulsif",
+"it": "emulsione"
 },
 "pos": "noun",
 "w": "emulsification",
@@ -6418,7 +6872,8 @@
 "m": {
 "es": "emulsionante",
 "ja": "エマルシファイア",
-"id": "penyusun emulsi"
+"id": "penyusun emulsi",
+"it": "emulsionante"
 },
 "pos": "noun",
 "w": "emulsifier",
@@ -6432,7 +6887,8 @@
 "m": {
 "es": "emulsionar",
 "ja": "エムルシフィケーション",
-"id": "mengaduk"
+"id": "mengaduk",
+"it": "emulsionare"
 },
 "pos": "verb",
 "w": "emulsify",
@@ -6446,7 +6902,8 @@
 "m": {
 "es": "facilitador",
 "ja": "助ける者",
-"id": "penyedia"
+"id": "penyedia",
+"it": "facilitatore"
 },
 "pos": "noun",
 "w": "enabler",
@@ -6460,7 +6917,8 @@
 "m": {
 "es": "abarcar",
 "ja": "カバーする",
-"id": "mencakup"
+"id": "mencakup",
+"it": "coprire"
 },
 "pos": "verb",
 "w": "encompass",
@@ -6474,7 +6932,8 @@
 "m": {
 "es": "estorbar, cargar",
 "ja": "妨げる、負担する",
-"id": "menghalangi, menggantungkan"
+"id": "menghalangi, menggantungkan",
+"it": "ostacolare, caricare"
 },
 "pos": "verb",
 "w": "encumber",
@@ -6488,7 +6947,8 @@
 "m": {
 "es": "carga, estorbo",
 "ja": "負担、邪魔",
-"id": "beban, gangguan"
+"id": "beban, gangguan",
+"it": "carica, disturbo"
 },
 "pos": "noun",
 "w": "encumbrance",
@@ -6502,7 +6962,8 @@
 "m": {
 "es": "de forma duradera",
 "ja": "持続的に",
-"id": "dengan cara yang tahan lama"
+"id": "dengan cara yang tahan lama",
+"it": "in modo duraturo"
 },
 "pos": "adverb",
 "w": "enduringly",
@@ -6516,7 +6977,8 @@
 "m": {
 "es": "engendrar, generar",
 "ja": "生じる",
-"id": "menghasilkan, menghasilkan"
+"id": "menghasilkan, menghasilkan",
+"it": "generare, produrre"
 },
 "pos": "verb",
 "w": "engender",
@@ -6530,7 +6992,8 @@
 "m": {
 "es": "entusiasmarse",
 "ja": "entusiasmarse",
-"id": "menggembira"
+"id": "menggembira",
+"it": "entusiasmarsi"
 },
 "pos": "verb",
 "w": "enthuse",
@@ -6544,7 +7007,8 @@
 "m": {
 "es": "objetos efímeros",
 "ja": "一時的な物",
-"id": "benda sementara"
+"id": "benda sementara",
+"it": "oggetti efimeri"
 },
 "pos": "noun",
 "w": "ephemera",
@@ -6558,7 +7022,8 @@
 "m": {
 "es": "efímero",
 "ja": "エフィメラル",
-"id": "sementara"
+"id": "sementara",
+"it": "efimero"
 },
 "pos": "adjective",
 "w": "ephemeral",
@@ -6572,7 +7037,8 @@
 "m": {
 "es": "carácter efímero",
 "ja": "エムルシフィケーション",
-"id": "sifat sementara"
+"id": "sifat sementara",
+"it": "carattere efimero"
 },
 "pos": "noun",
 "w": "ephemerality",
@@ -6586,7 +7052,8 @@
 "m": {
 "es": "epoxi",
 "ja": "エポキシ",
-"id": "epoksi"
+"id": "epoksi",
+"it": "epossi"
 },
 "pos": "noun",
 "w": "epoxy",
@@ -6600,7 +7067,8 @@
 "m": {
 "es": "ecuánime",
 "ja": "冷静な",
-"id": "tenang, tidak terpengaruh"
+"id": "tenang, tidak terpengaruh",
+"it": "ecuano"
 },
 "pos": "adjective",
 "w": "equable",
@@ -6614,7 +7082,8 @@
 "m": {
 "es": "equilibrio",
 "ja": "バランス",
-"id": "keseimbangan"
+"id": "keseimbangan",
+"it": "equilibrio"
 },
 "pos": "noun",
 "w": "equilibrium",
@@ -6628,7 +7097,8 @@
 "m": {
 "es": "grabar",
 "ja": "刻む",
-"id": "merekam"
+"id": "merekam",
+"it": "registrare"
 },
 "pos": "verb",
 "w": "etch",
@@ -6642,7 +7112,8 @@
 "m": {
 "es": "grabado",
 "ja": "録音された",
-"id": "diketik"
+"id": "diketik",
+"it": "incisione"
 },
 "pos": "noun",
 "w": "etching",
@@ -6656,7 +7127,8 @@
 "m": {
 "es": "ethos, valores",
 "ja": "価値観",
-"id": "ethos, nilai-nilai"
+"id": "ethos, nilai-nilai",
+"it": "etos, valori"
 },
 "pos": "noun",
 "w": "ethos",
@@ -6670,7 +7142,8 @@
 "m": {
 "es": "euforia",
 "ja": "幸福",
-"id": "antusiasme"
+"id": "antusiasme",
+"it": "euforia"
 },
 "pos": "noun",
 "w": "euphoria",
@@ -6684,7 +7157,8 @@
 "m": {
 "es": "eufórico",
 "ja": "うれしい",
-"id": "bersemangat"
+"id": "bersemangat",
+"it": "euforico"
 },
 "pos": "adjective",
 "w": "euphoric",
@@ -6698,7 +7172,8 @@
 "m": {
 "es": "eufóricamente",
 "ja": "エフオーリックに",
-"id": "secara penuh kegembiraan"
+"id": "secara penuh kegembiraan",
+"it": "euforicamente"
 },
 "pos": "adverb",
 "w": "euphorically",
@@ -6712,7 +7187,8 @@
 "m": {
 "es": "elevado, exaltado",
 "ja": "エレガント",
-"id": "tinggi, bersemangat"
+"id": "tinggi, bersemangat",
+"it": "elevato, esaltato"
 },
 "pos": "adjective",
 "w": "exalted",
@@ -6726,7 +7202,8 @@
 "m": {
 "es": "exorcismo",
 "ja": "エクソリシズム",
-"id": "eksorisme"
+"id": "eksorisme",
+"it": "esorcismo"
 },
 "pos": "noun",
 "w": "exorcism",
@@ -6740,7 +7217,8 @@
 "m": {
 "es": "exorcista",
 "ja": "エクソリシスタ",
-"id": "pengusir setan"
+"id": "pengusir setan",
+"it": "esorcista"
 },
 "pos": "noun",
 "w": "exorcist",
@@ -6754,7 +7232,8 @@
 "m": {
 "es": "existente, que se conserva",
 "ja": "存在する, 保存されている",
-"id": "yang ada, yang dijaga"
+"id": "yang ada, yang dijaga",
+"it": "esistente, che si conserva"
 },
 "pos": "adjective",
 "w": "extant",
@@ -6768,7 +7247,8 @@
 "m": {
 "es": "extraescolar",
 "ja": "校外の",
-"id": "di luar jam sekolah"
+"id": "di luar jam sekolah",
+"it": "extra-scolastico"
 },
 "pos": "adjective/noun",
 "w": "extracurricular",
@@ -6782,7 +7262,8 @@
 "m": {
 "es": "rezumar, irradiar",
 "ja": "流れ出す、放射する",
-"id": "menghantarkan, menyebar"
+"id": "menghantarkan, menyebar",
+"it": "risumar, irradiare"
 },
 "pos": "verb",
 "w": "exude",
@@ -6796,7 +7277,8 @@
 "m": {
 "es": "legendario",
 "ja": "伝説的",
-"id": "legendaris"
+"id": "legendaris",
+"it": "leggendario"
 },
 "pos": "adjective",
 "w": "fabled",
@@ -6810,7 +7292,8 @@
 "m": {
 "es": "inventar, falsificar",
 "ja": "作る, 伪造する",
-"id": "menciptakan, menyusun palsu"
+"id": "menciptakan, menyusun palsu",
+"it": "inventare, falsificare"
 },
 "pos": "verb",
 "w": "fabricate",
@@ -6824,7 +7307,8 @@
 "m": {
 "es": "invención, falsificación",
 "ja": "発明、偽造",
-"id": "inovasi, palsu"
+"id": "inovasi, palsu",
+"it": "invenzione, falsificazione"
 },
 "pos": "noun",
 "w": "fabrication",
@@ -6838,7 +7322,8 @@
 "m": {
 "es": "facsímil",
 "ja": "ファクシミリ",
-"id": "faksimil"
+"id": "faksimil",
+"it": "faccsimile"
 },
 "pos": "noun",
 "w": "facsimile",
@@ -6852,7 +7337,8 @@
 "m": {
 "es": "absurdo, ridículo",
 "ja": "アブスルド、ユーモラス",
-"id": "tidak masuk akal, lucu"
+"id": "tidak masuk akal, lucu",
+"it": "assurdo, ridicolo"
 },
 "pos": "adjective",
 "w": "farcical",
@@ -6866,7 +7352,8 @@
 "m": {
 "es": "fingir",
 "ja": "ふくらませる",
-"id": "mengaku"
+"id": "mengaku",
+"it": "fingere"
 },
 "pos": "verb",
 "w": "feign",
@@ -6880,7 +7367,8 @@
 "m": {
 "es": "ferocidad",
 "ja": "凶悪さ",
-"id": "kekejaman"
+"id": "kekejaman",
+"it": "ferocità"
 },
 "pos": "noun",
 "w": "ferocity",
@@ -6894,7 +7382,8 @@
 "m": {
 "es": "fiesta benéfica",
 "ja": "Beneficioのためのパーティー",
-"id": "pesta bermanfaat"
+"id": "pesta bermanfaat",
+"it": "festa benefica"
 },
 "pos": "noun",
 "w": "fete",
@@ -6908,7 +7397,8 @@
 "m": {
 "es": "decaído, flojo",
 "ja": "衰え、ふらふらする",
-"id": "terpuruk, longgar"
+"id": "terpuruk, longgar",
+"it": "decaduto, flaccido"
 },
 "pos": "adjective",
 "w": "flagging",
@@ -6922,7 +7412,8 @@
 "m": {
 "es": "volubilidad",
 "ja": "変動性",
-"id": "ketidakstabilan"
+"id": "ketidakstabilan",
+"it": "volubilità"
 },
 "pos": "noun",
 "w": "flightiness",
@@ -6936,7 +7427,8 @@
 "m": {
 "es": "voluble",
 "ja": "口語的",
-"id": "berubah-ubah"
+"id": "berubah-ubah",
+"it": "volubile"
 },
 "pos": "adjective",
 "w": "flighty",
@@ -6950,7 +7442,8 @@
 "m": {
 "es": "revolotear",
 "ja": "飛ぶ",
-"id": "menggigil"
+"id": "menggigil",
+"it": "zampillare"
 },
 "pos": "verb",
 "w": "flit",
@@ -6964,7 +7457,8 @@
 "m": {
 "es": "témpano",
 "ja": "テマパノ",
-"id": "bongkahan es"
+"id": "bongkahan es",
+"it": "témpano"
 },
 "pos": "noun",
 "w": "floe",
@@ -6978,7 +7472,8 @@
 "m": {
 "es": "compuertas (open the floodgates)",
 "ja": "フロードゲイツ",
-"id": "pintu (buka pintu banjir)"
+"id": "pintu (buka pintu banjir)",
+"it": "porte (aprire le porte)"
 },
 "pos": "noun",
 "w": "floodgates",
@@ -6992,7 +7487,8 @@
 "m": {
 "es": "fluctuar",
 "ja": "フラクチュエート",
-"id": "bergetar"
+"id": "bergetar",
+"it": "fluttuare"
 },
 "pos": "verb",
 "w": "fluctuate",
@@ -7006,7 +7502,8 @@
 "m": {
 "es": "fluctuación",
 "ja": "変動",
-"id": "fluktuasi"
+"id": "fluktuasi",
+"it": "fluttuazione"
 },
 "pos": "noun",
 "w": "fluctuation",
@@ -7020,7 +7517,8 @@
 "m": {
 "es": "pérdida, confiscación",
 "ja": "喪失、没収",
-"id": "kehilangan, penyerahan"
+"id": "kehilangan, penyerahan",
+"it": "perdita, confisca"
 },
 "pos": "noun",
 "w": "forfeiture",
@@ -7034,7 +7532,8 @@
 "m": {
 "es": "abandonado, triste",
 "ja": "放棄された、悲しい",
-"id": "ditinggalkan, sedih"
+"id": "ditinggalkan, sedih",
+"it": "abbandonato, triste"
 },
 "pos": "adjective",
 "w": "forlorn",
@@ -7048,7 +7547,8 @@
 "m": {
 "es": "tristemente",
 "ja": "悲しくて",
-"id": "secara sedih"
+"id": "secara sedih",
+"it": "tristamente"
 },
 "pos": "adverb",
 "w": "forlornly",
@@ -7062,7 +7562,8 @@
 "m": {
 "es": "formidablemente",
 "ja": "大きく、強く、見事に",
-"id": "dengan luar biasa"
+"id": "dengan luar biasa",
+"it": "formidabilmente"
 },
 "pos": "adverb",
 "w": "formidably",
@@ -7076,7 +7577,8 @@
 "m": {
 "es": "irritable, díscolo",
 "ja": "不機嫌な",
-"id": "mudah marah, tidak menyenangkan"
+"id": "mudah marah, tidak menyenangkan",
+"it": "irritabile, discolore"
 },
 "pos": "adjective",
 "w": "fractious",
@@ -7090,7 +7592,8 @@
 "m": {
 "es": "retozar",
 "ja": "遊び",
-"id": "bergerak-gerak"
+"id": "bergerak-gerak",
+"it": "ritorcersi"
 },
 "pos": "verb",
 "w": "frolic",
@@ -7104,7 +7607,8 @@
 "m": {
 "es": "realización (come to fruition)",
 "ja": "実現 (come to fruition)",
-"id": "realisasi (terwujud)"
+"id": "realisasi (terwujud)",
+"it": "realizzazione (come a maturazione)"
 },
 "pos": "noun",
 "w": "fruition",
@@ -7118,7 +7622,8 @@
 "m": {
 "es": "vendaval",
 "ja": "ゲイル",
-"id": "badai"
+"id": "badai",
+"it": "vento"
 },
 "pos": "noun",
 "w": "gale",
@@ -7132,7 +7637,8 @@
 "m": {
 "es": "estratagema",
 "ja": "ゲンビット",
-"id": "strategi"
+"id": "strategi",
+"it": "estratagemma"
 },
 "pos": "noun",
 "w": "gambit",
@@ -7146,7 +7652,8 @@
 "m": {
 "es": "genómico",
 "ja": "ゲノムの",
-"id": "genomik"
+"id": "genomik",
+"it": "genomico"
 },
 "pos": "adjective",
 "w": "genomic",
@@ -7160,7 +7667,8 @@
 "m": {
 "es": "ostentación",
 "ja": "誇張",
-"id": "pembuktian, keberadaan"
+"id": "pembuktian, keberadaan",
+"it": "ostentazione"
 },
 "pos": "noun",
 "w": "glitz",
@@ -7174,7 +7682,8 @@
 "m": {
 "es": "ostentoso",
 "ja": "輝かしい",
-"id": "berlebihan"
+"id": "berlebihan",
+"it": "ostentativo"
 },
 "pos": "adjective",
 "w": "glitzy",
@@ -7188,7 +7697,8 @@
 "m": {
 "es": "deleitarse en",
 "ja": "楽しむ",
-"id": "menikmati"
+"id": "menikmati",
+"it": "godersi"
 },
 "pos": "verb",
 "w": "glory in",
@@ -7202,7 +7712,8 @@
 "m": {
 "es": "gota (enfermedad)",
 "ja": "滴 (病気)",
-"id": "tetesan (penyakit)"
+"id": "tetesan (penyakit)",
+"it": "goccia (malattia)"
 },
 "pos": "noun",
 "w": "gout",
@@ -7216,7 +7727,8 @@
 "m": {
 "es": "gravitar",
 "ja": "引き寄せられる",
-"id": "menggugat"
+"id": "menggugat",
+"it": "gravitare"
 },
 "pos": "verb",
 "w": "gravitate",
@@ -7230,7 +7742,8 @@
 "m": {
 "es": "gravitatorio",
 "ja": "引力の",
-"id": "gravitasi"
+"id": "gravitasi",
+"it": "gravitazionale"
 },
 "pos": "adjective",
 "w": "gravitational",
@@ -7244,7 +7757,8 @@
 "m": {
 "es": "gravitacionalmente",
 "ja": "重力的に",
-"id": "dengan gaya gravitasi"
+"id": "dengan gaya gravitasi",
+"it": "gravitazionalmente"
 },
 "pos": "adverb",
 "w": "gravitationally",
@@ -7258,7 +7772,8 @@
 "m": {
 "es": "agravio, queja",
 "ja": "グリーブ",
-"id": "kekecewaan, keluhan"
+"id": "kekecewaan, keluhan",
+"it": "aggravio, lamentazione"
 },
 "pos": "noun",
 "w": "grievance",
@@ -7272,7 +7787,8 @@
 "m": {
 "es": "habitación (ocupación de un lugar)",
 "ja": "ハビテーション",
-"id": "ruang (penghuni suatu tempat)"
+"id": "ruang (penghuni suatu tempat)",
+"it": "stanza (occupazione di un luogo)"
 },
 "pos": "noun",
 "w": "habitation",
@@ -7286,7 +7802,8 @@
 "m": {
 "es": "obstaculizar",
 "ja": "オブステクルizar",
-"id": "menghalangi"
+"id": "menghalangi",
+"it": "ostacolizzare"
 },
 "pos": "verb",
 "w": "hamper",
@@ -7300,7 +7817,8 @@
 "m": {
 "es": "desordenado, al azar",
 "ja": "散漫の, 随意の",
-"id": "kacau, acak-acak"
+"id": "kacau, acak-acak",
+"it": "disordinato, a caso"
 },
 "pos": "adjective",
 "w": "haphazard",
@@ -7314,7 +7832,8 @@
 "m": {
 "es": "al azar",
 "ja": "雑に",
-"id": "secara acak"
+"id": "secara acak",
+"it": "a caso"
 },
 "pos": "adverb",
 "w": "haphazardly",
@@ -7328,7 +7847,8 @@
 "m": {
 "es": "desafortunado",
 "ja": "不幸な",
-"id": "tidak beruntung"
+"id": "tidak beruntung",
+"it": "sfavorevole"
 },
 "pos": "adjective",
 "w": "hapless",
@@ -7342,7 +7862,8 @@
 "m": {
 "es": "casualidad",
 "ja": "偶然",
-"id": "kebetulan"
+"id": "kebetulan",
+"it": "casualità"
 },
 "pos": "noun",
 "w": "happenstance",
@@ -7356,7 +7877,8 @@
 "m": {
 "es": "con altivez",
 "ja": "高傲に",
-"id": "dengan kebanggaan"
+"id": "dengan kebanggaan",
+"it": "con altivezza"
 },
 "pos": "adverb",
 "w": "haughtily",
@@ -7370,7 +7892,8 @@
 "m": {
 "es": "de forma inolvidable",
 "ja": "ひどく、忘れられないように",
-"id": "dengan cara yang tidak terlupakan"
+"id": "dengan cara yang tidak terlupakan",
+"it": "in modo indimenticabile"
 },
 "pos": "adverb",
 "w": "hauntingly",
@@ -7384,7 +7907,8 @@
 "m": {
 "es": "directora (de colegio)",
 "ja": "校長（の女性）",
-"id": "ketua (sekolah)"
+"id": "ketua (sekolah)",
+"it": "direttrice (di scuola)"
 },
 "pos": "noun",
 "w": "headmistress",
@@ -7398,7 +7922,8 @@
 "m": {
 "es": "timón",
 "ja": "ヘルム",
-"id": "arah kemudi"
+"id": "arah kemudi",
+"it": "timone"
 },
 "pos": "noun",
 "w": "helm",
@@ -7412,7 +7937,8 @@
 "m": {
 "es": "anunciar, presagiar",
 "ja": "ハーレード",
-"id": "mengumumkan, memperkirakan"
+"id": "mengumumkan, memperkirakan",
+"it": "annunciare, preannunciare"
 },
 "pos": "verb/noun",
 "w": "herald",
@@ -7426,7 +7952,8 @@
 "m": {
 "es": "hermético",
 "ja": "ヒーメティック",
-"id": "hermatis"
+"id": "hermatis",
+"it": "hermético"
 },
 "pos": "adjective",
 "w": "hermetic",
@@ -7440,7 +7967,8 @@
 "m": {
 "es": "ermitaño",
 "ja": "エリマニョ",
-"id": "orang yang tinggal di sebuah katedral"
+"id": "orang yang tinggal di sebuah katedral",
+"it": "eremita"
 },
 "pos": "noun",
 "w": "hermit",
@@ -7454,7 +7982,8 @@
 "m": {
 "es": "obstaculizar",
 "ja": "妨げる",
-"id": "menghalangi"
+"id": "menghalangi",
+"it": "ostacolizzare"
 },
 "pos": "verb",
 "w": "hinder",
@@ -7468,7 +7997,8 @@
 "m": {
 "es": "obstáculo",
 "ja": "障害物",
-"id": "hambatan"
+"id": "hambatan",
+"it": "ostacolo"
 },
 "pos": "noun",
 "w": "hindrance",
@@ -7482,7 +8012,8 @@
 "m": {
 "es": "histriónico",
 "ja": "ヒストリオニック",
-"id": "histrionic"
+"id": "histrionic",
+"it": "histriónico"
 },
 "pos": "adjective",
 "w": "histrionic",
@@ -7496,7 +8027,8 @@
 "m": {
 "es": "histriónicamente",
 "ja": "演劇的に",
-"id": "dengan gaya yang lucu"
+"id": "dengan gaya yang lucu",
+"it": "histrionicamente"
 },
 "pos": "adverb",
 "w": "histrionically",
@@ -7510,7 +8042,8 @@
 "m": {
 "es": "contratiempo; enganchar",
 "ja": "トラブル; エンゲンチャ",
-"id": "kejutan; menarik perhatian"
+"id": "kejutan; menarik perhatian",
+"it": "sorpresa; collegare"
 },
 "pos": "verb",
 "w": "hitch",
@@ -7524,7 +8057,8 @@
 "m": {
 "es": "izar",
 "ja": "上げる",
-"id": "mengangkat"
+"id": "mengangkat",
+"it": "sollevare"
 },
 "pos": "verb",
 "w": "hoist",
@@ -7538,7 +8072,8 @@
 "m": {
 "es": "casa y tierras (granja)",
 "ja": "ホモステッド",
-"id": "rumah dan tanah (peternakan)"
+"id": "rumah dan tanah (peternakan)",
+"it": "casa e terre (fattoria)"
 },
 "pos": "noun",
 "w": "homestead",
@@ -7552,7 +8087,8 @@
 "m": {
 "es": "hotelero",
 "ja": "ホテルリーア",
-"id": "hotel"
+"id": "hotel",
+"it": "hoteliero"
 },
 "pos": "noun",
 "w": "hotelier",
@@ -7566,7 +8102,8 @@
 "m": {
 "es": "acurrucarse",
 "ja": "こわばる",
-"id": "menggenggam diri"
+"id": "menggenggam diri",
+"it": "accoccolarsi"
 },
 "pos": "verb/noun",
 "w": "huddle",
@@ -7580,7 +8117,8 @@
 "m": {
 "es": "casco (de barco)",
 "ja": "船の艤装（かご）",
-"id": "badan (kapal)"
+"id": "badan (kapal)",
+"it": "casco (di nave)"
 },
 "pos": "noun",
 "w": "hull",
@@ -7594,7 +8132,8 @@
 "m": {
 "es": "hipnoterapia",
 "ja": "ヒプノセラピー",
-"id": "hipnoterapi"
+"id": "hipnoterapi",
+"it": "ipnoterapia"
 },
 "pos": "noun",
 "w": "hypnotherapy",
@@ -7608,7 +8147,8 @@
 "m": {
 "es": "hipótesis",
 "ja": "仮説",
-"id": "hipotesis"
+"id": "hipotesis",
+"it": "ipotesi"
 },
 "pos": "noun",
 "w": "hypothesis",
@@ -7622,7 +8162,8 @@
 "m": {
 "es": "plantear como hipótesis",
 "ja": "仮説として提示する",
-"id": "mengajukan sebagai hipotesis"
+"id": "mengajukan sebagai hipotesis",
+"it": "porsi come ipotesi"
 },
 "pos": "verb",
 "w": "hypothesise",
@@ -7637,7 +8178,8 @@
 "m": {
 "es": "histeria",
 "ja": "うつろい",
-"id": "histeria"
+"id": "histeria",
+"it": "isteria"
 },
 "pos": "noun",
 "w": "hysteria",
@@ -7651,7 +8193,8 @@
 "m": {
 "es": "histérico",
 "ja": "狂気的",
-"id": "histis"
+"id": "histis",
+"it": "isterico"
 },
 "pos": "adjective",
 "w": "hysterical",
@@ -7665,7 +8208,8 @@
 "m": {
 "es": "histéricamente",
 "ja": "ひっしゅうじてき",
-"id": "secara histeris"
+"id": "secara histeris",
+"it": "histericamente"
 },
 "pos": "adverb",
 "w": "hysterically",
@@ -7679,7 +8223,8 @@
 "m": {
 "es": "idiomáticamente",
 "ja": "イディオマティカルに",
-"id": "secara idiomatis"
+"id": "secara idiomatis",
+"it": "idiomativamente"
 },
 "pos": "adverb",
 "w": "idiomatically",
@@ -7693,7 +8238,8 @@
 "m": {
 "es": "idiosincrasia, rareza",
 "ja": "イディオシンクレシ",
-"id": "karakteristik unik, keunikan"
+"id": "karakteristik unik, keunikan",
+"it": "idiosincrasia, rarezza"
 },
 "pos": "noun",
 "w": "idiosyncrasy",
@@ -7707,7 +8253,8 @@
 "m": {
 "es": "idiosincrásico",
 "ja": "異端的",
-"id": "idiosinkratis"
+"id": "idiosinkratis",
+"it": "idiosincraco"
 },
 "pos": "adjective",
 "w": "idiosyncratic",
@@ -7721,7 +8268,8 @@
 "m": {
 "es": "ignominioso",
 "ja": "恥ずかしい",
-"id": "tidak terhormat"
+"id": "tidak terhormat",
+"it": "ignominioso"
 },
 "pos": "adjective",
 "w": "ignominious",
@@ -7735,7 +8283,8 @@
 "m": {
 "es": "ignominiosamente",
 "ja": "恥ずかしくて、恥ずかしい形で",
-"id": "tidak terhormat"
+"id": "tidak terhormat",
+"it": "umilmente"
 },
 "pos": "adverb",
 "w": "ignominiously",
@@ -7749,7 +8298,8 @@
 "m": {
 "es": "impecable",
 "ja": "完璧な",
-"id": "sangat sempurna"
+"id": "sangat sempurna",
+"it": "impeccabile"
 },
 "pos": "adjective",
 "w": "impeccable",
@@ -7763,7 +8313,8 @@
 "m": {
 "es": "impecablemente",
 "ja": "完璧に",
-"id": "secara sempurna"
+"id": "secara sempurna",
+"it": "impeccabilmente"
 },
 "pos": "adverb",
 "w": "impeccably",
@@ -7777,7 +8328,8 @@
 "m": {
 "es": "imperceptible",
 "ja": "気づきにくい",
-"id": "tidak terlihat"
+"id": "tidak terlihat",
+"it": "impercettibile"
 },
 "pos": "adjective",
 "w": "imperceptible",
@@ -7791,7 +8343,8 @@
 "m": {
 "es": "imperceptiblemente",
 "ja": "気づきにくい",
-"id": "secara tidak terasa"
+"id": "secara tidak terasa",
+"it": "impercettibilmente"
 },
 "pos": "adverb",
 "w": "imperceptibly",
@@ -7805,7 +8358,8 @@
 "m": {
 "es": "empresario (de espectáculos)",
 "ja": "エンターテインメント業界の企業家",
-"id": "pengusaha (dari pertunjukan)"
+"id": "pengusaha (dari pertunjukan)",
+"it": "imprenditore (del teatro)"
 },
 "pos": "noun",
 "w": "impresario",
@@ -7819,7 +8373,8 @@
 "m": {
 "es": "impresionista",
 "ja": "インプレッションイスト",
-"id": "impressionis"
+"id": "impressionis",
+"it": "impresionista"
 },
 "pos": "adjective",
 "w": "impressionistic",
@@ -7833,7 +8388,8 @@
 "m": {
 "es": "de forma impresionista",
 "ja": "インプレッション的に",
-"id": "dalam gaya impresionis"
+"id": "dalam gaya impresionis",
+"it": "in maniera impressionistica"
 },
 "pos": "adverb",
 "w": "impressionistically",
@@ -7847,7 +8403,8 @@
 "m": {
 "es": "improvisado",
 "ja": "即興の",
-"id": "sambil bermain-main"
+"id": "sambil bermain-main",
+"it": "improvvisato"
 },
 "pos": "adjective",
 "w": "improvisational",
@@ -7861,7 +8418,8 @@
 "m": {
 "es": "incipiente",
 "ja": "初期の",
-"id": "awal"
+"id": "awal",
+"it": "incipiente"
 },
 "pos": "adjective",
 "w": "inchoate",
@@ -7875,7 +8433,8 @@
 "m": {
 "es": "incipiente",
 "ja": "初期の",
-"id": "awal"
+"id": "awal",
+"it": "incipiente"
 },
 "pos": "adjective",
 "w": "incipient",
@@ -7889,7 +8448,8 @@
 "m": {
 "es": "grabar, hacer una incisión",
 "ja": "彫る、切る",
-"id": "menggambarkan, membuat incisi"
+"id": "menggambarkan, membuat incisi",
+"it": "registrare, fare una incisione"
 },
 "pos": "verb",
 "w": "incise",
@@ -7903,7 +8463,8 @@
 "m": {
 "es": "incongruencia",
 "ja": "不一致",
-"id": "ketidaksesuaian"
+"id": "ketidaksesuaian",
+"it": "incongruenza"
 },
 "pos": "noun",
 "w": "incongruity",
@@ -7917,7 +8478,8 @@
 "m": {
 "es": "incongruente",
 "ja": "不一致な",
-"id": "tidak sesuai"
+"id": "tidak sesuai",
+"it": "incongruente"
 },
 "pos": "adjective",
 "w": "incongruous",
@@ -7945,7 +8507,8 @@
 "m": {
 "es": "titular (de un cargo); obligatorio",
 "ja": "職務（役職）の担当者；義務的",
-"id": "pengganti (dari suatu jabatan); wajib"
+"id": "pengganti (dari suatu jabatan); wajib",
+"it": "titolare (di un incarico); obbligatorio"
 },
 "pos": "noun/adjective",
 "w": "incumbent",
@@ -7959,7 +8522,8 @@
 "m": {
 "es": "indignado",
 "ja": "インディゲント",
-"id": "marah"
+"id": "marah",
+"it": "indignato"
 },
 "pos": "adjective",
 "w": "indignant",
@@ -7973,7 +8537,8 @@
 "m": {
 "es": "con indignación",
 "ja": "インディゲントに",
-"id": "dengan kemarahan"
+"id": "dengan kemarahan",
+"it": "con indignazione"
 },
 "pos": "adverb",
 "w": "indignantly",
@@ -7987,7 +8552,8 @@
 "m": {
 "es": "indiscreto",
 "ja": "不適切な",
-"id": "tidak pantas"
+"id": "tidak pantas",
+"it": "indiscreto"
 },
 "pos": "adjective",
 "w": "indiscreet",
@@ -8002,7 +8568,8 @@
 "m": {
 "es": "indiscreción",
 "ja": "不適切な発言",
-"id": "ketidakpatihan"
+"id": "ketidakpatihan",
+"it": "indiscrezione"
 },
 "pos": "noun",
 "w": "indiscretion",
@@ -8016,7 +8583,8 @@
 "m": {
 "es": "individualismo",
 "ja": "個別主義",
-"id": "individualisme"
+"id": "individualisme",
+"it": "individualismo"
 },
 "pos": "noun",
 "w": "individualism",
@@ -8030,7 +8598,8 @@
 "m": {
 "es": "indolencia",
 "ja": "無気力",
-"id": "ketidakpedulian"
+"id": "ketidakpedulian",
+"it": "indolenza"
 },
 "pos": "noun",
 "w": "indolence",
@@ -8044,7 +8613,8 @@
 "m": {
 "es": "indolente",
 "ja": "惰慢な",
-"id": "indolent"
+"id": "indolent",
+"it": "indolente"
 },
 "pos": "adjective",
 "w": "indolent",
@@ -8058,7 +8628,8 @@
 "m": {
 "es": "con indolencia",
 "ja": "怠惰に",
-"id": "dengan ketidakpedulian"
+"id": "dengan ketidakpedulian",
+"it": "con indolenza"
 },
 "pos": "adverb",
 "w": "indolently",
@@ -8072,7 +8643,8 @@
 "m": {
 "es": "inducir",
 "ja": "誘う",
-"id": "menginduksi"
+"id": "menginduksi",
+"it": "indurre"
 },
 "pos": "verb",
 "w": "induce",
@@ -8086,7 +8658,8 @@
 "m": {
 "es": "incentivo",
 "ja": "インセンティブ",
-"id": "insentif"
+"id": "insentif",
+"it": "incentivo"
 },
 "pos": "noun",
 "w": "inducement",
@@ -8100,7 +8673,8 @@
 "m": {
 "es": "capricho; indulgencia",
 "ja": "インディュージェンス",
-"id": "keinginan pribadi; kelembutan"
+"id": "keinginan pribadi; kelembutan",
+"it": "capriccio; indulgenza"
 },
 "pos": "noun",
 "w": "indulgence",
@@ -8114,7 +8688,8 @@
 "m": {
 "es": "con indulgencia",
 "ja": "インダグランスに",
-"id": "dengan kesabaran"
+"id": "dengan kesabaran",
+"it": "con indulgencia"
 },
 "pos": "adverb",
 "w": "indulgently",
@@ -8128,7 +8703,8 @@
 "m": {
 "es": "inexorabilidad",
 "ja": "絶対性",
-"id": "ketidakmampuan untuk dihentikan"
+"id": "ketidakmampuan untuk dihentikan",
+"it": "inexorabilità"
 },
 "pos": "noun",
 "w": "inexorability",
@@ -8142,7 +8718,8 @@
 "m": {
 "es": "inexorable",
 "ja": "inexorable",
-"id": "tidak terbendung"
+"id": "tidak terbendung",
+"it": "inexorabile"
 },
 "pos": "adjective",
 "w": "inexorable",
@@ -8156,7 +8733,8 @@
 "m": {
 "es": "inexorablemente",
 "ja": "絶対的に",
-"id": "tanpa henti"
+"id": "tanpa henti",
+"it": "inesorabile"
 },
 "pos": "adverb",
 "w": "inexorably",
@@ -8170,7 +8748,8 @@
 "m": {
 "es": "infalibilidad",
 "ja": "絶対の正しさ",
-"id": "tak tergoyahkan"
+"id": "tak tergoyahkan",
+"it": "infalibilità"
 },
 "pos": "noun",
 "w": "infallibility",
@@ -8184,7 +8763,8 @@
 "m": {
 "es": "infalible",
 "ja": "絶対に間違えない",
-"id": "tidak bisa salah"
+"id": "tidak bisa salah",
+"it": "infallibile"
 },
 "pos": "adjective",
 "w": "infallible",
@@ -8198,7 +8778,8 @@
 "m": {
 "es": "infaliblemente",
 "ja": "絶対的に",
-"id": "tanpa kesalahan sekalipun"
+"id": "tanpa kesalahan sekalipun",
+"it": "infalibilmemente"
 },
 "pos": "adverb",
 "w": "infallibly",
@@ -8212,7 +8793,8 @@
 "m": {
 "es": "infernal",
 "ja": "地獄のような",
-"id": "mengerikan"
+"id": "mengerikan",
+"it": "infernale"
 },
 "pos": "adjective",
 "w": "infernal",
@@ -8226,7 +8808,8 @@
 "m": {
 "es": "infernalmente",
 "ja": "infernalに",
-"id": "secara infernal"
+"id": "secara infernal",
+"it": "infernalmente"
 },
 "pos": "adverb",
 "w": "infernally",
@@ -8240,7 +8823,8 @@
 "m": {
 "es": "ingenuo",
 "ja": "イングニウス",
-"id": "tidak berpengalaman"
+"id": "tidak berpengalaman",
+"it": "ingenuo"
 },
 "pos": "adjective",
 "w": "ingenuous",
@@ -8254,7 +8838,8 @@
 "m": {
 "es": "ingenuamente",
 "ja": "インゲノウスに",
-"id": "secara tanpa pengetahuan"
+"id": "secara tanpa pengetahuan",
+"it": "ingenuamente"
 },
 "pos": "adverb",
 "w": "ingenuously",
@@ -8268,7 +8853,8 @@
 "m": {
 "es": "desagradecido",
 "ja": "感謝のない",
-"id": "tidak terima kasih"
+"id": "tidak terima kasih",
+"it": "desagradecido"
 },
 "pos": "noun",
 "w": "ingrate",
@@ -8282,7 +8868,8 @@
 "m": {
 "es": "congraciarse",
 "ja": "感謝する",
-"id": "mengucapkan terima kasih"
+"id": "mengucapkan terima kasih",
+"it": "congratularsi"
 },
 "pos": "verb",
 "w": "ingratiate",
@@ -8296,7 +8883,8 @@
 "m": {
 "es": "zalameramente",
 "ja": "いんがたいじょうに、zalameramente",
-"id": "dengan kelembutan"
+"id": "dengan kelembutan",
+"it": "zalameramente"
 },
 "pos": "adverb",
 "w": "ingratiatingly",
@@ -8310,7 +8898,8 @@
 "m": {
 "es": "inescrutable",
 "ja": "わかりにくい",
-"id": "tidak bisa dipahami"
+"id": "tidak bisa dipahami",
+"it": "inescrutabile"
 },
 "pos": "adjective",
 "w": "inscrutable",
@@ -8324,7 +8913,8 @@
 "m": {
 "es": "instantáneo",
 "ja": "瞬間的",
-"id": "seketika"
+"id": "seketika",
+"it": "istantaneo"
 },
 "pos": "adjective",
 "w": "instantaneous",
@@ -8338,7 +8928,8 @@
 "m": {
 "es": "instantáneamente",
 "ja": "瞬時に",
-"id": "segera"
+"id": "segera",
+"it": "istantaneamente"
 },
 "pos": "adverb",
 "w": "instantaneously",
@@ -8352,7 +8943,8 @@
 "m": {
 "es": "cerrado, aislado",
 "ja": "孤立した",
-"id": "tertutup, terisolasi"
+"id": "tertutup, terisolasi",
+"it": "chiuso, isolato"
 },
 "pos": "adjective",
 "w": "insular",
@@ -8366,7 +8958,8 @@
 "m": {
 "es": "integración",
 "ja": "統合",
-"id": "integrasi"
+"id": "integrasi",
+"it": "integrazione"
 },
 "pos": "noun",
 "w": "integration",
@@ -8380,7 +8973,8 @@
 "m": {
 "es": "entrelazado",
 "ja": "インターロッキング",
-"id": "terkait erat"
+"id": "terkait erat",
+"it": "intrecciato"
 },
 "pos": "adjective",
 "w": "interlocking",
@@ -8394,7 +8988,8 @@
 "m": {
 "es": "interludio",
 "ja": "インターレド",
-"id": "interlusi"
+"id": "interlusi",
+"it": "interludio"
 },
 "pos": "noun",
 "w": "interlude",
@@ -8408,7 +9003,8 @@
 "m": {
 "es": "intermediario",
 "ja": "仲介者",
-"id": "penengah"
+"id": "penengah",
+"it": "intermedio"
 },
 "pos": "noun",
 "w": "intermediary",
@@ -8422,7 +9018,8 @@
 "m": {
 "es": "interrogar",
 "ja": "インタビュー",
-"id": "menanyakan"
+"id": "menanyakan",
+"it": "interrogare"
 },
 "pos": "verb",
 "w": "interrogate",
@@ -8436,7 +9033,8 @@
 "m": {
 "es": "interrogatorio",
 "ja": "問い合わせ",
-"id": "interogasi"
+"id": "interogasi",
+"it": "interrogatorio"
 },
 "pos": "noun",
 "w": "interrogation",
@@ -8450,7 +9048,8 @@
 "m": {
 "es": "interrogativo",
 "ja": "疑問形",
-"id": "pertanyaan"
+"id": "pertanyaan",
+"it": "interrogativo"
 },
 "pos": "adjective",
 "w": "interrogative",
@@ -8478,7 +9077,8 @@
 "m": {
 "es": "intercalar",
 "ja": "間隔をあける",
-"id": "menginterkalasikan"
+"id": "menginterkalasikan",
+"it": "intercalare"
 },
 "pos": "verb",
 "w": "intersperse",
@@ -8492,7 +9092,8 @@
 "m": {
 "es": "entrelazar",
 "ja": "交差する, 交わる",
-"id": "menggabungkan"
+"id": "menggabungkan",
+"it": "intrecciare"
 },
 "pos": "verb",
 "w": "interweave",
@@ -8506,7 +9107,8 @@
 "m": {
 "es": "intrínseco",
 "ja": "内在的",
-"id": "yang bawaan"
+"id": "yang bawaan",
+"it": "intrinseco"
 },
 "pos": "adjective",
 "w": "intrinsic",
@@ -8520,7 +9122,8 @@
 "m": {
 "es": "intrínsecamente",
 "ja": "内在的に",
-"id": "secara intrinsik"
+"id": "secara intrinsik",
+"it": "intrinsecamente"
 },
 "pos": "adverb",
 "w": "intrinsically",
@@ -8534,7 +9137,8 @@
 "m": {
 "es": "irrelevancia",
 "ja": "関係のないこと",
-"id": "ketidakrelevanan"
+"id": "ketidakrelevanan",
+"it": "irrilevanza"
 },
 "pos": "noun",
 "w": "irrelevancy",
@@ -8548,7 +9152,8 @@
 "m": {
 "es": "irrevocable",
 "ja": "不可逆的",
-"id": "tidak dapat dibatalkan"
+"id": "tidak dapat dibatalkan",
+"it": "irrevocabile"
 },
 "pos": "adjective",
 "w": "irrevocable",
@@ -8562,7 +9167,8 @@
 "m": {
 "es": "irrevocablemente",
 "ja": "irrevocableに",
-"id": "tidak dapat dibatalkan"
+"id": "tidak dapat dibatalkan",
+"it": "irrevocabilmente"
 },
 "pos": "adverb",
 "w": "irrevocably",
@@ -8576,7 +9182,8 @@
 "m": {
 "es": "jerga",
 "ja": "ジャーノ",
-"id": "bahasa khusus"
+"id": "bahasa khusus",
+"it": "jerga"
 },
 "pos": "noun",
 "w": "jargon",
@@ -8590,7 +9197,8 @@
 "m": {
 "es": "discordante",
 "ja": "きしめない",
-"id": "tidak sejalan"
+"id": "tidak sejalan",
+"it": "discordante"
 },
 "pos": "adjective",
 "w": "jarring",
@@ -8604,7 +9212,8 @@
 "m": {
 "es": "cinético",
 "ja": "キネティック",
-"id": "bergerak"
+"id": "bergerak",
+"it": "cinetico"
 },
 "pos": "adjective",
 "w": "kinetic",
@@ -8618,7 +9227,8 @@
 "m": {
 "es": "cinéticamente",
 "ja": "運動的に",
-"id": "secara kinetik"
+"id": "secara kinetik",
+"it": "cineticamente"
 },
 "pos": "adverb",
 "w": "kinetically",
@@ -8632,7 +9242,8 @@
 "m": {
 "es": "maña, don",
 "ja": "技, 道",
-"id": "keahlian, kebaikan"
+"id": "keahlian, kebaikan",
+"it": "maestra, signore"
 },
 "pos": "noun",
 "w": "knack",
@@ -8646,7 +9257,8 @@
 "m": {
 "es": "lamentar; lamento",
 "ja": "lamentar; lamento",
-"id": "merasa kesedihan; kesedihan"
+"id": "merasa kesedihan; kesedihan",
+"it": "lamentare; lamento"
 },
 "pos": "verb",
 "w": "lament",
@@ -8660,7 +9272,8 @@
 "m": {
 "es": "lamentación",
 "ja": "嘆き",
-"id": "lamentasi"
+"id": "lamentasi",
+"it": "lamentazione"
 },
 "pos": "noun",
 "w": "lamentation",
@@ -8674,7 +9287,8 @@
 "m": {
 "es": "laringitis",
 "ja": "laringitis",
-"id": "radang laring"
+"id": "radang laring",
+"it": "laringite"
 },
 "pos": "noun",
 "w": "laryngitis",
@@ -8688,7 +9302,8 @@
 "m": {
 "es": "lasitud",
 "ja": "不可逆的",
-"id": "kelembaban"
+"id": "kelembaban",
+"it": "lasitud"
 },
 "pos": "noun",
 "w": "lassitude",
@@ -8702,7 +9317,8 @@
 "m": {
 "es": "elogioso",
 "ja": "elogioso",
-"id": "elogios"
+"id": "elogios",
+"it": "elogioso"
 },
 "pos": "adjective",
 "w": "laudatory",
@@ -8716,7 +9332,8 @@
 "m": {
 "es": "levadura; animar",
 "ja": "発酵させる；励ます",
-"id": "ragi; menggugah"
+"id": "ragi; menggugah",
+"it": "lievito; animare"
 },
 "pos": "verb",
 "w": "leaven",
@@ -8730,7 +9347,8 @@
 "m": {
 "es": "fermento",
 "ja": "発酵する",
-"id": "fermentasi"
+"id": "fermentasi",
+"it": "fermento"
 },
 "pos": "noun",
 "w": "leavening",
@@ -8744,7 +9362,8 @@
 "m": {
 "es": "legión; numeroso",
 "ja": "cinético",
-"id": "legiun; banyak"
+"id": "legiun; banyak",
+"it": "legione; numeroso"
 },
 "pos": "noun",
 "w": "legion",
@@ -8758,7 +9377,8 @@
 "m": {
 "es": "coordinarse",
 "ja": "連携する",
-"id": "mengkoordinasikan"
+"id": "mengkoordinasikan",
+"it": "coordinarsi"
 },
 "pos": "verb",
 "w": "liaise",
@@ -8772,7 +9392,8 @@
 "m": {
 "es": "locomoción",
 "ja": "移動, 動き",
-"id": "pergerakan"
+"id": "pergerakan",
+"it": "mobilità"
 },
 "pos": "noun",
 "w": "locomotion",
@@ -8786,7 +9407,8 @@
 "m": {
 "es": "locomotora",
 "ja": "駆動車",
-"id": "lokomotif"
+"id": "lokomotif",
+"it": "locomotrice"
 },
 "pos": "noun",
 "w": "locomotive",
@@ -8800,7 +9422,8 @@
 "m": {
 "es": "merodear",
 "ja": "徘徊",
-"id": "berjalan-jalan secara bebas"
+"id": "berjalan-jalan secara bebas",
+"it": "merodare"
 },
 "pos": "verb",
 "w": "loiter",
@@ -8814,7 +9437,8 @@
 "m": {
 "es": "escabroso; chillón",
 "ja": "ひどく寒い; 気持ちが悪い",
-"id": "kasar; dingin"
+"id": "kasar; dingin",
+"it": "escabroso; chillone"
 },
 "pos": "adjective",
 "w": "lurid",
@@ -8828,7 +9452,8 @@
 "m": {
 "es": "escabrosamente",
 "ja": "うつろい",
-"id": "secara berlebihan"
+"id": "secara berlebihan",
+"it": "escabrosamente"
 },
 "pos": "adverb",
 "w": "luridly",
@@ -8842,7 +9467,8 @@
 "m": {
 "es": "letrista",
 "ja": "letrista",
-"id": "penulis lagu"
+"id": "penulis lagu",
+"it": "letrista"
 },
 "pos": "noun",
 "w": "lyricist",
@@ -8856,7 +9482,8 @@
 "m": {
 "es": "vorágine",
 "ja": "暴風",
-"id": "badai"
+"id": "badai",
+"it": "voragine"
 },
 "pos": "noun",
 "w": "maelstrom",
@@ -8870,7 +9497,8 @@
 "m": {
 "es": "gusano, larva",
 "ja": "イカの幼体",
-"id": "cacing, larva"
+"id": "cacing, larva",
+"it": "vermi, larva"
 },
 "pos": "noun",
 "w": "maggot",
@@ -8884,7 +9512,8 @@
 "m": {
 "es": "magnanimidad",
 "ja": "kinetic",
-"id": "kejujuran"
+"id": "kejujuran",
+"it": "magnanimità"
 },
 "pos": "noun",
 "w": "magnanimity",
@@ -8898,7 +9527,8 @@
 "m": {
 "es": "magnánimo",
 "ja": "大度な",
-"id": "sangat besar"
+"id": "sangat besar",
+"it": "magnanimo"
 },
 "pos": "adjective",
 "w": "magnanimous",
@@ -8912,7 +9542,8 @@
 "m": {
 "es": "magnánimamente",
 "ja": "大度に",
-"id": "dengan kemagnaniman"
+"id": "dengan kemagnaniman",
+"it": "magnanimamente"
 },
 "pos": "adverb",
 "w": "magnanimously",
@@ -8926,7 +9557,8 @@
 "m": {
 "es": "magnate",
 "ja": "マグナート",
-"id": "magnate"
+"id": "magnate",
+"it": "magnate"
 },
 "pos": "noun",
 "w": "magnate",
@@ -8940,7 +9572,8 @@
 "m": {
 "es": "urraca",
 "ja": "ウラカ",
-"id": "uraca"
+"id": "uraca",
+"it": "urraca"
 },
 "pos": "noun",
 "w": "magpie",
@@ -8954,7 +9587,8 @@
 "m": {
 "es": "malicia",
 "ja": "悪意",
-"id": "kecurigaan"
+"id": "kecurigaan",
+"it": "malizia"
 },
 "pos": "noun",
 "w": "malice",
@@ -8968,7 +9602,8 @@
 "m": {
 "es": "malicioso",
 "ja": "うつろい",
-"id": "malikios"
+"id": "malikios",
+"it": "malizioso"
 },
 "pos": "adjective",
 "w": "malicious",
@@ -8982,7 +9617,8 @@
 "m": {
 "es": "con malicia",
 "ja": "悪意を持って",
-"id": "dengan niat jahat"
+"id": "dengan niat jahat",
+"it": "con malizia"
 },
 "pos": "adverb",
 "w": "maliciously",
@@ -8996,7 +9632,8 @@
 "m": {
 "es": "maleabilidad",
 "ja": "柔軟性",
-"id": "kemampuan untuk berubah"
+"id": "kemampuan untuk berubah",
+"it": "maleabilità"
 },
 "pos": "noun",
 "w": "malleability",
@@ -9010,7 +9647,8 @@
 "m": {
 "es": "maleable",
 "ja": "変形可能",
-"id": "dapat dilenturkan"
+"id": "dapat dilenturkan",
+"it": "malevole"
 },
 "pos": "adjective",
 "w": "malleable",
@@ -9024,7 +9662,8 @@
 "m": {
 "es": "destrozar",
 "ja": "masc. / fem. / pl.",
-"id": "menghancurkan"
+"id": "menghancurkan",
+"it": "frantumare"
 },
 "pos": "verb",
 "w": "mangle",
@@ -9038,7 +9677,8 @@
 "m": {
 "es": "marinero",
 "ja": "航海者",
-"id": "marinir"
+"id": "marinir",
+"it": "marinero"
 },
 "pos": "noun",
 "w": "mariner",
@@ -9052,7 +9692,8 @@
 "m": {
 "es": "comerciabilidad",
 "ja": "市場性",
-"id": "komersialitas"
+"id": "komersialitas",
+"it": "comerciabilità"
 },
 "pos": "noun",
 "w": "marketability",
@@ -9066,7 +9707,8 @@
 "m": {
 "es": "materializarse",
 "ja": "物質化する",
-"id": "materialisasi"
+"id": "materialisasi",
+"it": "materializzarsi"
 },
 "pos": "verb",
 "w": "materialise",
@@ -9081,7 +9723,8 @@
 "m": {
 "es": "materialismo",
 "ja": "物質主義",
-"id": "materialisme"
+"id": "materialisme",
+"it": "materialismo"
 },
 "pos": "noun",
 "w": "materialism",
@@ -9095,7 +9738,8 @@
 "m": {
 "es": "materialista",
 "ja": "物質主義的",
-"id": "materialis"
+"id": "materialis",
+"it": "materialista"
 },
 "pos": "adjective",
 "w": "materialistic",
@@ -9109,7 +9753,8 @@
 "m": {
 "es": "materialización",
 "ja": "物質化",
-"id": "materialisasi"
+"id": "materialisasi",
+"it": "materializzazione"
 },
 "pos": "noun",
 "w": "materialization",
@@ -9123,7 +9768,8 @@
 "m": {
 "es": "inconformista",
 "ja": "インコンフォルミスタ",
-"id": "yang tidak sesuai"
+"id": "yang tidak sesuai",
+"it": "inconformista"
 },
 "pos": "noun",
 "w": "maverick",
@@ -9137,7 +9783,8 @@
 "m": {
 "es": "escaso, exiguo",
 "ja": "少ない",
-"id": "sedikit, terbatas"
+"id": "sedikit, terbatas",
+"it": "scarso, esiguo"
 },
 "pos": "adjective",
 "w": "meagre",
@@ -9152,7 +9799,8 @@
 "m": {
 "es": "mediar",
 "ja": "調整する",
-"id": "menengahi"
+"id": "menengahi",
+"it": "mediare"
 },
 "pos": "verb",
 "w": "mediate",
@@ -9166,7 +9814,8 @@
 "m": {
 "es": "mediación",
 "ja": "masc. / fem. / pl.",
-"id": "mediasi"
+"id": "mediasi",
+"it": "mediación"
 },
 "pos": "noun",
 "w": "mediation",
@@ -9180,7 +9829,8 @@
 "m": {
 "es": "mediocridad",
 "ja": "普通性",
-"id": "kebiasaan menengah"
+"id": "kebiasaan menengah",
+"it": "mediocrità"
 },
 "pos": "noun",
 "w": "mediocrity",
@@ -9194,7 +9844,8 @@
 "m": {
 "es": "melodioso",
 "ja": "美しい音のする",
-"id": "melodis"
+"id": "melodis",
+"it": "melodioso"
 },
 "pos": "adjective",
 "w": "melodious",
@@ -9208,7 +9859,8 @@
 "m": {
 "es": "melodiosamente",
 "ja": "メロディオスに",
-"id": "dengan nada musik"
+"id": "dengan nada musik",
+"it": "melodiosamente"
 },
 "pos": "adverb",
 "w": "melodiously",
@@ -9222,7 +9874,8 @@
 "m": {
 "es": "amenaza",
 "ja": "脅威",
-"id": "ancaman"
+"id": "ancaman",
+"it": "minaccia"
 },
 "pos": "noun",
 "w": "menace",
@@ -9236,7 +9889,8 @@
 "m": {
 "es": "amenazador",
 "ja": "脅かす",
-"id": "menakutkan"
+"id": "menakutkan",
+"it": "minaccioso"
 },
 "pos": "adjective",
 "w": "menacing",
@@ -9250,7 +9904,8 @@
 "m": {
 "es": "amenazadoramente",
 "ja": "脅かすように",
-"id": "dengan keamanan yang mengancam"
+"id": "dengan keamanan yang mengancam",
+"it": "amenazadormente"
 },
 "pos": "adverb",
 "w": "menacingly",
@@ -9264,7 +9919,8 @@
 "m": {
 "es": "de baja categoría (trabajo)",
 "ja": "低レベルの仕事",
-"id": "dengan kategori rendah (kerja)"
+"id": "dengan kategori rendah (kerja)",
+"it": "di bassa categoria (lavoro)"
 },
 "pos": "adjective",
 "w": "menial",
@@ -9278,7 +9934,8 @@
 "m": {
 "es": "mercantil",
 "ja": "商業的",
-"id": "perdagangan"
+"id": "perdagangan",
+"it": "mercantile"
 },
 "pos": "adjective",
 "w": "mercantile",
@@ -9292,7 +9949,8 @@
 "m": {
 "es": "mercenario",
 "ja": "金銭目的",
-"id": "tentara bayaran"
+"id": "tentara bayaran",
+"it": "mercenario"
 },
 "pos": "noun",
 "w": "mercenary",
@@ -9306,7 +9964,8 @@
 "m": {
 "es": "malla; encajar",
 "ja": "masc. / fem. / pl.",
-"id": "jaring; menyatukan"
+"id": "jaring; menyatukan",
+"it": "rete; adattare"
 },
 "pos": "verb",
 "w": "mesh",
@@ -9320,7 +9979,8 @@
 "m": {
 "es": "hipnótico",
 "ja": "催眠的な",
-"id": "hipnotis"
+"id": "hipnotis",
+"it": "ipnotico"
 },
 "pos": "adjective",
 "w": "mesmeric",
@@ -9334,7 +9994,8 @@
 "m": {
 "es": "meteorológico",
 "ja": "気象の",
-"id": "mengenai cuaca"
+"id": "mengenai cuaca",
+"it": "meteorologico"
 },
 "pos": "adjective",
 "w": "meteorological",
@@ -9348,7 +10009,8 @@
 "m": {
 "es": "meteorología",
 "ja": "気象学",
-"id": "ilmu cuaca"
+"id": "ilmu cuaca",
+"it": "meteorologia"
 },
 "pos": "noun",
 "w": "meteorology",
@@ -9362,7 +10024,8 @@
 "m": {
 "es": "metodológico",
 "ja": "方法論的",
-"id": "metodologis"
+"id": "metodologis",
+"it": "metodologico"
 },
 "pos": "adjective",
 "w": "methodological",
@@ -9376,7 +10039,8 @@
 "m": {
 "es": "metodológicamente",
 "ja": "方法論的に",
-"id": "dengan metode ilmiah"
+"id": "dengan metode ilmiah",
+"it": "metodologicamente"
 },
 "pos": "adverb",
 "w": "methodologically",
@@ -9390,7 +10054,8 @@
 "m": {
 "es": "metodología",
 "ja": "方法論",
-"id": "metodologi"
+"id": "metodologi",
+"it": "metodologia"
 },
 "pos": "noun",
 "w": "methodology",
@@ -9404,7 +10069,8 @@
 "m": {
 "es": "meticuloso",
 "ja": "meticuloso",
-"id": "sangat hati-hati"
+"id": "sangat hati-hati",
+"it": "meticoloso"
 },
 "pos": "adjective",
 "w": "meticulous",
@@ -9418,7 +10084,8 @@
 "m": {
 "es": "meticulosamente",
 "ja": "繊細に",
-"id": "dengan sangat hati-hati"
+"id": "dengan sangat hati-hati",
+"it": "meticulosamente"
 },
 "pos": "adverb",
 "w": "meticulously",
@@ -9432,7 +10099,8 @@
 "m": {
 "es": "obstetricia",
 "ja": "産科医療",
-"id": "obstetri"
+"id": "obstetri",
+"it": "obstetricia"
 },
 "pos": "noun",
 "w": "midwifery",
@@ -9446,7 +10114,8 @@
 "m": {
 "es": "entorno, ambiente",
 "ja": "masc. / fem. / pl.",
-"id": "lingkungan, suasana"
+"id": "lingkungan, suasana",
+"it": "ambiente, contesto"
 },
 "pos": "noun",
 "w": "milieu",
@@ -9460,7 +10129,8 @@
 "m": {
 "es": "campo de minas",
 "ja": "地雷の場",
-"id": "lapangan ledakan"
+"id": "lapangan ledakan",
+"it": "campo di mina"
 },
 "pos": "noun",
 "w": "minefield",
@@ -9474,7 +10144,8 @@
 "m": {
 "es": "falta, delito menor",
 "ja": "軽微な過失, 違法行為",
-"id": "kelalaian, kejahatan kecil"
+"id": "kelalaian, kejahatan kecil",
+"it": "falta, delitto minore"
 },
 "pos": "noun",
 "w": "misdemeanour",
@@ -9489,7 +10160,8 @@
 "m": {
 "es": "modernismo",
 "ja": "現代主義",
-"id": "modernisme"
+"id": "modernisme",
+"it": "modernismo"
 },
 "pos": "noun",
 "w": "modernism",
@@ -9503,7 +10175,8 @@
 "m": {
 "es": "monástico",
 "ja": "修道の",
-"id": "monastis"
+"id": "monastis",
+"it": "monastico"
 },
 "pos": "adjective",
 "w": "monastic",
@@ -9517,7 +10190,8 @@
 "m": {
 "es": "páramo; amarrar",
 "ja": "モア; アマラル",
-"id": "páramo; mengamati, mengikat"
+"id": "páramo; mengamati, mengikat",
+"it": "páramo; legare"
 },
 "pos": "noun",
 "w": "moor",
@@ -9531,7 +10205,8 @@
 "m": {
 "es": "moribundo",
 "ja": "死に近い",
-"id": "menghampar"
+"id": "menghampar",
+"it": "moribondo"
 },
 "pos": "adjective",
 "w": "moribund",
@@ -9545,7 +10220,8 @@
 "m": {
 "es": "moteado",
 "ja": "モテアド",
-"id": "diberi bintang"
+"id": "diberi bintang",
+"it": "moteato"
 },
 "pos": "adjective",
 "w": "mottled",
@@ -9559,7 +10235,8 @@
 "m": {
 "es": "banalidad",
 "ja": "平凡さ",
-"id": "kebiasaan yang sederhana"
+"id": "kebiasaan yang sederhana",
+"it": "banalità"
 },
 "pos": "noun",
 "w": "mundanity",
@@ -9573,7 +10250,8 @@
 "m": {
 "es": "munificencia",
 "ja": "豊かさ",
-"id": "kekayaan"
+"id": "kekayaan",
+"it": "munificenza"
 },
 "pos": "noun",
 "w": "munificence",
@@ -9587,7 +10265,8 @@
 "m": {
 "es": "amotinado",
 "ja": "masc. / fem. / pl.",
-"id": "berdemo"
+"id": "berdemo",
+"it": "amotinato"
 },
 "pos": "adjective",
 "w": "mutinous",
@@ -9601,7 +10280,8 @@
 "m": {
 "es": "de forma rebelde",
 "ja": "反逆的に",
-"id": "dengan cara rebelli"
+"id": "dengan cara rebelli",
+"it": "di forma ribelle"
 },
 "pos": "adverb",
 "w": "mutinously",
@@ -9615,7 +10295,8 @@
 "m": {
 "es": "miríada",
 "ja": "無数の",
-"id": "jumlah besar"
+"id": "jumlah besar",
+"it": "miriade"
 },
 "pos": "adjective",
 "w": "myriad",
@@ -9629,7 +10310,8 @@
 "m": {
 "es": "aura de misterio",
 "ja": "神秘主義",
-"id": "aura ke misteri"
+"id": "aura ke misteri",
+"it": "aura di mistero"
 },
 "pos": "noun",
 "w": "mystique",
@@ -9643,7 +10325,8 @@
 "m": {
 "es": "naciente",
 "ja": "新しく始まった",
-"id": "baru lahir"
+"id": "baru lahir",
+"it": "nascitivo"
 },
 "pos": "adjective",
 "w": "nascent",
@@ -9657,7 +10340,8 @@
 "m": {
 "es": "neófito",
 "ja": "初心者",
-"id": "yang baru tumbuh"
+"id": "yang baru tumbuh",
+"it": "neofito"
 },
 "pos": "noun",
 "w": "neophyte",
@@ -9671,7 +10355,8 @@
 "m": {
 "es": "cerca (well nigh: casi)",
 "ja": "近い",
-"id": "dekat (hampir: hampir)"
+"id": "dekat (hampir: hampir)",
+"it": "vicino (well nigh: quasi)"
 },
 "pos": "adverb",
 "w": "nigh",
@@ -9685,7 +10370,8 @@
 "m": {
 "es": "despreocupado",
 "ja": "無関心",
-"id": "tidak peduli"
+"id": "tidak peduli",
+"it": "distratto"
 },
 "pos": "adjective",
 "w": "nonchalant",
@@ -9699,7 +10385,8 @@
 "m": {
 "es": "con indiferencia",
 "ja": "無関心に",
-"id": "tanpa perhatian"
+"id": "tanpa perhatian",
+"it": "con indifferenza"
 },
 "pos": "adverb",
 "w": "nonchalantly",
@@ -9713,7 +10400,8 @@
 "m": {
 "es": "con nostalgia",
 "ja": "懐かしさで",
-"id": "dengan rasa kenangan"
+"id": "dengan rasa kenangan",
+"it": "con nostalgia"
 },
 "pos": "adverb",
 "w": "nostalgically",
@@ -9727,7 +10415,8 @@
 "m": {
 "es": "mala fama",
 "ja": "masc. / fem. / pl.",
-"id": "reputasi buruk"
+"id": "reputasi buruk",
+"it": "cattiva fama"
 },
 "pos": "noun",
 "w": "notoriety",
@@ -9741,7 +10430,8 @@
 "m": {
 "es": "notoriamente (por algo malo)",
 "ja": "著しく（悪く）",
-"id": "secara terang-terangan (karena sesuatu yang buruk)"
+"id": "secara terang-terangan (karena sesuatu yang buruk)",
+"it": "notoriamente (per qualcosa di male)"
 },
 "pos": "adverb",
 "w": "notoriously",
@@ -9755,7 +10445,8 @@
 "m": {
 "es": "oblicuo; indirecto",
 "ja": "斜めの; 間接的な",
-"id": "miring; tidak langsung"
+"id": "miring; tidak langsung",
+"it": "obliquo; indiretto"
 },
 "pos": "adjective",
 "w": "oblique",
@@ -9769,7 +10460,8 @@
 "m": {
 "es": "octogenario",
 "ja": "80歳以上の人",
-"id": "oktoenari"
+"id": "oktoenari",
+"it": "octogenario"
 },
 "pos": "noun",
 "w": "octogenarian",
@@ -9783,7 +10475,8 @@
 "m": {
 "es": "opacidad",
 "ja": "透明度",
-"id": "kegelapan"
+"id": "kegelapan",
+"it": "opacità"
 },
 "pos": "noun",
 "w": "opacity",
@@ -9797,7 +10490,8 @@
 "m": {
 "es": "opaco",
 "ja": "透明でない",
-"id": "tidak jelas"
+"id": "tidak jelas",
+"it": "opaco"
 },
 "pos": "adjective",
 "w": "opaque",
@@ -9811,7 +10505,8 @@
 "m": {
 "es": "opulencia",
 "ja": "豊かさ",
-"id": "kekayaan"
+"id": "kekayaan",
+"it": "opulenza"
 },
 "pos": "noun",
 "w": "opulence",
@@ -9825,7 +10520,8 @@
 "m": {
 "es": "opulento",
 "ja": "豊かに",
-"id": "kaya"
+"id": "kaya",
+"it": "opulento"
 },
 "pos": "adjective",
 "w": "opulent",
@@ -9839,7 +10535,8 @@
 "m": {
 "es": "opulentamente",
 "ja": "豊かに",
-"id": "dengan kemewahan"
+"id": "dengan kemewahan",
+"it": "opulentermente"
 },
 "pos": "adverb",
 "w": "opulently",
@@ -9853,7 +10550,8 @@
 "m": {
 "es": "mineral (metálico)",
 "ja": "鉱物 (金属)",
-"id": "mineral (logam)"
+"id": "mineral (logam)",
+"it": "minerale (metallico)"
 },
 "pos": "noun",
 "w": "ore",
@@ -9867,7 +10565,8 @@
 "m": {
 "es": "aparente",
 "ja": "masc. / fem. / pl.",
-"id": "nyata"
+"id": "nyata",
+"it": "apparente"
 },
 "pos": "adjective",
 "w": "ostensible",
@@ -9881,7 +10580,8 @@
 "m": {
 "es": "aparentemente",
 "ja": "表面上に",
-"id": "secara tampak"
+"id": "secara tampak",
+"it": "apparentemente"
 },
 "pos": "adverb",
 "w": "ostensibly",
@@ -9895,7 +10595,8 @@
 "m": {
 "es": "anticuado",
 "ja": "古びた, 陳腐な",
-"id": "kuno"
+"id": "kuno",
+"it": "antico"
 },
 "pos": "adjective",
 "w": "outmoded",
@@ -9909,7 +10610,8 @@
 "m": {
 "es": "superponer; capa",
 "ja": "上書き; 層",
-"id": "menempatkan; lapisan"
+"id": "menempatkan; lapisan",
+"it": "sovrapporre; strato"
 },
 "pos": "verb",
 "w": "overlay",
@@ -9923,7 +10625,8 @@
 "m": {
 "es": "minucioso",
 "ja": "細かい",
-"id": "sangat rinci"
+"id": "sangat rinci",
+"it": "minuzioso"
 },
 "pos": "adjective",
 "w": "painstaking",
@@ -9937,7 +10640,8 @@
 "m": {
 "es": "minuciosamente",
 "ja": "細心の注意で",
-"id": "dengan sangat hati-hati"
+"id": "dengan sangat hati-hati",
+"it": "minuciosamente"
 },
 "pos": "adverb",
 "w": "painstakingly",
@@ -9951,7 +10655,8 @@
 "m": {
 "es": "paladar",
 "ja": "舌",
-"id": "rasa"
+"id": "rasa",
+"it": "palato"
 },
 "pos": "noun",
 "w": "palate",
@@ -9965,7 +10670,8 @@
 "m": {
 "es": "parábola (relato)",
 "ja": "パラボラ（物語）",
-"id": "parabel (cerita)"
+"id": "parabel (cerita)",
+"it": "parabola (racconto)"
 },
 "pos": "noun",
 "w": "parable",
@@ -9979,7 +10685,8 @@
 "m": {
 "es": "paradójico",
 "ja": "パラドックス的な",
-"id": "paradoks"
+"id": "paradoks",
+"it": "paradoossico"
 },
 "pos": "adjective",
 "w": "paradoxical",
@@ -9993,7 +10700,8 @@
 "m": {
 "es": "paradójicamente",
 "ja": "矛盾的に",
-"id": "paradoksik"
+"id": "paradoksik",
+"it": "paradoxicamente"
 },
 "pos": "adverb",
 "w": "paradoxically",
@@ -10007,7 +10715,8 @@
 "m": {
 "es": "paralizantemente",
 "ja": "masc. / fem. / pl.",
-"id": "dengan keparalisisan"
+"id": "dengan keparalisisan",
+"it": "paralizzantemente"
 },
 "pos": "adverb",
 "w": "paralyzingly",
@@ -10021,7 +10730,8 @@
 "m": {
 "es": "parámetro",
 "ja": "パラメータ",
-"id": "parameter"
+"id": "parameter",
+"it": "parametro"
 },
 "pos": "noun",
 "w": "parameter",
@@ -10035,7 +10745,8 @@
 "m": {
 "es": "parásito",
 "ja": "寄生的",
-"id": "parasit"
+"id": "parasit",
+"it": "parassita"
 },
 "pos": "adjective",
 "w": "parasitic",
@@ -10049,7 +10760,8 @@
 "m": {
 "es": "provinciano, de miras estrechas",
 "ja": "地方的; 限界の狭い",
-"id": "provinsi, dengan pandangan sempit"
+"id": "provinsi, dengan pandangan sempit",
+"it": "provinciano, di ambizioni ristrette"
 },
 "pos": "adjective",
 "w": "parochial",
@@ -10063,7 +10775,8 @@
 "m": {
 "es": "irregularmente",
 "ja": "規則的に",
-"id": "secara tidak teratur"
+"id": "secara tidak teratur",
+"it": "irregolarmente"
 },
 "pos": "adverb",
 "w": "patchily",
@@ -10077,7 +10790,8 @@
 "m": {
 "es": "irregular, desigual",
 "ja": "不均一; 非均一",
-"id": "irreguler, tidak sama"
+"id": "irreguler, tidak sama",
+"it": "irregolare, disuguale"
 },
 "pos": "adjective",
 "w": "patchy",
@@ -10091,7 +10805,8 @@
 "m": {
 "es": "tratar con condescendencia; patrocinar",
 "ja": "支援する",
-"id": "menghadapi dengan kesabaran; memberikan dukungan"
+"id": "menghadapi dengan kesabaran; memberikan dukungan",
+"it": "trattare con condescendenza; patrocinare"
 },
 "pos": "verb",
 "w": "patronise",
@@ -10106,7 +10821,8 @@
 "m": {
 "es": "condescendiente",
 "ja": "condescendiente",
-"id": "condesensif"
+"id": "condesensif",
+"it": "condescendente"
 },
 "pos": "adjective",
 "w": "patronising",
@@ -10121,7 +10837,8 @@
 "m": {
 "es": "con condescendencia",
 "ja": "思いやりを持って",
-"id": "dengan kesabaran"
+"id": "dengan kesabaran",
+"it": "con condescendenza"
 },
 "pos": "adverb",
 "w": "patronisingly",
@@ -10136,7 +10853,8 @@
 "m": {
 "es": "pedestal",
 "ja": "基台",
-"id": "pedestal"
+"id": "pedestal",
+"it": "pedestale"
 },
 "pos": "noun",
 "w": "pedestal",
@@ -10150,7 +10868,8 @@
 "m": {
 "es": "posarse; percha",
 "ja": "masc. / fem. / pl.",
-"id": "duduk; rak"
+"id": "duduk; rak",
+"it": "posarsi; gancio"
 },
 "pos": "verb/noun",
 "w": "perch",
@@ -10164,7 +10883,8 @@
 "m": {
 "es": "omnipresente",
 "ja": "広範な",
-"id": "menghiasi semua tempat"
+"id": "menghiasi semua tempat",
+"it": "omnipresente"
 },
 "pos": "adjective",
 "w": "pervasive",
@@ -10178,7 +10898,8 @@
 "m": {
 "es": "omnipresencia",
 "ja": "広範な存在",
-"id": "kehadiran yang universal"
+"id": "kehadiran yang universal",
+"it": "omnipresenza"
 },
 "pos": "noun",
 "w": "pervasiveness",
@@ -10206,7 +10927,8 @@
 "m": {
 "es": "perversidad",
 "ja": "歪み",
-"id": "kejahatan"
+"id": "kejahatan",
+"it": "perversità"
 },
 "pos": "noun",
 "w": "perversity",
@@ -10220,7 +10942,8 @@
 "m": {
 "es": "filantrópico",
 "ja": "慈善的な",
-"id": "filantropis"
+"id": "filantropis",
+"it": "filantrópico"
 },
 "pos": "adjective",
 "w": "philanthropic",
@@ -10234,7 +10957,8 @@
 "m": {
 "es": "filantrópicamente",
 "ja": "慈善的に",
-"id": "dengan cara filantropis"
+"id": "dengan cara filantropis",
+"it": "filantropicamente"
 },
 "pos": "adverb",
 "w": "philanthropically",
@@ -10248,7 +10972,8 @@
 "m": {
 "es": "filántropo",
 "ja": "filántropo",
-"id": "filantrop"
+"id": "filantrop",
+"it": "filantropo"
 },
 "pos": "noun",
 "w": "philanthropist",
@@ -10262,7 +10987,8 @@
 "m": {
 "es": "filantropía",
 "ja": "慈善",
-"id": "filantropi"
+"id": "filantropi",
+"it": "filantropia"
 },
 "pos": "noun",
 "w": "philanthropy",
@@ -10276,7 +11002,8 @@
 "m": {
 "es": "inculto, filisteo",
 "ja": "文芸無知者",
-"id": "tidak berpendidikan, filisteus"
+"id": "tidak berpendidikan, filisteus",
+"it": "inculturato, filisteo"
 },
 "pos": "noun",
 "w": "philistine",
@@ -10290,7 +11017,8 @@
 "m": {
 "es": "fisiológico",
 "ja": "masc. / fem. / pl.",
-"id": "fisiologis"
+"id": "fisiologis",
+"it": "fisiologico"
 },
 "pos": "adjective",
 "w": "physiological",
@@ -10304,7 +11032,8 @@
 "m": {
 "es": "fisiológicamente",
 "ja": "生理的に",
-"id": "dalam hal fisiologi"
+"id": "dalam hal fisiologi",
+"it": "fisiologicamente"
 },
 "pos": "adverb",
 "w": "physiologically",
@@ -10318,7 +11047,8 @@
 "m": {
 "es": "plumaje",
 "ja": "羽の状態",
-"id": "bulu"
+"id": "bulu",
+"it": "plumaggio"
 },
 "pos": "noun",
 "w": "plumage",
@@ -10332,7 +11062,8 @@
 "m": {
 "es": "penacho; columna (de humo)",
 "ja": "ペンacho; 煙の柱",
-"id": "ujung; kolom (asap)"
+"id": "ujung; kolom (asap)",
+"it": "penacho; colonna (di fumo)"
 },
 "pos": "noun",
 "w": "plume",
@@ -10346,7 +11077,8 @@
 "m": {
 "es": "plutócrata",
 "ja": "プラトクラート",
-"id": "plutokrata"
+"id": "plutokrata",
+"it": "plutocraato"
 },
 "pos": "noun",
 "w": "plutocrat",
@@ -10360,7 +11092,8 @@
 "m": {
 "es": "polisílabo",
 "ja": "複数の音節を持つ",
-"id": "berpolisílabo"
+"id": "berpolisílabo",
+"it": "polisillabo"
 },
 "pos": "adjective",
 "w": "polysyllabic",
@@ -10374,7 +11107,8 @@
 "m": {
 "es": "pesado, lento",
 "ja": "重い、遅い",
-"id": "berat, lambat"
+"id": "berat, lambat",
+"it": "pesante, lento"
 },
 "pos": "adjective",
 "w": "ponderous",
@@ -10388,7 +11122,8 @@
 "m": {
 "es": "pesadamente",
 "ja": "重いように",
-"id": "dengan berat"
+"id": "dengan berat",
+"it": "pesadamente"
 },
 "pos": "adverb",
 "w": "ponderously",
@@ -10402,7 +11137,8 @@
 "m": {
 "es": "retrato (arte)",
 "ja": "ポートレート",
-"id": "portret (seni)"
+"id": "portret (seni)",
+"it": "ritratto (arte)"
 },
 "pos": "noun",
 "w": "portraiture",
@@ -10416,7 +11152,8 @@
 "m": {
 "es": "postular",
 "ja": "肯定する",
-"id": "mengajukan"
+"id": "mengajukan",
+"it": "postulare"
 },
 "pos": "verb",
 "w": "posit",
@@ -10430,7 +11167,8 @@
 "m": {
 "es": "posteridad",
 "ja": "masc. / fem. / pl.",
-"id": "keturunan"
+"id": "keturunan",
+"it": "posterità"
 },
 "pos": "noun",
 "w": "posterity",
@@ -10444,7 +11182,8 @@
 "m": {
 "es": "postural",
 "ja": "姿勢的",
-"id": "berhubungan dengan posisi"
+"id": "berhubungan dengan posisi",
+"it": "posturale"
 },
 "pos": "adjective",
 "w": "postural",
@@ -10458,7 +11197,8 @@
 "m": {
 "es": "pose, postureo",
 "ja": "態度を示す",
-"id": "pose, postur"
+"id": "pose, postur",
+"it": "posa, posizione"
 },
 "pos": "noun",
 "w": "posturing",
@@ -10472,7 +11212,8 @@
 "m": {
 "es": "profesional (médico, etc.)",
 "ja": "実践者",
-"id": "profesional (dokter, dll)"
+"id": "profesional (dokter, dll)",
+"it": "professionale (medico, etc.)"
 },
 "pos": "noun",
 "w": "practitioner",
@@ -10486,7 +11227,8 @@
 "m": {
 "es": "precoz",
 "ja": "早熟の",
-"id": "dini"
+"id": "dini",
+"it": "precoz"
 },
 "pos": "adjective",
 "w": "precocious",
@@ -10500,7 +11242,8 @@
 "m": {
 "es": "precozmente",
 "ja": "早めに",
-"id": "secara cepat"
+"id": "secara cepat",
+"it": "precozmente"
 },
 "pos": "adverb",
 "w": "precociously",
@@ -10514,7 +11257,8 @@
 "m": {
 "es": "idea preconcebida",
 "ja": "事前の考え",
-"id": "keyakinan awal"
+"id": "keyakinan awal",
+"it": "idea preconceputa"
 },
 "pos": "noun",
 "w": "preconception",
@@ -10528,7 +11272,8 @@
 "m": {
 "es": "predilección",
 "ja": "predilección",
-"id": "kecenderungan"
+"id": "kecenderungan",
+"it": "predilezione"
 },
 "pos": "noun",
 "w": "predilection",
@@ -10542,7 +11287,8 @@
 "m": {
 "es": "preeminente",
 "ja": "優位の",
-"id": "premier"
+"id": "premier",
+"it": "preminente"
 },
 "pos": "adjective",
 "w": "preeminent",
@@ -10556,7 +11302,8 @@
 "m": {
 "es": "preocupación (obsesión)",
 "ja": "執着",
-"id": "kecemasan (kecanduan)"
+"id": "kecemasan (kecanduan)",
+"it": "preoccupazione (ossessione)"
 },
 "pos": "noun",
 "w": "preoccupation",
@@ -10584,7 +11331,8 @@
 "m": {
 "es": "de presentación",
 "ja": "紹介用",
-"id": "dalam bentuk presentasi"
+"id": "dalam bentuk presentasi",
+"it": "di presentazione"
 },
 "pos": "adjective",
 "w": "presentational",
@@ -10598,7 +11346,8 @@
 "m": {
 "es": "conservacionista",
 "ja": "保全主義者",
-"id": "pengawasan lingkungan"
+"id": "pengawasan lingkungan",
+"it": "conservazionista"
 },
 "pos": "noun",
 "w": "preservationist",
@@ -10612,7 +11361,8 @@
 "m": {
 "es": "presurización",
 "ja": "圧力調整",
-"id": "pembuatan tekanan"
+"id": "pembuatan tekanan",
+"it": "pressione"
 },
 "pos": "noun",
 "w": "pressurization",
@@ -10626,7 +11376,8 @@
 "m": {
 "es": "presionar; presurizar",
 "ja": "圧力付与",
-"id": "mempres; memperkuat tekanan"
+"id": "mempres; memperkuat tekanan",
+"it": "preprimere; preapplicare"
 },
 "pos": "verb",
 "w": "pressurize",
@@ -10640,7 +11391,8 @@
 "m": {
 "es": "primigenio",
 "ja": "最初の時代の",
-"id": "pertama kali ada"
+"id": "pertama kali ada",
+"it": "primordiale"
 },
 "pos": "adjective",
 "w": "primeval",
@@ -10654,7 +11406,8 @@
 "m": {
 "es": "forzar (prise open)",
 "ja": "強引に開ける",
-"id": "membuka paksa (membuka)"
+"id": "membuka paksa (membuka)",
+"it": "forzare (aprire)"
 },
 "pos": "verb",
 "w": "prise",
@@ -10668,7 +11421,8 @@
 "m": {
 "es": "remilgado",
 "ja": "無邪気で、かわいらしい",
-"id": "remil"
+"id": "remil",
+"it": "remilgado"
 },
 "pos": "adjective",
 "w": "prissy",
@@ -10682,7 +11436,8 @@
 "m": {
 "es": "procedimental",
 "ja": "手続き的",
-"id": "berdasarkan prosedur"
+"id": "berdasarkan prosedur",
+"it": "procedimentale"
 },
 "pos": "adjective/noun",
 "w": "procedural",
@@ -10696,7 +11451,8 @@
 "m": {
 "es": "rentabilidad",
 "ja": "利益",
-"id": "keuntungan"
+"id": "keuntungan",
+"it": "rentabilità"
 },
 "pos": "noun",
 "w": "profitability",
@@ -10710,7 +11466,8 @@
 "m": {
 "es": "proliferación",
 "ja": "増加",
-"id": "penyebaran"
+"id": "penyebaran",
+"it": "proliferazione"
 },
 "pos": "noun",
 "w": "proliferation",
@@ -10724,7 +11481,8 @@
 "m": {
 "es": "prolongar",
 "ja": "延ばす",
-"id": "memperpanjang"
+"id": "memperpanjang",
+"it": "prolungare"
 },
 "pos": "verb",
 "w": "prolong",
@@ -10738,7 +11496,8 @@
 "m": {
 "es": "paseo marítimo",
 "ja": "海辺の散歩",
-"id": "pelayaran laut"
+"id": "pelayaran laut",
+"it": "passeggio marittimo"
 },
 "pos": "noun",
 "w": "promenade",
@@ -10752,7 +11511,8 @@
 "m": {
 "es": "ascendible",
 "ja": "昇降可能",
-"id": "dapat naik"
+"id": "dapat naik",
+"it": "ascendibile"
 },
 "pos": "adjective",
 "w": "promotable",
@@ -10766,7 +11526,8 @@
 "m": {
 "es": "proporcional",
 "ja": "比例",
-"id": "seimbang"
+"id": "seimbang",
+"it": "proporzionale"
 },
 "pos": "adjective",
 "w": "proportional",
@@ -10780,7 +11541,8 @@
 "m": {
 "es": "proporcionalmente",
 "ja": "比例的に",
-"id": "secara proporsional"
+"id": "secara proporsional",
+"it": "proporzionalmente"
 },
 "pos": "adverb",
 "w": "proportionally",
@@ -10794,7 +11556,8 @@
 "m": {
 "es": "propuesta; proposición",
 "ja": "主張; 論理的命題",
-"id": "usulan; proposisi"
+"id": "usulan; proposisi",
+"it": "proposta; proposta"
 },
 "pos": "noun",
 "w": "proposition",
@@ -10808,7 +11571,8 @@
 "m": {
 "es": "de marca registrada; patentado",
 "ja": "登録商標；特許取得",
-"id": "dengan merek terdaftar; terpaten"
+"id": "dengan merek terdaftar; terpaten",
+"it": "di marca registrata; patentato"
 },
 "pos": "adjective",
 "w": "proprietary",
@@ -10822,7 +11586,8 @@
 "m": {
 "es": "posesivo",
 "ja": "所有権的",
-"id": "milik"
+"id": "milik",
+"it": "possessivo"
 },
 "pos": "adjective",
 "w": "proprietorial",
@@ -10836,7 +11601,8 @@
 "m": {
 "es": "proscribir",
 "ja": "禁止する",
-"id": "menghapuskan"
+"id": "menghapuskan",
+"it": "proscribere"
 },
 "pos": "verb",
 "w": "proscribe",
@@ -10850,7 +11616,8 @@
 "m": {
 "es": "proscripción",
 "ja": "禁止",
-"id": "pencabulan"
+"id": "pencabulan",
+"it": "proscrizione"
 },
 "pos": "noun",
 "w": "proscription",
@@ -10864,7 +11631,8 @@
 "m": {
 "es": "postrado",
 "ja": "倒れた",
-"id": "terbaring"
+"id": "terbaring",
+"it": "postrato"
 },
 "pos": "verb/adjective",
 "w": "prostrate",
@@ -10878,7 +11646,8 @@
 "m": {
 "es": "sobresalir",
 "ja": "突出する",
-"id": "menonjolkan"
+"id": "menonjolkan",
+"it": "sobbalzare"
 },
 "pos": "verb",
 "w": "protrude",
@@ -10892,7 +11661,8 @@
 "m": {
 "es": "protuberancia",
 "ja": "突出部",
-"id": "kelengkungan"
+"id": "kelengkungan",
+"it": "protuberanza"
 },
 "pos": "noun",
 "w": "protrusion",
@@ -10906,7 +11676,8 @@
 "m": {
 "es": "provinciano; provincial",
 "ja": "地方の",
-"id": "penduduk provinsi; lokal"
+"id": "penduduk provinsi; lokal",
+"it": "provinciano; provinciale"
 },
 "pos": "adjective",
 "w": "provincial",
@@ -10920,7 +11691,8 @@
 "m": {
 "es": "provocación",
 "ja": "刺激",
-"id": "pemicuan"
+"id": "pemicuan",
+"it": "provocazione"
 },
 "pos": "noun",
 "w": "provocation",
@@ -10934,7 +11706,8 @@
 "m": {
 "es": "proximal",
 "ja": "近接する",
-"id": "dekat dengan sumber"
+"id": "dekat dengan sumber",
+"it": "prossimale"
 },
 "pos": "adjective",
 "w": "proximal",
@@ -10948,7 +11721,8 @@
 "m": {
 "es": "morbosidad",
 "ja": "病気の性質",
-"id": "keadaan penyakit"
+"id": "keadaan penyakit",
+"it": "morbosità"
 },
 "pos": "noun",
 "w": "prurience",
@@ -10962,7 +11736,8 @@
 "m": {
 "es": "morboso, lascivo",
 "ja": "好奇心の強い",
-"id": "membuat kesan tidak nyaman, berlebihan"
+"id": "membuat kesan tidak nyaman, berlebihan",
+"it": "morbido, lascivo"
 },
 "pos": "adjective",
 "w": "prurient",
@@ -10976,7 +11751,8 @@
 "m": {
 "es": "punitivo",
 "ja": "罰的",
-"id": "punitif"
+"id": "punitif",
+"it": "punitivo"
 },
 "pos": "adjective",
 "w": "punitive",
@@ -10990,7 +11766,8 @@
 "m": {
 "es": "punitivamente",
 "ja": "罰的に",
-"id": "dengan sanksi"
+"id": "dengan sanksi",
+"it": "punitivamente"
 },
 "pos": "adverb",
 "w": "punitively",
@@ -11004,7 +11781,8 @@
 "m": {
 "es": "puritano",
 "ja": "ピュリタニカル",
-"id": "puritana"
+"id": "puritana",
+"it": "puritano"
 },
 "pos": "adjective",
 "w": "puritanical",
@@ -11018,7 +11796,8 @@
 "m": {
 "es": "pira",
 "ja": "火の柱",
-"id": "api unggun pembakaran jenazah"
+"id": "api unggun pembakaran jenazah",
+"it": "pira"
 },
 "pos": "noun",
 "w": "pyre",
@@ -11032,7 +11811,8 @@
 "m": {
 "es": "cualitativo",
 "ja": "品質的",
-"id": "berkualitas"
+"id": "berkualitas",
+"it": "qualitativo"
 },
 "pos": "adjective",
 "w": "qualitative",
@@ -11046,7 +11826,8 @@
 "m": {
 "es": "reparo",
 "ja": "不安",
-"id": "tempat istirahat"
+"id": "tempat istirahat",
+"it": "reparo"
 },
 "pos": "noun",
 "w": "qualm",
@@ -11060,7 +11841,8 @@
 "m": {
 "es": "temblar",
 "ja": "ふるえる",
-"id": "getar"
+"id": "getar",
+"it": "tremare"
 },
 "pos": "verb/noun",
 "w": "quiver",
@@ -11074,7 +11856,8 @@
 "m": {
 "es": "éxtasis",
 "ja": "極上の喜び",
-"id": "ekstasi"
+"id": "ekstasi",
+"it": "estasi"
 },
 "pos": "noun",
 "w": "rapture",
@@ -11088,7 +11871,8 @@
 "m": {
 "es": "entusiasta",
 "ja": "熱心な",
-"id": "semangat"
+"id": "semangat",
+"it": "entusiasta"
 },
 "pos": "adjective",
 "w": "rapturous",
@@ -11102,7 +11886,8 @@
 "m": {
 "es": "con entusiasmo",
 "ja": "熱狂的に",
-"id": "dengan antusiasme"
+"id": "dengan antusiasme",
+"it": "con entusiasmo"
 },
 "pos": "adverb",
 "w": "rapturously",
@@ -11116,7 +11901,8 @@
 "m": {
 "es": "embelesar",
 "ja": "エムベレスァ",
-"id": "menyebabkan kegembiraan"
+"id": "menyebabkan kegembiraan",
+"it": "embelezare"
 },
 "pos": "verb",
 "w": "ravish",
@@ -11130,7 +11916,8 @@
 "m": {
 "es": "rebotar; rebote",
 "ja": "反発; 反発",
-"id": "menumbuk; tumbukan"
+"id": "menumbuk; tumbukan",
+"it": "ribalzare; ribaltamento"
 },
 "pos": "verb/noun",
 "w": "rebound",
@@ -11144,7 +11931,8 @@
 "m": {
 "es": "recitación",
 "ja": "読む",
-"id": "pembacaan"
+"id": "pembacaan",
+"it": "recitazione"
 },
 "pos": "noun",
 "w": "recitation",
@@ -11158,7 +11946,8 @@
 "m": {
 "es": "ermitaño, solitario",
 "ja": "隠れ人",
-"id": "pedesaan, seorang penyendiri"
+"id": "pedesaan, seorang penyendiri",
+"it": "ermitano, solitario"
 },
 "pos": "noun",
 "w": "recluse",
@@ -11172,7 +11961,8 @@
 "m": {
 "es": "solitario, retraído",
 "ja": "独居的、退屈した",
-"id": "solo, terpencil"
+"id": "solo, terpencil",
+"it": "solitario, riservato"
 },
 "pos": "adjective",
 "w": "reclusive",
@@ -11186,7 +11976,8 @@
 "m": {
 "es": "reconciliar; conciliar",
 "ja": "和解",
-"id": "mengatasi; menyatukan"
+"id": "mengatasi; menyatukan",
+"it": "reconciliare; conciliare"
 },
 "pos": "verb",
 "w": "reconcile",
@@ -11200,7 +11991,8 @@
 "m": {
 "es": "reconciliación",
 "ja": "和解",
-"id": "pemulihan"
+"id": "pemulihan",
+"it": "reconciliazione"
 },
 "pos": "noun",
 "w": "reconciliation",
@@ -11214,7 +12006,8 @@
 "m": {
 "es": "recurso (have recourse to)",
 "ja": "リソース（ recourse to ）",
-"id": "sumber (mengacu pada)"
+"id": "sumber (mengacu pada)",
+"it": "risorsa (avere ricorso a)"
 },
 "pos": "noun",
 "w": "recourse",
@@ -11228,7 +12021,8 @@
 "m": {
 "es": "reclinado",
 "ja": "傾斜",
-"id": "dalam posisi miring"
+"id": "dalam posisi miring",
+"it": "reclinato"
 },
 "pos": "adjective",
 "w": "recumbent",
@@ -11242,7 +12036,8 @@
 "m": {
 "es": "recuperarse",
 "ja": "回復する",
-"id": "mengembalikan kesehatan"
+"id": "mengembalikan kesehatan",
+"it": "riabilitarsi"
 },
 "pos": "verb",
 "w": "recuperate",
@@ -11256,7 +12051,8 @@
 "m": {
 "es": "recuperación",
 "ja": "回復",
-"id": "pemulihan"
+"id": "pemulihan",
+"it": "recuperazione"
 },
 "pos": "noun",
 "w": "recuperation",
@@ -11270,7 +12066,8 @@
 "m": {
 "es": "reparador",
 "ja": "修理する者",
-"id": "pemulih"
+"id": "pemulih",
+"it": "reparatore"
 },
 "pos": "adjective",
 "w": "recuperative",
@@ -11284,7 +12081,8 @@
 "m": {
 "es": "despido (RU); redundancia",
 "ja": "解雇（RU）；冗長",
-"id": "pemutusan kerja (RU); redundansi"
+"id": "pemutusan kerja (RU); redundansi",
+"it": "dimissioni (RU); redundanza"
 },
 "pos": "noun",
 "w": "redundancy",
@@ -11298,7 +12096,8 @@
 "m": {
 "es": "innecesariamente",
 "ja": "無駄に",
-"id": "tanpa perlu"
+"id": "tanpa perlu",
+"it": "inutilmente"
 },
 "pos": "adverb",
 "w": "redundantly",
@@ -11312,7 +12111,8 @@
 "m": {
 "es": "regulador",
 "ja": "規制的",
-"id": "pengatur"
+"id": "pengatur",
+"it": "regolatore"
 },
 "pos": "adjective",
 "w": "regulatory",
@@ -11326,7 +12126,8 @@
 "m": {
 "es": "reedición",
 "ja": "再発行",
-"id": "reeditasi"
+"id": "reeditasi",
+"it": "reedizione"
 },
 "pos": "verb",
 "w": "reissue",
@@ -11340,7 +12141,8 @@
 "m": {
 "es": "relegar; descender (de categoría)",
 "ja": "下げる；階級を下げる",
-"id": "mengurangi; menurunkan (tingkat)"
+"id": "mengurangi; menurunkan (tingkat)",
+"it": "relegare; scendere (di categoria)"
 },
 "pos": "verb",
 "w": "relegate",
@@ -11354,7 +12156,8 @@
 "m": {
 "es": "competencia, cometido",
 "ja": "競争、任務",
-"id": "kompetensi, tugas"
+"id": "kompetensi, tugas",
+"it": "concorrenza, compito"
 },
 "pos": "verb",
 "w": "remit",
@@ -11368,7 +12171,8 @@
 "m": {
 "es": "remesa",
 "ja": "送金",
-"id": "pengiriman dana"
+"id": "pengiriman dana",
+"it": "remessa"
 },
 "pos": "noun",
 "w": "remittance",
@@ -11382,7 +12186,8 @@
 "m": {
 "es": "protesta",
 "ja": "抗議",
-"id": "protes"
+"id": "protes",
+"it": "protesta"
 },
 "pos": "noun",
 "w": "remonstrance",
@@ -11396,7 +12201,8 @@
 "m": {
 "es": "protestar",
 "ja": "反対する",
-"id": "mengprotes"
+"id": "mengprotes",
+"it": "protestare"
 },
 "pos": "vern",
 "w": "remonstrate",
@@ -11410,7 +12216,8 @@
 "m": {
 "es": "arrepentido",
 "ja": "後悔している",
-"id": "merasa bersalah"
+"id": "merasa bersalah",
+"it": "arrepentito"
 },
 "pos": "adjective",
 "w": "remorseful",
@@ -11424,7 +12231,8 @@
 "m": {
 "es": "reposo",
 "ja": "リポーズ",
-"id": "istirahat"
+"id": "istirahat",
+"it": "riposo"
 },
 "pos": "verb/noun",
 "w": "repose",
@@ -11438,7 +12246,8 @@
 "m": {
 "es": "reptil, reptiliano",
 "ja": "爬虫類",
-"id": "reptil, reptilian"
+"id": "reptil, reptilian",
+"it": "reptile, reptiliano"
 },
 "pos": "adjective",
 "w": "reptilian",
@@ -11452,7 +12261,8 @@
 "m": {
 "es": "requisa",
 "ja": "要請",
-"id": "penyitaan"
+"id": "penyitaan",
+"it": "requisito"
 },
 "pos": "noun",
 "w": "requisition",
@@ -11466,7 +12276,8 @@
 "m": {
 "es": "residual",
 "ja": "残存",
-"id": "sisa"
+"id": "sisa",
+"it": "residuale"
 },
 "pos": "adjective",
 "w": "residual",
@@ -11480,7 +12291,8 @@
 "m": {
 "es": "residuo",
 "ja": "残渣",
-"id": "sisa"
+"id": "sisa",
+"it": "residuo"
 },
 "pos": "noun",
 "w": "residue",
@@ -11494,7 +12306,8 @@
 "m": {
 "es": "resonar",
 "ja": "響く",
-"id": "bergetar"
+"id": "bergetar",
+"it": "risuonare"
 },
 "pos": "verb",
 "w": "resound",
@@ -11508,7 +12321,8 @@
 "m": {
 "es": "rotundo, clamoroso",
 "ja": "確実な、騒がしい",
-"id": "pasti, terang-terangan"
+"id": "pasti, terang-terangan",
+"it": "rotondo, clamoroso"
 },
 "pos": "adjective",
 "w": "resounding",
@@ -11522,7 +12336,8 @@
 "m": {
 "es": "rotundamente",
 "ja": "強く響く",
-"id": "secara tegas"
+"id": "secara tegas",
+"it": "rotundamente"
 },
 "pos": "adverb",
 "w": "resoundingly",
@@ -11536,7 +12351,8 @@
 "m": {
 "es": "reanimar",
 "ja": "再び命を吹き込む",
-"id": "menghidupkan kembali"
+"id": "menghidupkan kembali",
+"it": "reanimare"
 },
 "pos": "verb",
 "w": "resuscitate",
@@ -11550,7 +12366,8 @@
 "m": {
 "es": "reanimación",
 "ja": "心肺蘇生法",
-"id": "pemulihan"
+"id": "pemulihan",
+"it": "rianimazione"
 },
 "pos": "noun",
 "w": "resuscitation",
@@ -11564,7 +12381,8 @@
 "m": {
 "es": "retrospección",
 "ja": "後見",
-"id": "pengamatan kembali"
+"id": "pengamatan kembali",
+"it": "retrospezione"
 },
 "pos": "noun",
 "w": "retrospection",
@@ -11578,7 +12396,8 @@
 "m": {
 "es": "retrospectiva; retroactivo",
 "ja": "後見的",
-"id": "yang mengacu ke masa lalu; retroaktif"
+"id": "yang mengacu ke masa lalu; retroaktif",
+"it": "retrospettiva; retroattiva"
 },
 "pos": "adjective",
 "w": "retrospective",
@@ -11592,7 +12411,8 @@
 "m": {
 "es": "revelador",
 "ja": "開示的",
-"id": "penyebab terbuka"
+"id": "penyebab terbuka",
+"it": "revelatore"
 },
 "pos": "adjective",
 "w": "revelatory",
@@ -11606,7 +12426,8 @@
 "m": {
 "es": "reverberación",
 "ja": "響き",
-"id": "penggemaan"
+"id": "penggemaan",
+"it": "risonanza"
 },
 "pos": "noun",
 "w": "reverb",
@@ -11620,7 +12441,8 @@
 "m": {
 "es": "reverberar; tener repercusión",
 "ja": "響く; 従来の辞書の意味",
-"id": "berdering; mempunyai dampak"
+"id": "berdering; mempunyai dampak",
+"it": "reverberare; avere ripercussioni"
 },
 "pos": "verb",
 "w": "reverberate",
@@ -11634,7 +12456,8 @@
 "m": {
 "es": "reverberación",
 "ja": "響き",
-"id": "penggemaan"
+"id": "penggemaan",
+"it": "risonanza"
 },
 "pos": "noun",
 "w": "reverberation",
@@ -11648,7 +12471,8 @@
 "m": {
 "es": "vilipendiar",
 "ja": "軽視する",
-"id": "menghina"
+"id": "menghina",
+"it": "vilipendiare"
 },
 "pos": "verb",
 "w": "revile",
@@ -11662,7 +12486,8 @@
 "m": {
 "es": "repugnancia",
 "ja": "反発",
-"id": "perasaan tidak nyaman"
+"id": "perasaan tidak nyaman",
+"it": "repugnanza"
 },
 "pos": "noun",
 "w": "revulsion",
@@ -11676,7 +12501,8 @@
 "m": {
 "es": "retóricamente",
 "ja": "修辞的に",
-"id": "retorik"
+"id": "retorik",
+"it": "retoricamente"
 },
 "pos": "adverb",
 "w": "rhetorically",
@@ -11690,7 +12516,8 @@
 "m": {
 "es": "desvencijado",
 "ja": "傷ついた",
-"id": "terkikis"
+"id": "terkikis",
+"it": "usurato"
 },
 "pos": "adjective",
 "w": "rickety",
@@ -11704,7 +12531,8 @@
 "m": {
 "es": "extendido (rife with)",
 "ja": "広く分布している（多く見られる）",
-"id": "luas (penuh dengan)"
+"id": "luas (penuh dengan)",
+"it": "esteso (ricco di)"
 },
 "pos": "adjective",
 "w": "rife",
@@ -11718,7 +12546,8 @@
 "m": {
 "es": "grieta; ruptura",
 "ja": "亀の裂け目; 壊れ",
-"id": "crack; retakan"
+"id": "crack; retakan",
+"it": "frattura; rottura"
 },
 "pos": "noun",
 "w": "rift",
@@ -11732,7 +12561,8 @@
 "m": {
 "es": "retozar; triunfo fácil",
 "ja": "リトゾル; 易勝",
-"id": "menggoda; keberhasilan yang mudah"
+"id": "menggoda; keberhasilan yang mudah",
+"it": "zampareggio; trionfo facile"
 },
 "pos": "verb",
 "w": "romp",
@@ -11746,7 +12576,8 @@
 "m": {
 "es": "pelele",
 "ja": "破る",
-"id": "boneka jerami"
+"id": "boneka jerami",
+"it": "pelele"
 },
 "pos": "noun",
 "w": "romper",
@@ -11760,7 +12591,8 @@
 "m": {
 "es": "rumiante",
 "ja": "ルミアンテ",
-"id": "yang meminum susu"
+"id": "yang meminum susu",
+"it": "ruminante"
 },
 "pos": "adjective",
 "w": "ruminant",
@@ -11774,7 +12606,8 @@
 "m": {
 "es": "rumiar",
 "ja": "うろつける",
-"id": "menggumamkan"
+"id": "menggumamkan",
+"it": "rumiare"
 },
 "pos": "verb",
 "w": "ruminate",
@@ -11788,7 +12621,8 @@
 "m": {
 "es": "rumiación, reflexión",
 "ja": "考え、反省",
-"id": "perlahan, refleksi"
+"id": "perlahan, refleksi",
+"it": "rumiación, riflessione"
 },
 "pos": "noun",
 "w": "rumination",
@@ -11802,7 +12636,8 @@
 "m": {
 "es": "reflexivo",
 "ja": "思索的",
-"id": "reflektif"
+"id": "reflektif",
+"it": "reflessivo"
 },
 "pos": "adjective",
 "w": "ruminative",
@@ -11816,7 +12651,8 @@
 "m": {
 "es": "salival",
 "ja": "唾液の",
-"id": "berasal dari saliva"
+"id": "berasal dari saliva",
+"it": "salivale"
 },
 "pos": "adjective",
 "w": "salivary",
@@ -11830,7 +12666,8 @@
 "m": {
 "es": "encajonado",
 "ja": "閉じ込められた",
-"id": "terkunci, terbatas"
+"id": "terkunci, terbatas",
+"it": "incapsulato"
 },
 "pos": "adjective",
 "w": "sandwiched",
@@ -11844,7 +12681,8 @@
 "m": {
 "es": "carroñero",
 "ja": "肉食者",
-"id": "penjual daging yang busuk"
+"id": "penjual daging yang busuk",
+"it": "carrozzatore"
 },
 "pos": "noun",
 "w": "scavenger",
@@ -11858,7 +12696,8 @@
 "m": {
 "es": "académico, erudito",
 "ja": "学術的, 学者",
-"id": "akademis, berpengetahuan"
+"id": "akademis, berpengetahuan",
+"it": "accademico, erudito"
 },
 "pos": "adjective",
 "w": "scholarly",
@@ -11872,7 +12711,8 @@
 "m": {
 "es": "desplazar (pantalla); pergamino",
 "ja": "スクロール",
-"id": "menggeser (layar); perpustakaan kuno"
+"id": "menggeser (layar); perpustakaan kuno",
+"it": "spostare (schermo); pergamino"
 },
 "pos": "noun",
 "w": "scroll",
@@ -11886,7 +12726,8 @@
 "m": {
 "es": "laico, secular",
 "ja": "世俗的",
-"id": "laik, sekular"
+"id": "laik, sekular",
+"it": "laico, secolare"
 },
 "pos": "adjective",
 "w": "secular",
@@ -11900,7 +12741,8 @@
 "m": {
 "es": "secularmente",
 "ja": "世俗的に",
-"id": "secara sekuler"
+"id": "secara sekuler",
+"it": "secularmente"
 },
 "pos": "adverb",
 "w": "secularly",
@@ -11914,7 +12756,8 @@
 "m": {
 "es": "sórdido",
 "ja": "汚い",
-"id": "kotor"
+"id": "kotor",
+"it": "sordido"
 },
 "pos": "adjective",
 "w": "seedy",
@@ -11928,7 +12771,8 @@
 "m": {
 "es": "sísmico",
 "ja": "地震の",
-"id": "gempa"
+"id": "gempa",
+"it": "sismico"
 },
 "pos": "adjective",
 "w": "seismic",
@@ -11942,7 +12786,8 @@
 "m": {
 "es": "selectividad",
 "ja": "選択性",
-"id": "selectivitas"
+"id": "selectivitas",
+"it": "selezionabilità"
 },
 "pos": "noun",
 "w": "selectivity",
@@ -11956,7 +12801,8 @@
 "m": {
 "es": "fajo, haz",
 "ja": "束、一まとまり",
-"id": "seikat"
+"id": "seikat",
+"it": "fazzoletto, fascio"
 },
 "pos": "noun",
 "w": "sheaf",
@@ -11970,7 +12816,8 @@
 "m": {
 "es": "brillar trémulamente",
 "ja": "揺れながら輝く",
-"id": "mencahaya dengan getar"
+"id": "mencahaya dengan getar",
+"it": "brillare tremolando"
 },
 "pos": "verb",
 "w": "shimmer",
@@ -11984,7 +12831,8 @@
 "m": {
 "es": "banco (de peces)",
 "ja": "魚のバンコ",
-"id": "bank (ikan)"
+"id": "bank (ikan)",
+"it": "banco (di pesci)"
 },
 "pos": "noun",
 "w": "shoal",
@@ -11998,7 +12846,8 @@
 "m": {
 "es": "chamuscar",
 "ja": "燻す",
-"id": "menggema"
+"id": "menggema",
+"it": "chamuscar"
 },
 "pos": "verb",
 "w": "singe",
@@ -12012,7 +12861,8 @@
 "m": {
 "es": "sesgar",
 "ja": "歪み",
-"id": "menggoyang"
+"id": "menggoyang",
+"it": "sesgare"
 },
 "pos": "verb",
 "w": "skew",
@@ -12026,7 +12876,8 @@
 "m": {
 "es": "losa",
 "ja": "スラブ",
-"id": "batu penopang"
+"id": "batu penopang",
+"it": "losa"
 },
 "pos": "noun",
 "w": "slab",
@@ -12040,7 +12891,8 @@
 "m": {
 "es": "deslizarse",
 "ja": "スリル",
-"id": "meluncur"
+"id": "meluncur",
+"it": "scivolare"
 },
 "pos": "verb",
 "w": "slither",
@@ -12054,7 +12906,8 @@
 "m": {
 "es": "nociones",
 "ja": "概念",
-"id": "konsep"
+"id": "konsep",
+"it": "nociones"
 },
 "pos": "noun",
 "w": "smattering",
@@ -12068,7 +12921,8 @@
 "m": {
 "es": "fragmento",
 "ja": "断片",
-"id": "bagian"
+"id": "bagian",
+"it": "fragmente"
 },
 "pos": "noun",
 "w": "snippet",
@@ -12082,7 +12936,8 @@
 "m": {
 "es": "esnobismo",
 "ja": "エスノビズム",
-"id": "kebanggaan diri"
+"id": "kebanggaan diri",
+"it": "esnobismo"
 },
 "pos": "noun",
 "w": "snobbery",
@@ -12096,7 +12951,8 @@
 "m": {
 "es": "solicitar",
 "ja": "申し出る",
-"id": "meminta"
+"id": "meminta",
+"it": "richiedere"
 },
 "pos": "verb",
 "w": "solicit",
@@ -12110,7 +12966,8 @@
 "m": {
 "es": "monologar",
 "ja": "独白する",
-"id": "mengungkapkan diri sendiri"
+"id": "mengungkapkan diri sendiri",
+"it": "monologare"
 },
 "pos": "verb",
 "w": "soliloquize",
@@ -12124,7 +12981,8 @@
 "m": {
 "es": "solipsismo",
 "ja": "ソリプシズム",
-"id": "solipsisme"
+"id": "solipsisme",
+"it": "solipsismo"
 },
 "pos": "noun",
 "w": "solipsism",
@@ -12138,7 +12996,8 @@
 "m": {
 "es": "soledad",
 "ja": "孤独",
-"id": "kesepian"
+"id": "kesepian",
+"it": "solitudine"
 },
 "pos": "noun",
 "w": "solitariness",
@@ -12152,7 +13011,8 @@
 "m": {
 "es": "solitario",
 "ja": "孤独の",
-"id": "satu"
+"id": "satu",
+"it": "solitario"
 },
 "pos": "adjective/noun",
 "w": "solitary",
@@ -12166,7 +13026,8 @@
 "m": {
 "es": "soledad",
 "ja": "孤独",
-"id": "kesepian"
+"id": "kesepian",
+"it": "solitudine"
 },
 "pos": "noun",
 "w": "solitude",
@@ -12180,7 +13041,8 @@
 "m": {
 "es": "espacial",
 "ja": "空間的な",
-"id": "ruang"
+"id": "ruang",
+"it": "spaziale"
 },
 "pos": "adjective",
 "w": "spatial",
@@ -12194,7 +13056,8 @@
 "m": {
 "es": "espacialmente",
 "ja": "空間的に",
-"id": "dalam dimensi ruang"
+"id": "dalam dimensi ruang",
+"it": "spazialmente"
 },
 "pos": "adverb",
 "w": "spatially",
@@ -12208,7 +13071,8 @@
 "m": {
 "es": "aguja (de iglesia)",
 "ja": "教会の針",
-"id": "sulur (dari gereja)"
+"id": "sulur (dari gereja)",
+"it": "aguglia (di chiesa)"
 },
 "pos": "noun",
 "w": "spire",
@@ -12222,7 +13086,8 @@
 "m": {
 "es": "astilla",
 "ja": "裂け",
-"id": "sisa kayu"
+"id": "sisa kayu",
+"it": "astilla"
 },
 "pos": "verb",
 "w": "splinter",
@@ -12236,7 +13101,8 @@
 "m": {
 "es": "espontaneidad",
 "ja": "スパウトネイティ",
-"id": "kebebasan spontan"
+"id": "kebebasan spontan",
+"it": "spontaneità"
 },
 "pos": "noun",
 "w": "spontaneity",
@@ -12250,7 +13116,8 @@
 "m": {
 "es": "falsamente",
 "ja": "誤って",
-"id": "secara palsu"
+"id": "secara palsu",
+"it": "falsamente"
 },
 "pos": "adverb",
 "w": "spuriously",
@@ -12264,7 +13131,8 @@
 "m": {
 "es": "entrecerrar los ojos",
 "ja": "目を閉じる",
-"id": "mengencangkan mata"
+"id": "mengencangkan mata",
+"it": "richiudere gli occhi"
 },
 "pos": "verb",
 "w": "squint",
@@ -12278,7 +13146,8 @@
 "m": {
 "es": "retorcerse",
 "ja": "うずくまる",
-"id": "menggoyang diri"
+"id": "menggoyang diri",
+"it": "ritorcersi"
 },
 "pos": "verb",
 "w": "squirm",
@@ -12292,7 +13161,8 @@
 "m": {
 "es": "inquieto",
 "ja": "うねりのある",
-"id": "cemas"
+"id": "cemas",
+"it": "inquieto"
 },
 "pos": "adjective",
 "w": "squirmy",
@@ -12306,7 +13176,8 @@
 "m": {
 "es": "estabilizar",
 "ja": "安定させる",
-"id": "menstabilkan"
+"id": "menstabilkan",
+"it": "stabilizzare"
 },
 "pos": "verb",
 "w": "stabilise",
@@ -12335,7 +13206,8 @@
 "m": {
 "es": "esterilidad",
 "ja": "無精状態",
-"id": "ketidakmampuan berbuah"
+"id": "ketidakmampuan berbuah",
+"it": "esterilità"
 },
 "pos": "noun",
 "w": "sterility",
@@ -12349,7 +13221,8 @@
 "m": {
 "es": "estoicismo",
 "ja": "ストオイズム",
-"id": "estoikisme"
+"id": "estoikisme",
+"it": "estoicismo"
 },
 "pos": "noun",
 "w": "stoicism",
@@ -12363,7 +13236,8 @@
 "m": {
 "es": "estratosfera",
 "ja": "対流圏",
-"id": "stratosfera"
+"id": "stratosfera",
+"it": "estratosfera"
 },
 "pos": "noun",
 "w": "stratosphere",
@@ -12377,7 +13251,8 @@
 "m": {
 "es": "rigurosamente",
 "ja": "厳しく",
-"id": "dengan ketat"
+"id": "dengan ketat",
+"it": "rigorosamente"
 },
 "pos": "adverb",
 "w": "stringently",
@@ -12391,7 +13266,8 @@
 "m": {
 "es": "embrutecer",
 "ja": "呆らせる",
-"id": "membuat keras"
+"id": "membuat keras",
+"it": "rendere brutto"
 },
 "pos": "verb",
 "w": "stultify",
@@ -12405,7 +13281,8 @@
 "m": {
 "es": "de forma embrutecedora",
 "ja": "ひどく蛮な形で",
-"id": "dengan cara yang memburuk"
+"id": "dengan cara yang memburuk",
+"it": "in modo brutale"
 },
 "pos": "adverb",
 "w": "stultifyingly",
@@ -12419,7 +13296,8 @@
 "m": {
 "es": "subvencionar",
 "ja": "補助する",
-"id": "mendanai"
+"id": "mendanai",
+"it": "finanziare"
 },
 "pos": "verb",
 "w": "subsidise",
@@ -12434,7 +13312,8 @@
 "m": {
 "es": "subvención",
 "ja": "補助金",
-"id": "bantuan"
+"id": "bantuan",
+"it": "subvenzione"
 },
 "pos": "noun",
 "w": "subsidy",
@@ -12448,7 +13327,8 @@
 "m": {
 "es": "subsistir",
 "ja": "維持する",
-"id": "tetap hidup"
+"id": "tetap hidup",
+"it": "sopravvivere"
 },
 "pos": "verb",
 "w": "subsist",
@@ -12462,7 +13342,8 @@
 "m": {
 "es": "subsistencia",
 "ja": "存続",
-"id": "keberlangsungan hidup"
+"id": "keberlangsungan hidup",
+"it": "sussistenza"
 },
 "pos": "noun",
 "w": "subsistence",
@@ -12476,7 +13357,8 @@
 "m": {
 "es": "sucumbir",
 "ja": "倒れる",
-"id": "terjatuh"
+"id": "terjatuh",
+"it": "sucumbere"
 },
 "pos": "verb",
 "w": "succumb",
@@ -12490,7 +13372,8 @@
 "m": {
 "es": "impregnar, bañar",
 "ja": "浸す、濡らす",
-"id": "mengisi, membathut"
+"id": "mengisi, membathut",
+"it": "impregnare, bagnare"
 },
 "pos": "verb",
 "w": "suffuse",
@@ -12504,7 +13387,8 @@
 "m": {
 "es": "sulfúrico",
 "ja": "硫黄の",
-"id": "asam"
+"id": "asam",
+"it": "solfurico"
 },
 "pos": "adjective",
 "w": "sulphuric",
@@ -12518,7 +13402,8 @@
 "m": {
 "es": "sumariamente",
 "ja": "まとめたように",
-"id": "secara singkat"
+"id": "secara singkat",
+"it": "sumaricamente"
 },
 "pos": "adverb",
 "w": "summarily",
@@ -12532,7 +13417,8 @@
 "m": {
 "es": "superfluo",
 "ja": "不要な",
-"id": "tidak perlu"
+"id": "tidak perlu",
+"it": "superfluo"
 },
 "pos": "adjective",
 "w": "superfluous",
@@ -12546,7 +13432,8 @@
 "m": {
 "es": "superfluamente",
 "ja": "無駄に",
-"id": "secara tidak perlu"
+"id": "secara tidak perlu",
+"it": "superfluiamente"
 },
 "pos": "adverb",
 "w": "superfluously",
@@ -12560,7 +13447,8 @@
 "m": {
 "es": "surrealismo",
 "ja": "サルエル主義",
-"id": "surrealisme"
+"id": "surrealisme",
+"it": "surrealismo"
 },
 "pos": "noun",
 "w": "surrealism",
@@ -12574,7 +13462,8 @@
 "m": {
 "es": "surrealista",
 "ja": "サルリズム",
-"id": "surrealisme"
+"id": "surrealisme",
+"it": "surrealista"
 },
 "pos": "noun",
 "w": "surrealist",
@@ -12588,7 +13477,8 @@
 "m": {
 "es": "subrepticio",
 "ja": "隠れた",
-"id": "tersembunyi"
+"id": "tersembunyi",
+"it": "subrepticio"
 },
 "pos": "adjective",
 "w": "surreptitious",
@@ -12602,7 +13492,8 @@
 "m": {
 "es": "a escondidas",
 "ja": "隠れて",
-"id": "tersembunyi"
+"id": "tersembunyi",
+"it": "a escondidas"
 },
 "pos": "adverb",
 "w": "surreptitiously",
@@ -12616,7 +13507,8 @@
 "m": {
 "es": "girar",
 "ja": "回転する",
-"id": "menggiring"
+"id": "menggiring",
+"it": "girare"
 },
 "pos": "verb",
 "w": "swivel",
@@ -12630,7 +13522,8 @@
 "m": {
 "es": "silábico",
 "ja": "音節の性質",
-"id": "berdasarkan silaba"
+"id": "berdasarkan silaba",
+"it": "silabico"
 },
 "pos": "adjective",
 "w": "syllabic",
@@ -12644,7 +13537,8 @@
 "m": {
 "es": "síntesis",
 "ja": "合成",
-"id": "sintesis"
+"id": "sintesis",
+"it": "sintesi"
 },
 "pos": "noun",
 "w": "synthesis",
@@ -12658,7 +13552,8 @@
 "m": {
 "es": "tácito",
 "ja": "黙示的",
-"id": "tacit"
+"id": "tacit",
+"it": "tacito"
 },
 "pos": "adjective",
 "w": "tacit",
@@ -12672,7 +13567,8 @@
 "m": {
 "es": "tácitamente",
 "ja": "tacitamente",
-"id": "secara diam-diam"
+"id": "secara diam-diam",
+"it": "tacitamente"
 },
 "pos": "adverb",
 "w": "tacitly",
@@ -12686,7 +13582,8 @@
 "m": {
 "es": "taciturno",
 "ja": "taciturn",
-"id": "taciturn"
+"id": "taciturn",
+"it": "taciturno"
 },
 "pos": "adjective",
 "w": "taciturn",
@@ -12700,7 +13597,8 @@
 "m": {
 "es": "taciturnidad",
 "ja": "沈黙",
-"id": "kecenderungan diam"
+"id": "kecenderungan diam",
+"it": "taciturnità"
 },
 "pos": "noun",
 "w": "taciturnity",
@@ -12714,7 +13612,8 @@
 "m": {
 "es": "táctica",
 "ja": "戦略",
-"id": "taktik"
+"id": "taktik",
+"it": "tattica"
 },
 "pos": "noun",
 "w": "tactic",
@@ -12728,7 +13627,8 @@
 "m": {
 "es": "táctico",
 "ja": "戦略的",
-"id": "strategis"
+"id": "strategis",
+"it": "tattico"
 },
 "pos": "adjective",
 "w": "tactical",
@@ -12742,7 +13642,8 @@
 "m": {
 "es": "tácticamente",
 "ja": "戦略的に",
-"id": "secara taktis"
+"id": "secara taktis",
+"it": "tatticamente"
 },
 "pos": "adverb",
 "w": "tactically",
@@ -12756,7 +13657,8 @@
 "m": {
 "es": "tentar",
 "ja": "タントラシ",
-"id": "menggoda"
+"id": "menggoda",
+"it": "tentare"
 },
 "pos": "verb",
 "w": "tantalise",
@@ -12771,7 +13673,8 @@
 "m": {
 "es": "tentadoramente",
 "ja": "たんたるいに",
-"id": "dengan daya tarik"
+"id": "dengan daya tarik",
+"it": "tentativamente"
 },
 "pos": "adverb",
 "w": "tantalisingly",
@@ -12786,7 +13689,8 @@
 "m": {
 "es": "creador de tendencias",
 "ja": "タースメーカー",
-"id": "penghasil tren"
+"id": "penghasil tren",
+"it": "creatore di tendenze"
 },
 "pos": "noun",
 "w": "taste-maker",
@@ -12800,7 +13704,8 @@
 "m": {
 "es": "rebosar (teem with)",
 "ja": "溢れる（満ちる）",
-"id": "mengalir (penuh dengan)"
+"id": "mengalir (penuh dengan)",
+"it": "rebosare (essere pieno di)"
 },
 "pos": "verb",
 "w": "teem",
@@ -12814,7 +13719,8 @@
 "m": {
 "es": "telescópico",
 "ja": "テレスコピック",
-"id": "teleskopik"
+"id": "teleskopik",
+"it": "telescopico"
 },
 "pos": "adjective",
 "w": "telescopic",
@@ -12828,7 +13734,8 @@
 "m": {
 "es": "telescópicamente",
 "ja": "てレスコープ的に",
-"id": "dengan menggunakan teleskop"
+"id": "dengan menggunakan teleskop",
+"it": "telescopicamente"
 },
 "pos": "adverb",
 "w": "telescopically",
@@ -12842,7 +13749,8 @@
 "m": {
 "es": "tenazmente",
 "ja": "強く、固く",
-"id": "dengan ketegangan"
+"id": "dengan ketegangan",
+"it": "tenazmente"
 },
 "pos": "adverb",
 "w": "tenaciously",
@@ -12856,7 +13764,8 @@
 "m": {
 "es": "tenacidad",
 "ja": "耐性",
-"id": "ketahanan"
+"id": "ketahanan",
+"it": "tenacita"
 },
 "pos": "noun",
 "w": "tenacity",
@@ -12870,7 +13779,8 @@
 "m": {
 "es": "testimonio, referencia",
 "ja": "テストimonial",
-"id": "saksi, referensi"
+"id": "saksi, referensi",
+"it": "testimonio, riferimento"
 },
 "pos": "noun",
 "w": "testimonial",
@@ -12884,7 +13794,8 @@
 "m": {
 "es": "quisquilloso",
 "ja": "気の抜けた",
-"id": "berlebihan"
+"id": "berlebihan",
+"it": "quisquilloso"
 },
 "pos": "adjective",
 "w": "tetchy",
@@ -12898,7 +13809,8 @@
 "m": {
 "es": "matorral",
 "ja": "マタオラル",
-"id": "hutan padat"
+"id": "hutan padat",
+"it": "matorral"
 },
 "pos": "noun",
 "w": "thicket",
@@ -12912,7 +13824,8 @@
 "m": {
 "es": "timidez",
 "ja": "タイムidity",
-"id": "ketakutan untuk berbicara"
+"id": "ketakutan untuk berbicara",
+"it": "timidezza"
 },
 "pos": "noun",
 "w": "timidity",
@@ -12926,7 +13839,8 @@
 "m": {
 "es": "topográfico",
 "ja": "トレーチャーズリー",
-"id": "topografi"
+"id": "topografi",
+"it": "topografico"
 },
 "pos": "adjective",
 "w": "topographical",
@@ -12940,7 +13854,8 @@
 "m": {
 "es": "topográficamente",
 "ja": "地形的に",
-"id": "dari segi topografi"
+"id": "dari segi topografi",
+"it": "topograficamente"
 },
 "pos": "adverb",
 "w": "topographically",
@@ -12954,7 +13869,8 @@
 "m": {
 "es": "topografía",
 "ja": "トポグラフィ",
-"id": "topografi"
+"id": "topografi",
+"it": "topografia"
 },
 "pos": "noun",
 "w": "topography",
@@ -12968,7 +13884,8 @@
 "m": {
 "es": "derribar; caer",
 "ja": "倒す；落ちる",
-"id": "menghancurkan; jatuh"
+"id": "menghancurkan; jatuh",
+"it": "abbattere; cadere"
 },
 "pos": "verb",
 "w": "topple",
@@ -12982,7 +13899,8 @@
 "m": {
 "es": "torrencial",
 "ja": "激しい",
-"id": "torrensial"
+"id": "torrensial",
+"it": "torrenciale"
 },
 "pos": "adjective",
 "w": "torrential",
@@ -12996,7 +13914,8 @@
 "m": {
 "es": "totémico",
 "ja": "トーテミック",
-"id": "totemik"
+"id": "totemik",
+"it": "totemico"
 },
 "pos": "adjective",
 "w": "totemic",
@@ -13010,7 +13929,8 @@
 "m": {
 "es": "tambalearse",
 "ja": "つたび",
-"id": "bergetar"
+"id": "bergetar",
+"it": "tambare"
 },
 "pos": "verb",
 "w": "totter",
@@ -13024,7 +13944,8 @@
 "m": {
 "es": "tranquilizar, sedar",
 "ja": "落ち着ける、鎮める",
-"id": "mengurangi kecemasan, memdamai"
+"id": "mengurangi kecemasan, memdamai",
+"it": "tranquillizzare, sedare"
 },
 "pos": "verb",
 "w": "tranquillise",
@@ -13039,7 +13960,8 @@
 "m": {
 "es": "transmisor",
 "ja": "トランスミッタ",
-"id": "penyalur"
+"id": "penyalur",
+"it": "trasmettitore"
 },
 "pos": "noun",
 "w": "transmitter",
@@ -13053,7 +13975,8 @@
 "m": {
 "es": "traicionero; peligroso",
 "ja": "treacherous",
-"id": "pengecut; berbahaya"
+"id": "pengecut; berbahaya",
+"it": "traditore; pericoloso"
 },
 "pos": "adjective",
 "w": "treacherous",
@@ -13067,7 +13990,8 @@
 "m": {
 "es": "traicioneramente",
 "ja": "トップグラフィカル",
-"id": "dengan kecurigaan"
+"id": "dengan kecurigaan",
+"it": "traditoremente"
 },
 "pos": "adverb",
 "w": "treacherously",
@@ -13081,7 +14005,8 @@
 "m": {
 "es": "traición",
 "ja": "裏切り",
-"id": "pengkhianatan"
+"id": "pengkhianatan",
+"it": "tradizione"
 },
 "pos": "noun",
 "w": "treachery",
@@ -13095,7 +14020,8 @@
 "m": {
 "es": "nimiedad; postre inglés",
 "ja": "ニミエッド；イングリッシュデザート",
-"id": "kekurangan; kue Inggris"
+"id": "kekurangan; kue Inggris",
+"it": "nimiedad; dessert inglese"
 },
 "pos": "noun/verb",
 "w": "trifle",
@@ -13109,7 +14035,8 @@
 "m": {
 "es": "perogrullada",
 "ja": "ひどい言葉",
-"id": "kata-kata yang umum"
+"id": "kata-kata yang umum",
+"it": "perogrullada"
 },
 "pos": "noun",
 "w": "truism",
@@ -13123,7 +14050,8 @@
 "m": {
 "es": "torreta",
 "ja": "塔",
-"id": "menara"
+"id": "menara",
+"it": "torre"
 },
 "pos": "noun",
 "w": "turret",
@@ -13137,7 +14065,8 @@
 "m": {
 "es": "puro, sin adulterar",
 "ja": "純粋で添加物なし",
-"id": "murni, tanpa campuran"
+"id": "murni, tanpa campuran",
+"it": "puro, senza alterazioni"
 },
 "pos": "adjective",
 "w": "unadulterated",
@@ -13151,7 +14080,8 @@
 "m": {
 "es": "asombroso, inquietante",
 "ja": "不思議な",
-"id": "menakjubkan, mengganggu"
+"id": "menakjubkan, mengganggu",
+"it": "sorprendente, inquietante"
 },
 "pos": "adjective",
 "w": "uncanny",
@@ -13165,7 +14095,8 @@
 "m": {
 "es": "poco expresivo",
 "ja": "表現が少ない",
-"id": "kurang ekspresif"
+"id": "kurang ekspresif",
+"it": "poco espressivo"
 },
 "pos": "adjective",
 "w": "undemonstrative",
@@ -13179,7 +14110,8 @@
 "m": {
 "es": "sin mostrar emociones",
 "ja": "感情を示さない",
-"id": "tanpa menunjukkan emosi"
+"id": "tanpa menunjukkan emosi",
+"it": "senza mostrare emozioni"
 },
 "pos": "adverb",
 "w": "undemonstratively",
@@ -13193,7 +14125,8 @@
 "m": {
 "es": "que no disminuye",
 "ja": "減らない",
-"id": "yang tidak menurun"
+"id": "yang tidak menurun",
+"it": "che non diminuisce"
 },
 "pos": "adjective",
 "w": "undiminishing",
@@ -13207,7 +14140,8 @@
 "m": {
 "es": "libre de cargas",
 "ja": "アンエンカムベッド",
-"id": "bebas dari beban"
+"id": "bebas dari beban",
+"it": "libero da cariche"
 },
 "pos": "adjective",
 "w": "unencumbered",
@@ -13221,7 +14155,8 @@
 "m": {
 "es": "corriente, normal",
 "ja": "流れ、通常",
-"id": "aliran, normal"
+"id": "aliran, normal",
+"it": "corrente, normale"
 },
 "pos": "adjective",
 "w": "unexceptional",
@@ -13235,7 +14170,8 @@
 "m": {
 "es": "de forma corriente",
 "ja": "通常に",
-"id": "dengan cara biasa"
+"id": "dengan cara biasa",
+"it": "in modo ordinario"
 },
 "pos": "adverb",
 "w": "unexceptionally",
@@ -13249,7 +14185,8 @@
 "m": {
 "es": "injustificado",
 "ja": "未説明の",
-"id": "tidak adil"
+"id": "tidak adil",
+"it": "in giustificazione"
 },
 "pos": "adjective",
 "w": "unexcused",
@@ -13263,7 +14200,8 @@
 "m": {
 "es": "inviable",
 "ja": "実現不可能",
-"id": "tidak mungkin"
+"id": "tidak mungkin",
+"it": "non realizzabile"
 },
 "pos": "adjective",
 "w": "unfeasible",
@@ -13277,7 +14215,8 @@
 "m": {
 "es": "inviablemente",
 "ja": "実現不可能に",
-"id": "tidak mungkin"
+"id": "tidak mungkin",
+"it": "inviablemente"
 },
 "pos": "adverb",
 "w": "unfeasibly",
@@ -13291,7 +14230,8 @@
 "m": {
 "es": "directo, sin mediación",
 "ja": "直接的",
-"id": "langsung, tanpa perantara"
+"id": "langsung, tanpa perantara",
+"it": "diretto, senza mediazione"
 },
 "pos": "adjective",
 "w": "unmediated",
@@ -13305,7 +14245,8 @@
 "m": {
 "es": "poner nervioso",
 "ja": "不安にする",
-"id": "membuat gelisah"
+"id": "membuat gelisah",
+"it": "fare nervoso"
 },
 "pos": "verb",
 "w": "unnerve",
@@ -13319,7 +14260,8 @@
 "m": {
 "es": "desconcertante",
 "ja": "不気味な",
-"id": "mengejutkan"
+"id": "mengejutkan",
+"it": "desconcertante"
 },
 "pos": "adjective",
 "w": "unnerving",
@@ -13333,7 +14275,8 @@
 "m": {
 "es": "de forma inquietante",
 "ja": "不気味に",
-"id": "dengan cara yang mengganggu"
+"id": "dengan cara yang mengganggu",
+"it": "in modo inquietante"
 },
 "pos": "adverb",
 "w": "unnervingly",
@@ -13347,7 +14290,8 @@
 "m": {
 "es": "discreto",
 "ja": "アンオブトラーシブ",
-"id": "sangat halus"
+"id": "sangat halus",
+"it": "discreto"
 },
 "pos": "adjective",
 "w": "unobtrusive",
@@ -13361,7 +14305,8 @@
 "m": {
 "es": "discretamente",
 "ja": "静かに",
-"id": "secara halus"
+"id": "secara halus",
+"it": "discretamente"
 },
 "pos": "adverb",
 "w": "unobtrusively",
@@ -13375,7 +14320,8 @@
 "m": {
 "es": "discreción",
 "ja": "ディスクリエーション",
-"id": "discrepsi"
+"id": "discrepsi",
+"it": "discrezione"
 },
 "pos": "noun",
 "w": "unobtrusiveness",
@@ -13389,7 +14335,8 @@
 "m": {
 "es": "poco prometedor",
 "ja": "あまり期待できない",
-"id": "sedikit menjanjikan"
+"id": "sedikit menjanjikan",
+"it": "poco promettente"
 },
 "pos": "adjective",
 "w": "unpromising",
@@ -13403,7 +14350,8 @@
 "m": {
 "es": "desentrañar; deshacerse",
 "ja": "解く；解ける",
-"id": "membuka rahasia; menghilangkan"
+"id": "membuka rahasia; menghilangkan",
+"it": "dissolvere; liberarsi"
 },
 "pos": "verb",
 "w": "unravel",
@@ -13417,7 +14365,8 @@
 "m": {
 "es": "insuperable",
 "ja": "上回らない",
-"id": "tidak bisa diatasi"
+"id": "tidak bisa diatasi",
+"it": "insuperabile"
 },
 "pos": "adjective",
 "w": "unsurpassed",
@@ -13431,7 +14380,8 @@
 "m": {
 "es": "insospechado",
 "ja": "予想外の",
-"id": "tidak terduga"
+"id": "tidak terduga",
+"it": "insospettabile"
 },
 "pos": "adjective",
 "w": "unsuspected",
@@ -13445,7 +14395,8 @@
 "m": {
 "es": "utilitario",
 "ja": "実用主義的",
-"id": "utilitas"
+"id": "utilitas",
+"it": "utilitario"
 },
 "pos": "adjective",
 "w": "utilitarian",
@@ -13459,7 +14410,8 @@
 "m": {
 "es": "utilización",
 "ja": "利用",
-"id": "penggunaan"
+"id": "penggunaan",
+"it": "utilizzazione"
 },
 "pos": "noun",
 "w": "utilization",
@@ -13473,7 +14425,8 @@
 "m": {
 "es": "vándalo",
 "ja": "ヴァンダル",
-"id": "pemilik barang liar"
+"id": "pemilik barang liar",
+"it": "vandalo"
 },
 "pos": "noun",
 "w": "vandal",
@@ -13487,7 +14440,8 @@
 "m": {
 "es": "destrozar, causar daños",
 "ja": "ヴァンダライズ",
-"id": "hancurkan, menyebabkan kerusakan"
+"id": "hancurkan, menyebabkan kerusakan",
+"it": "distruggere, causare danni"
 },
 "pos": "verb",
 "w": "vandalise",
@@ -13502,7 +14456,8 @@
 "m": {
 "es": "venenoso",
 "ja": "毒を持つ",
-"id": "beracun"
+"id": "beracun",
+"it": "venenoso"
 },
 "pos": "adjective",
 "w": "venomous",
@@ -13516,7 +14471,8 @@
 "m": {
 "es": "con veneno",
 "ja": "ヴェノスに",
-"id": "dengan racun"
+"id": "dengan racun",
+"it": "con veleno"
 },
 "pos": "adverb",
 "w": "venomously",
@@ -13530,7 +14486,8 @@
 "m": {
 "es": "verosimilitud",
 "ja": "現実に近い",
-"id": "keautentikan"
+"id": "keautentikan",
+"it": "verosimiglianza"
 },
 "pos": "noun",
 "w": "verisimilitude",
@@ -13544,7 +14501,8 @@
 "m": {
 "es": "auténtico",
 "ja": "実際の",
-"id": "asli"
+"id": "asli",
+"it": "autentico"
 },
 "pos": "adjective",
 "w": "veritable",
@@ -13558,7 +14516,8 @@
 "m": {
 "es": "alimañas",
 "ja": "害虫",
-"id": "hama"
+"id": "hama",
+"it": "animali volatili"
 },
 "pos": "noun",
 "w": "vermin",
@@ -13572,7 +14531,8 @@
 "m": {
 "es": "vestigial",
 "ja": "遺伝的",
-"id": "yang tersisa"
+"id": "yang tersisa",
+"it": "vestigiale"
 },
 "pos": "adjective",
 "w": "vestigial",
@@ -13586,7 +14546,8 @@
 "m": {
 "es": "vestigialmente",
 "ja": "痕跡的に",
-"id": "secara vestigial"
+"id": "secara vestigial",
+"it": "vestigialmente"
 },
 "pos": "adverb",
 "w": "vestigially",
@@ -13600,7 +14561,8 @@
 "m": {
 "es": "inmediaciones",
 "ja": "近接地",
-"id": "area de dekat"
+"id": "area de dekat",
+"it": "inmediaciones"
 },
 "pos": "noun",
 "w": "vicinity",
@@ -13614,7 +14576,8 @@
 "m": {
 "es": "reivindicar, dar la razón",
 "ja": "正当化する",
-"id": "menuntut, memberi kebenaran"
+"id": "menuntut, memberi kebenaran",
+"it": "rivendicare, dare la ragione"
 },
 "pos": "verb",
 "w": "vindicate",
@@ -13628,7 +14591,8 @@
 "m": {
 "es": "reivindicación",
 "ja": "ヴィンディケーション",
-"id": "penuntutan"
+"id": "penuntutan",
+"it": "reivindicazione"
 },
 "pos": "noun",
 "w": "vindication",
@@ -13642,7 +14606,8 @@
 "m": {
 "es": "virginal",
 "ja": "純潔の",
-"id": "perawan"
+"id": "perawan",
+"it": "virgineale"
 },
 "pos": "adjective",
 "w": "virginal",
@@ -13656,7 +14621,8 @@
 "m": {
 "es": "virtuosismo",
 "ja": "ビルトゥオシティ",
-"id": "virtuosisme"
+"id": "virtuosisme",
+"it": "virtuosismo"
 },
 "pos": "noun",
 "w": "virtuosity",
@@ -13670,7 +14636,8 @@
 "m": {
 "es": "virtuoso",
 "ja": "ヴィルトゥオーソ",
-"id": "sangat mahir"
+"id": "sangat mahir",
+"it": "virtuoso"
 },
 "pos": "noun",
 "w": "virtuoso",
@@ -13684,7 +14651,8 @@
 "m": {
 "es": "profesional (formación)",
 "ja": "専門的（教育）",
-"id": "profesional (pendidikan)"
+"id": "profesional (pendidikan)",
+"it": "professionale (formazione)"
 },
 "pos": "adjective",
 "w": "vocational",
@@ -13698,7 +14666,8 @@
 "m": {
 "es": "voracidad",
 "ja": "食欲",
-"id": "keinginan besar"
+"id": "keinginan besar",
+"it": "voracità"
 },
 "pos": "noun",
 "w": "voracity",
@@ -13712,7 +14681,8 @@
 "m": {
 "es": "vórtice",
 "ja": "渦",
-"id": "vorteks"
+"id": "vorteks",
+"it": "vortice"
 },
 "pos": "noun",
 "w": "vortex",
@@ -13726,7 +14696,8 @@
 "m": {
 "es": "revolcarse (wallow in self-pity)",
 "ja": "自虐的に回る",
-"id": "berbaring (mengunggah diri sendiri)"
+"id": "berbaring (mengunggah diri sendiri)",
+"it": "revolgersi (immergersi nel proprio pentimento)"
 },
 "pos": "verb",
 "w": "wallow",
@@ -13740,7 +14711,8 @@
 "m": {
 "es": "díscolo, rebelde",
 "ja": "道徳的でない",
-"id": "sulit, berani bertentangan"
+"id": "sulit, berani bertentangan",
+"it": "dissoluto, ribelle"
 },
 "pos": "adjective",
 "w": "wayward",
@@ -13754,7 +14726,8 @@
 "m": {
 "es": "resollar; artimaña (RU)",
 "ja": "ウィース",
-"id": "menyusup; tipu (RU)"
+"id": "menyusup; tipu (RU)",
+"it": "risollevare; artimaña (RU)"
 },
 "pos": "verb",
 "w": "wheeze",
@@ -13768,7 +14741,8 @@
 "m": {
 "es": "torbellino",
 "ja": "ワイルドウインド",
-"id": "pusaran angin"
+"id": "pusaran angin",
+"it": "torbillo"
 },
 "pos": "noun",
 "w": "whirlwind",
@@ -13782,7 +14756,8 @@
 "m": {
 "es": "totalmente",
 "ja": "まったく",
-"id": "total"
+"id": "total",
+"it": "totalmente"
 },
 "pos": "adverb",
 "w": "wholly",
@@ -13796,7 +14771,8 @@
 "m": {
 "es": "artesano de la palabra",
 "ja": "ワードスミス",
-"id": "pengrajin kata"
+"id": "pengrajin kata",
+"it": "artigiano della parola"
 },
 "pos": "noun",
 "w": "wordsmith",
@@ -13810,7 +14786,8 @@
 "m": {
 "es": "zoólogo",
 "ja": "動物学者",
-"id": "zoolog"
+"id": "zoolog",
+"it": "zooligo"
 },
 "pos": "noun",
 "w": "zoologist",
@@ -13824,7 +14801,8 @@
 "m": {
 "es": "zoología",
 "ja": "動物学",
-"id": "zooloji"
+"id": "zooloji",
+"it": "zooligia"
 },
 "pos": "noun",
 "w": "zoology",

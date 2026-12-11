@@ -1,12 +1,12 @@
 // Study mode's final exam of a level, and the placement test at sign-up (the final exam of the level below the one
 // chosen). The exam itself is shared by every app: /idiomas/exam.js.
-import { CFG } from '../app-config.js?v=202612100437';
-import { S, update } from '../state.js?v=202612100437';
-import { register, go } from '../router.js?v=202612100437';
-import { LEVELS, levelLabel } from '../levels.js?v=202612100437';
-import { loadUnits, loadVocab, loadTexts } from '../data.js?v=202612100437';
-import { speak, stop, hasAudio, audioReady } from '../audio.js?v=202612100437';
-import { runExam, hasMedal, giveMedal } from '../../../idiomas/exam.js?v=202612100437';
+import { CFG } from '../app-config.js?v=202612110448';
+import { S, update } from '../state.js?v=202612110448';
+import { register, go } from '../router.js?v=202612110448';
+import { LEVELS, levelLabel } from '../levels.js?v=202612110448';
+import { loadUnits, loadVocab, loadTexts } from '../data.js?v=202612110448';
+import { speak, stop, hasAudio, audioReady } from '../audio.js?v=202612110448';
+import { runExam, hasMedal, giveMedal } from '../../../idiomas/exam.js?v=202612110448';
 
 const LG = { chino: 'zh', nihongo: 'ja', arabic: 'ar', arabe: 'ar', espanol: 'es', english: 'en', francais: 'fr', deutsch: 'de', korean: 'ko' }[CFG.id] || 'en';
 const W = {

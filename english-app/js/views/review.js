@@ -1,20 +1,20 @@
-import { wordPic } from '../../../idiomas/wordimg.js?v=202612100437';
-import { CFG as WCFG } from '../app-config.js?v=202612100437';
+import { wordPic } from '../../../idiomas/wordimg.js?v=202612110448';
+import { CFG as WCFG } from '../app-config.js?v=202612110448';
 // Anki (SM-2) decks: vocabulary ('v') and characters ('h'). Forgotten and due cards first, then new ones.
-import { writeSentenceBox, showWriteSentence } from '../write-sentence.js?v=202612100437';
-import { deckPie } from '../deck-pie.js?v=202612100437';
-import { S, update, touchStreak } from '../state.js?v=202612100437';
-import { register, go } from '../router.js?v=202612100437';
-import { loadVocab, loadHanzi, loadUnits } from '../data.js?v=202612100437';
-import { LEVELS, levelLabel } from '../levels.js?v=202612100437';
-import { addCards, deckStats, buildQueue, answer, previewLabel, isForgotten, topUpNew, setKnown } from '../engine/anki.js?v=202612100437';
-import { bottomNav, header, progressBar } from '../ui/components.js?v=202612100437';
-import { speak } from '../audio.js?v=202612100437';
-import { t } from '../i18n.js?v=202612100437';
-import { failedWords, markFixed } from '../engine/srs.js?v=202612100437';
-import { wordStatus, statusLegend, STATUS, isLearned } from '../engine/status.js?v=202612100437';
-import { esc, mean, tonedPinyin, ruby, pyReady, sylReady } from '../es.js?v=202612100437';
-import { charWord, hasChars, wordSize } from '../chars.js?v=202612100437';
+import { writeSentenceBox, showWriteSentence } from '../write-sentence.js?v=202612110448';
+import { deckPie } from '../deck-pie.js?v=202612110448';
+import { S, update, touchStreak } from '../state.js?v=202612110448';
+import { register, go } from '../router.js?v=202612110448';
+import { loadVocab, loadHanzi, loadUnits } from '../data.js?v=202612110448';
+import { LEVELS, levelLabel } from '../levels.js?v=202612110448';
+import { addCards, deckStats, buildQueue, answer, previewLabel, isForgotten, topUpNew, setKnown } from '../engine/anki.js?v=202612110448';
+import { bottomNav, header, progressBar } from '../ui/components.js?v=202612110448';
+import { speak } from '../audio.js?v=202612110448';
+import { t } from '../i18n.js?v=202612110448';
+import { failedWords, markFixed } from '../engine/srs.js?v=202612110448';
+import { wordStatus, statusLegend, STATUS, isLearned } from '../engine/status.js?v=202612110448';
+import { esc, mean, tonedPinyin, ruby, pyReady, sylReady } from '../es.js?v=202612110448';
+import { charWord, hasChars, wordSize } from '../chars.js?v=202612110448';
 
 let vocabMap = null, hanziMap = null;
 export async function allVocab() {
