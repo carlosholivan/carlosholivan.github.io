@@ -1,13 +1,13 @@
 // Daily challenge (shared game: /idiomas/daily.js) on the last lessons finished.
-import { CFG } from '../app-config.js?v=202612111754';
-import { S, isUnitDone } from '../state.js?v=202612111754';
-import { register, go } from '../router.js?v=202612111754';
-import { LEVELS } from '../levels.js?v=202612111754';
-import { loadUnits, loadVocab } from '../data.js?v=202612111754';
-import { unitVocab } from '../engine/exercises.js?v=202612111754';
-import { speak, hasAudio, audioReady } from '../audio.js?v=202612111754';
-import { addGems } from '../rewards.js?v=202612111754';
-import { runDaily, dailyDone, dailyState } from '../../../idiomas/daily.js?v=202612111754';
+import { CFG } from '../app-config.js?v=202612111802';
+import { S, isUnitDone } from '../state.js?v=202612111802';
+import { register, go } from '../router.js?v=202612111802';
+import { LEVELS } from '../levels.js?v=202612111802';
+import { loadUnits, loadVocab } from '../data.js?v=202612111802';
+import { unitVocab } from '../engine/exercises.js?v=202612111802';
+import { speak, hasAudio, audioReady } from '../audio.js?v=202612111802';
+import { addGems } from '../rewards.js?v=202612111802';
+import { runDaily, dailyDone, dailyState } from '../../../idiomas/daily.js?v=202612111802';
 
 const LG = { chino: 'zh', nihongo: 'ja', korean: 'ko', arabe: 'ar', arabic: 'ar' }[CFG.id] || '';
 const FONT = { zh: "'Songti SC','STSong','Noto Serif SC',serif", ja: "'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif", ko: "'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif", ar: "'Noto Naskh Arabic','Geeza Pro',serif" }[LG] || 'serif';
