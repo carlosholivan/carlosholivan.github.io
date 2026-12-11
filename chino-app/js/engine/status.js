@@ -1,8 +1,8 @@
 // Learning status of a word, combining the Anki deck (S.cards) with lesson mastery (S.vocab).
-import { S } from '../state.js?v=202612112231';
-import { isForgotten } from './anki.js?v=202612112231';
-import { getWordLevel } from './mastery.js?v=202612112231';
-import { t } from '../i18n.js?v=202612112231';
+import { S } from '../state.js?v=202612112313';
+import { isForgotten } from './anki.js?v=202612112313';
+import { getWordLevel } from './mastery.js?v=202612112313';
+import { t } from '../i18n.js?v=202612112313';
 
 export const STATUS = {
   unseen:   { color: '#95a5a6', key: 'stUnseen' },

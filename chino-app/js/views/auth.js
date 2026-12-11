@@ -1,9 +1,9 @@
-import { register as registerView, go } from '../router.js?v=202612112231';
-import { header } from '../ui/components.js?v=202612112231';
-import { t } from '../i18n.js?v=202612112231';
-import { registerUser, loginUser, resetPassword, getUser, sendVerification, refreshVerified, logoutUser } from '../firebase-auth.js?v=202612112231';
-import { update } from '../state.js?v=202612112231';
-import { enterApp } from './welcome.js?v=202612112231';
+import { register as registerView, go } from '../router.js?v=202612112313';
+import { header } from '../ui/components.js?v=202612112313';
+import { t } from '../i18n.js?v=202612112313';
+import { registerUser, loginUser, resetPassword, getUser, sendVerification, refreshVerified, logoutUser } from '../firebase-auth.js?v=202612112313';
+import { update } from '../state.js?v=202612112313';
+import { enterApp } from './welcome.js?v=202612112313';
 
 let authMode = 'login';
 
