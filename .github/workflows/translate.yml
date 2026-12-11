@@ -13,14 +13,14 @@ jobs:
   tr:
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] } }
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] } }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: ".github/ml\n${{ inputs.app }}-app/data\n${{ inputs.app }}-app/js", sparse-checkout-cone-mode: false }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install -q huggingface_hub && pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
-      - run: cd .github/ml && python translate.py ${{ inputs.app }}${{ inputs.to && format('-{0}', inputs.to) || '' }} ${{ matrix.shard }} 20
+      - run: cd .github/ml && python translate.py ${{ inputs.app }}${{ inputs.to && format('-{0}', inputs.to) || '' }} ${{ matrix.shard }} 16
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: 'tr-${{ matrix.shard }}', path: '.github/ml/out', if-no-files-found: ignore }
