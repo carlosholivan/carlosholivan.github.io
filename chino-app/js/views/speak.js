@@ -2,13 +2,13 @@
 // the browser's speech recognition checks it), 3) guided role-play conversations with the Gemini tutor.
 // Sentences come from the level's example sentences (data/<level>/examples.json), which have recorded audio.
 // Same file in every app; the language comes from CFG.id.
-import { S, update } from '../state.js?v=202612030149';
-import { register } from '../router.js?v=202612030149';
-import { LEVELS, levelLabel } from '../levels.js?v=202612030149';
-import { header, bottomNav } from '../ui/components.js?v=202612030149';
-import { speak, stop } from '../audio.js?v=202612030149';
-import { CFG } from '../app-config.js?v=202612030149';
-import { chatGemini, tutorKey, errText, thinkingHTML } from '../tutor.js?v=202612030149';
+import { S, update } from '../state.js?v=202612112231';
+import { register } from '../router.js?v=202612112231';
+import { LEVELS, levelLabel } from '../levels.js?v=202612112231';
+import { header, bottomNav } from '../ui/components.js?v=202612112231';
+import { speak, stop } from '../audio.js?v=202612112231';
+import { CFG } from '../app-config.js?v=202612112231';
+import { chatGemini, tutorKey, errText, thinkingHTML } from '../tutor.js?v=202612112231';
 
 const APP = CFG.id;
 const LANG = { espanol: ['es-ES', 'Spanish'], english: ['en-GB', 'English'], francais: ['fr-FR', 'French'], deutsch: ['de-DE', 'German'], korean: ['ko-KR', 'Korean'],
