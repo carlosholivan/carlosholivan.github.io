@@ -1,18 +1,18 @@
-import { reminderSettings } from '../reminders.js?v=202612030149';
-import { planSettings } from '../plan.js?v=202612030149';
-import '../tour.js?v=202612030149';
-import { tutorSettings } from '../tutor.js?v=202612030149';
-import { S, update, reset, flushCloud, syncInfo } from '../state.js?v=202612030149';
-import { speak, SPEEDS, speed, G, SAMPLE } from '../audio.js?v=202612030149';
-import { readAnki } from '../anki-import.js?v=202612030149';
-import { allVocab } from './review.js?v=202612030149';
-import { voiceSettings, wireVoiceSettings } from '../voice-settings.js?v=202612030149';
-import { esc } from '../zh.js?v=202612030149';
-import { register, go } from '../router.js?v=202612030149';
-import { bottomNav, header } from '../ui/components.js?v=202612030149';
-import { t } from '../i18n.js?v=202612030149';
-import { applyPinyinPref } from '../zh.js?v=202612030149';
-import { isConfigured, getUser, logoutUser, loadStateFromCloud, deleteAccount } from '../firebase-auth.js?v=202612030149';
+import { reminderSettings } from '../reminders.js?v=202612112231';
+import { planSettings } from '../plan.js?v=202612112231';
+import '../tour.js?v=202612112231';
+import { tutorSettings } from '../tutor.js?v=202612112231';
+import { S, update, reset, flushCloud, syncInfo } from '../state.js?v=202612112231';
+import { speak, SPEEDS, speed, G, SAMPLE } from '../audio.js?v=202612112231';
+import { readAnki } from '../anki-import.js?v=202612112231';
+import { allVocab } from './review.js?v=202612112231';
+import { voiceSettings, wireVoiceSettings } from '../voice-settings.js?v=202612112231';
+import { esc } from '../zh.js?v=202612112231';
+import { register, go } from '../router.js?v=202612112231';
+import { bottomNav, header } from '../ui/components.js?v=202612112231';
+import { t } from '../i18n.js?v=202612112231';
+import { applyPinyinPref } from '../zh.js?v=202612112231';
+import { isConfigured, getUser, logoutUser, loadStateFromCloud, deleteAccount } from '../firebase-auth.js?v=202612112231';
 
 register('settings', (el) => {
   const langs = [
@@ -20,6 +20,7 @@ register('settings', (el) => {
     { id: 'en', label: 'English' },
     { id: 'ja', label: '日本語' },
     { id: 'ko', label: '한국어' },
+    { id: 'it', label: 'Italiano' },   // machine translation (.github/ml)
   ];
 
   const user = isConfigured() ? getUser() : null;
@@ -153,7 +154,7 @@ window.__toggleDark = () => {
   go('settings');
 };
 
-window.__toggleNight = async () => { (await import('../../../idiomas/night.js?v=202612030149')).toggleNight(); go('settings'); };
+window.__toggleNight = async () => { (await import('../../../idiomas/night.js?v=202612112231')).toggleNight(); go('settings'); };
 
 window.__toggleWimg = () => { try { localStorage.setItem('idiomas_wimg', localStorage.getItem('idiomas_wimg') === '0' ? '1' : '0'); } catch (e) {} go('settings'); };
 window.__toggleCandy = () => {
