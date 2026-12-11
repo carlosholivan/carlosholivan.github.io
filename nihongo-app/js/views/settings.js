@@ -1,18 +1,18 @@
-import { reminderSettings } from '../reminders.js?v=202612111754';
-import { planSettings } from '../plan.js?v=202612111754';
-import '../tour.js?v=202612111754';
-import { tutorSettings } from '../tutor.js?v=202612111754';
-import { S, update, reset, flushCloud, syncInfo } from '../state.js?v=202612111754';
-import { speak, SPEEDS, speed, G, SAMPLE, langVoices, deviceVoiceName, setDeviceVoice, hasRecorded } from '../audio.js?v=202612111754';
-import { readAnki } from '../anki-import.js?v=202612111754';
-import { allVocab } from './review.js?v=202612111754';
-import { voiceSettings, wireVoiceSettings } from '../voice-settings.js?v=202612111754';
-import { esc } from '../ja.js?v=202612111754';
-import { register, go } from '../router.js?v=202612111754';
-import { bottomNav, header } from '../ui/components.js?v=202612111754';
-import { t } from '../i18n.js?v=202612111754';
-import { applyPinyinPref } from '../ja.js?v=202612111754';
-import { isConfigured, getUser, logoutUser, loadStateFromCloud, deleteAccount } from '../firebase-auth.js?v=202612111754';
+import { reminderSettings } from '../reminders.js?v=202612111802';
+import { planSettings } from '../plan.js?v=202612111802';
+import '../tour.js?v=202612111802';
+import { tutorSettings } from '../tutor.js?v=202612111802';
+import { S, update, reset, flushCloud, syncInfo } from '../state.js?v=202612111802';
+import { speak, SPEEDS, speed, G, SAMPLE, langVoices, deviceVoiceName, setDeviceVoice, hasRecorded } from '../audio.js?v=202612111802';
+import { readAnki } from '../anki-import.js?v=202612111802';
+import { allVocab } from './review.js?v=202612111802';
+import { voiceSettings, wireVoiceSettings } from '../voice-settings.js?v=202612111802';
+import { esc } from '../ja.js?v=202612111802';
+import { register, go } from '../router.js?v=202612111802';
+import { bottomNav, header } from '../ui/components.js?v=202612111802';
+import { t } from '../i18n.js?v=202612111802';
+import { applyPinyinPref } from '../ja.js?v=202612111802';
+import { isConfigured, getUser, logoutUser, loadStateFromCloud, deleteAccount } from '../firebase-auth.js?v=202612111802';
 
 let REC = false;
 hasRecorded().then(r => { REC = r; });
@@ -156,7 +156,7 @@ window.__toggleDark = () => {
   go('settings');
 };
 
-window.__toggleNight = async () => { (await import('../../../idiomas/night.js?v=202612111754')).toggleNight(); go('settings'); };
+window.__toggleNight = async () => { (await import('../../../idiomas/night.js?v=202612111802')).toggleNight(); go('settings'); };
 
 window.__toggleWimg = () => { try { localStorage.setItem('idiomas_wimg', localStorage.getItem('idiomas_wimg') === '0' ? '1' : '0'); } catch (e) {} go('settings'); };
 window.__toggleCandy = () => {

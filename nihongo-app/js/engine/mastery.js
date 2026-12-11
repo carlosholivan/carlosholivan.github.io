@@ -1,4 +1,4 @@
-import { S } from '../state.js?v=202612111754';
+import { S } from '../state.js?v=202612111802';
 
 export const LEVELS = {
   new: { label: { en: 'New', zh: '新', ja: '新規' }, color: 'var(--ink2)' },

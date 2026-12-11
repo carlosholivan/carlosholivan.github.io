@@ -1,6 +1,6 @@
-import { icon } from './icons.js?v=202612111754';
-import { S, update } from '../state.js?v=202612111754';
-import { t } from '../i18n.js?v=202612111754';
+import { icon } from './icons.js?v=202612111802';
+import { S, update } from '../state.js?v=202612111802';
+import { t } from '../i18n.js?v=202612111802';
 
 export function bottomNav(active) {
   const items = [
