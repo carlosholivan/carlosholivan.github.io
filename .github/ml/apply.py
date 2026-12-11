@@ -1,13 +1,14 @@
 """Writes the translations (out/<app>-*.json, plus the kept tr/<app>.json) into the app's data and i18n tables.
 Usage: python apply.py <app>"""
 import glob, json, os, sys
-from common import HERE, JOBS, data_files, i18n_files, i18n_rows, walk, app_of
+from common import HERE, JOBS, EXT, data_files, i18n_files, i18n_rows, walk, app_of
 app = sys.argv[1]; tgt, src = JOBS[app]
 os.makedirs(f'{HERE}/tr', exist_ok=True)
 kp = f'{HERE}/tr/{app}.json'
 T = json.load(open(kp)) if os.path.exists(kp) else {}
 for f in glob.glob(f'{HERE}/out/{app}-*.json'): T.update(json.load(open(f)))
 json.dump(T, open(kp, 'w'), ensure_ascii=False, separators=(',', ':'))     # kept, so later runs only do what is new
+if EXT(app): print(app, 'kept', len(T), 'translations (applied where the app lives)'); sys.exit()
 n = [0, 0]
 def put(d):
     if tgt in d: return
@@ -36,7 +37,7 @@ print(app, 'translated', n[0], 'missing', n[1])
 
 # switch the new language on in the app (settings list, accepted languages, the hub's translation picker)
 import re
-LABEL = {'ja': '日本語', 'ko': '한국어', 'id': 'Bahasa Indonesia'}
+LABEL = {'ja': '日本語', 'ko': '한국어', 'id': 'Bahasa Indonesia', 'it': 'Italiano', 'fr': 'Français'}
 ROOT_ = os.path.abspath(os.path.join(HERE, '../..'))
 job, app = app, app_of(app)
 def edit(path, fn):

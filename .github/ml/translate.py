@@ -29,12 +29,21 @@ SHOTS = {
                  '["halo (sopan)", "pergi · 行く · 行きました", "<p>Kata kerja berakhiran <b>る</b> menghilangkan <b>る</b> sebelum <b>ます</b>: 食べる → 食べます.</p>", "Saya Maria. Saya belajar bahasa Jepang di Tokyo."]'),
   ('id', 'es'): ('["la manzana", "¿Cómo te llamas?", "<p>El verbo <b>to be</b> tiene tres formas: am, is, are.</p>", "Correcto, pero revisa la ortografía:"]',
                  '["apel", "Siapa namamu?", "<p>Kata kerja <b>to be</b> memiliki tiga bentuk: am, is, are.</p>", "Benar, tetapi periksa ejaannya:"]'),
+  ('it', 'es'): ('["la manzana", "¿Cómo te llamas?", "<p>El verbo <b>to be</b> tiene tres formas: am, is, are.</p>", "Correcto, pero revisa la ortografía:"]',
+                 '["la mela", "Come ti chiami?", "<p>Il verbo <b>to be</b> ha tre forme: am, is, are.</p>", "Corretto, ma controlla l\'ortografia:"]'),
+  ('fr', 'es'): ('["la manzana", "¿Cómo te llamas?", "<p>El verbo <b>to be</b> tiene tres formas: am, is, are.</p>", "Correcto, pero revisa la ortografía:"]',
+                 '["la pomme", "Comment tu t\'appelles ?", "<p>Le verbe <b>to be</b> a trois formes : am, is, are.</p>", "Correct, mais vérifie l\'orthographe :"]'),
+  ('it', 'en'): ('["hello (polite)", "to go · 가요 · 갔어요", "<p>Without a final consonant it contracts: 가 + 아요 → <b>가요</b>.</p>", "I\'m María. I study Korean in Seoul."]',
+                 '["ciao (formale)", "andare · 가요 · 갔어요", "<p>Senza consonante finale si contrae: 가 + 아요 → <b>가요</b>.</p>", "Sono María. Studio coreano a Seul."]'),
+  ('fr', 'en'): ('["hello (polite)", "to go · 가요 · 갔어요", "<p>Without a final consonant it contracts: 가 + 아요 → <b>가요</b>.</p>", "I\'m María. I study Korean in Seoul."]',
+                 '["bonjour (poli)", "aller · 가요 · 갔어요", "<p>Sans consonne finale, cela se contracte : 가 + 아요 → <b>가요</b>.</p>", "Je suis María. J\'étudie le coréen à Séoul."]'),
 }
-RX = {'ja': r'[\u3040-\u30ff\u4e00-\u9fff]', 'ko': r'[\uac00-\ud7a3]', 'id': None}
-FOREIGN = {'ja': r'[\uac00-\ud7a3]', 'ko': r'[\u3040-\u30ff]', 'id': r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]'}
+RX = {'ja': r'[\u3040-\u30ff\u4e00-\u9fff]', 'ko': r'[\uac00-\ud7a3]', 'id': None, 'it': None, 'fr': None}
+FOREIGN = {'ja': r'[\uac00-\ud7a3]', 'ko': r'[\u3040-\u30ff]', 'id': r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3]',
+           'it': r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u0600-\u06ff]', 'fr': r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7a3\u0600-\u06ff]'}
 def good(src_t, out_t):
     """The answer is in the target language and adds no text in the language being taught."""
-    if tgt == 'id' and out_t.strip() == src_t.strip() and len(src_t) > 15: return False      # left untranslated
+    if tgt in ('id', 'it', 'fr') and out_t.strip() == src_t.strip() and len(src_t) > 15: return False      # left untranslated
     if RX[tgt] and not re.search(RX[tgt], out_t) and re.search(r'[^\W\d_]{3,}', re.sub(r'<[^>]+>', '', src_t)): return False
     if len(re.findall(FOREIGN[tgt], out_t)) > len(re.findall(FOREIGN[tgt], src_t)) + 1: return False
     return True
