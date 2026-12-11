@@ -1,7 +1,7 @@
-import { S } from './state.js?v=202612100425';
-import EXTRA from './i18n-extra.js?v=202612100425';
-import UI from './i18n-ui.js?v=202612100425';
-import JA from './i18n-ja.js?v=202612100425';
+import { S } from './state.js?v=202612111754';
+import EXTRA from './i18n-extra.js?v=202612111754';
+import UI from './i18n-ui.js?v=202612111754';
+import JA from './i18n-ja.js?v=202612111754';
 
 const T = {
   // Navigation
