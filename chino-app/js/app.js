@@ -1,40 +1,40 @@
-import { S, mergeCloudState, reset, save, cloudError } from './state.js?v=202612112231';
-import { go } from './router.js?v=202612112231';
-import { initFirebase, isConfigured, onAuthChange, loadStateFromCloud, saveStateToCloud, isVerified } from './firebase-auth.js?v=202612112231';
+import { S, mergeCloudState, reset, save, cloudError } from './state.js?v=202612112313';
+import { go } from './router.js?v=202612112313';
+import { initFirebase, isConfigured, onAuthChange, loadStateFromCloud, saveStateToCloud, isVerified } from './firebase-auth.js?v=202612112313';
 
-import './views/home.js?v=202612112231';
-import './views/lesson.js?v=202612112231';
-import './views/review.js?v=202612112231';
-import './views/progress.js?v=202612112231';
-import './views/settings.js?v=202612112231';
-import './views/reference.js?v=202612112231';
-import './views/daily-review.js?v=202612112231';
-import './views/auth.js?v=202612112231';
-import './views/texts.js?v=202612112231';
-import './views/drills.js?v=202612112231';
-import './views/hanzi.js?v=202612112231';
-import './views/pron.js?v=202612112231';
-import './views/vocablist.js?v=202612112231';
-import './views/ranking.js?v=202612112231';
-import './views/topics.js?v=202612112231';
-import './views/speak.js?v=202612112231';
-import './views/exam.js?v=202612112231';
-import './views/abc.js?v=202612112231';
-import './views/daily.js?v=202612112231';
-import './views/story.js?v=202612112231';
-import './plan.js?v=202612112231';
-import { enterApp } from './views/welcome.js?v=202612112231';
-import { applyPinyinPref } from './zh.js?v=202612112231';
+import './views/home.js?v=202612112313';
+import './views/lesson.js?v=202612112313';
+import './views/review.js?v=202612112313';
+import './views/progress.js?v=202612112313';
+import './views/settings.js?v=202612112313';
+import './views/reference.js?v=202612112313';
+import './views/daily-review.js?v=202612112313';
+import './views/auth.js?v=202612112313';
+import './views/texts.js?v=202612112313';
+import './views/drills.js?v=202612112313';
+import './views/hanzi.js?v=202612112313';
+import './views/pron.js?v=202612112313';
+import './views/vocablist.js?v=202612112313';
+import './views/ranking.js?v=202612112313';
+import './views/topics.js?v=202612112313';
+import './views/speak.js?v=202612112313';
+import './views/exam.js?v=202612112313';
+import './views/abc.js?v=202612112313';
+import './views/daily.js?v=202612112313';
+import './views/story.js?v=202612112313';
+import './plan.js?v=202612112313';
+import { enterApp } from './views/welcome.js?v=202612112313';
+import { applyPinyinPref } from './zh.js?v=202612112313';
 
 if (S.dark) document.body.classList.add('dark');
-import('./widget.js?v=202612112231').catch(() => {});          // home-screen widgets (only inside the installed app)
-import('../../idiomas/night.js?v=202612112231').catch(() => {});   // optional starry-night theme (Settings)
+import('./widget.js?v=202612112313').catch(() => {});          // home-screen widgets (only inside the installed app)
+import('../../idiomas/night.js?v=202612112313').catch(() => {});   // optional starry-night theme (Settings)
 applyPinyinPref();
 window.__go = (v, p) => go(v, p);
-window.__sylPlay = (c) => import('./audio.js?v=202612112231').then(a => a.speak(c));
+window.__sylPlay = (c) => import('./audio.js?v=202612112313').then(a => a.speak(c));
 
 window.__nav = (view, params) => go(view, params || {});
-window.__back = () => { import('./router.js?v=202612112231').then(r => r.back()); };
+window.__back = () => { import('./router.js?v=202612112313').then(r => r.back()); };
 
 // Loads and merges the account's progress. Local progress from a different account is discarded first.
 window.__signedIn = async (user) => {

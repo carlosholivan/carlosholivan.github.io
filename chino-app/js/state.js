@@ -1,4 +1,4 @@
-import { isConfigured, saveStateToCloud } from './firebase-auth.js?v=202612112231';
+import { isConfigured, saveStateToCloud } from './firebase-auth.js?v=202612112313';
 
 const STORAGE_KEY = 'chino_state';
 

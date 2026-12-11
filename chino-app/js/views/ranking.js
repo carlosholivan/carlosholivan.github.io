@@ -1,12 +1,12 @@
 // Leaderboard: points from learned vocabulary, learned grammar (completed lessons and sets) and the current streak.
-import { S, afterSync } from '../state.js?v=202612112231';
-import { register } from '../router.js?v=202612112231';
-import { bottomNav, header } from '../ui/components.js?v=202612112231';
-import { t } from '../i18n.js?v=202612112231';
-import { esc } from '../zh.js?v=202612112231';
-import { wordStatus } from '../engine/status.js?v=202612112231';
-import { allVocab } from './review.js?v=202612112231';
-import { getUser, isVerified, publishRank, loadRanking, rankPosition } from '../firebase-auth.js?v=202612112231';
+import { S, afterSync } from '../state.js?v=202612112313';
+import { register } from '../router.js?v=202612112313';
+import { bottomNav, header } from '../ui/components.js?v=202612112313';
+import { t } from '../i18n.js?v=202612112313';
+import { esc } from '../zh.js?v=202612112313';
+import { wordStatus } from '../engine/status.js?v=202612112313';
+import { allVocab } from './review.js?v=202612112313';
+import { getUser, isVerified, publishRank, loadRanking, rankPosition } from '../firebase-auth.js?v=202612112313';
 
 const WORD_PTS = { learning: 1, ghost: 1, review: 2, master: 4 };
 const LESSON_PTS = 25, SET_PTS = 5, STREAK_PTS = 10;
