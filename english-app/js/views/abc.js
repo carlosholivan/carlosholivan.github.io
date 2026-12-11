@@ -1,11 +1,11 @@
 // The alphabet course (kana, hangul, Arabic letters) before the first lessons. The course itself is shared:
 // /idiomas/abc.js; the letters live in data/abc.json (apps without one simply have no alphabet course).
-import { CFG } from '../app-config.js?v=202612110448';
-import { S } from '../state.js?v=202612110448';
-import { register, go } from '../router.js?v=202612110448';
-import { LEVELS } from '../levels.js?v=202612110448';
-import { speak } from '../audio.js?v=202612110448';
-import { openAbc, abcDone, abcStats, abcGate } from '../../../idiomas/abc.js?v=202612110448';
+import { CFG } from '../app-config.js?v=202612110452';
+import { S } from '../state.js?v=202612110452';
+import { register, go } from '../router.js?v=202612110452';
+import { LEVELS } from '../levels.js?v=202612110452';
+import { speak } from '../audio.js?v=202612110452';
+import { openAbc, abcDone, abcStats, abcGate } from '../../../idiomas/abc.js?v=202612110452';
 
 let DATA = null;
 const ready = (['nihongo', 'korean', 'arabe', 'arabic'].includes(CFG.id) ? fetch('data/abc.json') : Promise.reject()).then(r => (r.ok ? r.json() : null)).catch(() => null).then(d => { DATA = d; return d; });
