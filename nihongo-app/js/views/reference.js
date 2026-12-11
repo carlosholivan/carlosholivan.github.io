@@ -1,19 +1,19 @@
-import { CFG as GPCFG } from '../app-config.js?v=202612111802';
-import { mountGrammarPractice } from '../../../idiomas/gpractice.js?v=202612111802';
-import { explainMistake } from '../tutor.js?v=202612111802';
-import { tutorBtn } from '../tutor.js?v=202612111802';
+import { CFG as GPCFG } from '../app-config.js?v=202612111804';
+import { mountGrammarPractice } from '../../../idiomas/gpractice.js?v=202612111804';
+import { explainMistake } from '../tutor.js?v=202612111804';
+import { tutorBtn } from '../tutor.js?v=202612111804';
 // Grammar reference: every unit's grammar explanation by HSK level, plus shortcuts to drills, vocab and pinyin.
-import { enLine, enInline } from '../en-gloss.js?v=202612111802';
-import { S, update } from '../state.js?v=202612111802';
-import { register, go } from '../router.js?v=202612111802';
-import { loadUnits } from '../data.js?v=202612111802';
-import { bottomNav, header } from '../ui/components.js?v=202612111802';
-import { t } from '../i18n.js?v=202612111802';
-import { levelChips, levelLabel } from '../levels.js?v=202612111802';
-import { speak } from '../audio.js?v=202612111802';
-import { ruby, pyReady, esc, mean, tonedPinyin, sylReady } from '../ja.js?v=202612111802';
-import { allVocab } from './review.js?v=202612111802';
-import { wordStatus, statusLegend, STATUS } from '../engine/status.js?v=202612111802';
+import { enLine, enInline } from '../en-gloss.js?v=202612111804';
+import { S, update } from '../state.js?v=202612111804';
+import { register, go } from '../router.js?v=202612111804';
+import { loadUnits } from '../data.js?v=202612111804';
+import { bottomNav, header } from '../ui/components.js?v=202612111804';
+import { t } from '../i18n.js?v=202612111804';
+import { levelChips, levelLabel } from '../levels.js?v=202612111804';
+import { speak } from '../audio.js?v=202612111804';
+import { ruby, pyReady, esc, mean, tonedPinyin, sylReady } from '../ja.js?v=202612111804';
+import { allVocab } from './review.js?v=202612111804';
+import { wordStatus, statusLegend, STATUS } from '../engine/status.js?v=202612111804';
 // Grammar point names carry a few Spanish glosses in brackets; other users see them in English.
 const GNAME_EN = { estado: 'state', condicional: 'conditional', 'oído': 'hearsay', aunque: 'although', apariencia: 'appearance',
   'énfasis': 'emphasis', para: 'for', modo: 'manner', frecuencia: 'frequency', causa: 'cause', 'total／medio': 'total／means' };

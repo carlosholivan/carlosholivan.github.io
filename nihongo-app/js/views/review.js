@@ -1,21 +1,21 @@
-import { wordPic } from '../../../idiomas/wordimg.js?v=202612111802';
-import { CFG as WCFG } from '../app-config.js?v=202612111802';
+import { wordPic } from '../../../idiomas/wordimg.js?v=202612111804';
+import { CFG as WCFG } from '../app-config.js?v=202612111804';
 // Anki (SM-2) decks: vocabulary ('v') and characters ('h'). Forgotten and due cards first, then new ones.
-import { enLine, enInline } from '../en-gloss.js?v=202612111802';
-import { writeSentenceBox, showWriteSentence } from '../write-sentence.js?v=202612111802';
-import { deckPie } from '../deck-pie.js?v=202612111802';
-import { S, update, touchStreak } from '../state.js?v=202612111802';
-import { register, go } from '../router.js?v=202612111802';
-import { loadVocab, loadHanzi, loadUnits } from '../data.js?v=202612111802';
-import { LEVELS, levelLabel } from '../levels.js?v=202612111802';
-import { addCards, deckStats, buildQueue, answer, previewLabel, isForgotten, topUpNew, setKnown } from '../engine/anki.js?v=202612111802';
-import { bottomNav, header, progressBar } from '../ui/components.js?v=202612111802';
-import { speak } from '../audio.js?v=202612111802';
-import { t } from '../i18n.js?v=202612111802';
-import { failedWords, markFixed } from '../engine/srs.js?v=202612111802';
-import { wordStatus, statusLegend, STATUS, isLearned } from '../engine/status.js?v=202612111802';
-import { esc, mean, tonedPinyin, ruby, pyReady, sylReady } from '../ja.js?v=202612111802';
-import { charWord, hasChars, wordSize } from '../chars.js?v=202612111802';
+import { enLine, enInline } from '../en-gloss.js?v=202612111804';
+import { writeSentenceBox, showWriteSentence } from '../write-sentence.js?v=202612111804';
+import { deckPie } from '../deck-pie.js?v=202612111804';
+import { S, update, touchStreak } from '../state.js?v=202612111804';
+import { register, go } from '../router.js?v=202612111804';
+import { loadVocab, loadHanzi, loadUnits } from '../data.js?v=202612111804';
+import { LEVELS, levelLabel } from '../levels.js?v=202612111804';
+import { addCards, deckStats, buildQueue, answer, previewLabel, isForgotten, topUpNew, setKnown } from '../engine/anki.js?v=202612111804';
+import { bottomNav, header, progressBar } from '../ui/components.js?v=202612111804';
+import { speak } from '../audio.js?v=202612111804';
+import { t } from '../i18n.js?v=202612111804';
+import { failedWords, markFixed } from '../engine/srs.js?v=202612111804';
+import { wordStatus, statusLegend, STATUS, isLearned } from '../engine/status.js?v=202612111804';
+import { esc, mean, tonedPinyin, ruby, pyReady, sylReady } from '../ja.js?v=202612111804';
+import { charWord, hasChars, wordSize } from '../chars.js?v=202612111804';
 
 let vocabMap = null, hanziMap = null;
 export async function allVocab() {

@@ -1,4 +1,4 @@
-import { isConfigured, saveStateToCloud } from './firebase-auth.js?v=202612111802';
+import { isConfigured, saveStateToCloud } from './firebase-auth.js?v=202612111804';
 
 const STORAGE_KEY = 'nihongo_state';
 
