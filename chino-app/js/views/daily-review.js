@@ -1,12 +1,12 @@
-import { S, save } from '../state.js?v=202612112313';
-import { register, go } from '../router.js?v=202612112313';
-import { loadVocab } from '../data.js?v=202612112313';
-import { LEVELS as CEFR } from '../levels.js?v=202612112313';
-import { getDailyReviewWords, markDailyReviewShown, LEVELS, getWordLevel } from '../engine/mastery.js?v=202612112313';
-import { recordAnswer } from '../engine/srs.js?v=202612112313';
-import { progressBar } from '../ui/components.js?v=202612112313';
-import { icon } from '../ui/icons.js?v=202612112313';
-import { t } from '../i18n.js?v=202612112313';
+import { S, save } from '../state.js?v=202612112337';
+import { register, go } from '../router.js?v=202612112337';
+import { loadVocab } from '../data.js?v=202612112337';
+import { LEVELS as CEFR } from '../levels.js?v=202612112337';
+import { getDailyReviewWords, markDailyReviewShown, LEVELS, getWordLevel } from '../engine/mastery.js?v=202612112337';
+import { recordAnswer } from '../engine/srs.js?v=202612112337';
+import { progressBar } from '../ui/components.js?v=202612112337';
+import { icon } from '../ui/icons.js?v=202612112337';
+import { t } from '../i18n.js?v=202612112337';
 
 register('daily-review', async (el) => {
   const due = getDailyReviewWords(10);
