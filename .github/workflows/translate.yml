@@ -43,9 +43,10 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}', Q: '${{ inputs.queue }}', APP: '${{ inputs.app }}', TO: '${{ inputs.to }}' }
         run: |
           JOB="$APP${TO:+-$TO}"
-          LEFT=$(cd .github/ml && python3 -c "import json, os; from common import strings; j = '$JOB'; p = 'tr/' + j + '.json'; t = json.load(open(p)) if os.path.exists(p) else {}; print(len([x for x in strings(j) if x not in t]))" 2>/dev/null || echo 0)
-          echo "$JOB: $LEFT texts left"
-          if [ "$LEFT" -le 50 ]; then
+          # a job is finished when at most 200 texts or 1 % are left (the model keeps failing on a few: they stay in Spanish)
+          read LEFT LIMIT <<< $(cd .github/ml && python3 -c "import json, os; from common import strings; j = '$JOB'; p = 'tr/' + j + '.json'; t = json.load(open(p)) if os.path.exists(p) else {}; a = list(strings(j)); print(len([x for x in a if x not in t]), max(200, len(a) // 100))" 2>/dev/null || echo "0 200")
+          echo "$JOB: $LEFT texts left (finished at $LIMIT)"
+          if [ "$LEFT" -le "$LIMIT" ]; then
             set -- $Q; first=$1; shift; Q="$*"; APP=${first%%:*}; TO=""; [ "$first" != "$APP" ] && TO=${first#*:}
           fi
           gh workflow run translate.yml --ref master -f app="$APP" -f to="$TO" -f queue="$Q"
