@@ -36,7 +36,10 @@ jobs:
       - run: cd .github/ml && python3 apply.py ${{ inputs.app }}${{ inputs.to && format('-{0}', inputs.to) || '' }} && rm -rf out
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .github/ml/tr idiomas/index.html && { [ -d '${{ inputs.app }}-app' ] && git add '${{ inputs.app }}-app' || true; } && git commit -qm "Machine translation: ${{ inputs.app }} ${{ inputs.to }}" || exit 0
+          # (the apps are no longer in this repository: only the translations themselves are committed)
+          git add .github/ml/tr; [ -f idiomas/index.html ] && git add idiomas/index.html; [ -d '${{ inputs.app }}-app' ] && git add '${{ inputs.app }}-app'
+          git diff --cached --quiet && exit 0
+          git commit -qm "Machine translation: ${{ inputs.app }} ${{ inputs.to }}"
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin master && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 15; done; exit 1
       - name: Next job in the queue
         if: ${{ !cancelled() && inputs.queue != '' }}
