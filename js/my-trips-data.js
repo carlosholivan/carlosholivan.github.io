@@ -8,14 +8,35 @@
    trips      one entry per trip; a trip through several countries lists them all
      countries  country codes
      when       'YYYY' or 'YYYY-MM'; for a trip across months, ['YYYY-MM', 'YYYY-MM']
-     who        who I travelled with
+     who        who I travelled with (optional)
      note       optional short text next to the date
+     places     optional, the places seen in each country: { ITA: 'Venice' }
      description  the text shown when the trip is clicked; leave '' for the placeholder */
 
 window.MY_TRIPS = {
     placeholder: 'Description coming soon.',
 
     countries: {
+        GRC: { name: 'Greece',          at: [22.5, 39] },
+        TUR: { name: 'Turkey',          at: [34.5, 39] },
+        HRV: { name: 'Croatia',         at: [16.2, 44.8] },
+        ITA: { name: 'Italy',           at: [12.4, 42.6] },
+        CHE: { name: 'Switzerland',     at: [8.2, 46.8] },
+        DNK: { name: 'Denmark',         at: [10, 55.9] },
+        SWE: { name: 'Sweden',          at: [15.8, 61.5] },
+        FIN: { name: 'Finland',         at: [26, 63.5] },
+        DEU: { name: 'Germany',         at: [10.3, 51.1] },
+        EST: { name: 'Estonia',         at: [25.7, 58.7] },
+        RUS: { name: 'Russia',          at: [45, 59] },
+        USA: { name: 'United States',   at: [-98, 39] },
+        GBR: { name: 'United Kingdom',  at: [-3, 54.8] },
+        PRT: { name: 'Portugal',        at: [-8.2, 39.6] },
+        CZE: { name: 'Czechia',         at: [15.3, 49.8] },
+        AUT: { name: 'Austria',         at: [14.2, 47.6] },
+        NLD: { name: 'Netherlands',     at: [5.5, 52.2] },
+        FRA: { name: 'France',          at: [2.5, 46.6] },
+        MCO: { name: 'Monaco',          at: [7.42, 43.74], small: true },
+
         MAR: { name: 'Morocco',     at: [-7.2, 31.7] },
         JPN: { name: 'Japan',       at: [138.4, 36.2] },
         CHN: { name: 'China',       at: [104, 34] },
@@ -35,6 +56,43 @@ window.MY_TRIPS = {
     },
 
     trips: [
+        {
+            countries: ['GRC', 'TUR', 'HRV', 'ITA'], when: '2011', who: 'Family', note: 'Cruise',
+            places: { GRC: 'Athens, Rhodes, Santorini', TUR: 'Ephesus', HRV: 'Dubrovnik', ITA: 'Venice' },
+            description: ''
+        },
+        { countries: ['CHE'], when: '2011', who: 'Classmates', note: 'School trip', description: '' },
+        {
+            countries: ['DNK', 'SWE', 'FIN', 'DEU', 'EST', 'RUS'], when: '2012', who: 'Family', note: 'Cruise',
+            places: {
+                DNK: 'Copenhagen', SWE: 'Stockholm', FIN: 'Helsinki',
+                DEU: 'Berlin', EST: 'Tallinn', RUS: 'Saint Petersburg'
+            },
+            description: ''
+        },
+        { countries: ['USA'], when: '2013-08', who: 'Family', places: { USA: 'New York' }, description: '' },
+        { countries: ['CZE'], when: '2013-10', who: 'Family', places: { CZE: 'Prague' }, description: '' },
+        { countries: ['ITA'], when: '2014-03', who: 'Family', places: { ITA: 'Rome' }, description: '' },
+        { countries: ['GBR'], when: '2014-07', who: 'Family', places: { GBR: 'Scotland' }, description: '' },
+        { countries: ['ITA'], when: '2014-10', who: 'Family', places: { ITA: 'Milan' }, description: '' },
+        { countries: ['PRT'], when: '2016', who: 'Javi', description: '' },
+        { countries: ['AUT'], when: '2017', who: 'Javi', places: { AUT: 'Vienna' }, description: '' },
+        { countries: ['NLD'], when: '2018', note: 'Erasmus', description: '' },
+        { countries: ['ITA'], when: '2018-08', places: { ITA: 'Milan, Florence' }, description: '' },
+        { countries: ['ITA'], when: ['2018-09', '2019-06'], note: 'Erasmus', places: { ITA: 'Milan' }, description: '' },
+        { countries: ['ITA'], when: '2018-10', who: 'Family', places: { ITA: 'Milan, Como' }, description: '' },
+        { countries: ['ITA'], when: '2019', who: 'Family', note: 'Carnival', places: { ITA: 'Venice' }, description: '' },
+        {
+            countries: ['FRA', 'MCO'], when: '2019-04', who: 'Family',
+            places: { FRA: 'Provence, Côte d\'Azur, Avignon' }, description: ''
+        },
+        { countries: ['TUR'], when: '2019-07', places: { TUR: 'Cappadocia, Pamukkale, Istanbul' }, description: '' },
+        { countries: ['PRT'], when: '2020-09', who: 'Brother and C', places: { PRT: 'Lisbon' }, description: '' },
+        {
+            countries: ['FRA'], when: '2022-08', who: 'Family',
+            places: { FRA: 'Toulouse, Albi, Grenoble, Lyon, Annecy, Mont Blanc' }, description: ''
+        },
+
         { countries: ['MAR'], when: '2023-03', who: 'Brother', description: '' },
         { countries: ['MAR'], when: '2025-12', who: 'Family', description: '' },
 

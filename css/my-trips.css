@@ -102,6 +102,7 @@ html[data-theme="dark"] {
 }
 .trip-list button:hover { text-decoration: underline; }
 .trip-list button span { color: var(--trip-muted); }
+.trip-list button .places { display: block; font-size: 0.82rem; }
 .trip-text { padding: 0 0 10px; }
 .trip-text p { margin: 0 0 6px; white-space: pre-line; }
 .trip-text .also { color: var(--trip-muted); }

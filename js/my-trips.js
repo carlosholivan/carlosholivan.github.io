@@ -24,6 +24,7 @@
     function span(trip) { return [].concat(trip.when); }
     function month(date) { return date.replace('-', '/'); }
     function when(trip) { return span(trip).map(month).join(' – '); }
+    function about(trip) { return [trip.note, trip.who].filter(Boolean).join(' · '); }
 
     codes.forEach(function (code) {
         countries[code].trips = data.trips
@@ -388,7 +389,7 @@
         tip.textContent = '';
         tip.appendChild(el('strong', '', countries[code].name));
         countries[code].trips.forEach(function (t) {
-            tip.appendChild(el('span', '', when(t) + ' · ' + t.who));
+            tip.appendChild(el('span', '', [when(t), about(t)].filter(Boolean).join(' · ')));
         });
         var left = Math.min(x + 14, W - tip.offsetWidth), top = Math.min(y + 14, H - tip.offsetHeight);
         tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + Math.max(0, top) + 'px)';
@@ -396,9 +397,10 @@
 
     function tripRow(code, trip, index) {
         var row = el('li'), id = 'trip-text-' + index;
-        var button = el('button', '', when(trip) + (trip.note ? ' · ' + trip.note : '') + ' ');
+        var button = el('button', '', when(trip) + ' ');
         button.type = 'button';
-        button.appendChild(el('span', '', '· ' + trip.who));
+        if (about(trip)) button.appendChild(el('span', '', '· ' + about(trip)));
+        if (trip.places && trip.places[code]) button.appendChild(el('span', 'places', trip.places[code]));
         button.setAttribute('aria-expanded', 'false');
         button.setAttribute('aria-controls', id);
 
@@ -430,6 +432,22 @@
         };
     }
 
+    // Small countries get closer, judging by the height and width of their largest outline.
+    function zoomFor(code) {
+        var size = 0;
+        shapes.forEach(function (shape) {
+            if (shape.code !== code) return;
+            shape.rings.forEach(function (ring) {
+                var lon = ring.flat.map(function (at) { return at[0]; });
+                var lat = ring.flat.map(function (at) { return at[1]; });
+                var top = Math.max.apply(null, lat), bottom = Math.min.apply(null, lat);
+                var wide = (Math.max.apply(null, lon) - Math.min.apply(null, lon)) * Math.cos((top + bottom) / 2 * RAD);
+                size = Math.max(size, wide, top - bottom);
+            });
+        });
+        return Math.max(1.6, Math.min(4, 30 / size));
+    }
+
     function close() {
         select(null);
         flyTo(view.lon, view.lat, MIN_ZOOM);
@@ -456,7 +474,7 @@
         panel.appendChild(list);
 
         var turn = ((c.at[0] - view.lon + 540) % 360 + 360) % 360 - 180;
-        flyTo(view.lon + turn, c.at[1], c.small ? 5 : 1.6);
+        flyTo(view.lon + turn, c.at[1], c.small ? 5 : zoomFor(code));
         placePanel();
         if (focus) {
             globe.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
@@ -552,7 +570,7 @@
         index.appendChild(item);
     });
     document.getElementById('tripCount').textContent =
-        codes.length + ' countries, ' + data.trips.length + ' trips';
+        codes.length + ' countries and territories, ' + data.trips.length + ' trips';
 
     // ---------- Loop ----------
 
