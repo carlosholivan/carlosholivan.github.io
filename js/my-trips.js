@@ -697,6 +697,7 @@
             var line = el('dd');
             trips.forEach(function (t, i) {
                 if (i) line.appendChild(document.createTextNode(', '));
+                if (t.note === 'Cruise') line.appendChild(document.createTextNode('Cruise: '));
                 t.countries.forEach(function (code, k) {
                     if (k) line.appendChild(document.createTextNode(' + '));
                     var button = el('button', '', data.countries[code].name);
