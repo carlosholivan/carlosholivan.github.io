@@ -128,18 +128,18 @@ window.MY_TRIPS = {
     ],
 
     lived: [
-        { country: 'ESP', when: ['1993', '2012-06'] },
+        { country: 'ESP', when: ['1993', '2012-06'], city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'GBR', when: '2012-07', city: 'Cambridge', at: [0.12, 52.2] },
-        { country: 'ESP', when: ['2012-08', '2018-08'] },
+        { country: 'ESP', when: ['2012-08', '2018-08'], city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'ITA', when: ['2018-09', '2019-06'], city: 'Milan', at: [9.19, 45.46] },
-        { country: 'ESP', when: ['2019-07', '2023-04'] },
+        { country: 'ESP', when: ['2019-07', '2023-04'], city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'JPN', when: ['2023-04', '2023-07'], city: 'Tokyo', at: [139.69, 35.69] },
-        { country: 'ESP', when: '2023-08' },
+        { country: 'ESP', when: '2023-08', city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'JPN', when: ['2023-09', '2023-12'], city: 'Tokyo', at: [139.69, 35.69] },
         { country: 'JPN', when: ['2024-01', '2024-08'], city: 'Nara', at: [135.83, 34.68] },
-        { country: 'ESP', when: ['2024-09', '2024-12'] },
+        { country: 'ESP', when: ['2024-09', '2024-12'], city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'GBR', when: ['2025-01', '2025-03'], city: 'London', at: [-0.13, 51.51] },
-        { country: 'ESP', when: ['2025-04', '2025-08'] },
+        { country: 'ESP', when: ['2025-04', '2025-08'], city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'JPN', when: ['2025-09', 'now'], city: 'Osaka', at: [135.5, 34.69] }
     ]
 };
