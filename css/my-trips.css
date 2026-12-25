@@ -153,6 +153,13 @@ html[data-theme="dark"] {
 .trip-text p { margin: 0 0 6px; white-space: pre-line; }
 .trip-text .also { color: var(--trip-muted); }
 
+.year-text { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0 0 28px; }
+.year-text dt { display: flex; align-items: center; gap: 8px; height: 1.5em; font-weight: 600; }
+.year-text dd { margin: 0; }
+.year-text dd span { color: var(--trip-muted); font-size: 0.85rem; }
+.year-text button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.year-text button:hover { text-decoration: underline; }
+
 .country-index {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));

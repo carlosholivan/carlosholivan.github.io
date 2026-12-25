@@ -679,6 +679,41 @@
         index.appendChild(item);
     }
 
+    // '2026 – Canada (Aug), Italy (Sep)…': the trips of each year by month, latest year first.
+    // Countries of one trip are joined with '+'. Trips without a month go first.
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var yearText = document.getElementById('yearText');
+
+    function monthName(date) { return MONTHS[date.slice(5) - 1] || ''; }
+
+    function writeYears() {
+        yearText.textContent = '';
+        allYears.slice().reverse().forEach(function (y) {
+            if (byYear && year && y !== year) return;
+            // In the year a long trip ends, it counts from January.
+            var from = function (t) { return span(t)[0] < y ? y : span(t)[0]; };
+            var trips = data.trips.filter(function (t) { return yearsOf([t]).indexOf(y) >= 0; })
+                .sort(function (a, b) { return from(a) < from(b) ? -1 : from(a) > from(b) ? 1 : 0; });
+            var line = el('dd');
+            trips.forEach(function (t, i) {
+                if (i) line.appendChild(document.createTextNode(', '));
+                t.countries.forEach(function (code, k) {
+                    if (k) line.appendChild(document.createTextNode(' + '));
+                    var button = el('button', '', data.countries[code].name);
+                    button.type = 'button';
+                    button.addEventListener('click', function () { select(code, true); });
+                    line.appendChild(button);
+                });
+                var ends = span(t)[0] < y, name = monthName(ends ? span(t)[1] : span(t)[0]);
+                if (name) line.appendChild(el('span', '', ' (' + (ends ? 'until ' : '') + name + ')'));
+            });
+            var title = el('dt', '', y);
+            if (byYear) title.insertBefore(swatch(yearColor(y)), title.firstChild);
+            yearText.appendChild(title);
+            yearText.appendChild(line);
+        });
+    }
+
     // Shows what mode, byYear and year ask for.
     function refresh() {
         if (selected) close();
@@ -730,6 +765,8 @@
               'Click one to see its trips, and a trip to read about it. Drag to turn the globe.';
 
         document.getElementById('colorChoice').hidden = mode === 'lived';
+        document.getElementById('yearByYear').hidden = mode === 'lived';
+        if (mode === 'visited') writeYears();
         yearList.hidden = mode === 'lived' || !byYear;
         press('.globe-modes button', mode);
         press('#themes button', theme);
