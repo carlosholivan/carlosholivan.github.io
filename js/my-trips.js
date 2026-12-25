@@ -1,9 +1,12 @@
-/* Draws the globe on my-trips.html from js/world-map-data.js and js/my-trips-data.js. */
+/* Draws the globe on my-trips.html from js/world-map-data.js and js/my-trips-data.js.
+   Two layers: a WebGL canvas with the earth, and on top a 2D canvas with the markers and the
+   outline of the active country. Without WebGL the 2D canvas draws a flat globe instead. */
 (function () {
     'use strict';
 
     var RAD = Math.PI / 180;
     var SPIN = 7;               // degrees per second
+    var VISITED = '#f6a21a';
     var MIN_ZOOM = 1, MAX_ZOOM = 8;
 
     var data = window.MY_TRIPS, countries = data.countries, codes = Object.keys(countries);
@@ -87,7 +90,7 @@
 
     // ---------- View ----------
 
-    var view = { lon: 95, lat: 22, zoom: 1 };
+    var view = { lon: 95, lat: 25, zoom: 1 };
     var W = 0, H = 0, R = 0, m = null;
     var selected = null, hovered = null, flight = null, drag = null;
     var spinning = !calm.matches, inside = false, dirty = true, last = 0;
@@ -162,32 +165,32 @@
     }
 
     function draw() {
-        var css = getComputedStyle(document.documentElement);
-        var color = function (name) { return css.getPropertyValue(name).trim(); };
         var dpr = Math.min(window.devicePixelRatio || 1, 2);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         ctx.clearRect(0, 0, W, H);
         ctx.lineJoin = 'round';
+        var textured = earth && earth.draw(dpr);
 
-        ctx.beginPath();
-        ctx.arc(W / 2, H / 2, R, 0, 2 * Math.PI);
-        ctx.fillStyle = color('--globe-sea');
-        ctx.fill();
-        ctx.strokeStyle = color('--globe-edge');
-        ctx.lineWidth = 1;
-        ctx.stroke();
-
+        if (!textured) {
+            ctx.beginPath();
+            ctx.arc(W / 2, H / 2, R, 0, 2 * Math.PI);
+            ctx.fillStyle = '#1459a6';
+            ctx.fill();
+        }
         shapes.forEach(function (shape) {
-            var country = countries[shape.code];
-            var active = country && (shape.code === hovered || shape.code === selected);
+            var visited = shape.code in countries;
+            var active = visited && (shape.code === hovered || shape.code === selected);
+            if (textured && !active) return;
             ctx.beginPath();
             shape.rings.forEach(addRing);
-            ctx.fillStyle = country ? country.color : color('--globe-land');
-            ctx.fill('evenodd');
+            if (!textured) {
+                ctx.fillStyle = visited ? VISITED : '#a9a27c';
+                ctx.fill('evenodd');
+            }
             ctx.beginPath();
             shape.rings.forEach(strokeRing);
-            ctx.strokeStyle = active ? color('--text-color') : color('--globe-line');
-            ctx.lineWidth = active ? 1.6 : 0.6;
+            ctx.strokeStyle = active ? '#ffffff' : 'rgba(60, 50, 30, 0.5)';
+            ctx.lineWidth = active ? 1.8 : 0.5;
             ctx.stroke();
         });
 
@@ -195,76 +198,155 @@
             if (!countries[code].small) return;
             var p = toScreen(countries[code].at);
             if (p.z < 0.05) return;
+            var active = code === hovered || code === selected;
             ctx.beginPath();
-            ctx.arc(p.x, p.y, 4.5, 0, 2 * Math.PI);
-            ctx.fillStyle = countries[code].color;
+            ctx.arc(p.x, p.y, active ? 6 : 4, 0, 2 * Math.PI);
+            ctx.fillStyle = VISITED;
             ctx.fill();
-            ctx.lineWidth = 1.5;
-            ctx.strokeStyle = code === hovered || code === selected ? color('--text-color') : color('--trip-panel');
+            ctx.lineWidth = active ? 2 : 1.2;
+            ctx.strokeStyle = '#ffffff';
             ctx.stroke();
         });
-
-        drawLabels(color('--text-color'), color('--trip-panel'));
     }
 
-    // Places each label at the first free spot around its country, with a line when it is
-    // pushed away. Labels with no free spot stay hidden until the globe turns or zooms.
-    var SPOTS = [[0, 0], [1, 0], [-1, 0], [1, -1], [1, 1], [-1, -1], [-1, 1]];
+    // ---------- Earth (WebGL) ----------
 
-    function drawLabels(ink, halo) {
-        var taken = [];
-        var order = codes.map(function (code) { return { code: code, p: toScreen(countries[code].at) }; })
-            .filter(function (o) { return o.p.z > 0.25; })
-            .sort(function (a, b) {
-                var first = function (o) { return o.code === selected ? 2 : o.code === hovered ? 1 : 0; };
-                return first(b) - first(a) || !!countries[a.code].small - !!countries[b.code].small || b.p.z - a.p.z;
+    var VERTEX = '#version 300 es\nin vec2 corner; void main() { gl_Position = vec4(corner, 0.0, 1.0); }';
+
+    // Each pixel is traced back to its longitude and latitude, coloured from the textures
+    // and lit from the upper left. The slopes in the relief texture tilt the surface.
+    var FRAGMENT = [
+        '#version 300 es',
+        'precision highp float;',
+        'uniform vec2 centre;',
+        'uniform float radius;',
+        'uniform vec4 turn;',   // sin and cos of the longitude, sin and cos of the latitude
+        'uniform sampler2D colorMap, reliefMap, tripMap;',
+        'out vec4 result;',
+        'const float PI = 3.14159265;',
+        'const vec3 LIGHT = vec3(-0.42, 0.48, 0.77);',
+        'void main() {',
+        '    vec2 p = (gl_FragCoord.xy - centre) / radius;',
+        '    float r = length(p), edge = clamp((1.0 - r) * radius, 0.0, 1.0);',
+        '    if (edge <= 0.0) { result = vec4(0.0); return; }',
+        '    vec3 up = vec3(p, sqrt(max(0.0, 1.0 - r * r)));',
+        '    float c = turn.w * up.z - turn.z * up.y;',
+        '    float lon = atan(turn.x * c + turn.y * up.x, turn.y * c - turn.x * up.x);',
+        '    float lat = asin(clamp(turn.w * up.y + turn.z * up.z, -1.0, 1.0));',
+        '    vec2 at = vec2(lon / (2.0 * PI) + 0.5, 0.5 - lat / PI);',
+        '    float lod = log2(4096.0 / (2.0 * PI * radius) / max(up.z, 0.12));',
+        '    vec3 color = textureLod(colorMap, at, lod).rgb;',
+        '    vec2 slope = textureLod(reliefMap, at, lod - 1.0).rg * 2.0 - 1.0;',
+        '    vec2 trip = textureLod(tripMap, at, lod).rg;',
+        '    float water = smoothstep(0.12, 0.3, color.b - color.r);',
+        '    float visited = smoothstep(0.35, 0.65, trip.r) * (1.0 - water);',
+        '    color = mix(color, color * 0.62, trip.g * 0.6 * (1.0 - water));',
+        '    color = mix(color, vec3(0.965, 0.61, 0.07) * mix(1.0, 0.5, trip.g), visited);',
+        '    vec3 east = normalize(cross(vec3(0.0, turn.w, turn.z), up) + vec3(1e-6, 0.0, 0.0));',
+        '    vec3 north = cross(up, east);',
+        '    vec3 normal = normalize(up - (slope.x * east + slope.y * north) * 1.5 * (1.0 - water));',
+        '    vec3 light = normalize(LIGHT);',
+        '    float base = 0.62 + 0.48 * max(dot(up, light), 0.0);',
+        '    float relief = (dot(normal, light) - dot(up, light)) * 1.15;',
+        '    color *= max(base + relief, 0.12);',
+        '    float shine = pow(max(dot(up, normalize(light + vec3(0.0, 0.0, 1.0))), 0.0), 14.0);',
+        '    color += vec3(0.62, 0.62, 0.72) * shine * mix(0.06, 0.45, water);',
+        '    result = vec4(min(color, 1.0) * edge, edge);',
+        '}'
+    ].join('\n');
+
+    // Red: visited countries. Green: borders. Visited countries are drawn a little too wide,
+    // and the others go on top, so that the colour reaches the coast of the earth texture.
+    function tripMap() {
+        var map = document.createElement('canvas'), g = map.getContext('2d');
+        map.width = 4096;
+        map.height = 2048;
+        g.fillStyle = '#000';
+        g.fillRect(0, 0, 4096, 2048);
+        g.lineJoin = 'round';
+        function trace(shape) {
+            g.beginPath();
+            shape.rings.forEach(function (ring) {
+                ring.flat.forEach(function (at, i) {
+                    g[i ? 'lineTo' : 'moveTo']((at[0] + 180) / 360 * 4096, (90 - at[1]) / 180 * 2048);
+                });
+                g.closePath();
             });
-        codes.forEach(function (code) {
-            var p = toScreen(countries[code].at);
-            if (countries[code].small && p.z > 0) taken.push([p.x - 6, p.y - 6, p.x + 6, p.y + 6]);
+        }
+        var visited = shapes.filter(function (s) { return s.code in countries; });
+        var rest = shapes.filter(function (s) { return !(s.code in countries); });
+        g.fillStyle = g.strokeStyle = '#f00';
+        g.lineWidth = 9;
+        visited.forEach(function (shape) { trace(shape); g.fill('evenodd'); g.stroke(); });
+        g.fillStyle = '#000';
+        rest.forEach(function (shape) { trace(shape); g.fill('evenodd'); });
+        g.globalCompositeOperation = 'lighter';
+        g.strokeStyle = '#0f0';
+        g.lineWidth = 1.2;
+        shapes.forEach(function (shape) { trace(shape); g.stroke(); });
+        return map;
+    }
+
+    function makeEarth(surface) {
+        var gl = surface.getContext('webgl2', { premultipliedAlpha: true });
+        if (!gl) return null;
+        var program = gl.createProgram(), lost = false, waiting = 2;
+        [[gl.VERTEX_SHADER, VERTEX], [gl.FRAGMENT_SHADER, FRAGMENT]].forEach(function (part) {
+            var shader = gl.createShader(part[0]);
+            gl.shaderSource(shader, part[1]);
+            gl.compileShader(shader);
+            gl.attachShader(program, shader);
         });
-        ctx.textBaseline = 'middle';
-        ctx.textAlign = 'center';
-        order.forEach(function (o) {
-            var c = countries[o.code], text = dates(o.code), p = o.p;
-            ctx.font = '600 12px "Helvetica Neue", Helvetica, Arial, sans-serif';
-            var w = ctx.measureText(c.name).width;
-            ctx.font = '11px "Helvetica Neue", Helvetica, Arial, sans-serif';
-            w = Math.max(w, ctx.measureText(text).width) + 6;
-            var spot = null;
-            for (var reach = 14; reach <= 55 && !spot; reach += 19) {
-                for (var i = reach === 14 && !c.small ? 0 : 1; i < SPOTS.length; i++) {
-                    var x = p.x + SPOTS[i][0] * (reach + w / 2), y = p.y + SPOTS[i][1] * (reach + 8);
-                    var box = [x - w / 2, y - 15, x + w / 2, y + 15];
-                    if (box[0] < 0 || box[2] > W || box[1] < 0 || box[3] > H) continue;
-                    if (taken.some(function (t) {
-                        return box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1];
-                    })) continue;
-                    spot = { x: x, y: y, box: box, line: i > 0 };
-                    break;
-                }
+        gl.bindAttribLocation(program, 0, 'corner');
+        gl.linkProgram(program);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+            console.warn('Globe shader failed', gl.getProgramInfoLog(program));
+            return null;
+        }
+        gl.useProgram(program);
+        gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+        gl.enableVertexAttribArray(0);
+        gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+        var uniform = function (name) { return gl.getUniformLocation(program, name); };
+        var centre = uniform('centre'), radius = uniform('radius'), turn = uniform('turn');
+
+        function texture(unit, name, image) {
+            gl.activeTexture(gl.TEXTURE0 + unit);
+            gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
+            gl.generateMipmap(gl.TEXTURE_2D);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+            gl.uniform1i(uniform(name), unit);
+        }
+        function load(unit, name, src) {
+            var image = new Image();
+            image.onload = function () {
+                if (lost) return;
+                try { texture(unit, name, image); } catch (error) { return; }
+                waiting--;
+                dirty = true;
+            };
+            image.src = src;
+        }
+        load(0, 'colorMap', 'images/earth-color.jpg');
+        load(1, 'reliefMap', 'images/earth-relief.jpg');
+        texture(2, 'tripMap', tripMap());
+        surface.addEventListener('webglcontextlost', function () { lost = true; dirty = true; });
+
+        return {
+            // Returns false while the textures load, so that the flat globe is drawn instead.
+            draw: function (dpr) {
+                if (lost || waiting) return false;
+                gl.viewport(0, 0, surface.width, surface.height);
+                gl.uniform2f(centre, surface.width / 2, surface.height / 2);
+                gl.uniform1f(radius, R * dpr);
+                gl.uniform4f(turn, m.sl, m.cl, m.sp, m.cp);
+                gl.drawArrays(gl.TRIANGLES, 0, 3);
+                return true;
             }
-            if (!spot) return;
-            taken.push(spot.box);
-            if (spot.line) {
-                ctx.beginPath();
-                ctx.moveTo(p.x, p.y);
-                ctx.lineTo(Math.max(spot.box[0], Math.min(spot.box[2], p.x)),
-                    Math.max(spot.box[1], Math.min(spot.box[3], p.y)));
-                ctx.strokeStyle = ink;
-                ctx.lineWidth = 0.8;
-                ctx.stroke();
-            }
-            ctx.strokeStyle = halo;
-            ctx.fillStyle = ink;
-            ctx.lineWidth = 3;
-            ctx.font = '600 12px "Helvetica Neue", Helvetica, Arial, sans-serif';
-            ctx.strokeText(c.name, spot.x, spot.y - 7);
-            ctx.fillText(c.name, spot.x, spot.y - 7);
-            ctx.font = '11px "Helvetica Neue", Helvetica, Arial, sans-serif';
-            ctx.strokeText(text, spot.x, spot.y + 7);
-            ctx.fillText(text, spot.x, spot.y + 7);
-        });
+        };
     }
 
     // ---------- Picking ----------
@@ -461,10 +543,8 @@
     codes.slice().sort(function (a, b) {
         return countries[a].name.localeCompare(countries[b].name);
     }).forEach(function (code) {
-        var item = el('li'), button = el('button'), dot = el('span', 'dot');
+        var item = el('li'), button = el('button');
         button.type = 'button';
-        dot.style.background = countries[code].color;
-        button.appendChild(dot);
         button.appendChild(el('span', 'name', countries[code].name));
         button.appendChild(el('span', 'dates', dates(code)));
         button.addEventListener('click', function () { select(code, true); });
@@ -480,8 +560,10 @@
         var dpr = Math.min(window.devicePixelRatio || 1, 2);
         W = canvas.clientWidth;
         H = canvas.clientHeight;
-        canvas.width = Math.round(W * dpr);
-        canvas.height = Math.round(H * dpr);
+        [canvas, surface].forEach(function (layer) {
+            layer.width = Math.round(W * dpr);
+            layer.height = Math.round(H * dpr);
+        });
         dirty = true;
     }
 
@@ -508,9 +590,9 @@
         requestAnimationFrame(frame);
     }
 
+    var surface = document.getElementById('earthCanvas');
+    var earth = makeEarth(surface);
     new ResizeObserver(resize).observe(canvas);
-    new MutationObserver(function () { dirty = true; })
-        .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     resize();
     setView();
     showSpin();

@@ -49,10 +49,11 @@
 
 <section>
     <h2>My trips</h2>
-    <p><span id="tripCount"></span>. Click a country to see its trips, and a trip to read about it. Drag to turn the globe.</p>
+    <p><span id="tripCount"></span>. The places I have visited are in orange. Click one to see its trips, and a trip to read about it. Drag to turn the globe.</p>
 
     <div class="globe" id="globe">
-        <canvas id="globeCanvas" role="img" aria-label="Globe with the countries I have visited in colour. The list below has the same countries."></canvas>
+        <canvas id="earthCanvas" aria-hidden="true"></canvas>
+        <canvas id="globeCanvas" role="img" aria-label="Globe with the countries I have visited in orange. The list below has the same countries."></canvas>
         <div class="globe-controls">
             <button type="button" id="spinBtn">Pause</button>
             <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
@@ -64,6 +65,7 @@
 
     <h3>Countries</h3>
     <ul class="country-index" id="countryIndex"></ul>
+    <p>Earth images: NASA. Borders: Natural Earth.</p>
     <p><a href="others.html">Back to Others</a></p>
 </section>
 

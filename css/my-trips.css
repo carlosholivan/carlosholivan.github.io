@@ -1,18 +1,10 @@
 /* My trips (my-trips.html) */
 :root {
-    --globe-sea: #eaf2f8;
-    --globe-land: #cbd2d8;
-    --globe-line: #ffffff;
-    --globe-edge: #c3d3df;
     --trip-panel: #ffffff;
     --trip-border: #dddddd;
     --trip-muted: #666666;
 }
 html[data-theme="dark"] {
-    --globe-sea: #26313b;
-    --globe-land: #4b5660;
-    --globe-line: #26313b;
-    --globe-edge: #44525e;
     --trip-panel: #2a2a2a;
     --trip-border: #4a4a4a;
     --trip-muted: #aaaaaa;
@@ -23,6 +15,14 @@ html[data-theme="dark"] {
     display: block;
     width: 100%;
     height: 560px;
+}
+#earthCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#globeCanvas {
+    position: relative;
     cursor: grab;
     touch-action: pan-y;
 }
@@ -128,7 +128,6 @@ html[data-theme="dark"] {
     cursor: pointer;
 }
 .country-index button:hover .name { text-decoration: underline; }
-.country-index .dot { flex: none; width: 10px; height: 10px; border-radius: 50%; }
 .country-index .dates { color: var(--trip-muted); font-size: 0.85rem; }
 
 @media (max-width: 600px) {
