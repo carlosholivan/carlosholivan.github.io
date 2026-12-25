@@ -122,6 +122,7 @@ window.MY_TRIPS = {
         { countries: ['BEL'], when: '2025', who: 'Parents', description: '' },
         { countries: ['MEX'], when: '2024-12', who: 'Family', description: '' },
         { countries: ['CAN'], when: '2026-08', who: 'Family', description: '' },
+        { countries: ['ITA'], when: '2026-09', who: 'Parents', note: 'IWAENC', places: { ITA: 'Cremona' }, description: '' },
         { countries: ['SGP', 'MYS'], when: '2026-11', who: 'Solo', description: '' },
         { countries: ['VNM', 'KHM'], when: ['2026-12', '2027-01'], who: 'Family', description: '' }
     ],
