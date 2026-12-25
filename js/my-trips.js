@@ -706,8 +706,15 @@
                 indexRow(s.city ? s.city + ', ' + name : name, when(s), function () { select(s.country, true, s.at); });
             });
         } else {
+            // By first visit, or by first visit of the chosen year. The home country goes first.
+            var first = function (code) {
+                var starts = countries[code].trips
+                    .filter(function (t) { return !(byYear && year) || yearsOf([t]).indexOf(year) >= 0; })
+                    .map(function (t) { return span(t)[0]; });
+                return starts[0] || '';
+            };
             codes.slice().sort(function (a, b) {
-                return countries[a].name.localeCompare(countries[b].name);
+                return first(a) < first(b) ? -1 : first(a) > first(b) ? 1 : 0;
             }).forEach(function (code) {
                 indexRow(countries[code].name, dates(code), function () { select(code, true); },
                     byYear ? colorOf(code) : null);
