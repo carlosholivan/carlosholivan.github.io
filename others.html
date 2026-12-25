@@ -6,6 +6,83 @@
     <title>Others | C. Hernandez-Olivan</title>
     <link rel="shortcut icon" href="favicon.ico">
     <link rel="stylesheet" href="css/site.css">
+    <style>
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+        .projects-grid section {
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+        }
+        .projects-grid h2 {
+            margin: 0 0 16px;
+        }
+        .project-card {
+            flex: 1;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        .project-card-body {
+            padding: 20px;
+        }
+        .project-card h3 {
+            margin: 0 0 8px 0;
+            font-size: 1.15rem;
+        }
+        .project-card p {
+            margin: 0 0 14px 0;
+            font-size: 0.92rem;
+            color: #666;
+            line-height: 1.5;
+        }
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 14px;
+        }
+        .project-tag {
+            background: #f0f4ff;
+            color: #0071bc;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.78rem;
+            font-weight: 500;
+        }
+        .project-links {
+            display: flex;
+            gap: 12px;
+        }
+        .project-links a {
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+        .project-emoji {
+            font-size: 2.5rem;
+            padding: 24px 20px 0;
+        }
+        [data-theme="dark"] .project-card {
+            border-color: #333;
+        }
+        [data-theme="dark"] .project-card p {
+            color: #aaa;
+        }
+        [data-theme="dark"] .project-tag {
+            background: #1a2744;
+            color: #6dacf0;
+        }
+    </style>
+
 <script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
 </head>
 <body>
@@ -31,11 +108,9 @@
         <li><a href="publications.html">Publications</a></li>
         <li><a href="talks.html">Talks</a></li>
         <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="projects.html">Projects</a></li>
             <li><a href="community-service.html">Community Service</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="others.html">Others</a></li>
-        <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
     </ul>
 </nav>
@@ -47,35 +122,74 @@
     </div>
 </header>
 
-<section>
-    <h2>My Apps</h2>
-    <p><a href="https://mochigoapp.com">Mochigo</a>: an app to learn Japanese, Chinese, Korean, English, Spanish, French, German, and Arabic.</p>
-</section>
-
-<section>
-    <h2>My Projects</h2>
-    <p><a href="https://github.com/carlosholivan/musicaiz">musicaiz</a>: a Python library for symbolic music generation, analysis, and visualization.</p>
-</section>
-
-<section>
-    <h2>My Trips</h2>
-    <p><a href="my-trips.html">Globe and list</a> of the countries I have visited and lived in.</p>
-</section>
-
-<section>
-    <h2>My Concerts</h2>
-    <p>Coming soon.</p>
-</section>
-
-<section>
-    <h2>Languages</h2>
-
-    <h3>Japanese <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f5.svg" alt="Japan" width="22" style="vertical-align:middle; margin-left:4px;"></h3>
-    <p>
-        Notes and vocabulary flashcards: <a href="https://www.notion.so/534f32cde7dd44f3b57399a2d3af35ee?v=2d211ea9b2e04fd4aa8be5eb3150e4a8">Notion notes</a>
-    </p>
-    <p>See also: <a href="japanese.html">Japanese resources</a></p>
-</section>
+<div class="projects-grid">
+    <section>
+        <h2>My Apps</h2>
+        <div class="project-card">
+            <div class="project-emoji"><img src="images/mochigo.png" alt="" width="48" height="48" style="display:block;"></div>
+            <div class="project-card-body">
+                <h3>Mochigo</h3>
+                <p>An app to learn languages: Japanese, Chinese, Korean, English, Spanish, French, German, and Arabic. Features lessons by level, spaced repetition, and level exams with writing, dictation, listening, and reading.</p>
+                <div class="project-tags">
+                    <span class="project-tag">JavaScript</span>
+                    <span class="project-tag">Firebase</span>
+                    <span class="project-tag">SRS</span>
+                    <span class="project-tag">8 languages</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://mochigoapp.com">mochigoapp.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <div class="project-emoji">🎵</div>
+            <div class="project-card-body">
+                <h3>musicaiz</h3>
+                <p>A Python library for symbolic music generation, analysis, and visualization. Published in SoftwareX (2023).</p>
+                <div class="project-tags">
+                    <span class="project-tag">Python</span>
+                    <span class="project-tag">Music AI</span>
+                    <span class="project-tag">Open Source</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/carlosholivan/musicaiz">GitHub</a>
+                    <a href="https://www.sciencedirect.com/science/article/pii/S2352711023000614">Paper</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h2>My Trips</h2>
+        <div class="project-card">
+            <div class="project-emoji">🌍</div>
+            <div class="project-card-body">
+                <h3>Where I have been</h3>
+                <p>A 3D globe with the countries I have visited and lived in, year by year.</p>
+                <div class="project-tags">
+                    <span class="project-tag">Visited</span>
+                    <span class="project-tag">Lived in</span>
+                    <span class="project-tag">By year</span>
+                </div>
+                <div class="project-links">
+                    <a href="my-trips.html">Open the globe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h2>My Concerts</h2>
+        <div class="project-card">
+            <div class="project-emoji">🎫</div>
+            <div class="project-card-body">
+                <h3>Concerts</h3>
+                <p>Coming soon.</p>
+            </div>
+        </div>
+    </section>
+</div>
 
 <footer>
     <p>&copy; 2025 C. Hernandez-Olivan. Last updated: December 2026.</p>
