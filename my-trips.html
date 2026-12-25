@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My trips | C. Hernandez-Olivan</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/my-trips.css">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+<body>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3CDKKZRCVT');
+</script>
+
+<div class="nav-toggle" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+</div>
+
+<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+
+<nav class="nav-menu" id="navMenu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="curriculum.html">CV</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="projects.html">Projects</a></li>
+            <li><a href="community-service.html">Community Service</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">
+        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
+        <p>Postdoctoral Fellow · NTT Kyoto</p>
+    </div>
+</header>
+
+<section>
+    <h2>My trips</h2>
+    <p><span id="tripCount"></span>. Click a country to see its trips, and a trip to read about it. Drag to turn the globe.</p>
+
+    <div class="globe" id="globe">
+        <canvas id="globeCanvas" role="img" aria-label="Globe with the countries I have visited in colour. The list below has the same countries."></canvas>
+        <div class="globe-controls">
+            <button type="button" id="spinBtn">Pause</button>
+            <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+            <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+        </div>
+        <div class="trip-tip" id="tripTip" hidden></div>
+        <div class="trip-panel" id="tripPanel" role="region" aria-label="Trips" hidden></div>
+    </div>
+
+    <h3>Countries</h3>
+    <ul class="country-index" id="countryIndex"></ul>
+    <p><a href="others.html">Back to Others</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: December 2026.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+    }
+    function toggleDark() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+        localStorage.setItem('theme', isDark ? 'light' : 'dark');
+    }
+</script>
+<script src="js/world-map-data.js"></script>
+<script src="js/my-trips-data.js"></script>
+<script src="js/my-trips.js"></script>
+
+</body>
+</html>

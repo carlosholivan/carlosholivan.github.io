@@ -1,0 +1,518 @@
+/* Draws the globe on my-trips.html from js/world-map-data.js and js/my-trips-data.js. */
+(function () {
+    'use strict';
+
+    var RAD = Math.PI / 180;
+    var SPIN = 7;               // degrees per second
+    var MIN_ZOOM = 1, MAX_ZOOM = 8;
+
+    var data = window.MY_TRIPS, countries = data.countries, codes = Object.keys(countries);
+    var globe = document.getElementById('globe');
+    var canvas = document.getElementById('globeCanvas');
+    var ctx = canvas.getContext('2d');
+    var tip = document.getElementById('tripTip');
+    var panel = document.getElementById('tripPanel');
+    var spinBtn = document.getElementById('spinBtn');
+    var narrow = window.matchMedia('(max-width: 600px)');
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    // ---------- Trips ----------
+
+    function span(trip) { return [].concat(trip.when); }
+    function month(date) { return date.replace('-', '/'); }
+    function when(trip) { return span(trip).map(month).join(' – '); }
+
+    codes.forEach(function (code) {
+        countries[code].trips = data.trips
+            .filter(function (t) { return t.countries.indexOf(code) >= 0; })
+            .sort(function (a, b) { return span(a)[0] < span(b)[0] ? -1 : 1; });
+    });
+
+    // One trip: its month. Several: the years.
+    function dates(code) {
+        var trips = countries[code].trips;
+        if (trips.length === 1) return when(trips[0]);
+        var years = [];
+        trips.forEach(function (t) {
+            span(t).forEach(function (d) {
+                if (years.indexOf(d.slice(0, 4)) < 0) years.push(d.slice(0, 4));
+            });
+        });
+        return years.join(', ');
+    }
+
+    function el(tag, className, text) {
+        var node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+    }
+
+    // ---------- Outlines ----------
+
+    function unit(lon, lat) {
+        var c = Math.cos(lat * RAD);
+        return [c * Math.cos(lon * RAD), c * Math.sin(lon * RAD), Math.sin(lat * RAD)];
+    }
+
+    // The map data is cut along the 180° meridian and at the south pole; those edges are not borders.
+    function isCut(a, b) {
+        return (Math.abs(a[0]) > 179.9 && Math.abs(b[0]) > 179.9) || (a[1] < -89 && b[1] < -89);
+    }
+
+    function decode(steps) {
+        var scale = window.WORLD_MAP.scale, x = 0, y = 0, flat = [], i;
+        for (i = 0; i < steps.length; i += 2) {
+            x += steps[i]; y += steps[i + 1];
+            flat.push([x / scale, y / scale]);
+        }
+        var xyz = [], cut = [];
+        flat.forEach(function (a, k) {
+            var b = flat[(k + 1) % flat.length];
+            var n = Math.max(1, Math.ceil(Math.max(Math.abs(b[0] - a[0]), Math.abs(b[1] - a[1])) / 3));
+            for (var s = 0; s < n; s++) {
+                var p = unit(a[0] + (b[0] - a[0]) * s / n, a[1] + (b[1] - a[1]) * s / n);
+                xyz.push(p[0], p[1], p[2]);
+                cut.push(isCut(a, b));
+            }
+        });
+        return { flat: flat, xyz: new Float32Array(xyz), cut: cut };
+    }
+
+    var shapes = Object.keys(window.WORLD_MAP.countries).map(function (code) {
+        return { code: code, rings: window.WORLD_MAP.countries[code].map(decode) };
+    });
+    // Visited countries go last so that their outlines stay on top.
+    shapes.sort(function (a, b) { return (a.code in countries) - (b.code in countries); });
+
+    // ---------- View ----------
+
+    var view = { lon: 95, lat: 22, zoom: 1 };
+    var W = 0, H = 0, R = 0, m = null;
+    var selected = null, hovered = null, flight = null, drag = null;
+    var spinning = !calm.matches, inside = false, dirty = true, last = 0;
+
+    function setView() {
+        view.lat = Math.max(-80, Math.min(80, view.lat));
+        view.lon = ((view.lon + 540) % 360 + 360) % 360 - 180;
+        R = Math.min(W, H) * 0.47 * view.zoom;
+        m = {
+            sl: Math.sin(view.lon * RAD), cl: Math.cos(view.lon * RAD),
+            sp: Math.sin(view.lat * RAD), cp: Math.cos(view.lat * RAD)
+        };
+    }
+
+    // Returns [x, y, z] with z > 0 on the visible side.
+    function rotate(X, Y, Z) {
+        var c = m.cl * X + m.sl * Y;
+        return [m.cl * Y - m.sl * X, m.cp * Z - m.sp * c, m.sp * Z + m.cp * c];
+    }
+
+    function toScreen(at) {
+        var u = unit(at[0], at[1]), p = rotate(u[0], u[1], u[2]);
+        return { x: W / 2 + R * p[0], y: H / 2 - R * p[1], z: p[2] };
+    }
+
+    function toLonLat(px, py) {
+        var x = (px - W / 2) / R, y = (H / 2 - py) / R, r2 = x * x + y * y;
+        if (r2 >= 1) return null;
+        var z = Math.sqrt(1 - r2), c = m.cp * z - m.sp * y;
+        return [
+            Math.atan2(m.sl * c + m.cl * x, m.cl * c - m.sl * x) / RAD,
+            Math.asin(m.cp * y + m.sp * z) / RAD
+        ];
+    }
+
+    // ---------- Drawing ----------
+
+    // Adds a ring to the fill path. Points on the far side slide to the globe's edge,
+    // and the path follows the edge between them.
+    function addRing(ring) {
+        var xyz = ring.xyz, n = xyz.length / 3, pts = new Array(n), front = false, i, p, d;
+        for (i = 0; i < n; i++) {
+            p = rotate(xyz[3 * i], xyz[3 * i + 1], xyz[3 * i + 2]);
+            if (p[2] >= 0) front = true;
+            else { d = Math.hypot(p[0], p[1]) || 1; p[0] /= d; p[1] /= d; }
+            pts[i] = p;
+        }
+        ring.pts = front ? pts : null;
+        if (!front) return;
+        ctx.moveTo(W / 2 + R * pts[0][0], H / 2 - R * pts[0][1]);
+        for (i = 1; i <= n; i++) {
+            p = pts[i % n];
+            var q = pts[i - 1];
+            if (p[2] < 0 && q[2] < 0) {
+                var a = Math.atan2(-q[1], q[0]), b = Math.atan2(-p[1], p[0]);
+                var turn = Math.atan2(Math.sin(b - a), Math.cos(b - a));
+                if (Math.abs(turn) > 0.05) { ctx.arc(W / 2, H / 2, R, a, a + turn, turn < 0); continue; }
+            }
+            ctx.lineTo(W / 2 + R * p[0], H / 2 - R * p[1]);
+        }
+    }
+
+    function strokeRing(ring) {
+        var pts = ring.pts, n = pts ? pts.length : 0, down = false;
+        for (var i = 0; i < n; i++) {
+            var p = pts[i], q = pts[(i + 1) % n];
+            if (p[2] < 0 || q[2] < 0 || ring.cut[i]) { down = false; continue; }
+            if (!down) ctx.moveTo(W / 2 + R * p[0], H / 2 - R * p[1]);
+            ctx.lineTo(W / 2 + R * q[0], H / 2 - R * q[1]);
+            down = true;
+        }
+    }
+
+    function draw() {
+        var css = getComputedStyle(document.documentElement);
+        var color = function (name) { return css.getPropertyValue(name).trim(); };
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        ctx.lineJoin = 'round';
+
+        ctx.beginPath();
+        ctx.arc(W / 2, H / 2, R, 0, 2 * Math.PI);
+        ctx.fillStyle = color('--globe-sea');
+        ctx.fill();
+        ctx.strokeStyle = color('--globe-edge');
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        shapes.forEach(function (shape) {
+            var country = countries[shape.code];
+            var active = country && (shape.code === hovered || shape.code === selected);
+            ctx.beginPath();
+            shape.rings.forEach(addRing);
+            ctx.fillStyle = country ? country.color : color('--globe-land');
+            ctx.fill('evenodd');
+            ctx.beginPath();
+            shape.rings.forEach(strokeRing);
+            ctx.strokeStyle = active ? color('--text-color') : color('--globe-line');
+            ctx.lineWidth = active ? 1.6 : 0.6;
+            ctx.stroke();
+        });
+
+        codes.forEach(function (code) {
+            if (!countries[code].small) return;
+            var p = toScreen(countries[code].at);
+            if (p.z < 0.05) return;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, 4.5, 0, 2 * Math.PI);
+            ctx.fillStyle = countries[code].color;
+            ctx.fill();
+            ctx.lineWidth = 1.5;
+            ctx.strokeStyle = code === hovered || code === selected ? color('--text-color') : color('--trip-panel');
+            ctx.stroke();
+        });
+
+        drawLabels(color('--text-color'), color('--trip-panel'));
+    }
+
+    // Places each label at the first free spot around its country, with a line when it is
+    // pushed away. Labels with no free spot stay hidden until the globe turns or zooms.
+    var SPOTS = [[0, 0], [1, 0], [-1, 0], [1, -1], [1, 1], [-1, -1], [-1, 1]];
+
+    function drawLabels(ink, halo) {
+        var taken = [];
+        var order = codes.map(function (code) { return { code: code, p: toScreen(countries[code].at) }; })
+            .filter(function (o) { return o.p.z > 0.25; })
+            .sort(function (a, b) {
+                var first = function (o) { return o.code === selected ? 2 : o.code === hovered ? 1 : 0; };
+                return first(b) - first(a) || !!countries[a.code].small - !!countries[b.code].small || b.p.z - a.p.z;
+            });
+        codes.forEach(function (code) {
+            var p = toScreen(countries[code].at);
+            if (countries[code].small && p.z > 0) taken.push([p.x - 6, p.y - 6, p.x + 6, p.y + 6]);
+        });
+        ctx.textBaseline = 'middle';
+        ctx.textAlign = 'center';
+        order.forEach(function (o) {
+            var c = countries[o.code], text = dates(o.code), p = o.p;
+            ctx.font = '600 12px "Helvetica Neue", Helvetica, Arial, sans-serif';
+            var w = ctx.measureText(c.name).width;
+            ctx.font = '11px "Helvetica Neue", Helvetica, Arial, sans-serif';
+            w = Math.max(w, ctx.measureText(text).width) + 6;
+            var spot = null;
+            for (var reach = 14; reach <= 55 && !spot; reach += 19) {
+                for (var i = reach === 14 && !c.small ? 0 : 1; i < SPOTS.length; i++) {
+                    var x = p.x + SPOTS[i][0] * (reach + w / 2), y = p.y + SPOTS[i][1] * (reach + 8);
+                    var box = [x - w / 2, y - 15, x + w / 2, y + 15];
+                    if (box[0] < 0 || box[2] > W || box[1] < 0 || box[3] > H) continue;
+                    if (taken.some(function (t) {
+                        return box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1];
+                    })) continue;
+                    spot = { x: x, y: y, box: box, line: i > 0 };
+                    break;
+                }
+            }
+            if (!spot) return;
+            taken.push(spot.box);
+            if (spot.line) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(Math.max(spot.box[0], Math.min(spot.box[2], p.x)),
+                    Math.max(spot.box[1], Math.min(spot.box[3], p.y)));
+                ctx.strokeStyle = ink;
+                ctx.lineWidth = 0.8;
+                ctx.stroke();
+            }
+            ctx.strokeStyle = halo;
+            ctx.fillStyle = ink;
+            ctx.lineWidth = 3;
+            ctx.font = '600 12px "Helvetica Neue", Helvetica, Arial, sans-serif';
+            ctx.strokeText(c.name, spot.x, spot.y - 7);
+            ctx.fillText(c.name, spot.x, spot.y - 7);
+            ctx.font = '11px "Helvetica Neue", Helvetica, Arial, sans-serif';
+            ctx.strokeText(text, spot.x, spot.y + 7);
+            ctx.fillText(text, spot.x, spot.y + 7);
+        });
+    }
+
+    // ---------- Picking ----------
+
+    function contains(ring, at) {
+        var pts = ring.flat, hit = false;
+        for (var i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+            var a = pts[i], b = pts[j];
+            if ((a[1] > at[1]) !== (b[1] > at[1]) &&
+                at[0] < (b[0] - a[0]) * (at[1] - a[1]) / (b[1] - a[1]) + a[0]) hit = !hit;
+        }
+        return hit;
+    }
+
+    function countryAt(x, y, reach) {
+        var best = null, near = reach;
+        codes.forEach(function (code) {
+            if (!countries[code].small) return;
+            var p = toScreen(countries[code].at), d = Math.hypot(p.x - x, p.y - y);
+            if (p.z > 0 && d < near) { near = d; best = code; }
+        });
+        if (best) return best;
+        var at = toLonLat(x, y);
+        if (!at) return null;
+        for (var i = shapes.length - 1; i >= 0 && shapes[i].code in countries; i--) {
+            var inside = shapes[i].rings.reduce(function (odd, ring) { return odd !== contains(ring, at); }, false);
+            if (inside) return shapes[i].code;
+        }
+        return null;
+    }
+
+    // ---------- Tooltip and panel ----------
+
+    function showTip(code, x, y) {
+        if (hovered !== code) { hovered = code; dirty = true; }
+        canvas.classList.toggle('over', !!code);
+        tip.hidden = !code || code === selected;
+        if (tip.hidden) return;
+        tip.textContent = '';
+        tip.appendChild(el('strong', '', countries[code].name));
+        countries[code].trips.forEach(function (t) {
+            tip.appendChild(el('span', '', when(t) + ' · ' + t.who));
+        });
+        var left = Math.min(x + 14, W - tip.offsetWidth), top = Math.min(y + 14, H - tip.offsetHeight);
+        tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + Math.max(0, top) + 'px)';
+    }
+
+    function tripRow(code, trip, index) {
+        var row = el('li'), id = 'trip-text-' + index;
+        var button = el('button', '', when(trip) + (trip.note ? ' · ' + trip.note : '') + ' ');
+        button.type = 'button';
+        button.appendChild(el('span', '', '· ' + trip.who));
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-controls', id);
+
+        var text = el('div', 'trip-text');
+        text.id = id;
+        text.hidden = true;
+        text.appendChild(el('p', '', trip.description || data.placeholder));
+        var others = trip.countries.filter(function (c) { return c !== code; });
+        if (others.length) {
+            text.appendChild(el('p', 'also', 'Same trip: ' + others.map(function (c) {
+                return countries[c].name;
+            }).join(', ')));
+        }
+        button.addEventListener('click', function () {
+            text.hidden = !text.hidden;
+            button.setAttribute('aria-expanded', String(!text.hidden));
+            placePanel();
+        });
+        row.appendChild(button);
+        row.appendChild(text);
+        return row;
+    }
+
+    function flyTo(lon, lat, zoom) {
+        flight = {
+            start: performance.now(), time: calm.matches ? 1 : 900,
+            from: { lon: view.lon, lat: view.lat, zoom: view.zoom },
+            to: { lon: lon, lat: lat, zoom: zoom }
+        };
+    }
+
+    function close() {
+        select(null);
+        flyTo(view.lon, view.lat, MIN_ZOOM);
+    }
+
+    function select(code, focus) {
+        selected = code;
+        tip.hidden = true;
+        dirty = true;
+        panel.hidden = !code;
+        if (!code) return;
+        var c = countries[code];
+        panel.textContent = '';
+        var title = el('h3', '', c.name);
+        title.tabIndex = -1;
+        panel.appendChild(title);
+        var closeBtn = el('button', 'trip-close', '×');
+        closeBtn.type = 'button';
+        closeBtn.setAttribute('aria-label', 'Close');
+        closeBtn.addEventListener('click', close);
+        panel.appendChild(closeBtn);
+        var list = el('ul', 'trip-list');
+        c.trips.forEach(function (t, i) { list.appendChild(tripRow(code, t, i)); });
+        panel.appendChild(list);
+
+        var turn = ((c.at[0] - view.lon + 540) % 360 + 360) % 360 - 180;
+        flyTo(view.lon + turn, c.at[1], c.small ? 5 : 1.6);
+        placePanel();
+        if (focus) {
+            globe.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
+            title.focus({ preventScroll: true });
+        }
+    }
+
+    // Beside the country on wide screens; below the globe on phones (see the CSS).
+    function placePanel() {
+        if (!selected || narrow.matches) { panel.style.left = panel.style.top = ''; return; }
+        var p = toScreen(countries[selected].at);
+        panel.style.left = Math.max(0, Math.min(W - panel.offsetWidth, p.x + 45)) + 'px';
+        panel.style.top = Math.max(0, Math.min(H - panel.offsetHeight, p.y - 40)) + 'px';
+    }
+
+    // ---------- Input ----------
+
+    function local(e) {
+        var box = canvas.getBoundingClientRect();
+        return [e.clientX - box.left, e.clientY - box.top];
+    }
+
+    canvas.addEventListener('pointerdown', function (e) {
+        if (e.button) return;
+        var p = local(e);
+        drag = { x: p[0], y: p[1], lon: view.lon, lat: view.lat, moved: false };
+        flight = null;
+        canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener('pointermove', function (e) {
+        var p = local(e);
+        inside = e.pointerType === 'mouse';
+        if (!drag) {
+            if (inside) showTip(countryAt(p[0], p[1], 9), p[0], p[1]);
+            return;
+        }
+        var dx = p[0] - drag.x, dy = p[1] - drag.y;
+        if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+        drag.moved = true;
+        canvas.classList.add('dragging');
+        tip.hidden = true;
+        view.lon = drag.lon - dx / R / RAD;
+        view.lat = drag.lat + dy / R / RAD;
+        dirty = true;
+    });
+    canvas.addEventListener('pointerup', function (e) {
+        if (drag && !drag.moved) {
+            var p = local(e);
+            var code = countryAt(p[0], p[1], e.pointerType === 'mouse' ? 9 : 18);
+            if (code) select(code);
+            else if (selected) close();
+        }
+        endDrag();
+    });
+    canvas.addEventListener('pointercancel', endDrag);
+    canvas.addEventListener('pointerleave', function () { inside = false; showTip(null); });
+
+    function endDrag() {
+        drag = null;
+        canvas.classList.remove('dragging');
+    }
+
+    function zoomBy(factor) {
+        flight = null;
+        view.zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, view.zoom * factor));
+        dirty = true;
+    }
+    document.getElementById('zoomIn').addEventListener('click', function () { zoomBy(1.5); });
+    document.getElementById('zoomOut').addEventListener('click', function () { zoomBy(1 / 1.5); });
+
+    function showSpin() { spinBtn.textContent = spinning ? 'Pause' : 'Spin'; }
+    spinBtn.addEventListener('click', function () {
+        spinning = !spinning;
+        if (spinning && selected) close();
+        showSpin();
+    });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && selected) close();
+    });
+
+    // ---------- Country index ----------
+
+    var index = document.getElementById('countryIndex');
+    codes.slice().sort(function (a, b) {
+        return countries[a].name.localeCompare(countries[b].name);
+    }).forEach(function (code) {
+        var item = el('li'), button = el('button'), dot = el('span', 'dot');
+        button.type = 'button';
+        dot.style.background = countries[code].color;
+        button.appendChild(dot);
+        button.appendChild(el('span', 'name', countries[code].name));
+        button.appendChild(el('span', 'dates', dates(code)));
+        button.addEventListener('click', function () { select(code, true); });
+        item.appendChild(button);
+        index.appendChild(item);
+    });
+    document.getElementById('tripCount').textContent =
+        codes.length + ' countries, ' + data.trips.length + ' trips';
+
+    // ---------- Loop ----------
+
+    function resize() {
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = canvas.clientWidth;
+        H = canvas.clientHeight;
+        canvas.width = Math.round(W * dpr);
+        canvas.height = Math.round(H * dpr);
+        dirty = true;
+    }
+
+    function frame(now) {
+        var dt = Math.min(0.1, (now - last) / 1000);
+        last = now;
+        if (flight) {
+            var t = Math.min(1, Math.max(0, (now - flight.start) / flight.time)), k = t * t * (3 - 2 * t);
+            ['lon', 'lat', 'zoom'].forEach(function (key) {
+                view[key] = flight.from[key] + (flight.to[key] - flight.from[key]) * k;
+            });
+            if (t === 1) flight = null;
+            dirty = true;
+        } else if (spinning && !selected && !drag && !inside) {
+            view.lon -= SPIN * dt / view.zoom;
+            dirty = true;
+        }
+        if (dirty) {
+            dirty = false;
+            setView();
+            draw();
+            placePanel();
+        }
+        requestAnimationFrame(frame);
+    }
+
+    new ResizeObserver(resize).observe(canvas);
+    new MutationObserver(function () { dirty = true; })
+        .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    resize();
+    setView();
+    showSpin();
+    requestAnimationFrame(frame);
+})();
