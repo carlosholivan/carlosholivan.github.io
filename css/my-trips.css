@@ -45,6 +45,34 @@ html[data-theme="dark"] {
 .globe-modes button[value="visited"][aria-pressed="true"] { background: #f69c12; border-color: #f69c12; }
 .globe-modes button[value="lived"][aria-pressed="true"] { background: #f0719b; border-color: #f0719b; }
 
+.globe-options { margin-top: 16px; }
+.globe-option { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-top: 10px; }
+.globe-option[hidden] { display: none; }
+.choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.choices button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    height: 34px;
+    padding: 0 11px;
+    border: 1px solid var(--trip-border);
+    border-radius: 4px;
+    background: var(--trip-panel);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+.choices button[aria-pressed="true"] { border-color: var(--text-color); box-shadow: inset 0 0 0 1px var(--text-color); }
+.globe-option label { font-size: 0.9rem; cursor: pointer; }
+.swatch { flex: none; width: 12px; height: 12px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.5); }
+.ball { width: 20px; height: 20px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.5); }
+.theme-satellite .ball { background: radial-gradient(circle at 65% 60%, #7d7a45 38%, #1459a6 42%); }
+.theme-political .ball { background: conic-gradient(#cfe3b4 25%, #f3e3a6 0 50%, #d8c9e6 0 75%, #a9d0e8 0); }
+.theme-light .ball { background: radial-gradient(circle at 65% 60%, #b4bac6 38%, #e9edf3 42%); }
+.theme-dark .ball { background: radial-gradient(circle at 65% 60%, #555b69 38%, #1f232c 42%); }
+.theme-vintage .ball { background: radial-gradient(circle at 65% 60%, #a07c46 38%, #4b3013 42%); }
+
 .globe-controls {
     position: absolute;
     left: 0;

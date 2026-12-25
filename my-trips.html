@@ -67,6 +67,18 @@
         <div class="trip-panel" id="tripPanel" role="region" aria-label="Trips" hidden></div>
     </div>
 
+    <div class="globe-options">
+        <div class="globe-option" role="group" aria-label="Map style">
+            <div class="choices" id="themes"></div>
+            <label><input type="checkbox" id="relief" checked> Relief</label>
+        </div>
+        <div class="globe-option choices" id="colorChoice" role="group" aria-label="Colours">
+            <button type="button" value="one" aria-pressed="true">One colour</button>
+            <button type="button" value="year" aria-pressed="false">Colour by year</button>
+        </div>
+        <div class="globe-option choices" id="years" role="group" aria-label="Year" hidden></div>
+    </div>
+
     <h3 id="indexTitle">Countries</h3>
     <ul class="country-index" id="countryIndex"></ul>
     <p>Earth images: NASA. Borders: Natural Earth.</p>

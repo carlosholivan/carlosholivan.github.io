@@ -6,12 +6,29 @@
 
     var RAD = Math.PI / 180;
     var SPIN = 7;               // degrees per second
-    var COLORS = { visited: [246, 156, 18], lived: [236, 64, 122] };
+    var VISITED = '#f69c12', LIVED = '#ec407a', HOME = '#ffffff';
+    // One per year with trips, in order; neighbouring years alternate light and dark.
+    var YEAR_COLORS = [
+        '#7b2fbe', '#c99bff', '#2f4fd8', '#6fb4ff', '#0e7fa6', '#4fe0e6', '#0b8a5f', '#7be58f',
+        '#6f9a00', '#e6ea3c', '#c98a00', '#ffb86b', '#d9480f', '#ff8f8f', '#c2185b', '#ff9ed2'
+    ];
+    // Without `land` and `sea` the globe uses the satellite image. `political` gives each country a colour.
+    // `soft` lights the globe evenly, for pale colours. `flat` starts without relief.
+    var THEMES = {
+        satellite: { name: 'Satellite' },
+        political: { name: 'Political', sea: '#a9d0e8', land: '#d9d3c0', political: true, soft: true, flat: true },
+        light: { name: 'Light', sea: '#dde4ee', land: '#b4bac6', soft: true },
+        dark: { name: 'Dark', sea: '#1f232c', land: '#555b69' },
+        vintage: { name: 'Vintage', sea: '#4b3013', land: '#a07c46' }
+    };
+    var POLITICAL = ['#cfe3b4', '#f3e3a6', '#d8c9e6', '#f2c9c4', '#bfe0d6', '#e3d3b6', '#c8d3ee'];
     var MIN_ZOOM = 1, MAX_ZOOM = 8;
 
     var data = window.MY_TRIPS;
-    // The countries, codes and dots on show; setMode fills them for 'visited' or 'lived'.
-    var mode, countries = {}, codes = [], dots = [];
+    // What the buttons choose. `year` is one year on its own, or null for all of them.
+    var mode = 'visited', byYear = false, year = null, theme = 'satellite', relief = true;
+    // The countries, codes and dots on show; refresh fills them.
+    var countries = {}, codes = [], dots = [];
     var globe = document.getElementById('globe');
     var canvas = document.getElementById('globeCanvas');
     var ctx = canvas.getContext('2d');
@@ -38,20 +55,33 @@
         data.countries[code].stays = data.lived.filter(function (s) { return s.country === code; });
     });
 
-    function dotColor() { return 'rgb(' + COLORS[mode].join(',') + ')'; }
-
-    // One trip: its month. Several: the years.
-    function dates(code) {
-        var trips = countries[code].trips;
-        if (!trips.length) return countries[code].home;
-        if (trips.length === 1) return when(trips[0]);
+    function yearsOf(trips) {
         var years = [];
         trips.forEach(function (t) {
             span(t).forEach(function (d) {
                 if (years.indexOf(d.slice(0, 4)) < 0) years.push(d.slice(0, 4));
             });
         });
-        return years.join(', ');
+        return years.sort();
+    }
+    var allYears = yearsOf(data.trips);
+
+    function yearColor(y) { return YEAR_COLORS[allYears.indexOf(y) % YEAR_COLORS.length]; }
+
+    // By year, a country has the colour of the chosen year or else of its latest trip.
+    function colorOf(code) {
+        if (mode === 'lived') return LIVED;
+        if (!byYear) return VISITED;
+        if (year) return yearColor(year);
+        var years = yearsOf(data.countries[code].trips);
+        return years.length ? yearColor(years[years.length - 1]) : HOME;
+    }
+
+    // One trip: its month. Several: the years.
+    function dates(code) {
+        var trips = countries[code].trips;
+        if (!trips.length) return countries[code].home;
+        return trips.length === 1 ? when(trips[0]) : yearsOf(trips).join(', ');
     }
 
     function el(tag, className, text) {
@@ -171,17 +201,24 @@
         }
     }
 
+    function landColor(code) {
+        // By year, the pale colours would be mistaken for years.
+        if (THEMES[theme].political && !(byYear && mode === 'visited')) return POLITICAL[window.WORLD_MAP.colors[code] - 1];
+        return THEMES[theme].land || '#a9a27c';
+    }
+
     function draw() {
         var dpr = Math.min(window.devicePixelRatio || 1, 2);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         ctx.clearRect(0, 0, W, H);
         ctx.lineJoin = 'round';
         var textured = earth && earth.draw(dpr);
+        var outline = theme === 'light' || theme === 'political' ? '#222222' : '#ffffff';
 
         if (!textured) {
             ctx.beginPath();
             ctx.arc(W / 2, H / 2, R, 0, 2 * Math.PI);
-            ctx.fillStyle = '#1459a6';
+            ctx.fillStyle = THEMES[theme].sea || '#1459a6';
             ctx.fill();
         }
         shapes.forEach(function (shape) {
@@ -191,12 +228,12 @@
             ctx.beginPath();
             shape.rings.forEach(addRing);
             if (!textured) {
-                ctx.fillStyle = visited ? dotColor() : '#a9a27c';
+                ctx.fillStyle = visited ? colorOf(shape.code) : landColor(shape.code);
                 ctx.fill('evenodd');
             }
             ctx.beginPath();
             shape.rings.forEach(strokeRing);
-            ctx.strokeStyle = active ? '#ffffff' : 'rgba(60, 50, 30, 0.5)';
+            ctx.strokeStyle = active ? outline : 'rgba(60, 50, 30, 0.5)';
             ctx.lineWidth = active ? 1.8 : 0.5;
             ctx.stroke();
         });
@@ -207,7 +244,7 @@
             var active = dot.code === hovered || dot.code === selected;
             ctx.beginPath();
             ctx.arc(p.x, p.y, active ? 6 : 4, 0, 2 * Math.PI);
-            ctx.fillStyle = dotColor();
+            ctx.fillStyle = colorOf(dot.code);
             ctx.fill();
             ctx.lineWidth = active ? 2 : 1.2;
             ctx.strokeStyle = '#ffffff';
@@ -227,8 +264,9 @@
         'uniform vec2 centre;',
         'uniform float radius;',
         'uniform vec4 turn;',   // sin and cos of the longitude, sin and cos of the latitude
-        'uniform vec3 tint;',
-        'uniform sampler2D colorMap, reliefMap, tripMap;',
+        'uniform vec3 sea;',
+        'uniform float plain, soft, relief;',   // each 0 or 1; see THEMES
+        'uniform sampler2D colorMap, reliefMap, tripMap, paintMap;',
         'out vec4 result;',
         'const float PI = 3.14159265;',
         'const vec3 LIGHT = vec3(-0.42, 0.48, 0.77);',
@@ -245,33 +283,34 @@
         '    vec3 color = textureLod(colorMap, at, lod).rgb;',
         '    vec2 slope = textureLod(reliefMap, at, lod - 1.0).rg * 2.0 - 1.0;',
         '    vec2 trip = textureLod(tripMap, at, lod).rg;',
+        '    vec3 paint = textureLod(paintMap, at, lod - 1.0).rgb;',
         '    float water = smoothstep(0.12, 0.3, color.b - color.r);',
         '    float visited = smoothstep(0.35, 0.65, trip.r) * (1.0 - water);',
+        '    color = mix(color, mix(paint, sea, water), plain);',
         '    color = mix(color, color * 0.62, trip.g * 0.6 * (1.0 - water));',
-        '    color = mix(color, tint * mix(1.0, 0.5, trip.g), visited);',
+        '    color = mix(color, paint * mix(1.0, 0.5, trip.g), visited);',
         '    vec3 east = normalize(cross(vec3(0.0, turn.w, turn.z), up) + vec3(1e-6, 0.0, 0.0));',
         '    vec3 north = cross(up, east);',
-        '    vec3 normal = normalize(up - (slope.x * east + slope.y * north) * 1.5 * (1.0 - water));',
+        '    vec3 normal = normalize(up - (slope.x * east + slope.y * north) * 1.5 * relief * (1.0 - water));',
         '    vec3 light = normalize(LIGHT);',
-        '    float base = 0.62 + 0.48 * max(dot(up, light), 0.0);',
-        '    float relief = (dot(normal, light) - dot(up, light)) * 1.15;',
-        '    color *= max(base + relief, 0.12);',
+        '    float base = mix(0.62, 0.86, soft) + mix(0.48, 0.16, soft) * max(dot(up, light), 0.0);',
+        '    float slant = (dot(normal, light) - dot(up, light)) * 1.15;',
+        '    color *= max(base + slant, 0.12);',
         '    float shine = pow(max(dot(up, normalize(light + vec3(0.0, 0.0, 1.0))), 0.0), 14.0);',
-        '    color += vec3(0.62, 0.62, 0.72) * shine * mix(0.06, 0.45, water);',
+        '    color += vec3(0.62, 0.62, 0.72) * shine * mix(0.06, 0.45, water) * mix(1.0, 0.25, soft);',
         '    result = vec4(min(color, 1.0) * edge, edge);',
         '}'
     ].join('\n');
 
-    // Red: the countries on show. Green: borders. The countries on show are drawn a little too wide,
-    // and the others go on top, so that the colour reaches the coast of the earth texture.
-    function tripMap() {
+    // Both maps are flat pictures of the world. The countries on show are drawn a little too
+    // wide, and the others go on top, so that the colour reaches the coast of the earth texture.
+    function flatMap(width, paint) {
         var map = document.createElement('canvas'), g = map.getContext('2d');
-        map.width = 4096;
-        map.height = 2048;
-        g.fillStyle = '#000';
-        g.fillRect(0, 0, 4096, 2048);
+        map.width = width;
+        map.height = width / 2;
+        g.scale(width / 4096, width / 4096);
         g.lineJoin = 'round';
-        function trace(shape) {
+        paint(g, function (shape) {
             g.beginPath();
             shape.rings.forEach(function (ring) {
                 ring.flat.forEach(function (at, i) {
@@ -279,19 +318,45 @@
                 });
                 g.closePath();
             });
-        }
-        var visited = shapes.filter(function (s) { return s.code in countries; });
-        var rest = shapes.filter(function (s) { return !(s.code in countries); });
-        g.fillStyle = g.strokeStyle = '#f00';
-        g.lineWidth = 9;
-        visited.forEach(function (shape) { trace(shape); g.fill('evenodd'); g.stroke(); });
-        g.fillStyle = '#000';
-        rest.forEach(function (shape) { trace(shape); g.fill('evenodd'); });
-        g.globalCompositeOperation = 'lighter';
-        g.strokeStyle = '#0f0';
-        g.lineWidth = 1.2;
-        shapes.forEach(function (shape) { trace(shape); g.stroke(); });
+        });
         return map;
+    }
+
+    // Red: the countries on show. Green: borders.
+    function tripMap() {
+        return flatMap(4096, function (g, trace) {
+            g.fillStyle = '#000';
+            g.fillRect(0, 0, 4096, 2048);
+            g.fillStyle = g.strokeStyle = '#f00';
+            g.lineWidth = 9;
+            shapes.forEach(function (shape) {
+                if (shape.code in countries) { trace(shape); g.fill('evenodd'); g.stroke(); }
+            });
+            g.fillStyle = '#000';
+            shapes.forEach(function (shape) {
+                if (!(shape.code in countries)) { trace(shape); g.fill('evenodd'); }
+            });
+            g.globalCompositeOperation = 'lighter';
+            g.strokeStyle = '#0f0';
+            g.lineWidth = 1.2;
+            shapes.forEach(function (shape) { trace(shape); g.stroke(); });
+        });
+    }
+
+    // The colour of each country.
+    function paintMap() {
+        return flatMap(2048, function (g, trace) {
+            var fill = function (shape) {
+                g.fillStyle = g.strokeStyle = shape.code in countries ? colorOf(shape.code) : landColor(shape.code);
+                trace(shape);
+                g.fill('evenodd');
+            };
+            g.fillStyle = THEMES[theme].land || '#a9a27c';
+            g.fillRect(0, 0, 4096, 2048);
+            g.lineWidth = 9;
+            shapes.forEach(function (shape) { fill(shape); g.stroke(); });
+            shapes.forEach(fill);
+        });
     }
 
     function makeEarth(surface) {
@@ -316,11 +381,15 @@
         gl.enableVertexAttribArray(0);
         gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
         var uniform = function (name) { return gl.getUniformLocation(program, name); };
-        var tint = uniform('tint'), centre = uniform('centre'), radius = uniform('radius'), turn = uniform('turn');
+        var sea = uniform('sea'), plain = uniform('plain'), soft = uniform('soft'), reliefOn = uniform('relief');
+        var centre = uniform('centre'), radius = uniform('radius'), turn = uniform('turn');
 
+        var textures = [];
         function texture(unit, name, image) {
             gl.activeTexture(gl.TEXTURE0 + unit);
-            gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+            if (textures[unit]) gl.deleteTexture(textures[unit]);
+            textures[unit] = gl.createTexture();
+            gl.bindTexture(gl.TEXTURE_2D, textures[unit]);
             gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
             gl.generateMipmap(gl.TEXTURE_2D);
             gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
@@ -341,20 +410,23 @@
         load(1, 'reliefMap', 'images/earth-relief.jpg');
         surface.addEventListener('webglcontextlost', function () { lost = true; dirty = true; });
 
-        var painted = null;
+        var shown = '', painted = '';
         return {
             // Returns false while the textures load, so that the flat globe is drawn instead.
             draw: function (dpr) {
                 if (lost || waiting) return false;
-                if (painted !== mode) {
-                    if (painted) {
-                        gl.activeTexture(gl.TEXTURE2);
-                        gl.deleteTexture(gl.getParameter(gl.TEXTURE_BINDING_2D));
-                    }
-                    texture(2, 'tripMap', tripMap());
-                    gl.uniform3fv(tint, COLORS[mode].map(function (c) { return c / 255; }));
-                    painted = mode;
-                }
+                // Drawing the maps is slow, so it only happens when they change.
+                var look = THEMES[theme], onShow = codes.join();
+                if (shown !== onShow) texture(2, 'tripMap', tripMap());
+                shown = onShow;
+                var colors = theme + codes.map(function (code) { return code + colorOf(code); });
+                if (painted !== colors) texture(3, 'paintMap', paintMap());
+                painted = colors;
+                var rgb = parseInt((look.sea || '#000000').slice(1), 16);
+                gl.uniform3f(sea, (rgb >> 16) / 255, (rgb >> 8 & 255) / 255, (rgb & 255) / 255);
+                gl.uniform1f(plain, look.sea ? 1 : 0);
+                gl.uniform1f(soft, look.soft ? 1 : 0);
+                gl.uniform1f(reliefOn, relief ? 1 : 0);
                 gl.viewport(0, 0, surface.width, surface.height);
                 gl.uniform2f(centre, surface.width / 2, surface.height / 2);
                 gl.uniform1f(radius, R * dpr);
@@ -590,9 +662,16 @@
 
     var index = document.getElementById('countryIndex');
 
-    function indexRow(name, text, onClick) {
+    function swatch(color) {
+        var dot = el('span', 'swatch');
+        dot.style.background = color;
+        return dot;
+    }
+
+    function indexRow(name, text, onClick, color) {
         var item = el('li'), button = el('button');
         button.type = 'button';
+        if (color) button.appendChild(swatch(color));
         button.appendChild(el('span', 'name', name));
         button.appendChild(el('span', 'dates', text));
         button.addEventListener('click', onClick);
@@ -600,14 +679,15 @@
         index.appendChild(item);
     }
 
-    function setMode(next) {
-        if (mode === next) return;
+    // Shows what mode, byYear and year ask for.
+    function refresh() {
         if (selected) close();
-        mode = next;
         hovered = null;
         countries = {};
         Object.keys(data.countries).forEach(function (code) {
-            if (mode === 'visited' || data.countries[code].stays.length) countries[code] = data.countries[code];
+            var c = data.countries[code];
+            var on = mode === 'lived' ? c.stays.length : !(byYear && year) || yearsOf(c.trips).indexOf(year) >= 0;
+            if (on) countries[code] = c;
         });
         codes = Object.keys(countries);
         dots = mode === 'visited'
@@ -629,25 +709,70 @@
             codes.slice().sort(function (a, b) {
                 return countries[a].name.localeCompare(countries[b].name);
             }).forEach(function (code) {
-                indexRow(countries[code].name, dates(code), function () { select(code, true); });
+                indexRow(countries[code].name, dates(code), function () { select(code, true); },
+                    byYear ? colorOf(code) : null);
             });
         }
         document.getElementById('indexTitle').textContent = mode === 'lived' ? 'Timeline' : 'Countries';
         document.getElementById('globeText').textContent = mode === 'lived'
             ? 'The countries I have lived in are in pink. Click one to see when. Drag to turn the globe.'
-            : codes.length + ' countries and territories, ' + data.trips.length + ' trips. ' +
-              'The places I have visited are in orange. Click one to see its trips, and a trip to read about it. ' +
-              'Drag to turn the globe.';
-        modeButtons.forEach(function (button) {
-            button.setAttribute('aria-pressed', String(button.value === mode));
-        });
+            : Object.keys(data.countries).length + ' countries and territories, ' + data.trips.length + ' trips. ' +
+              (byYear
+                  ? 'Each country has the colour of my latest trip there, and my home country is white. Pick a year to see only that one. '
+                  : 'The places I have visited are in orange. ') +
+              'Click one to see its trips, and a trip to read about it. Drag to turn the globe.';
+
+        document.getElementById('colorChoice').hidden = mode === 'lived';
+        yearList.hidden = mode === 'lived' || !byYear;
+        press('.globe-modes button', mode);
+        press('#themes button', theme);
+        press('#colorChoice button', byYear ? 'year' : 'one');
+        press('#years button', year || '');
         dirty = true;
     }
 
-    var modeButtons = [].slice.call(document.querySelectorAll('.globe-modes button'));
-    modeButtons.forEach(function (button) {
-        button.addEventListener('click', function () { setMode(button.value); });
+    // Marks the chosen button of a group.
+    function press(buttons, value) {
+        document.querySelectorAll(buttons).forEach(function (button) {
+            button.setAttribute('aria-pressed', String(button.value === value));
+        });
+    }
+
+    function onChoose(buttons, choose) {
+        document.querySelectorAll(buttons).forEach(function (button) {
+            button.addEventListener('click', function () { choose(button.value); });
+        });
+    }
+
+    var reliefBox = document.getElementById('relief');
+    var themeList = document.getElementById('themes'), yearList = document.getElementById('years');
+    Object.keys(THEMES).forEach(function (key) {
+        var button = el('button', 'theme theme-' + key);
+        button.type = 'button';
+        button.value = key;
+        button.appendChild(el('span', 'ball'));
+        button.appendChild(el('span', '', THEMES[key].name));
+        themeList.appendChild(button);
     });
+    [''].concat(allYears).forEach(function (y) {
+        var button = el('button');
+        button.type = 'button';
+        button.value = y;
+        if (y) button.appendChild(swatch(yearColor(y)));
+        button.appendChild(el('span', '', y || 'All years'));
+        yearList.appendChild(button);
+    });
+
+    onChoose('.globe-modes button', function (value) { mode = value; refresh(); });
+    onChoose('#colorChoice button', function (value) { byYear = value === 'year'; year = null; refresh(); });
+    onChoose('#years button', function (value) { year = value || null; refresh(); });
+    onChoose('#themes button', function (value) {
+        theme = value;
+        relief = reliefBox.checked = !THEMES[theme].flat;
+        press('#themes button', theme);
+        dirty = true;
+    });
+    reliefBox.addEventListener('change', function (e) { relief = e.target.checked; dirty = true; });
 
     // ---------- Loop ----------
 
@@ -690,7 +815,7 @@
     new ResizeObserver(resize).observe(canvas);
     resize();
     setView();
-    setMode('visited');
+    refresh();
     showSpin();
     requestAnimationFrame(frame);
 })();

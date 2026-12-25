@@ -89,7 +89,7 @@ window.MY_TRIPS = {
         { countries: ['ITA'], when: '2019', who: 'Family', note: 'Carnival', places: { ITA: 'Venice, Milan, Como' }, description: '' },
         {
             countries: ['FRA', 'MCO'], when: '2019-04', who: 'Family',
-            places: { FRA: 'Provence, Côte d\'Azur, Avignon' }, description: ''
+            places: { FRA: 'Provence, Côte d\'Azur, Avignon, Saint-Paul-de-Vence' }, description: ''
         },
         { countries: ['TUR'], when: '2019-07', who: 'Family', places: { TUR: 'Cappadocia, Pamukkale, Istanbul' }, description: '' },
         { countries: ['PRT'], when: '2020-09', who: 'Brother and C', places: { PRT: 'Lisbon' }, description: '' },
@@ -120,16 +120,18 @@ window.MY_TRIPS = {
         { countries: ['HKG', 'MAC', 'CHN'], when: '2025-11', who: 'Solo', places: { CHN: 'Shenzhen' }, description: '' },
         { countries: ['IRL'], when: '2024', who: 'Friends (N, D, A)', description: '' },
         { countries: ['BEL'], when: '2025', who: 'Parents', description: '' },
-        { countries: ['MEX'], when: '2024', who: 'Family', description: '' },
+        { countries: ['MEX'], when: '2024-12', who: 'Family', description: '' },
         { countries: ['CAN'], when: '2026-08', who: 'Family', description: '' },
         { countries: ['SGP', 'MYS'], when: '2026-11', who: 'Solo', description: '' },
         { countries: ['VNM', 'KHM'], when: ['2026-12', '2027-01'], who: 'Family', description: '' }
     ],
 
     lived: [
-        { country: 'ESP', when: ['1993', '2011-06'] },
-        { country: 'GBR', when: '2011-07', city: 'Cambridge', at: [0.12, 52.2] },
-        { country: 'ESP', when: ['2011-08', '2023-04'] },
+        { country: 'ESP', when: ['1993', '2012-06'] },
+        { country: 'GBR', when: '2012-07', city: 'Cambridge', at: [0.12, 52.2] },
+        { country: 'ESP', when: ['2012-08', '2018-08'] },
+        { country: 'ITA', when: ['2018-09', '2019-06'], city: 'Milan', at: [9.19, 45.46] },
+        { country: 'ESP', when: ['2019-07', '2023-04'] },
         { country: 'JPN', when: ['2023-04', '2023-07'], city: 'Tokyo', at: [139.69, 35.69] },
         { country: 'ESP', when: '2023-08' },
         { country: 'JPN', when: ['2023-09', '2023-12'], city: 'Tokyo', at: [139.69, 35.69] },
