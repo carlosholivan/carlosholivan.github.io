@@ -6,10 +6,12 @@
 
     var RAD = Math.PI / 180;
     var SPIN = 7;               // degrees per second
-    var VISITED = '#f6a21a';
+    var COLORS = { visited: [246, 156, 18], lived: [236, 64, 122] };
     var MIN_ZOOM = 1, MAX_ZOOM = 8;
 
-    var data = window.MY_TRIPS, countries = data.countries, codes = Object.keys(countries);
+    var data = window.MY_TRIPS;
+    // The countries, codes and dots on show; setMode fills them for 'visited' or 'lived'.
+    var mode, countries = {}, codes = [], dots = [];
     var globe = document.getElementById('globe');
     var canvas = document.getElementById('globeCanvas');
     var ctx = canvas.getContext('2d');
@@ -24,17 +26,24 @@
     function span(trip) { return [].concat(trip.when); }
     function month(date) { return date.replace('-', '/'); }
     function when(trip) { return span(trip).map(month).join(' – '); }
-    function about(trip) { return [trip.note, trip.who].filter(Boolean).join(' · '); }
+    function about(trip, code) {
+        var who = trip.who && typeof trip.who === 'object' ? trip.who[code] : trip.who;
+        return [trip.note, who].filter(Boolean).join(' · ');
+    }
 
-    codes.forEach(function (code) {
-        countries[code].trips = data.trips
+    Object.keys(data.countries).forEach(function (code) {
+        data.countries[code].trips = data.trips
             .filter(function (t) { return t.countries.indexOf(code) >= 0; })
             .sort(function (a, b) { return span(a)[0] < span(b)[0] ? -1 : 1; });
+        data.countries[code].stays = data.lived.filter(function (s) { return s.country === code; });
     });
+
+    function dotColor() { return 'rgb(' + COLORS[mode].join(',') + ')'; }
 
     // One trip: its month. Several: the years.
     function dates(code) {
         var trips = countries[code].trips;
+        if (!trips.length) return countries[code].home;
         if (trips.length === 1) return when(trips[0]);
         var years = [];
         trips.forEach(function (t) {
@@ -86,14 +95,11 @@
     var shapes = Object.keys(window.WORLD_MAP.countries).map(function (code) {
         return { code: code, rings: window.WORLD_MAP.countries[code].map(decode) };
     });
-    // Visited countries go last so that their outlines stay on top.
-    shapes.sort(function (a, b) { return (a.code in countries) - (b.code in countries); });
-
     // ---------- View ----------
 
     var view = { lon: 95, lat: 25, zoom: 1 };
     var W = 0, H = 0, R = 0, m = null;
-    var selected = null, hovered = null, flight = null, drag = null;
+    var selected = null, target = null, hovered = null, flight = null, drag = null;
     var spinning = !calm.matches, inside = false, dirty = true, last = 0;
 
     function setView() {
@@ -185,7 +191,7 @@
             ctx.beginPath();
             shape.rings.forEach(addRing);
             if (!textured) {
-                ctx.fillStyle = visited ? VISITED : '#a9a27c';
+                ctx.fillStyle = visited ? dotColor() : '#a9a27c';
                 ctx.fill('evenodd');
             }
             ctx.beginPath();
@@ -195,14 +201,13 @@
             ctx.stroke();
         });
 
-        codes.forEach(function (code) {
-            if (!countries[code].small) return;
-            var p = toScreen(countries[code].at);
+        dots.forEach(function (dot) {
+            var p = toScreen(dot.at);
             if (p.z < 0.05) return;
-            var active = code === hovered || code === selected;
+            var active = dot.code === hovered || dot.code === selected;
             ctx.beginPath();
             ctx.arc(p.x, p.y, active ? 6 : 4, 0, 2 * Math.PI);
-            ctx.fillStyle = VISITED;
+            ctx.fillStyle = dotColor();
             ctx.fill();
             ctx.lineWidth = active ? 2 : 1.2;
             ctx.strokeStyle = '#ffffff';
@@ -222,6 +227,7 @@
         'uniform vec2 centre;',
         'uniform float radius;',
         'uniform vec4 turn;',   // sin and cos of the longitude, sin and cos of the latitude
+        'uniform vec3 tint;',
         'uniform sampler2D colorMap, reliefMap, tripMap;',
         'out vec4 result;',
         'const float PI = 3.14159265;',
@@ -242,7 +248,7 @@
         '    float water = smoothstep(0.12, 0.3, color.b - color.r);',
         '    float visited = smoothstep(0.35, 0.65, trip.r) * (1.0 - water);',
         '    color = mix(color, color * 0.62, trip.g * 0.6 * (1.0 - water));',
-        '    color = mix(color, vec3(0.965, 0.61, 0.07) * mix(1.0, 0.5, trip.g), visited);',
+        '    color = mix(color, tint * mix(1.0, 0.5, trip.g), visited);',
         '    vec3 east = normalize(cross(vec3(0.0, turn.w, turn.z), up) + vec3(1e-6, 0.0, 0.0));',
         '    vec3 north = cross(up, east);',
         '    vec3 normal = normalize(up - (slope.x * east + slope.y * north) * 1.5 * (1.0 - water));',
@@ -256,7 +262,7 @@
         '}'
     ].join('\n');
 
-    // Red: visited countries. Green: borders. Visited countries are drawn a little too wide,
+    // Red: the countries on show. Green: borders. The countries on show are drawn a little too wide,
     // and the others go on top, so that the colour reaches the coast of the earth texture.
     function tripMap() {
         var map = document.createElement('canvas'), g = map.getContext('2d');
@@ -310,7 +316,7 @@
         gl.enableVertexAttribArray(0);
         gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
         var uniform = function (name) { return gl.getUniformLocation(program, name); };
-        var centre = uniform('centre'), radius = uniform('radius'), turn = uniform('turn');
+        var tint = uniform('tint'), centre = uniform('centre'), radius = uniform('radius'), turn = uniform('turn');
 
         function texture(unit, name, image) {
             gl.activeTexture(gl.TEXTURE0 + unit);
@@ -333,13 +339,22 @@
         }
         load(0, 'colorMap', 'images/earth-color.jpg');
         load(1, 'reliefMap', 'images/earth-relief.jpg');
-        texture(2, 'tripMap', tripMap());
         surface.addEventListener('webglcontextlost', function () { lost = true; dirty = true; });
 
+        var painted = null;
         return {
             // Returns false while the textures load, so that the flat globe is drawn instead.
             draw: function (dpr) {
                 if (lost || waiting) return false;
+                if (painted !== mode) {
+                    if (painted) {
+                        gl.activeTexture(gl.TEXTURE2);
+                        gl.deleteTexture(gl.getParameter(gl.TEXTURE_BINDING_2D));
+                    }
+                    texture(2, 'tripMap', tripMap());
+                    gl.uniform3fv(tint, COLORS[mode].map(function (c) { return c / 255; }));
+                    painted = mode;
+                }
                 gl.viewport(0, 0, surface.width, surface.height);
                 gl.uniform2f(centre, surface.width / 2, surface.height / 2);
                 gl.uniform1f(radius, R * dpr);
@@ -364,10 +379,9 @@
 
     function countryAt(x, y, reach) {
         var best = null, near = reach;
-        codes.forEach(function (code) {
-            if (!countries[code].small) return;
-            var p = toScreen(countries[code].at), d = Math.hypot(p.x - x, p.y - y);
-            if (p.z > 0 && d < near) { near = d; best = code; }
+        dots.forEach(function (dot) {
+            var p = toScreen(dot.at), d = Math.hypot(p.x - x, p.y - y);
+            if (p.z > 0 && d < near) { near = d; best = dot.code; }
         });
         if (best) return best;
         var at = toLonLat(x, y);
@@ -388,8 +402,12 @@
         if (tip.hidden) return;
         tip.textContent = '';
         tip.appendChild(el('strong', '', countries[code].name));
-        countries[code].trips.forEach(function (t) {
-            tip.appendChild(el('span', '', [when(t), about(t)].filter(Boolean).join(' · ')));
+        var lines = mode === 'lived'
+            ? countries[code].stays.map(function (s) { return [when(s), s.city]; })
+            : countries[code].trips.map(function (t) { return [when(t), about(t, code)]; });
+        if (mode === 'visited' && countries[code].home) lines.unshift([countries[code].home]);
+        lines.forEach(function (line) {
+            tip.appendChild(el('span', '', line.filter(Boolean).join(' · ')));
         });
         var left = Math.min(x + 14, W - tip.offsetWidth), top = Math.min(y + 14, H - tip.offsetHeight);
         tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + Math.max(0, top) + 'px)';
@@ -399,7 +417,7 @@
         var row = el('li'), id = 'trip-text-' + index;
         var button = el('button', '', when(trip) + ' ');
         button.type = 'button';
-        if (about(trip)) button.appendChild(el('span', '', '· ' + about(trip)));
+        if (about(trip, code)) button.appendChild(el('span', '', '· ' + about(trip, code)));
         if (trip.places && trip.places[code]) button.appendChild(el('span', 'places', trip.places[code]));
         button.setAttribute('aria-expanded', 'false');
         button.setAttribute('aria-controls', id);
@@ -453,8 +471,16 @@
         flyTo(view.lon, view.lat, MIN_ZOOM);
     }
 
-    function select(code, focus) {
+    function stayRow(stay) {
+        var row = el('li', 'stay', when(stay));
+        if (stay.city) row.appendChild(el('span', '', ' · ' + stay.city));
+        return row;
+    }
+
+    // `at` is where the globe stops, when that is not the middle of the country.
+    function select(code, focus, at) {
         selected = code;
+        target = code && (at || countries[code].at);
         tip.hidden = true;
         dirty = true;
         panel.hidden = !code;
@@ -470,11 +496,16 @@
         closeBtn.addEventListener('click', close);
         panel.appendChild(closeBtn);
         var list = el('ul', 'trip-list');
-        c.trips.forEach(function (t, i) { list.appendChild(tripRow(code, t, i)); });
+        if (mode === 'lived') {
+            c.stays.forEach(function (s) { list.appendChild(stayRow(s)); });
+        } else {
+            if (c.home) list.appendChild(el('li', 'stay', c.home));
+            c.trips.forEach(function (t, i) { list.appendChild(tripRow(code, t, i)); });
+        }
         panel.appendChild(list);
 
-        var turn = ((c.at[0] - view.lon + 540) % 360 + 360) % 360 - 180;
-        flyTo(view.lon + turn, c.at[1], c.small ? 5 : zoomFor(code));
+        var turn = ((target[0] - view.lon + 540) % 360 + 360) % 360 - 180;
+        flyTo(view.lon + turn, target[1], c.small ? 5 : zoomFor(code));
         placePanel();
         if (focus) {
             globe.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' });
@@ -485,7 +516,7 @@
     // Beside the country on wide screens; below the globe on phones (see the CSS).
     function placePanel() {
         if (!selected || narrow.matches) { panel.style.left = panel.style.top = ''; return; }
-        var p = toScreen(countries[selected].at);
+        var p = toScreen(target);
         panel.style.left = Math.max(0, Math.min(W - panel.offsetWidth, p.x + 45)) + 'px';
         panel.style.top = Math.max(0, Math.min(H - panel.offsetHeight, p.y - 40)) + 'px';
     }
@@ -555,22 +586,68 @@
         if (e.key === 'Escape' && selected) close();
     });
 
-    // ---------- Country index ----------
+    // ---------- Visited / Lived in ----------
 
     var index = document.getElementById('countryIndex');
-    codes.slice().sort(function (a, b) {
-        return countries[a].name.localeCompare(countries[b].name);
-    }).forEach(function (code) {
+
+    function indexRow(name, text, onClick) {
         var item = el('li'), button = el('button');
         button.type = 'button';
-        button.appendChild(el('span', 'name', countries[code].name));
-        button.appendChild(el('span', 'dates', dates(code)));
-        button.addEventListener('click', function () { select(code, true); });
+        button.appendChild(el('span', 'name', name));
+        button.appendChild(el('span', 'dates', text));
+        button.addEventListener('click', onClick);
         item.appendChild(button);
         index.appendChild(item);
+    }
+
+    function setMode(next) {
+        if (mode === next) return;
+        if (selected) close();
+        mode = next;
+        hovered = null;
+        countries = {};
+        Object.keys(data.countries).forEach(function (code) {
+            if (mode === 'visited' || data.countries[code].stays.length) countries[code] = data.countries[code];
+        });
+        codes = Object.keys(countries);
+        dots = mode === 'visited'
+            ? codes.filter(function (code) { return countries[code].small; })
+                .map(function (code) { return { code: code, at: countries[code].at }; })
+            : data.lived.filter(function (s) { return s.at; })
+                .map(function (s) { return { code: s.country, at: s.at }; });
+        // The countries on show go last so that their outlines stay on top.
+        shapes.sort(function (a, b) { return (a.code in countries) - (b.code in countries); });
+
+        index.textContent = '';
+        index.classList.toggle('timeline', mode === 'lived');
+        if (mode === 'lived') {
+            data.lived.forEach(function (s) {
+                var name = countries[s.country].name;
+                indexRow(s.city ? s.city + ', ' + name : name, when(s), function () { select(s.country, true, s.at); });
+            });
+        } else {
+            codes.slice().sort(function (a, b) {
+                return countries[a].name.localeCompare(countries[b].name);
+            }).forEach(function (code) {
+                indexRow(countries[code].name, dates(code), function () { select(code, true); });
+            });
+        }
+        document.getElementById('indexTitle').textContent = mode === 'lived' ? 'Timeline' : 'Countries';
+        document.getElementById('globeText').textContent = mode === 'lived'
+            ? 'The countries I have lived in are in pink. Click one to see when. Drag to turn the globe.'
+            : codes.length + ' countries and territories, ' + data.trips.length + ' trips. ' +
+              'The places I have visited are in orange. Click one to see its trips, and a trip to read about it. ' +
+              'Drag to turn the globe.';
+        modeButtons.forEach(function (button) {
+            button.setAttribute('aria-pressed', String(button.value === mode));
+        });
+        dirty = true;
+    }
+
+    var modeButtons = [].slice.call(document.querySelectorAll('.globe-modes button'));
+    modeButtons.forEach(function (button) {
+        button.addEventListener('click', function () { setMode(button.value); });
     });
-    document.getElementById('tripCount').textContent =
-        codes.length + ' countries and territories, ' + data.trips.length + ' trips';
 
     // ---------- Loop ----------
 
@@ -613,6 +690,7 @@
     new ResizeObserver(resize).observe(canvas);
     resize();
     setView();
+    setMode('visited');
     showSpin();
     requestAnimationFrame(frame);
 })();

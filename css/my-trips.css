@@ -29,6 +29,22 @@ html[data-theme="dark"] {
 .globe canvas.dragging { cursor: grabbing; }
 .globe canvas.over { cursor: pointer; }
 
+.globe-modes { display: flex; gap: 6px; margin-bottom: 16px; }
+.globe-modes button {
+    height: 36px;
+    padding: 0 14px;
+    border: 1px solid var(--trip-border);
+    border-radius: 4px;
+    background: var(--trip-panel);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+.globe-modes button[aria-pressed="true"] { color: #1e1e1e; font-weight: 600; }
+.globe-modes button[value="visited"][aria-pressed="true"] { background: #f69c12; border-color: #f69c12; }
+.globe-modes button[value="lived"][aria-pressed="true"] { background: #f0719b; border-color: #f0719b; }
+
 .globe-controls {
     position: absolute;
     left: 0;
@@ -103,6 +119,8 @@ html[data-theme="dark"] {
 .trip-list button:hover { text-decoration: underline; }
 .trip-list button span { color: var(--trip-muted); }
 .trip-list button .places { display: block; font-size: 0.82rem; }
+.trip-list .stay { padding: 9px 0; }
+.trip-list .stay span { color: var(--trip-muted); }
 .trip-text { padding: 0 0 10px; }
 .trip-text p { margin: 0 0 6px; white-space: pre-line; }
 .trip-text .also { color: var(--trip-muted); }
@@ -115,6 +133,7 @@ html[data-theme="dark"] {
     margin: 0;
     padding: 0;
 }
+.country-index.timeline { grid-template-columns: 1fr; }
 .country-index button {
     display: flex;
     align-items: baseline;
@@ -130,6 +149,7 @@ html[data-theme="dark"] {
 }
 .country-index button:hover .name { text-decoration: underline; }
 .country-index .dates { color: var(--trip-muted); font-size: 0.85rem; }
+.country-index.timeline .dates { order: -1; flex: 0 0 150px; }
 
 @media (max-width: 600px) {
     .globe canvas { height: 380px; }
