@@ -26,7 +26,7 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 .photo-track img {
     flex: 0 0 100%;
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 4 / 3;
     object-fit: contain;
     scroll-snap-align: start;
     scroll-snap-stop: always;
@@ -70,3 +70,10 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     pointer-events: none;
 }
 @media (prefers-reduced-motion: reduce) { .photo-arrow svg { transition: none; } }
+
+/* Photos inside the text: one, or two side by side with the same height */
+.trip-photos { display: flex; gap: 12px; margin: 18px 0 22px; }
+.trip-photos figure { flex: 1.333 1 0; min-width: 0; margin: 0; }
+.trip-photos .tall { flex-grow: 0.75; }
+.trip-photos img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.trip-photos figcaption { margin-top: 6px; color: var(--trip-muted); font-size: 0.85rem; line-height: 1.35; }
