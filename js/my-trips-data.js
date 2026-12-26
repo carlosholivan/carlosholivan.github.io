@@ -109,7 +109,7 @@ window.MY_TRIPS = {
         { countries: ['KOR'], when: '2024-04', who: 'Solo', note: 'ICASSP', page: 'south-korea-2024-04' },
         {
             countries: ['KOR', 'CHN'], when: '2026-05', who: { KOR: 'Friends (B, R)', CHN: 'Solo' },
-            places: { KOR: 'Seoul, Gyeongju, Busan', CHN: 'Guangzhou' }, page: 'south-korea-china-2026-05'
+            places: { KOR: 'Seoul, Gyeongju, Busan', CHN: 'Shenzhen, Guangzhou' }, page: 'south-korea-china-2026-05'
         },
 
         { countries: ['THA'], when: '2024-05', who: 'Brother', page: 'thailand-2024' },
