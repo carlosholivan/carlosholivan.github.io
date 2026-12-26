@@ -99,11 +99,10 @@ window.MY_TRIPS = {
         { countries: ['MAR'], when: '2023-03', who: 'Brother', page: 'morocco-2023-03' },
         { countries: ['MAR'], when: '2025-12', who: 'Family', page: 'morocco-2025-12' },
 
-        { countries: ['JPN'], when: '2023', who: 'Solo', page: 'japan-2023' },
+        { countries: ['JPN'], when: ['2023-04', '2024-08'], note: 'Living there', places: { JPN: 'Tokyo, Nara' }, page: 'japan-2023' },
         { countries: ['JPN'], when: '2025', who: 'Solo', page: 'japan-2025' },
 
         { countries: ['CHN'], when: '2023-12', who: 'Solo', page: 'china-2023-12' },
-        { countries: ['CHN'], when: '2024-09', who: 'Solo', page: 'china-2024-09' },
         { countries: ['CHN'], when: '2025-05', who: 'Brother and his girlfriend', page: 'china-2025-05' },
 
         { countries: ['KOR'], when: '2024-04', who: 'Solo', note: 'ICASSP', page: 'south-korea-2024-04' },
@@ -112,11 +111,14 @@ window.MY_TRIPS = {
             places: { KOR: 'Seoul, Gyeongju, Busan', CHN: 'Guangzhou' }, page: 'south-korea-china-2026-05'
         },
 
-        { countries: ['THA'], when: '2024', who: 'Brother', page: 'thailand-2024' },
-        { countries: ['TWN'], when: '2024', who: 'Solo', page: 'taiwan-2024' },
-        { countries: ['HKG'], when: '2024', who: 'Solo', page: 'hong-kong-2024' },
+        { countries: ['THA'], when: '2024-05', who: 'Brother', page: 'thailand-2024' },
+        { countries: ['TWN'], when: '2024-08', who: 'M', page: 'taiwan-2024' },
+        { countries: ['HKG', 'CHN'], when: '2024-09', who: 'Solo', places: { CHN: 'Guilin' }, page: 'hong-kong-2024' },
         { countries: ['HKG', 'MAC', 'CHN'], when: '2025-11', who: 'Solo', places: { CHN: 'Shenzhen' }, page: 'hong-kong-macao-china-2025-11' },
-        { countries: ['IRL'], when: '2024', who: 'Friends (N, D, A)', page: 'ireland-2024' },
+        {
+            countries: ['IRL', 'GBR'], when: '2024-11', who: { IRL: 'Solo', GBR: 'Brother' },
+            places: { GBR: 'London' }, page: 'ireland-2024'
+        },
         { countries: ['BEL'], when: '2025', who: 'Parents', page: 'belgium-2025' },
         { countries: ['MEX'], when: '2024-12', who: 'Family', page: 'mexico-2024-12' },
         { countries: ['CAN'], when: '2026-08', who: 'Family', page: 'canada-2026-08' },

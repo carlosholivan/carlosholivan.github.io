@@ -77,3 +77,4 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 .trip-photos .tall { flex-grow: 0.75; }
 .trip-photos img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .trip-photos figcaption { margin-top: 6px; color: var(--trip-muted); font-size: 0.85rem; line-height: 1.35; }
+.trip-photos .tall:only-child { flex: 0 1 calc(50% - 6px); }
