@@ -7,17 +7,22 @@
          <img src="../images/trips/<trip>/02.jpg" alt="...">
      </div>
 
-   This script adds the arrows, the counter, swiping and the left and right keys.
+   List them in the order in which they appear in the text, with the route map first.
+   This script adds the arrows, the counter, swiping, the left and right keys, and moves on to
+   the next photo every 3 seconds, with a button to stop it. It starts stopped for visitors
+   whose device asks for less motion.
    While the list is empty the page shows no photo area. */
 (function () {
     'use strict';
 
+    var SECONDS = 3;
+    var PAUSE = 'M8 5v14M16 5v14', PLAY = 'M8 5l11 7-11 7z';
     var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-    function arrow(name, label, path, onClick) {
+    function control(name, label, path, onClick) {
         var button = document.createElement('button');
         button.type = 'button';
-        button.className = 'photo-arrow ' + name;
+        button.className = 'photo-control ' + name;
         button.setAttribute('aria-label', label);
         button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + path + '"/></svg>';
         button.addEventListener('click', onClick);
@@ -41,7 +46,10 @@
         var count = document.createElement('div');
         count.className = 'photo-count';
 
-        function write() { count.textContent = (current + 1) + ' / ' + photos.length; }
+        function write() {
+            count.textContent = (current + 1) + ' / ' + photos.length;
+            photos[(current + 1) % photos.length].loading = 'eager';
+        }
 
         function show(index, jump) {
             var next = (index + photos.length) % photos.length;
@@ -53,6 +61,26 @@
                 behavior: jump || far || calm.matches ? 'instant' : 'smooth'
             });
             write();
+            wait();
+        }
+
+        // Every change of photo, by hand too, starts the wait again.
+        var playing = !calm.matches, timer;
+        function wait() {
+            clearTimeout(timer);
+            if (playing && !document.hidden) timer = setTimeout(function () { show(current + 1); }, SECONDS * 1000);
+        }
+        document.addEventListener('visibilitychange', wait);
+        track.addEventListener('pointerdown', function () { clearTimeout(timer); });
+        track.addEventListener('pointerup', wait);
+        track.addEventListener('pointercancel', wait);
+
+        var toggle = control('toggle', '', '', function () { playing = !playing; writeToggle(); wait(); });
+        function writeToggle() {
+            var label = playing ? 'Parar el pase de fotos' : 'Reanudar el pase de fotos';
+            toggle.setAttribute('aria-label', label);
+            toggle.title = label;
+            toggle.querySelector('path').setAttribute('d', playing ? PAUSE : PLAY);
         }
 
         var settle;
@@ -61,6 +89,7 @@
             settle = setTimeout(function () {
                 current = Math.round(track.scrollLeft / track.clientWidth);
                 write();
+                wait();
             }, 120);
         });
         window.addEventListener('resize', function () { show(current, true); });
@@ -70,10 +99,13 @@
             if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
         });
 
-        box.appendChild(arrow('previous', 'Foto anterior', 'M15 4 7 12l8 8', function () { show(current - 1); }));
-        box.appendChild(arrow('next', 'Foto siguiente', 'M9 4l8 8-8 8', function () { show(current + 1); }));
+        box.appendChild(control('previous', 'Foto anterior', 'M15 4 7 12l8 8', function () { show(current - 1); }));
+        box.appendChild(control('next', 'Foto siguiente', 'M9 4l8 8-8 8', function () { show(current + 1); }));
+        box.appendChild(toggle);
         box.appendChild(count);
+        writeToggle();
         write();
+        wait();
     }
 
     document.querySelectorAll('.photos').forEach(setUp);

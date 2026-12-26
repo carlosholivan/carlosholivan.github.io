@@ -8,7 +8,7 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 .trip .soon { color: var(--trip-muted); }
 .trip .back { margin-top: 40px; }
 
-/* Photos: one at a time, with white arrows on both sides */
+/* Photos: one at a time, with white arrows on both sides and a button to stop them */
 .photos {
     position: relative;
     margin: 0 0 28px;
@@ -31,7 +31,7 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     scroll-snap-align: start;
     scroll-snap-stop: always;
 }
-.photo-arrow {
+.photo-control {
     position: absolute;
     top: 50%;
     width: 56px;
@@ -43,9 +43,11 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     color: #ffffff;
     cursor: pointer;
 }
-.photo-arrow.previous { left: 4px; }
-.photo-arrow.next { right: 4px; }
-.photo-arrow svg {
+.photo-control.previous { left: 4px; }
+.photo-control.next { right: 4px; }
+.photo-control.toggle { top: auto; bottom: 0; left: 4px; width: 48px; height: 48px; margin: 0; }
+.photo-control.toggle svg { width: 26px; height: 26px; }
+.photo-control svg {
     display: block;
     width: 40px;
     height: 40px;
@@ -58,8 +60,8 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85));
     transition: transform 0.15s;
 }
-.photo-arrow:hover svg { transform: scale(1.15); }
-.photo-arrow:focus-visible { outline: 2px solid #ffffff; outline-offset: -6px; border-radius: 8px; }
+.photo-control:hover svg { transform: scale(1.15); }
+.photo-control:focus-visible { outline: 2px solid #ffffff; outline-offset: -6px; border-radius: 8px; }
 .photo-count {
     position: absolute;
     right: 14px;
@@ -69,7 +71,7 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
     pointer-events: none;
 }
-@media (prefers-reduced-motion: reduce) { .photo-arrow svg { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .photo-control svg { transition: none; } }
 
 /* Photos inside the text: one, or two side by side with the same height */
 .trip-photos { display: flex; gap: 12px; margin: 18px 0 22px; }
