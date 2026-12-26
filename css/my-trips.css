@@ -145,8 +145,9 @@ html[data-theme="dark"] {
 .year-text dt { display: flex; align-items: center; gap: 8px; height: 1.5em; font-weight: 600; }
 .year-text dd { margin: 0; }
 .year-text dd span { color: var(--trip-muted); font-size: 0.85rem; }
-.year-text button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
-.year-text button:hover { text-decoration: underline; }
+.year-text ul { margin: 0; padding-left: 18px; }
+.year-text a { color: inherit; text-decoration: none; }
+.year-text a:hover { text-decoration: underline; }
 
 .country-index {
     display: grid;

@@ -665,8 +665,8 @@
         index.appendChild(item);
     }
 
-    // '2026 – Canada (Aug), Italy (Sep)…': the trips of each year by month, latest year first.
-    // Countries of one trip are joined with '+'. Trips without a month go first.
+    // The trips of each year from January to December, latest year first; each links to its page.
+    // Countries of one trip are joined with '+'. Trips without a month go last.
     var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     var yearText = document.getElementById('yearText');
 
@@ -677,23 +677,25 @@
         allYears.slice().reverse().forEach(function (y) {
             if (byYear && year && y !== year) return;
             // In the year a long trip ends, it counts from January.
-            var from = function (t) { return span(t)[0] < y ? y : span(t)[0]; };
+            var from = function (t) {
+                var start = span(t)[0];
+                return start < y ? y + '-00' : start === y ? y + '-99' : start;
+            };
             var trips = data.trips.filter(function (t) { return yearsOf([t]).indexOf(y) >= 0; })
                 .sort(function (a, b) { return from(a) < from(b) ? -1 : from(a) > from(b) ? 1 : 0; });
-            var line = el('dd');
-            trips.forEach(function (t, i) {
-                if (i) line.appendChild(document.createTextNode(', '));
-                if (t.note === 'Cruise') line.appendChild(document.createTextNode('Cruise: '));
-                t.countries.forEach(function (code, k) {
-                    if (k) line.appendChild(document.createTextNode(' + '));
-                    var button = el('button', '', data.countries[code].name);
-                    button.type = 'button';
-                    button.addEventListener('click', function () { select(code, true); });
-                    line.appendChild(button);
-                });
+            var line = el('dd'), list = el('ul');
+            trips.forEach(function (t) {
+                var item = el('li');
+                var link = el('a', '', (t.note === 'Cruise' ? 'Cruise: ' : '') + t.countries.map(function (code) {
+                    return data.countries[code].name;
+                }).join(' + '));
+                link.href = 'trips/' + t.page + '.html';
+                item.appendChild(link);
                 var ends = span(t)[0] < y, name = monthName(ends ? span(t)[1] : span(t)[0]);
-                if (name) line.appendChild(el('span', '', ' (' + (ends ? 'until ' : '') + name + ')'));
+                if (name) item.appendChild(el('span', '', ' (' + (ends ? 'until ' : '') + name + ')'));
+                list.appendChild(item);
             });
+            line.appendChild(list);
             var title = el('dt', '', y);
             if (byYear) title.insertBefore(swatch(yearColor(y)), title.firstChild);
             yearText.appendChild(title);
