@@ -61,11 +61,22 @@
         }
         .project-links {
             display: flex;
+            align-items: center;
             gap: 12px;
         }
         .project-links a {
             font-size: 0.88rem;
             font-weight: 500;
+        }
+        .project-links .try-demo {
+            background: #0071bc;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        .project-links .try-demo:hover {
+            background: #005a96;
         }
         .project-emoji {
             font-size: 2.5rem;
@@ -155,6 +166,7 @@
                     <span class="project-tag">Open Source</span>
                 </div>
                 <div class="project-links">
+                    <a class="try-demo" href="https://huggingface.co/spaces/Carlosholivan/musicaiz" target="_blank" rel="noopener">Try demo</a>
                     <a href="https://github.com/carlosholivan/musicaiz">GitHub</a>
                     <a href="https://www.sciencedirect.com/science/article/pii/S2352711023000614">Paper</a>
                 </div>
