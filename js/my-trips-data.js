@@ -98,7 +98,7 @@ window.MY_TRIPS = {
         },
 
         { countries: ['MAR'], when: '2023-03', who: 'Brother', page: 'morocco-2023-03' },
-        { countries: ['MAR'], when: '2025-12', who: 'Family', page: 'morocco-2025-12' },
+        { countries: ['MAR'], when: '2025-12', who: 'Family', places: { MAR: 'Tetouan, Chefchaouen, Fez, Volubilis, Meknes, Rabat, Casablanca, Marrakesh' }, page: 'morocco-2025-12' },
 
         { countries: ['JPN'], when: ['2023-04', '2024-08'], living: true, places: { JPN: 'Tokyo, Nara' }, page: 'japan-2023' },
         { countries: ['JPN'], when: '2025-09', living: true, places: { JPN: 'Osaka' }, page: 'japan-2025' },
