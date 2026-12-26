@@ -1,4 +1,4 @@
-/* My trips: edit this file to add countries, trips and descriptions.
+/* My trips: edit this file to add countries and trips.
 
    countries  key: ISO 3166-1 alpha-3 code (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)
      name     text shown on the page
@@ -12,14 +12,12 @@
      who        who I travelled with (optional); if it changed by country, { KOR: 'Friends', CHN: 'Solo' }
      note       optional short text next to the date
      places     optional, the places seen in each country: { ITA: 'Venice' }
-     description  the text shown when the trip is clicked; leave '' for the placeholder
+     page       the trip's own page: 'japan-2023' is trips/japan-2023.html
 
    lived      the places I have lived in, in order; 'now' ends the current one
      at       [longitude, latitude] of the city's dot (optional) */
 
 window.MY_TRIPS = {
-    placeholder: 'Description coming soon.',
-
     countries: {
         ESP: { name: 'Spain',           at: [-3.6, 40.2], home: 'Home country' },
         GRC: { name: 'Greece',          at: [22.5, 39] },
@@ -64,67 +62,67 @@ window.MY_TRIPS = {
         {
             countries: ['GRC', 'TUR', 'HRV', 'ITA'], when: '2011', who: 'Family', note: 'Cruise',
             places: { GRC: 'Athens, Rhodes, Santorini', TUR: 'Ephesus', HRV: 'Dubrovnik', ITA: 'Venice' },
-            description: ''
+            page: 'mediterranean-cruise-2011'
         },
-        { countries: ['CHE'], when: '2011', who: 'Classmates', note: 'School trip', description: '' },
+        { countries: ['CHE'], when: '2011', who: 'Classmates', note: 'School trip', page: 'switzerland-2011' },
         {
             countries: ['DNK', 'SWE', 'FIN', 'DEU', 'EST', 'RUS'], when: '2012', who: 'Family', note: 'Cruise',
             places: {
                 DNK: 'Copenhagen', SWE: 'Stockholm', FIN: 'Helsinki',
                 DEU: 'Berlin', EST: 'Tallinn', RUS: 'Saint Petersburg'
             },
-            description: ''
+            page: 'baltic-cruise-2012'
         },
-        { countries: ['GBR'], when: '2012-07', places: { GBR: 'Cambridge' }, description: '' },
-        { countries: ['USA'], when: '2013-08', who: 'Family', places: { USA: 'New York' }, description: '' },
-        { countries: ['CZE'], when: '2013-10', who: 'Family', places: { CZE: 'Prague' }, description: '' },
-        { countries: ['ITA'], when: '2014-04', who: 'Family', note: 'Easter', places: { ITA: 'Rome' }, description: '' },
-        { countries: ['GBR'], when: '2014-07', who: 'Family', places: { GBR: 'Scotland' }, description: '' },
-        { countries: ['ITA'], when: '2014-10', who: 'Family', places: { ITA: 'Milan' }, description: '' },
-        { countries: ['PRT'], when: '2016', who: 'Brother', description: '' },
-        { countries: ['AUT'], when: '2017', who: 'Brother', places: { AUT: 'Vienna' }, description: '' },
-        { countries: ['NLD'], when: '2018', who: 'Erasmus friends', places: { NLD: 'Amsterdam' }, description: '' },
-        { countries: ['ITA'], when: '2018-08', who: 'Family', places: { ITA: 'Milan, Florence' }, description: '' },
-        { countries: ['ITA'], when: ['2018-09', '2019-06'], note: 'Erasmus', places: { ITA: 'Milan' }, description: '' },
-        { countries: ['ITA'], when: '2019', who: 'Family', note: 'Carnival', places: { ITA: 'Venice, Milan, Como' }, description: '' },
+        { countries: ['GBR'], when: '2012-07', places: { GBR: 'Cambridge' }, page: 'united-kingdom-2012-07' },
+        { countries: ['USA'], when: '2013-08', who: 'Family', places: { USA: 'New York' }, page: 'united-states-2013-08' },
+        { countries: ['CZE'], when: '2013-10', who: 'Family', places: { CZE: 'Prague' }, page: 'czechia-2013-10' },
+        { countries: ['ITA'], when: '2014-04', who: 'Family', note: 'Easter', places: { ITA: 'Rome' }, page: 'italy-2014-04' },
+        { countries: ['GBR'], when: '2014-07', who: 'Family', places: { GBR: 'Scotland' }, page: 'united-kingdom-2014-07' },
+        { countries: ['ITA'], when: '2014-10', who: 'Family', places: { ITA: 'Milan' }, page: 'italy-2014-10' },
+        { countries: ['PRT'], when: '2016', who: 'Brother', page: 'portugal-2016' },
+        { countries: ['AUT'], when: '2017', who: 'Brother', places: { AUT: 'Vienna' }, page: 'austria-2017' },
+        { countries: ['NLD'], when: '2018', who: 'Erasmus friends', places: { NLD: 'Amsterdam' }, page: 'netherlands-2018' },
+        { countries: ['ITA'], when: '2018-08', who: 'Family', places: { ITA: 'Milan, Florence' }, page: 'italy-2018-08' },
+        { countries: ['ITA'], when: ['2018-09', '2019-06'], note: 'Erasmus', places: { ITA: 'Milan' }, page: 'italy-2018-09' },
+        { countries: ['ITA'], when: '2019', who: 'Family', note: 'Carnival', places: { ITA: 'Venice, Milan, Como' }, page: 'italy-2019' },
         {
             countries: ['FRA', 'MCO'], when: '2019-04', who: 'Family',
-            places: { FRA: 'Provence, Côte d\'Azur, Avignon, Saint-Paul-de-Vence' }, description: ''
+            places: { FRA: 'Provence, Côte d\'Azur, Avignon, Saint-Paul-de-Vence' }, page: 'france-monaco-2019-04'
         },
-        { countries: ['TUR'], when: '2019-07', who: 'Family', places: { TUR: 'Cappadocia, Pamukkale, Istanbul' }, description: '' },
-        { countries: ['PRT'], when: '2020-09', who: 'Brother and C', places: { PRT: 'Lisbon' }, description: '' },
+        { countries: ['TUR'], when: '2019-07', who: 'Family', places: { TUR: 'Cappadocia, Pamukkale, Istanbul' }, page: 'turkey-2019-07' },
+        { countries: ['PRT'], when: '2020-09', who: 'Brother and C', places: { PRT: 'Lisbon' }, page: 'portugal-2020-09' },
         {
             countries: ['FRA'], when: '2022-08', who: 'Family',
-            places: { FRA: 'Toulouse, Albi, Grenoble, Lyon, Annecy, Mont Blanc' }, description: ''
+            places: { FRA: 'Toulouse, Albi, Grenoble, Lyon, Annecy, Mont Blanc' }, page: 'france-2022-08'
         },
 
-        { countries: ['MAR'], when: '2023-03', who: 'Brother', description: '' },
-        { countries: ['MAR'], when: '2025-12', who: 'Family', description: '' },
+        { countries: ['MAR'], when: '2023-03', who: 'Brother', page: 'morocco-2023-03' },
+        { countries: ['MAR'], when: '2025-12', who: 'Family', page: 'morocco-2025-12' },
 
-        { countries: ['JPN'], when: '2023', who: 'Solo', description: '' },
-        { countries: ['JPN'], when: '2025', who: 'Solo', description: '' },
+        { countries: ['JPN'], when: '2023', who: 'Solo', page: 'japan-2023' },
+        { countries: ['JPN'], when: '2025', who: 'Solo', page: 'japan-2025' },
 
-        { countries: ['CHN'], when: '2023-12', who: 'Solo', description: '' },
-        { countries: ['CHN'], when: '2024-09', who: 'Solo', description: '' },
-        { countries: ['CHN'], when: '2025-05', who: 'Brother and his girlfriend', description: '' },
+        { countries: ['CHN'], when: '2023-12', who: 'Solo', page: 'china-2023-12' },
+        { countries: ['CHN'], when: '2024-09', who: 'Solo', page: 'china-2024-09' },
+        { countries: ['CHN'], when: '2025-05', who: 'Brother and his girlfriend', page: 'china-2025-05' },
 
-        { countries: ['KOR'], when: '2024-04', who: 'Solo', note: 'ICASSP', description: '' },
+        { countries: ['KOR'], when: '2024-04', who: 'Solo', note: 'ICASSP', page: 'south-korea-2024-04' },
         {
             countries: ['KOR', 'CHN'], when: '2026-05', who: { KOR: 'Friends (B, R)', CHN: 'Solo' },
-            places: { KOR: 'Seoul, Gyeongju, Busan', CHN: 'Guangzhou' }, description: ''
+            places: { KOR: 'Seoul, Gyeongju, Busan', CHN: 'Guangzhou' }, page: 'south-korea-china-2026-05'
         },
 
-        { countries: ['THA'], when: '2024', who: 'Brother', description: '' },
-        { countries: ['TWN'], when: '2024', who: 'Solo', description: '' },
-        { countries: ['HKG'], when: '2024', who: 'Solo', description: '' },
-        { countries: ['HKG', 'MAC', 'CHN'], when: '2025-11', who: 'Solo', places: { CHN: 'Shenzhen' }, description: '' },
-        { countries: ['IRL'], when: '2024', who: 'Friends (N, D, A)', description: '' },
-        { countries: ['BEL'], when: '2025', who: 'Parents', description: '' },
-        { countries: ['MEX'], when: '2024-12', who: 'Family', description: '' },
-        { countries: ['CAN'], when: '2026-08', who: 'Family', description: '' },
-        { countries: ['ITA'], when: '2026-09', who: 'Parents', note: 'IWAENC', places: { ITA: 'Cremona' }, description: '' },
-        { countries: ['SGP', 'MYS'], when: '2026-11', who: 'Solo', description: '' },
-        { countries: ['VNM', 'KHM'], when: ['2026-12', '2027-01'], who: 'Family', description: '' }
+        { countries: ['THA'], when: '2024', who: 'Brother', page: 'thailand-2024' },
+        { countries: ['TWN'], when: '2024', who: 'Solo', page: 'taiwan-2024' },
+        { countries: ['HKG'], when: '2024', who: 'Solo', page: 'hong-kong-2024' },
+        { countries: ['HKG', 'MAC', 'CHN'], when: '2025-11', who: 'Solo', places: { CHN: 'Shenzhen' }, page: 'hong-kong-macao-china-2025-11' },
+        { countries: ['IRL'], when: '2024', who: 'Friends (N, D, A)', page: 'ireland-2024' },
+        { countries: ['BEL'], when: '2025', who: 'Parents', page: 'belgium-2025' },
+        { countries: ['MEX'], when: '2024-12', who: 'Family', page: 'mexico-2024-12' },
+        { countries: ['CAN'], when: '2026-08', who: 'Family', page: 'canada-2026-08' },
+        { countries: ['ITA'], when: '2026-09', who: 'Parents', note: 'IWAENC', places: { ITA: 'Cremona' }, page: 'italy-2026-09' },
+        { countries: ['SGP', 'MYS'], when: '2026-11', who: 'Solo', page: 'singapore-malaysia-2026-11' },
+        { countries: ['VNM', 'KHM'], when: ['2026-12', '2027-01'], who: 'Family', page: 'vietnam-cambodia-2026' }
     ],
 
     lived: [

@@ -485,32 +485,18 @@
         tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + Math.max(0, top) + 'px)';
     }
 
-    function tripRow(code, trip, index) {
-        var row = el('li'), id = 'trip-text-' + index;
-        var button = el('button', '', when(trip) + ' ');
-        button.type = 'button';
-        if (about(trip, code)) button.appendChild(el('span', '', '· ' + about(trip, code)));
-        if (trip.places && trip.places[code]) button.appendChild(el('span', 'places', trip.places[code]));
-        button.setAttribute('aria-expanded', 'false');
-        button.setAttribute('aria-controls', id);
-
-        var text = el('div', 'trip-text');
-        text.id = id;
-        text.hidden = true;
-        text.appendChild(el('p', '', trip.description || data.placeholder));
+    function tripRow(code, trip) {
+        var row = el('li'), link = el('a', '', when(trip) + ' ');
+        link.href = 'trips/' + trip.page + '.html';
+        if (about(trip, code)) link.appendChild(el('span', '', '· ' + about(trip, code)));
+        if (trip.places && trip.places[code]) link.appendChild(el('span', 'places', trip.places[code]));
+        row.appendChild(link);
         var others = trip.countries.filter(function (c) { return c !== code; });
         if (others.length) {
-            text.appendChild(el('p', 'also', 'Same trip: ' + others.map(function (c) {
+            row.appendChild(el('p', 'also', 'Same trip: ' + others.map(function (c) {
                 return countries[c].name;
             }).join(', ')));
         }
-        button.addEventListener('click', function () {
-            text.hidden = !text.hidden;
-            button.setAttribute('aria-expanded', String(!text.hidden));
-            placePanel();
-        });
-        row.appendChild(button);
-        row.appendChild(text);
         return row;
     }
 
@@ -572,7 +558,7 @@
             c.stays.forEach(function (s) { list.appendChild(stayRow(s)); });
         } else {
             if (c.home) list.appendChild(el('li', 'stay', c.home));
-            c.trips.forEach(function (t, i) { list.appendChild(tripRow(code, t, i)); });
+            c.trips.forEach(function (t) { list.appendChild(tripRow(code, t)); });
         }
         panel.appendChild(list);
 

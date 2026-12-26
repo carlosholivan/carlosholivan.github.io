@@ -133,25 +133,13 @@ html[data-theme="dark"] {
 }
 .trip-list { list-style: none; margin: 0; padding: 0; }
 .trip-list li + li { border-top: 1px solid var(--trip-border); }
-.trip-list button {
-    display: block;
-    width: 100%;
-    padding: 9px 0;
-    border: 0;
-    background: none;
-    color: var(--link-color);
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-}
-.trip-list button:hover { text-decoration: underline; }
-.trip-list button span { color: var(--trip-muted); }
-.trip-list button .places { display: block; font-size: 0.82rem; }
+.trip-list a { display: block; padding: 9px 0; color: var(--link-color); text-decoration: none; }
+.trip-list a:hover { text-decoration: underline; }
+.trip-list a span { color: var(--trip-muted); }
+.trip-list a .places { display: block; font-size: 0.82rem; }
+.trip-list .also { margin: -5px 0 9px; color: var(--trip-muted); font-size: 0.82rem; }
 .trip-list .stay { padding: 9px 0; }
 .trip-list .stay span { color: var(--trip-muted); }
-.trip-text { padding: 0 0 10px; }
-.trip-text p { margin: 0 0 6px; white-space: pre-line; }
-.trip-text .also { color: var(--trip-muted); }
 
 .year-text { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0 0 28px; }
 .year-text dt { display: flex; align-items: center; gap: 8px; height: 1.5em; font-weight: 600; }
