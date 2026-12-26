@@ -11,6 +11,7 @@
      when       'YYYY' or 'YYYY-MM'; for a trip across months, ['YYYY-MM', 'YYYY-MM']
      who        who I travelled with (optional); if it changed by country, { KOR: 'Friends', CHN: 'Solo' }
      note       optional short text next to the date
+     living     true for a time living there, which does not count as a trip
      places     optional, the places seen in each country: { ITA: 'Venice' }
      page       the trip's own page: 'japan-2023' is trips/japan-2023.html
 
@@ -99,8 +100,8 @@ window.MY_TRIPS = {
         { countries: ['MAR'], when: '2023-03', who: 'Brother', page: 'morocco-2023-03' },
         { countries: ['MAR'], when: '2025-12', who: 'Family', page: 'morocco-2025-12' },
 
-        { countries: ['JPN'], when: ['2023-04', '2024-08'], note: 'Living there', places: { JPN: 'Tokyo, Nara' }, page: 'japan-2023' },
-        { countries: ['JPN'], when: '2025', who: 'Solo', page: 'japan-2025' },
+        { countries: ['JPN'], when: ['2023-04', '2024-08'], living: true, places: { JPN: 'Tokyo, Nara' }, page: 'japan-2023' },
+        { countries: ['JPN'], when: '2025-09', living: true, places: { JPN: 'Osaka' }, page: 'japan-2025' },
 
         { countries: ['CHN'], when: '2023-12', who: 'Solo', page: 'china-2023-12' },
         { countries: ['CHN'], when: '2025-05', who: 'Brother and his girlfriend', page: 'china-2025-05' },
@@ -119,7 +120,7 @@ window.MY_TRIPS = {
             countries: ['IRL', 'GBR'], when: '2024-11', who: { IRL: 'Solo', GBR: 'Brother' },
             places: { GBR: 'London' }, page: 'ireland-2024'
         },
-        { countries: ['BEL'], when: '2025', who: 'Parents', page: 'belgium-2025' },
+        { countries: ['BEL'], when: '2025-04', who: 'Parents', page: 'belgium-2025' },
         { countries: ['MEX'], when: '2024-12', who: 'Family', page: 'mexico-2024-12' },
         { countries: ['CAN'], when: '2026-08', who: 'Family', page: 'canada-2026-08' },
         { countries: ['ITA'], when: '2026-09', who: 'Parents', note: 'IWAENC', places: { ITA: 'Cremona' }, page: 'italy-2026-09' },

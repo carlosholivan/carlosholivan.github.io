@@ -45,7 +45,7 @@
     function when(trip) { return span(trip).map(month).join(' – '); }
     function about(trip, code) {
         var who = trip.who && typeof trip.who === 'object' ? trip.who[code] : trip.who;
-        return [trip.note, who].filter(Boolean).join(' · ');
+        return [trip.living && 'Living there', trip.note, who].filter(Boolean).join(' · ');
     }
 
     Object.keys(data.countries).forEach(function (code) {
@@ -692,7 +692,10 @@
                 link.href = 'trips/' + t.page + '.html';
                 item.appendChild(link);
                 var ends = span(t)[0] < y, name = monthName(ends ? span(t)[1] : span(t)[0]);
-                if (name) item.appendChild(el('span', '', ' (' + (ends ? 'until ' : '') + name + ')'));
+                if (name) {
+                    item.appendChild(el('span', '',
+                        ' (' + (t.living ? 'living there, ' : '') + (ends ? 'until ' : '') + name + ')'));
+                }
                 list.appendChild(item);
             });
             line.appendChild(list);
@@ -747,7 +750,7 @@
         document.getElementById('indexTitle').textContent = mode === 'lived' ? 'Timeline' : 'Countries';
         document.getElementById('globeText').textContent = mode === 'lived'
             ? 'The countries I have lived in are in pink. Click one to see when. Drag to turn the globe.'
-            : Object.keys(data.countries).length + ' countries and territories, ' + data.trips.length + ' trips. ' +
+            : Object.keys(data.countries).length + ' countries and territories, ' + data.trips.filter(function (t) { return !t.living; }).length + ' trips. ' +
               (byYear
                   ? 'Each country has the colour of my latest trip there, and my home country is white. Pick a year to see only that one. '
                   : 'The places I have visited are in orange. ') +
