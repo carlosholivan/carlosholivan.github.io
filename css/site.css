@@ -560,6 +560,11 @@ html[data-theme="dark"] .pub-link:hover {
 @media (max-width: 600px) {
     header { flex-direction: column-reverse; text-align: center; }
     .profile-pic { margin-left: 0; margin-bottom: 20px; }
+    /* Without the photo, the name goes on the left, level with the moon and the menu button */
+    body:has(> header):not(:has(.profile-pic)) { padding-top: 22px; }
+    header:not(:has(.profile-pic)) { align-items: flex-start; text-align: left; padding-bottom: 16px; }
+    header:not(:has(.profile-pic)) h1 { font-size: clamp(1.1rem, 5.8vw, 1.6rem); line-height: 36px; padding-right: 100px; white-space: nowrap; }
+    header:not(:has(.profile-pic)) p { margin-top: 2px; }
     .cv-date { display: block; margin-bottom: 2px; }
     .cv-entry { flex-direction: column; gap: 6px; }
     .cv-entry-date { min-width: auto; }
