@@ -13,6 +13,9 @@
    whose device asks for less motion.
    While the list is empty the page shows no photo area.
 
+   For a photo that is still to come, put its place in the list: <div class="photo-soon">Atenas</div>.
+   A set with any of these starts stopped.
+
    A page can have more sets, inside the text: <div class="photos inline">. The left and right
    keys move the set nearest to the middle of the window. */
 (function () {
@@ -41,13 +44,14 @@
     }
 
     function setUp(box) {
-        var photos = Array.from(box.querySelectorAll('img'));
+        var photos = Array.from(box.querySelectorAll('img, .photo-soon'));
         if (!photos.length) { box.hidden = true; return; }
 
         var track = document.createElement('div');
         track.className = 'photo-track';
         photos.forEach(function (photo, i) {
             if (i > 1) photo.loading = 'lazy';
+            if (photo.className === 'photo-soon') { photo.setAttribute('role', 'img'); photo.setAttribute('aria-label', 'Foto pendiente: ' + photo.textContent); }
             track.appendChild(photo);
         });
         box.appendChild(track);
@@ -76,7 +80,7 @@
         }
 
         // Every change of photo, by hand too, starts the wait again.
-        var playing = !calm.matches, timer;
+        var playing = !calm.matches && !box.querySelector('.photo-soon'), timer;
         function wait() {
             clearTimeout(timer);
             if (playing && !document.hidden) timer = setTimeout(function () { show(current + 1); }, SECONDS * 1000);
