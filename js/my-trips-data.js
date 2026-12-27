@@ -124,7 +124,7 @@ window.MY_TRIPS = {
             places: { GBR: 'London' }, page: 'ireland-2024'
         },
         { countries: ['MEX'], when: '2024-12', who: 'Family', page: 'mexico-2024-12' },
-        { countries: ['CAN'], when: '2026-08', who: 'Family', page: 'canada-2026-08' },
+        { countries: ['CAN'], when: '2026-08', who: 'Family', places: { CAN: 'Toronto, Niagara Falls, Ottawa, Quebec City, Tadoussac, Montreal' }, page: 'canada-2026-08' },
         { countries: ['ITA'], when: '2026-09', who: 'Parents', note: 'IWAENC', places: { ITA: 'Cremona' }, page: 'italy-2026-09' },
         { countries: ['SGP', 'MYS'], when: '2026-11', who: 'Solo', page: 'singapore-malaysia-2026-11' },
         { countries: ['VNM', 'KHM'], when: ['2026-12', '2027-01'], who: 'Family', page: 'vietnam-cambodia-2026' }
