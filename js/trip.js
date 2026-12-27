@@ -11,7 +11,10 @@
    This script adds the arrows, the counter, swiping, the left and right keys, and moves on to
    the next photo every 3 seconds, with a button to stop it. It starts stopped for visitors
    whose device asks for less motion.
-   While the list is empty the page shows no photo area. */
+   While the list is empty the page shows no photo area.
+
+   A page can have more sets, inside the text: <div class="photos inline">. The left and right
+   keys move the set nearest to the middle of the window. */
 (function () {
     'use strict';
 
@@ -27,6 +30,14 @@
         button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + path + '"/></svg>';
         button.addEventListener('click', onClick);
         return button;
+    }
+
+    function nearest() {
+        function distance(box) {
+            var place = box.getBoundingClientRect();
+            return Math.abs((place.top + place.bottom) / 2 - window.innerHeight / 2);
+        }
+        return Array.from(document.querySelectorAll('.photos')).sort(function (a, b) { return distance(a) - distance(b); })[0];
     }
 
     function setUp(box) {
@@ -95,6 +106,7 @@
         window.addEventListener('resize', function () { show(current, true); });
         document.addEventListener('keydown', function (event) {
             if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+            if (nearest() !== box) return;
             if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
             if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
         });

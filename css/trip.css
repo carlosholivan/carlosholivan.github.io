@@ -73,6 +73,10 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 }
 @media (prefers-reduced-motion: reduce) { .photo-control svg { transition: none; } }
 
+/* A second set of sliding photos, inside the text */
+.photos.inline { margin: 18px 0 0; }
+.trip .photos-caption { margin: 6px 0 22px; color: var(--trip-muted); font-size: 0.85rem; line-height: 1.35; }
+
 /* Photos inside the text: one, or two side by side with the same height */
 .trip-photos { display: flex; gap: 12px; margin: 18px 0 22px; }
 .trip-photos figure { flex: 1.333 1 0; min-width: 0; margin: 0; }
