@@ -84,3 +84,22 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 .trip-photos img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .trip-photos figcaption { margin-top: 6px; color: var(--trip-muted); font-size: 0.85rem; line-height: 1.35; }
 .trip-photos .tall:only-child { flex: 0 1 calc(50% - 6px); }
+
+/* Buttons to the trip before (left) and after (right) */
+.trip-nav { display: flex; gap: 12px; margin: 0 0 24px; }
+.trip-nav a {
+    max-width: calc(50% - 6px);
+    box-sizing: border-box;
+    padding: 8px 14px;
+    border: 1px solid var(--link-color);
+    border-radius: 8px;
+    color: var(--link-color);
+    font-size: 0.95rem;
+    line-height: 1.35;
+    text-decoration: none;
+}
+.trip-nav a:hover { background: var(--link-color); color: var(--bg-color); }
+.trip-nav .after { margin-left: auto; text-align: right; }
+.trip-nav span { display: block; font-size: 0.8rem; opacity: 0.8; }
+.trip .trip-nav:not(:first-child) { margin: 40px 0 0; }
+.trip .trip-nav:not(:first-child) + .back { margin-top: 24px; }

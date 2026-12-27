@@ -121,4 +121,48 @@
     }
 
     document.querySelectorAll('.photos').forEach(setUp);
+
+    // ---------- Links to the trip before and after, at the top and at the bottom ----------
+
+    var MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+
+    function start(trip) { return [].concat(trip.when)[0]; }
+    // As in the list of trips by year, one without a month goes at the end of its year.
+    function order(trip) { return start(trip).length === 4 ? start(trip) + '-99' : start(trip); }
+
+    function tripLink(trip, text, side) {
+        var link = document.createElement('a'), detail = document.createElement('span');
+        var countries = window.MY_TRIPS.countries, date = start(trip);
+        link.className = side;
+        link.href = trip.page + '.html';
+        link.rel = side === 'before' ? 'prev' : 'next';
+        link.textContent = text;
+        detail.textContent = (trip.note === 'Cruise' ? 'Crucero' : trip.countries.map(function (code) {
+            return countries[code].es;
+        }).join(', ')) + ' · ' + (date.length > 4 ? MONTHS[date.slice(5) - 1] + ' ' : '') + date.slice(0, 4);
+        link.appendChild(detail);
+        return link;
+    }
+
+    function tripLinks(label) {
+        var page = location.pathname.split('/').pop().replace('.html', '');
+        // The times living abroad are not trips: they are skipped, but their pages have the links too.
+        var trips = window.MY_TRIPS.trips.filter(function (t) { return !t.living || t.page === page; })
+            .sort(function (a, b) { return order(a) < order(b) ? -1 : order(a) > order(b) ? 1 : 0; });
+        var at = trips.findIndex(function (t) { return t.page === page; });
+        if (at < 0) return null;
+        var nav = document.createElement('nav');
+        nav.className = 'trip-nav';
+        nav.setAttribute('aria-label', label);
+        if (trips[at - 1]) nav.appendChild(tripLink(trips[at - 1], '← Viaje anterior', 'before'));
+        if (trips[at + 1]) nav.appendChild(tripLink(trips[at + 1], 'Viaje siguiente →', 'after'));
+        return nav;
+    }
+
+    var section = document.querySelector('.trip');
+    if (section && window.MY_TRIPS) {
+        var top = tripLinks('Otros viajes, arriba'), bottom = tripLinks('Otros viajes, abajo');
+        if (top) section.insertBefore(top, section.firstChild);
+        if (bottom) section.insertBefore(bottom, section.querySelector('.back'));
+    }
 }());

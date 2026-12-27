@@ -2,11 +2,13 @@
 
    countries  key: ISO 3166-1 alpha-3 code (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)
      name     text shown on the page
+     es       the name in Spanish, for the trip pages
      at       [longitude, latitude] where the globe stops
      home     text for my home country, which has no trips
      small    true for places too small to see: a dot is drawn, and the globe zooms in more
 
-   trips      one entry per trip; a trip through several countries lists them all
+   trips      one entry per trip; a trip through several countries lists them all.
+              Two trips in the same month go in the order in which they are listed here
      countries  country codes
      when       'YYYY' or 'YYYY-MM'; for a trip across months, ['YYYY-MM', 'YYYY-MM']
      who        who I travelled with (optional); if it changed by country, { KOR: 'Friends', CHN: 'Solo' }
@@ -20,43 +22,43 @@
 
 window.MY_TRIPS = {
     countries: {
-        ESP: { name: 'Spain',           at: [-3.6, 40.2], home: 'Home country' },
-        GRC: { name: 'Greece',          at: [22.5, 39] },
-        TUR: { name: 'Turkey',          at: [34.5, 39] },
-        HRV: { name: 'Croatia',         at: [16.2, 44.8] },
-        ITA: { name: 'Italy',           at: [12.4, 42.6] },
-        CHE: { name: 'Switzerland',     at: [8.2, 46.8] },
-        DNK: { name: 'Denmark',         at: [10, 55.9] },
-        SWE: { name: 'Sweden',          at: [15.8, 61.5] },
-        FIN: { name: 'Finland',         at: [26, 63.5] },
-        DEU: { name: 'Germany',         at: [10.3, 51.1] },
-        EST: { name: 'Estonia',         at: [25.7, 58.7] },
-        RUS: { name: 'Russia',          at: [45, 59] },
-        USA: { name: 'United States',   at: [-98, 39] },
-        GBR: { name: 'United Kingdom',  at: [-3, 54.8] },
-        PRT: { name: 'Portugal',        at: [-8.2, 39.6] },
-        CZE: { name: 'Czechia',         at: [15.3, 49.8] },
-        AUT: { name: 'Austria',         at: [14.2, 47.6] },
-        NLD: { name: 'Netherlands',     at: [5.5, 52.2] },
-        FRA: { name: 'France',          at: [2.5, 46.6] },
-        MCO: { name: 'Monaco',          at: [7.42, 43.74], small: true },
+        ESP: { name: 'Spain',           es: 'España', at: [-3.6, 40.2], home: 'Home country' },
+        GRC: { name: 'Greece',          es: 'Grecia', at: [22.5, 39] },
+        TUR: { name: 'Turkey',          es: 'Turquía', at: [34.5, 39] },
+        HRV: { name: 'Croatia',         es: 'Croacia', at: [16.2, 44.8] },
+        ITA: { name: 'Italy',           es: 'Italia', at: [12.4, 42.6] },
+        CHE: { name: 'Switzerland',     es: 'Suiza', at: [8.2, 46.8] },
+        DNK: { name: 'Denmark',         es: 'Dinamarca', at: [10, 55.9] },
+        SWE: { name: 'Sweden',          es: 'Suecia', at: [15.8, 61.5] },
+        FIN: { name: 'Finland',         es: 'Finlandia', at: [26, 63.5] },
+        DEU: { name: 'Germany',         es: 'Alemania', at: [10.3, 51.1] },
+        EST: { name: 'Estonia',         es: 'Estonia', at: [25.7, 58.7] },
+        RUS: { name: 'Russia',          es: 'Rusia', at: [45, 59] },
+        USA: { name: 'United States',   es: 'Estados Unidos', at: [-98, 39] },
+        GBR: { name: 'United Kingdom',  es: 'Reino Unido', at: [-3, 54.8] },
+        PRT: { name: 'Portugal',        es: 'Portugal', at: [-8.2, 39.6] },
+        CZE: { name: 'Czechia',         es: 'República Checa', at: [15.3, 49.8] },
+        AUT: { name: 'Austria',         es: 'Austria', at: [14.2, 47.6] },
+        NLD: { name: 'Netherlands',     es: 'Países Bajos', at: [5.5, 52.2] },
+        FRA: { name: 'France',          es: 'Francia', at: [2.5, 46.6] },
+        MCO: { name: 'Monaco',          es: 'Mónaco', at: [7.42, 43.74], small: true },
 
-        MAR: { name: 'Morocco',     at: [-7.2, 31.7] },
-        JPN: { name: 'Japan',       at: [138.4, 36.2] },
-        CHN: { name: 'China',       at: [104, 34] },
-        KOR: { name: 'South Korea', at: [128, 36.3] },
-        THA: { name: 'Thailand',    at: [101, 15.5] },
-        TWN: { name: 'Taiwan',      at: [120.9, 23.7] },
-        HKG: { name: 'Hong Kong',   at: [114.17, 22.35], small: true },
-        IRL: { name: 'Ireland',     at: [-7.9, 53.1] },
-        BEL: { name: 'Belgium',     at: [4.7, 50.7] },
-        MAC: { name: 'Macao',       at: [113.55, 22.16], small: true },
-        MEX: { name: 'Mexico',      at: [-102.3, 23.9] },
-        CAN: { name: 'Canada',      at: [-105, 57] },
-        SGP: { name: 'Singapore',   at: [103.82, 1.35], small: true },
-        MYS: { name: 'Malaysia',    at: [102.2, 4] },
-        VNM: { name: 'Vietnam',     at: [108, 14.3] },
-        KHM: { name: 'Cambodia',    at: [104.9, 12.7] }
+        MAR: { name: 'Morocco',     es: 'Marruecos', at: [-7.2, 31.7] },
+        JPN: { name: 'Japan',       es: 'Japón', at: [138.4, 36.2] },
+        CHN: { name: 'China',       es: 'China', at: [104, 34] },
+        KOR: { name: 'South Korea', es: 'Corea del Sur', at: [128, 36.3] },
+        THA: { name: 'Thailand',    es: 'Tailandia', at: [101, 15.5] },
+        TWN: { name: 'Taiwan',      es: 'Taiwán', at: [120.9, 23.7] },
+        HKG: { name: 'Hong Kong',   es: 'Hong Kong', at: [114.17, 22.35], small: true },
+        IRL: { name: 'Ireland',     es: 'Irlanda', at: [-7.9, 53.1] },
+        BEL: { name: 'Belgium',     es: 'Bélgica', at: [4.7, 50.7] },
+        MAC: { name: 'Macao',       es: 'Macao', at: [113.55, 22.16], small: true },
+        MEX: { name: 'Mexico',      es: 'México', at: [-102.3, 23.9] },
+        CAN: { name: 'Canada',      es: 'Canadá', at: [-105, 57] },
+        SGP: { name: 'Singapore',   es: 'Singapur', at: [103.82, 1.35], small: true },
+        MYS: { name: 'Malaysia',    es: 'Malasia', at: [102.2, 4] },
+        VNM: { name: 'Vietnam',     es: 'Vietnam', at: [108, 14.3] },
+        KHM: { name: 'Cambodia',    es: 'Camboya', at: [104.9, 12.7] }
     },
 
     trips: [
@@ -104,6 +106,7 @@ window.MY_TRIPS = {
         { countries: ['JPN'], when: '2025-09', living: true, places: { JPN: 'Osaka' }, page: 'japan-2025' },
 
         { countries: ['CHN'], when: '2023-12', who: 'Solo', page: 'china-2023-12' },
+        { countries: ['BEL'], when: '2025-04', who: 'Parents', page: 'belgium-2025' },
         { countries: ['CHN'], when: ['2025-04', '2025-05'], who: 'Brother and his girlfriend', places: { CHN: 'Chengdu, Zhangjiajie, Chongqing' }, page: 'china-2025-05' },
 
         { countries: ['KOR'], when: '2024-04', who: 'Solo', note: 'ICASSP', page: 'south-korea-2024-04' },
@@ -120,7 +123,6 @@ window.MY_TRIPS = {
             countries: ['IRL', 'GBR'], when: '2024-11', who: { IRL: 'Friends (A, D, N)', GBR: 'Brother' },
             places: { GBR: 'London' }, page: 'ireland-2024'
         },
-        { countries: ['BEL'], when: '2025-04', who: 'Parents', page: 'belgium-2025' },
         { countries: ['MEX'], when: '2024-12', who: 'Family', page: 'mexico-2024-12' },
         { countries: ['CAN'], when: '2026-08', who: 'Family', page: 'canada-2026-08' },
         { countries: ['ITA'], when: '2026-09', who: 'Parents', note: 'IWAENC', places: { ITA: 'Cremona' }, page: 'italy-2026-09' },
