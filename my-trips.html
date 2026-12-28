@@ -51,9 +51,14 @@
     <div class="globe-modes" role="group" aria-label="What to show on the globe">
         <button type="button" value="visited" aria-pressed="true">Visited</button>
         <button type="button" value="lived" aria-pressed="false">Lived in</button>
+        <button type="button" value="local" aria-pressed="false">Local trips</button>
+        <button type="button" value="blog" aria-pressed="false">Blog</button>
     </div>
     <p id="globeText"></p>
 
+    <div class="feed" id="feed" lang="es" hidden></div>
+
+    <div id="globeView">
     <div class="globe" id="globe">
         <canvas id="earthCanvas" aria-hidden="true"></canvas>
         <canvas id="globeCanvas" role="img" aria-label="Globe with the countries I have visited or lived in. The list below has the same places."></canvas>
@@ -86,6 +91,7 @@
     <h3 id="indexTitle">Countries</h3>
     <ul class="country-index" id="countryIndex"></ul>
     <p>Earth images: NASA. Borders: Natural Earth.</p>
+    </div>
     <p><a href="others.html">Back to Others</a></p>
 </section>
 
@@ -105,6 +111,7 @@
 </script>
 <script src="js/world-map-data.js"></script>
 <script src="js/my-trips-data.js"></script>
+<script src="js/my-trips-feed.js"></script>
 <script src="js/my-trips.js"></script>
 
 </body>

@@ -144,5 +144,27 @@ window.MY_TRIPS = {
         { country: 'GBR', when: ['2025-01', '2025-03'], city: 'London', at: [-0.13, 51.51] },
         { country: 'ESP', when: ['2025-04', '2025-08'], city: 'Zaragoza', at: [-0.88, 41.65] },
         { country: 'JPN', when: ['2025-09', 'now'], city: 'Osaka', at: [135.5, 34.69] }
-    ]
+    ],
+
+    // Outings in the country where I live: { when: '2026-11', title, text, image, page }
+    local: [
+        { when: '2026-11', title: 'Ejemplo de excursión', text: 'Aquí irán dos frases sobre la salida. Al pulsar se abre su página, con fotos y texto como en los viajes.' }
+    ],
+
+    // Personal news for the blog
+    news: [
+        { when: '2026-03', title: 'Mi experiencia como estudiante Vulcanus en Japón', text: 'Un año en Japón, entre 2023 y 2024. Cuento el dinero, las prácticas, consejos para la solicitud, y lo bueno y lo malo.', image: 'images/japan-flag.svg', page: 'vulcanus.html' },
+        { when: '2023-08', title: 'Mis prácticas en Sony, en Tokio', text: 'De abril a julio de 2023 hice unas prácticas en Sony AI. ¡Una experiencia increíble, en lo técnico y en lo personal!', image: 'images/sony.png', page: 'sony-internship-2023.html' },
+        { when: '2021-11', title: 'ISMIR 2021, mi primer congreso', text: 'Fui voluntario en ISMIR 2021, mi primer congreso académico. Cuento cómo fue y lo que más me gustó.', image: 'images/ismir2021.png', page: 'ismir2021.html' }
+    ],
+
+    // What the blog says about each trip, by page. The others show their places.
+    blog: {
+        'vietnam-cambodia-2026': { title: 'Vietnam y Camboya en familia', text: 'De Hanói a Hội An, entre barcas redondas, farolillos y café con huevo. ¡Y la gente, majísima!', image: 'hoi-an-noche-barco.jpg' },
+        'canada-2026-08': { title: 'El este de Canadá en familia', text: 'De Toronto a Montreal en autobús, con las cataratas del Niágara y las ballenas de Tadoussac. Lo que más me gustó: los paisajes.' },
+        'south-korea-china-2026-05': { title: 'Corea con amigos y China por mi cuenta', text: 'Seúl, Gyeongju y Busan en tren, y después tres noches entre Shenzhen y Guangzhou.' },
+        'china-2025-05': { title: 'China con mi hermano y su novia', text: 'Diez días entre Chengdu, Zhangjiajie y Chongqing. ¡Los pandas nos gustaron mucho más de lo que creíamos!' },
+        'south-korea-2024-04': { title: 'Seúl en solitario', text: 'Fui por el congreso ICASSP y aproveché los ratos libres para ver la ciudad. También me dio tiempo a la frontera con Corea del Norte y a Suwon.' },
+        'china-2023-12': { title: 'China en solitario', text: "Lo que más me sorprendió fue un show enorme en Xi'an, con camellos y lobos de verdad. ¡Una barbaridad!" }
+    }
 };

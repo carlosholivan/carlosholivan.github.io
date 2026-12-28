@@ -799,7 +799,19 @@
         yearList.appendChild(button);
     });
 
-    onChoose('.globe-modes button', function (value) { mode = value; refresh(); });
+    // Local trips and Blog are lists (js/my-trips-feed.js); the other two show the globe.
+    onChoose('.globe-modes button', function (value) {
+        var list = value === 'local' || value === 'blog';
+        document.getElementById('globeView').hidden = list;
+        document.getElementById('feed').hidden = !list;
+        if (list) {
+            document.getElementById('globeText').textContent = window.showFeed(value);
+            press('.globe-modes button', value);
+        } else {
+            mode = value;
+            refresh();
+        }
+    });
     onChoose('#colorChoice button', function (value) { byYear = value === 'year'; year = null; refresh(); });
     onChoose('#years button', function (value) { year = value || null; refresh(); });
     onChoose('#themes button', function (value) {
@@ -837,7 +849,7 @@
             view.lon -= SPIN * dt / view.zoom;
             dirty = true;
         }
-        if (dirty) {
+        if (dirty && W) {
             dirty = false;
             setView();
             draw();
