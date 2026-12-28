@@ -215,6 +215,7 @@ html[data-theme="dark"] .trip-index { box-shadow: 0 0 0 1px rgba(255, 255, 255, 
 
 @media (max-width: 980px) {   /* it has to fit in the margin of the page */
     .trip-index { --index-width: 15px; left: 2px; }
+    body:has(.trip-index) { padding-left: 27px; }
     .trip-index.open { --index-width: 34px; }
     .trip-index a::before { width: 7px; height: 7px; }
     .trip-index .done [aria-current]::before { width: 9px; height: 9px; border-width: 1px; }
