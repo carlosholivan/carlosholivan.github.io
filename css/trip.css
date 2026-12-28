@@ -135,3 +135,6 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     color: var(--trip-muted);
     font-size: 0.85rem;
 }
+
+/* Illustrated map of one day */
+.trip .day-map { display: block; width: 100%; height: auto; margin: 6px 0 20px; border-radius: 8px; }

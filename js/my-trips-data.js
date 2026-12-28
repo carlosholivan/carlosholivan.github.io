@@ -147,9 +147,7 @@ window.MY_TRIPS = {
     ],
 
     // Outings in the country where I live: { when: '2026-11', title, text, image, page }
-    local: [
-        { when: '2026-11', title: 'Ejemplo de excursión', text: 'Aquí irán dos frases sobre la salida. Al pulsar se abre su página, con fotos y texto como en los viajes.' }
-    ],
+    local: [],
 
     // Personal news for the blog
     news: [

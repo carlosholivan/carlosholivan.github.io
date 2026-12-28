@@ -90,6 +90,7 @@
             if (!outings.length && until !== 'now') return;
             feed.appendChild(el('h3', 'feed-year', stay.city + ', ' + data.countries[stay.country].es));
             feed.appendChild(el('p', 'feed-when', until === 'now' ? 'Desde ' + month(start(stay)).toLowerCase() : month(start(stay)) + ' - ' + month(until).toLowerCase()));
+            if (!outings.length) feed.appendChild(el('p', '', 'Próximamente.'));
             outings.sort(newestFirst).forEach(function (o) { feed.appendChild(card(o)); });
         });
     }
