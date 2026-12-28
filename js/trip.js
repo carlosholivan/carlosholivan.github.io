@@ -169,4 +169,91 @@
         if (top) section.insertBefore(top, section.firstChild);
         if (bottom) section.insertBefore(bottom, section.querySelector('.back'));
     }
+
+    // ---------- Vertical index: the sections of the page and the one on screen ----------
+
+    // "Lunes 21 de Diciembre - Hanói" is too long for the index: "21 dic · Hanói"
+    function short(title) {
+        var day = title.match(/^(?:\S+ )?(\d+)(?: a \S+ (\d+))? de (\S+)(?: - (.*))?$/);
+        if (!day) return title;
+        return day[1] + (day[2] ? '-' + day[2] : '') + ' ' + day[3].slice(0, 3).toLowerCase() + (day[4] ? ' · ' + day[4].replace(/ \(.*?\)/g, '') : '');
+    }
+
+    function index() {
+        var titles = Array.from(section.querySelectorAll('h3'));
+        if (titles.length < 3) return;
+
+        var box = document.createElement('nav'), list = document.createElement('ol'), tab = document.createElement('button');
+        box.className = 'trip-index';
+        box.id = 'trip-index';
+        box.setAttribute('aria-label', 'Índice del viaje');
+        var links = titles.map(function (title, i) {
+            var item = document.createElement('li'), link = document.createElement('a');
+            title.id = title.id || 'parte-' + (i + 1);
+            link.href = '#' + title.id;
+            link.textContent = short(title.textContent.trim());
+            link.title = title.textContent.trim();
+            link.addEventListener('click', close);
+            item.appendChild(link);
+            list.appendChild(item);
+            return link;
+        });
+        box.appendChild(list);
+
+        tab.type = 'button';
+        tab.className = 'trip-index-open';
+        tab.setAttribute('aria-controls', box.id);
+        tab.setAttribute('aria-label', 'Abrir el índice del viaje');
+        tab.appendChild(document.createElement('i'));
+        tab.addEventListener('click', function () {
+            box.classList.add('open');
+            tab.setAttribute('aria-expanded', 'true');
+            center();
+            links[Math.max(now, 0)].focus({ preventScroll: true });
+        });
+        function close() {
+            box.classList.remove('open');
+            tab.setAttribute('aria-expanded', 'false');
+        }
+        close();
+        document.addEventListener('click', function (event) {
+            if (!box.contains(event.target) && !tab.contains(event.target)) close();
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && box.classList.contains('open')) { close(); tab.focus(); }
+        });
+
+        var now = -2;
+        function center() {
+            var item = list.children[Math.max(now, 0)];
+            list.scrollTop = item.offsetTop - list.clientHeight / 2 + item.offsetHeight / 2;
+        }
+        function update() {
+            var line = window.innerHeight * 0.35, at = -1, room = document.documentElement.scrollHeight - window.innerHeight;
+            titles.forEach(function (title, i) { if (title.getBoundingClientRect().top <= line) at = i; });
+            if (window.scrollY >= room - 2) at = titles.length - 1;
+            tab.style.setProperty('--read', Math.min(100, Math.max(0, window.scrollY / room * 100)) + '%');
+            if (at === now) return;
+            now = at;
+            links.forEach(function (link, i) {
+                link.parentNode.classList.toggle('done', i <= at);
+                if (i === at) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+            });
+            center();
+        }
+        var waiting = false;
+        function later() {
+            if (waiting) return;
+            waiting = true;
+            requestAnimationFrame(function () { waiting = false; update(); });
+        }
+        window.addEventListener('scroll', later, { passive: true });
+        window.addEventListener('resize', later);
+
+        document.body.appendChild(tab);
+        document.body.appendChild(box);
+        update();
+    }
+
+    if (section) index();
 }());
