@@ -183,63 +183,52 @@
         var titles = Array.from(section.querySelectorAll('h3'));
         if (titles.length < 3) return;
 
-        var box = document.createElement('nav'), list = document.createElement('ol'), tab = document.createElement('button');
+        var box = document.createElement('nav'), list = document.createElement('ol'), now = -2;
         box.className = 'trip-index';
-        box.id = 'trip-index';
         box.setAttribute('aria-label', 'Índice del viaje');
+        box.style.setProperty('--rows', titles.length);
         var links = titles.map(function (title, i) {
             var item = document.createElement('li'), link = document.createElement('a');
             title.id = title.id || 'parte-' + (i + 1);
             link.href = '#' + title.id;
             link.textContent = short(title.textContent.trim());
             link.title = title.textContent.trim();
-            link.addEventListener('click', close);
             item.appendChild(link);
             list.appendChild(item);
             return link;
         });
         box.appendChild(list);
 
-        tab.type = 'button';
-        tab.className = 'trip-index-open';
-        tab.setAttribute('aria-controls', box.id);
-        tab.setAttribute('aria-label', 'Abrir el índice del viaje');
-        tab.appendChild(document.createElement('i'));
-        tab.addEventListener('click', function () {
-            box.classList.add('open');
-            tab.setAttribute('aria-expanded', 'true');
-            center();
-            links[Math.max(now, 0)].focus({ preventScroll: true });
+        // A mouse opens it by passing over; a finger with a first tap, and the second one chooses
+        var wasOpen = true, finger = false;
+        function open(yes) { box.classList.toggle('open', yes); }
+        box.addEventListener('pointerenter', function (event) { if (event.pointerType === 'mouse') open(true); });
+        box.addEventListener('pointerleave', function (event) { if (event.pointerType === 'mouse') open(false); });
+        box.addEventListener('pointerdown', function (event) {
+            finger = event.pointerType !== 'mouse';
+            wasOpen = box.classList.contains('open');
         });
-        function close() {
-            box.classList.remove('open');
-            tab.setAttribute('aria-expanded', 'false');
-        }
-        close();
-        document.addEventListener('click', function (event) {
-            if (!box.contains(event.target) && !tab.contains(event.target)) close();
+        box.addEventListener('click', function (event) {
+            if (!wasOpen) { event.preventDefault(); open(true); }
+            else if (finger && event.target.closest('a')) open(false);
+            wasOpen = true;
         });
-        document.addEventListener('keydown', function (event) {
-            if (event.key === 'Escape' && box.classList.contains('open')) { close(); tab.focus(); }
-        });
+        box.addEventListener('focusin', function (event) { if (event.target.matches(':focus-visible')) open(true); });
+        box.addEventListener('focusout', function (event) { if (event.relatedTarget && !box.contains(event.relatedTarget)) open(false); });
+        document.addEventListener('pointerdown', function (event) { if (!box.contains(event.target)) open(false); });
+        document.addEventListener('keydown', function (event) { if (event.key === 'Escape') open(false); });
 
-        var now = -2;
-        function center() {
-            var item = list.children[Math.max(now, 0)];
-            list.scrollTop = item.offsetTop - list.clientHeight / 2 + item.offsetHeight / 2;
-        }
         function update() {
             var line = window.innerHeight * 0.35, at = -1, room = document.documentElement.scrollHeight - window.innerHeight;
             titles.forEach(function (title, i) { if (title.getBoundingClientRect().top <= line) at = i; });
             if (window.scrollY >= room - 2) at = titles.length - 1;
-            tab.style.setProperty('--read', Math.min(100, Math.max(0, window.scrollY / room * 100)) + '%');
             if (at === now) return;
             now = at;
+            box.style.setProperty('--at', Math.max(at, 0) / (titles.length - 1) * 100 + '%');
             links.forEach(function (link, i) {
                 link.parentNode.classList.toggle('done', i <= at);
                 if (i === at) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
             });
-            center();
         }
         var waiting = false;
         function later() {
@@ -250,7 +239,6 @@
         window.addEventListener('scroll', later, { passive: true });
         window.addEventListener('resize', later);
 
-        document.body.appendChild(tab);
         document.body.appendChild(box);
         update();
     }
