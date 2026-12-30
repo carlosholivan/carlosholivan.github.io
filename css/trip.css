@@ -231,22 +231,31 @@ html[data-theme="dark"] .trip-index { box-shadow: 0 0 0 1px rgba(255, 255, 255, 
     z-index: -1;
     top: 0;
     bottom: 0;
-    width: max(200px, calc(50vw - 400px));
+    width: calc(50vw - 420px);   /* ends where the text starts */
     background: left bottom / auto min(100%, 1000px) no-repeat;
     opacity: 0.42;
     pointer-events: none;
-    -webkit-mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.55) 45%, transparent);
-    mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.55) 45%, transparent);
+    -webkit-mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.5) 50%, transparent);
+    mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.5) 50%, transparent);
 }
 .plants::before { left: 0; }
 .plants::after { right: 0; transform: scaleX(-1); }
 html[data-theme="dark"] .plants::before,
 html[data-theme="dark"] .plants::after { opacity: 0.22; }
+@media (max-width: 1240px) {   /* no room beside the text: only a hint at the edges, white in the centre */
+    .plants::before,
+    .plants::after {
+        width: max(110px, 26vw);
+        opacity: 0.26;
+        -webkit-mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.3) 45%, transparent);
+        mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.3) 45%, transparent);
+    }
+    html[data-theme="dark"] .plants::before,
+    html[data-theme="dark"] .plants::after { opacity: 0.15; }
+}
 @media (max-width: 980px) {
     .plants::before,
-    .plants::after { width: 46vw; background-size: auto 62%; opacity: 0.2; }
-    html[data-theme="dark"] .plants::before,
-    html[data-theme="dark"] .plants::after { opacity: 0.13; }
+    .plants::after { background-size: auto 62%; }
 }
 @media print { .plants::before, .plants::after { display: none; } }
 .left-bamboo::before, .right-bamboo::after { background-image: url(../images/plants/bamboo.svg); }
