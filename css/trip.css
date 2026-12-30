@@ -249,4 +249,31 @@ html[data-theme="dark"] .plants::after { opacity: 0.22; }
     html[data-theme="dark"] .plants::after { opacity: 0.13; }
 }
 @media print { .plants::before, .plants::after { display: none; } }
+.left-bamboo::before, .right-bamboo::after { background-image: url(../images/plants/bamboo.svg); }
+.left-bauhinia::before, .right-bauhinia::after { background-image: url(../images/plants/bauhinia.svg); }
+.left-birch::before, .right-birch::after { background-image: url(../images/plants/birch.svg); }
+.left-cactus::before, .right-cactus::after { background-image: url(../images/plants/cactus.svg); }
+.left-carnation::before, .right-carnation::after { background-image: url(../images/plants/carnation.svg); }
+.left-cherry::before, .right-cherry::after { background-image: url(../images/plants/cherry.svg); }
+.left-date-palm::before, .right-date-palm::after { background-image: url(../images/plants/date-palm.svg); }
+.left-edelweiss::before, .right-edelweiss::after { background-image: url(../images/plants/edelweiss.svg); }
+.left-fir::before, .right-fir::after { background-image: url(../images/plants/fir.svg); }
+.left-golden-shower::before, .right-golden-shower::after { background-image: url(../images/plants/golden-shower.svg); }
+.left-hibiscus::before, .right-hibiscus::after { background-image: url(../images/plants/hibiscus.svg); }
+.left-lavender::before, .right-lavender::after { background-image: url(../images/plants/lavender.svg); }
+.left-lemon::before, .right-lemon::after { background-image: url(../images/plants/lemon.svg); }
+.left-linden::before, .right-linden::after { background-image: url(../images/plants/linden.svg); }
+.left-lotus::before, .right-lotus::after { background-image: url(../images/plants/lotus.svg); }
+.left-maple::before, .right-maple::after { background-image: url(../images/plants/maple.svg); }
+.left-mugunghwa::before, .right-mugunghwa::after { background-image: url(../images/plants/mugunghwa.svg); }
+.left-oak::before, .right-oak::after { background-image: url(../images/plants/oak.svg); }
+.left-olive::before, .right-olive::after { background-image: url(../images/plants/olive.svg); }
+.left-orchid::before, .right-orchid::after { background-image: url(../images/plants/orchid.svg); }
+.left-plum::before, .right-plum::after { background-image: url(../images/plants/plum.svg); }
+.left-poppy::before, .right-poppy::after { background-image: url(../images/plants/poppy.svg); }
+.left-rose::before, .right-rose::after { background-image: url(../images/plants/rose.svg); }
+.left-shamrock::before, .right-shamrock::after { background-image: url(../images/plants/shamrock.svg); }
+.left-thistle::before, .right-thistle::after { background-image: url(../images/plants/thistle.svg); }
+.left-tulip::before, .right-tulip::after { background-image: url(../images/plants/tulip.svg); }
+.left-turkish-tulip::before, .right-turkish-tulip::after { background-image: url(../images/plants/turkish-tulip.svg); }
 .left-water-palm::before, .right-water-palm::after { background-image: url(../images/plants/water-palm.svg); }
