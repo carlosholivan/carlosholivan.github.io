@@ -222,3 +222,31 @@ html[data-theme="dark"] .trip-index { box-shadow: 0 0 0 1px rgba(255, 255, 255, 
 }
 @media (prefers-reduced-motion: reduce) { .trip-index, .trip-index a, .trip-index a::before { transition: none; } }
 @media print { .trip-index { display: none; } }
+
+/* A plant of the country on both sides, fading towards the text: <body class="plants left-bamboo right-bamboo"> */
+.plants::before,
+.plants::after {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    width: max(200px, calc(50vw - 400px));
+    background: left bottom / auto min(100%, 1000px) no-repeat;
+    opacity: 0.42;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.55) 45%, transparent);
+    mask-image: linear-gradient(to right, #000, rgba(0, 0, 0, 0.55) 45%, transparent);
+}
+.plants::before { left: 0; }
+.plants::after { right: 0; transform: scaleX(-1); }
+html[data-theme="dark"] .plants::before,
+html[data-theme="dark"] .plants::after { opacity: 0.22; }
+@media (max-width: 980px) {
+    .plants::before,
+    .plants::after { width: 46vw; background-size: auto 62%; opacity: 0.2; }
+    html[data-theme="dark"] .plants::before,
+    html[data-theme="dark"] .plants::after { opacity: 0.13; }
+}
+@media print { .plants::before, .plants::after { display: none; } }
+.left-water-palm::before, .right-water-palm::after { background-image: url(../images/plants/water-palm.svg); }
