@@ -8,7 +8,7 @@
     var FIRST = -3400, LAST = 2024;
     var PALETTE = [
         '#e6394b', '#3f7ff0', '#ffcf33', '#2fa866', '#a259e6', '#ff8a2b', '#33c7c0', '#f078b8',
-        '#9bcf3a', '#5b45d6', '#8fb8ff', '#b3204d', '#e8c39a', '#1f6f7a', '#d9a3ff', '#f6efdc'
+        '#9bcf3a', '#5b45d6', '#8fb8ff', '#b3204d', '#e8c39a', '#1f6f7a', '#d9a3ff', '#6e2a66'
     ];
     var STYLES = {
         satellite: { cover: 0.78, text: '#ffffff', halo: 'rgba(0, 0, 0, 0.75)' },
