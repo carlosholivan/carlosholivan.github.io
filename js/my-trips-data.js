@@ -105,7 +105,7 @@ window.MY_TRIPS = {
         { countries: ['JPN'], when: ['2023-04', '2024-08'], living: true, places: { JPN: 'Tokyo, Nara' }, page: 'japan-2023' },
         { countries: ['JPN'], when: '2025-09', living: true, places: { JPN: 'Osaka' }, page: 'japan-2025' },
 
-        { countries: ['CHN'], when: '2023-12', who: 'Solo', page: 'china-2023-12' },
+        { countries: ['CHN'], when: '2023-12', who: 'Solo', places: { CHN: 'Beijing, Xi\'an, Shanghai' }, page: 'china-2023-12' },
         { countries: ['BEL'], when: '2025-04', who: 'Parents', page: 'belgium-2025' },
         { countries: ['CHN'], when: ['2025-04', '2025-05'], who: 'Brother and his girlfriend', places: { CHN: 'Chengdu, Zhangjiajie, Chongqing' }, page: 'china-2025-05' },
 
