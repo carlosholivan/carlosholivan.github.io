@@ -71,6 +71,7 @@
             </label>
         </div>
     </div>
+    <p class="here" id="here" hidden></p>
     <ul class="key" id="key" aria-label="Leyenda"></ul>
     <details open>
         <summary>Qué es exacto y qué es aproximado</summary>
@@ -79,6 +80,21 @@
     </details>
     <p class="cited">Relieve y costas: actuales. Alturas de <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> (Mapzen, con datos de SRTM, GMTED2010 y ETOPO1); costas y ríos de <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Fronteras: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, recortadas, simplificadas y con los nombres traducidos.</p>
     <p><a href="historia.html">Ver el globo de la historia del mundo</a></p>
+    <div id="reading" hidden>
+        <h2 id="readTitle"></h2>
+        <div class="reading" id="readText"></div>
+    </div>
+    <div id="people" hidden>
+        <h2>Personajes</h2>
+        <div class="finder">
+            <label>Buscar <input type="search" id="findName" placeholder="Napoleón, Confucio, poeta…"></label>
+            <label>Tipo <select id="findKind"></select></label>
+            <label><input type="checkbox" id="findAll"> De todas las historias</label>
+        </div>
+        <p class="cited" id="found" role="status"></p>
+        <div class="cards" id="cards"></div>
+        <button type="button" id="moreCards" hidden>Ver más</button>
+    </div>
 </section>
 
 <footer>
@@ -96,6 +112,7 @@
     }
 </script>
 <script src="js/historia-mapa-indice.js"></script>
+<script src="js/historia-lectura.js"></script>
 <script src="js/historia-mapa.js"></script>
 </body>
 </html>

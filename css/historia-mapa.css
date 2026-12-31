@@ -68,8 +68,28 @@
 
 /* The list of stories. */
 .stories { margin: 0 0 26px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
-.stories .group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 3px 0; }
-.relato .stories h3 { flex: 0 0 11em; margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--soft); }
+.stories .group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 3px 0 3px calc(11.5rem + 14px); }
+.relato .stories h3 { flex: 0 0 11.5rem; margin: 0 0 0 calc(-11.5rem - 14px); box-sizing: border-box; padding-right: 0; font-size: 0.85rem; font-weight: 600; color: var(--soft); }
 .stories a { padding: 5px 0; }
 .stories a[aria-current] { font-weight: 700; color: var(--text-color); text-decoration: underline; text-decoration-color: #f69c12; text-decoration-thickness: 3px; text-underline-offset: 4px; }
-@media (max-width: 600px) { .relato .stories h3 { flex-basis: 100%; } }
+@media (max-width: 600px) { .stories .group { padding-left: 0; } .relato .stories h3 { flex-basis: 100%; margin-left: 0; } }
+
+/* The text to read and the people (js/historia-lectura.js). */
+.reading { max-width: 42em; }
+.reading section { margin: 0 0 28px; padding: 0; }
+.reading section h3, .cards h3 { margin: 0 0 6px; }
+.reading section p { margin: 0 0 10px; font-size: 1.05rem; line-height: 1.65; }
+.relato .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 10px 0 0; font-size: 0.85rem; }
+.reading section .foot, .reading section .foot .cited { font-size: 0.85rem; line-height: 1.5; }
+.reading .foot .cited { flex: 1 1 16em; }
+.finder { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 6px; }
+.finder label { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; }
+.finder input[type="search"] { width: 16em; max-width: 60vw; min-height: 40px; padding: 0 10px; box-sizing: border-box; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); color: var(--text-color); font: inherit; }
+.finder input[type="checkbox"] { width: 20px; height: 20px; accent-color: #f69c12; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; margin: 12px 0; }
+.cards article { display: flex; flex-direction: column; padding: 14px 16px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); font-size: 0.95rem; }
+.cards article p { margin: 0 0 8px; line-height: 1.5; }
+.cards article .foot { margin-top: auto; padding-top: 6px; }
+.relato .chip { min-height: 32px; margin: 2px 6px 2px 0; padding: 0 10px; border-radius: 16px; font-size: 0.82rem; }
+.here { margin: 14px 0 0; color: var(--soft); font-size: 0.9rem; }
+.here[hidden] { display: none; }

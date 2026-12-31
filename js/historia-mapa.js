@@ -651,7 +651,23 @@
         if (!quiet) history.replaceState(null, '', '#' + STORY.id + '-' + (i + 1));
         dirty = true;
         tellBeat();
+        tell('escena', i);
     }
+    // js/historia-lectura.js writes the text and the people under the map and listens to these.
+    function tell(what, detail) { document.dispatchEvent(new CustomEvent(what, { detail: detail })); }
+    // Shows a moment of a story, paused: { id, scene, year }.
+    function show(at) {
+        function there() {
+            openScene(at.scene);
+            play(false);
+            var beats = SCENES[at.scene].beats, b = beats.filter(function (b) { return at.year <= b.to; })[0] || beats[beats.length - 1];
+            var u = Math.max(0, Math.min(1, (at.year - b.from) / (b.to - b.from)));
+            seek(b.at + Math.max(0.05, u) * b.seconds * 0.78);
+        }
+        if (STORY && STORY.id === at.id && shapes) there(); else openStory(at.id, at.scene, false).then(there);
+        document.querySelector('.stage').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'center' });
+    }
+    window.mostrarEnMapa = show;
 
     function resize() {
         var r = canvas.getBoundingClientRect();
@@ -702,7 +718,7 @@
         $('mapMessage').hidden = false;
         $('mapMessage').textContent = 'Cargando el mapa…';
         document.querySelectorAll('#stories a').forEach(function (a) { if (a.hash === '#' + id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-        (STORIES[id] ? Promise.resolve() : script('js/historia-mapa-' + id + '.js')).then(function () {
+        return (STORIES[id] ? Promise.resolve() : script('js/historia-mapa-' + id + '.js')).then(function () {
             if (asked !== id) return;
             var story = STORIES[id], world = story.scenes.some(function (s) { return s.world; });
             ready(story);
@@ -723,6 +739,7 @@
                 b.addEventListener('click', function () { openScene(i); play(!calm.matches); if (calm.matches) seek(s.beats[0].seconds * 0.8); });
                 $('scenes').appendChild(b);
             });
+            tell('relato', story);
             openScene(SCENES[scene] ? scene : 0, !start);
             return Promise.all([
                 loaded[id] || json('data/mapa-' + id + '.json').then(function (d) { return loaded[id] = d; }),
