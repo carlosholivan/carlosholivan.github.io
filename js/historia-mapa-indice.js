@@ -5,7 +5,7 @@ window.RELATOS_INDICE = [
     ['África', [['africa', 'África']]],
     ['América', [['mesoamerica', 'Mesoamérica'], ['andes', 'Los Andes y Sudamérica'], ['norteamerica', 'Norteamérica y el Ártico']]],
     ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico'], ['australia', 'Australia y Nueva Guinea']]],
-    ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma'], ['norte-europa', 'Celtas, germanos, eslavos y vikingos'], ['espana', 'España'], ['diaspora', 'Judíos y romaníes']]],
+    ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma'], ['cartago', 'Cartago y las guerras púnicas'], ['norte-europa', 'Celtas, germanos, eslavos y vikingos'], ['espana', 'España'], ['corona-espanola', 'La Corona española y su imperio'], ['corona-britanica', 'La Corona británica y su imperio'], ['diaspora', 'Judíos y romaníes']]],
     ['El mundo entero', [['mundo-moderno', 'El mundo desde 1492']]]
 ];
 /* Relief maps of images/historia: west, south, east, north. */
