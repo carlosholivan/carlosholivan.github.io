@@ -126,6 +126,26 @@
 
     document.querySelectorAll('.photos').forEach(setUp);
 
+    // ---------- Short clips without sound (<video class="clip">): they play like a GIF while in view, a tap stops them ----------
+    if ('IntersectionObserver' in window) {
+        var clips = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                var clip = entry.target;
+                if (!entry.isIntersecting) clip.pause();
+                else if (!clip.stopped) clip.play().catch(function () {});
+            });
+        }, { threshold: 0.25 });
+        document.querySelectorAll('video.clip').forEach(function (clip) {
+            clip.muted = true;
+            clip.stopped = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            clip.addEventListener('click', function () {
+                clip.stopped = !clip.paused;
+                if (clip.stopped) clip.pause(); else clip.play().catch(function () {});
+            });
+            clips.observe(clip);
+        });
+    }
+
     // ---------- Links to the trip before and after, at the top and at the bottom ----------
 
     var MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
