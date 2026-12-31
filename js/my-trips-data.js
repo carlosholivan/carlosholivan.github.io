@@ -116,8 +116,10 @@ window.MY_TRIPS = {
         },
 
         { countries: ['THA'], when: '2024-05', who: 'Brother', page: 'thailand-2024' },
-        { countries: ['TWN'], when: '2024-08', who: 'M', page: 'taiwan-2024' },
-        { countries: ['HKG', 'CHN'], when: '2024-09', who: 'Solo', places: { CHN: 'Guilin' }, page: 'hong-kong-2024' },
+        {
+            countries: ['TWN', 'HKG', 'CHN'], when: ['2024-08', '2024-09'], who: { TWN: 'M', HKG: 'Solo', CHN: 'Solo' },
+            places: { CHN: 'Guilin' }, page: 'taiwan-hong-kong-china-2024'
+        },
         { countries: ['HKG', 'MAC', 'CHN'], when: '2025-11', who: 'Solo', places: { CHN: 'Shenzhen' }, page: 'hong-kong-macao-china-2025-11' },
         {
             countries: ['IRL', 'GBR'], when: '2024-11', who: { IRL: 'Friends (A, D, N)', GBR: 'Brother' },
