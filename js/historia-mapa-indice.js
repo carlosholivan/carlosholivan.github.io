@@ -1,12 +1,13 @@
 /* The stories told with maps, by group: [id, name]. Each one is in js/historia-mapa-<id>.js and data/mapa-<id>.json. */
 window.RELATOS_INDICE = [
     ['Primeras civilizaciones', [['mesopotamia', 'Mesopotamia y Egipto']]],
+    ['Oriente y Asia', [['persia-arabes-turcos', 'Persia, árabes y turcos'], ['india', 'La India']]],
     ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma'], ['espana', 'España']]]
 ];
 /* Relief maps of images/historia: west, south, east, north. */
 window.RELATOS_MAPAS = {
     mundo: [-180, -58, 180, 74], oeste: [-14, 29.5, 20, 52.5], iberia: [-10.6, 34.6, 5.2, 44.6],
-    oriente: [22, 12, 66, 43], mediterraneo: [-11, 24, 46, 56], islam: [-12, 0, 92, 52], india: [60, 3, 102, 39], china: [72, 16, 137, 54],
+    asia: [42, -14, 150, 56], oriente: [22, 12, 66, 43], mediterraneo: [-11, 24, 46, 56], islam: [-12, 0, 92, 52], india: [60, 3, 102, 39], china: [72, 16, 137, 54],
     japon: [122, 28, 148, 46.5], sudeste: [88, -13, 156, 30], estepa: [-12, 18, 146, 64], africa: [-20, -36, 55, 38],
     mesoamerica: [-108, 11, -81, 26], andes: [-84, -42, -56, 12], norteamerica: [-170, 14, -50, 74], europa: [-26, 33, 62, 71], australia: [108, -47, 180, 2]
 };
