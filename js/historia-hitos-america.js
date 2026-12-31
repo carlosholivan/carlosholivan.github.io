@@ -1,0 +1,93 @@
+/* More milestones of the Americas, with sources. Same format as js/historia-hitos.js. */
+(function (H) {
+'use strict';
+H.list.push(
+['potosi', 'politica', 1545, 1825, -65.75, -19.59, 'La plata de Potosí', 'Una montaña de los Andes da buena parte de la plata del mundo. Miles de indígenas trabajan en ella por turnos obligatorios.', ['Spanish Empire'], 'Potosí'],
+['araucana', 'literatura', 1569, 1589, -72.6, -38.74, 'La Araucana', 'Alonso de Ercilla, soldado en la guerra de Chile, escribe un poema épico que admira a sus enemigos mapuches.', ['Spanish Empire'], 'La Araucana'],
+['palmares', 'politica', 1605, 1694, -36.08, -9.17, 'El quilombo de Palmares', 'Esclavizados huidos crean en Brasil una sociedad libre de miles de personas. Resiste casi un siglo.', [], 'Palmares (quilombo)'],
+['misiones', 'religion', 1609, 1767, -55.7, -27.13, 'Las misiones guaraníes', 'Los jesuitas reúnen a decenas de miles de guaraníes en pueblos con talleres, música e imprenta. El rey de España los expulsa en 1767.', ['Spanish Empire'], 'Jesuit missions among the Guaraní'],
+['tupacamaru', 'guerra', 1780, 1783, -71.6, -14.03, 'Rebelión de Túpac Amaru II', 'Un noble de origen inca levanta los Andes contra los abusos. Lo ejecutan en Cuzco y se prohíben los símbolos incas.', ['Spanish Empire'], 'Túpac Amaru II'],
+['haitideuda', 'politica', 1825, 1947, -72.34, 18.55, 'Haití paga por su libertad', 'Francia exige una indemnización enorme por reconocer la independencia. Haití tarda más de un siglo en saldar los préstamos.', ['Republic of Haiti'], 'Haiti indemnity controversy'],
+['lagrimas', 'politica', 1830, 1850, -84.93, 34.54, 'El Sendero de las Lágrimas', 'Estados Unidos expulsa hacia el oeste a unos 60.000 indígenas del sudeste. Miles mueren de hambre, frío y enfermedad.', ['United States of America'], 'Trail of Tears'],
+['guerraparaguay', 'guerra', 1864, 1870, -57.63, -25.28, 'Guerra de la Triple Alianza', 'Brasil, Argentina y Uruguay derrotan a Paraguay, que pierde al menos la mitad de su gente.', ['Paraguay'], 'Paraguayan War'],
+['desierto', 'guerra', 1878, 1884, -65.3, -39, 'La Conquista del Desierto', 'El ejército argentino ocupa la Pampa y la Patagonia. Los pueblos que vivían allí son muertos, expulsados o repartidos.', ['Argentine Republic'], 'Conquest of the Desert'],
+['salitre', 'guerra', 1879, 1884, -70.15, -20.21, 'Guerra del Pacífico', 'Chile vence a Perú y Bolivia por el desierto del salitre. Bolivia se queda sin mar.', ['Republic of Chile'], 'War of the Pacific'],
+['tango', 'literatura', 1880, 1935, -58.36, -34.63, 'Nace el tango', 'En los barrios pobres del Río de la Plata se mezclan ritmos africanos, criollos y europeos.', ['Argentine Republic'], 'Tango', 1],
+['internados', 'politica', 1883, 1997, -103.8, 50.77, 'Los internados indígenas de Canadá', 'Unos 150.000 niños son separados de sus familias para que olviden su lengua y su cultura. Mueren miles.', ['Canada'], 'Canadian Indian residential school system'],
+['abolicion', 'politica', 1888, 1888, -43.18, -22.9, 'Brasil abole la esclavitud', 'La princesa Isabel firma la Ley Áurea. Es el último país de América en hacerlo.', [], 'Lei Áurea'],
+['marti', 'literatura', 1891, 1895, -77, 20.6, 'José Martí', 'Poeta y organizador de la independencia de Cuba. En Nuestra América pide gobernar con ideas propias, y muere en combate.', [], 'José Martí'],
+['rasta', 'religion', 1930, 1981, -76.79, 17.98, 'El movimiento rastafari', 'Los pobres de Jamaica ven en Haile Selassie, emperador de Etiopía, una señal divina. El reggae extiende sus ideas.', [], 'Rastafari', 1],
+['perejil', 'politica', 1937, 1937, -71.7, 19.55, 'La matanza del Perejil', 'Trujillo ordena matar a los haitianos de la frontera dominicana. Mueren unos 20.000, según muchos historiadores.', ['Dominican Republic'], 'Parsley massacre'],
+['costarica1948', 'politica', 1948, 1949, -84.08, 9.93, 'Costa Rica disuelve su ejército', 'Tras una guerra civil corta, el país cierra los cuarteles y lleva el dinero a la escuela y la sanidad.', ['Republic of Costa Rica'], 'Costa Rican Civil War'],
+['gaitan', 'politica', 1948, 1958, -74.07, 4.6, 'El Bogotazo y la Violencia', 'El asesinato de Jorge Eliécer Gaitán desata una guerra entre liberales y conservadores en Colombia.', ['Republic of Colombia'], 'La Violencia'],
+['neruda', 'literatura', 1950, 1950, -71.68, -33.44, 'Canto general de Neruda', 'El poeta chileno cuenta la historia de América desde los pueblos y los trabajadores.', ['Republic of Chile'], 'Canto General'],
+['guatemala1954', 'politica', 1954, 1996, -90.51, 14.63, 'Golpe y guerra en Guatemala', 'La CIA ayuda a derribar a un presidente que repartía tierras. Después vienen 36 años de guerra y el genocidio de pueblos mayas.', ['Guatemala'], 'Guatemalan Civil War'],
+['tranquila', 'politica', 1960, 1970, -71.21, 46.81, 'La Revolución Tranquila', 'Quebec quita a la Iglesia las escuelas y los hospitales. La lengua francesa pasa a ser el centro de su identidad.', ['Canada'], 'Quiet Revolution', 1],
+['golpechile', 'politica', 1973, 1990, -70.65, -33.44, 'Golpe de Estado en Chile', 'El ejército bombardea el palacio presidencial y muere Salvador Allende. Pinochet gobernará diecisiete años.', ['Republic of Chile'], "1973 Chilean coup d'état"],
+['condor', 'politica', 1975, 1983, -57.6, -25.3, 'Operación Cóndor', 'Las dictaduras del sur de América se coordinan para perseguir a opositores más allá de sus fronteras.', [], 'Operation Condor'],
+['madres', 'politica', 1977, 1983, -58.37, -34.61, 'Madres de Plaza de Mayo', 'Con un pañuelo blanco preguntan a la dictadura argentina dónde están sus hijos.', ['Argentine Republic'], 'Mothers of the Plaza de Mayo'],
+['sendero', 'guerra', 1980, 2000, -74.22, -13.16, 'Sendero Luminoso', 'Un grupo maoísta y el ejército peruano dejan unas 69.000 víctimas. La mayoría eran campesinos de lengua quechua.', ['Republic of Peru'], 'Internal conflict in Peru']
+);
+H.links.push(
+['potosi', 'pizarro', 'La conquista abrió la explotación de las minas andinas.'],
+['potosi', 'tupacamaru', 'La mita de las minas fue una de las causas de la rebelión.'],
+['potosi', 'opio', 'Durante siglos, plata americana pagó mercancías chinas; los británicos buscaron después otra cosa que vender.'],
+['araucana', 'lascasas', 'Los dos escriben en defensa de la dignidad de los indígenas, cada uno a su manera.'],
+['araucana', 'eneida', 'Ercilla usa el modelo de la épica de Virgilio.'],
+['palmares', 'trata', 'La formaron personas traídas por la trata.'],
+['palmares', 'haiti', 'Son dos caminos de libertad ganados por los propios esclavizados.'],
+['misiones', 'lascasas', 'Las dos buscaban convertir sin guerra.'],
+['misiones', 'guerraparaguay', 'La guerra arrasó una sociedad que hablaba guaraní desde las misiones.'],
+['tupacamaru', 'pachacuti', 'Se presentó como heredero de los incas.'],
+['tupacamaru', 'bolivar', 'El recuerdo de la revuelta hizo temer a los criollos una revolución indígena.'],
+['haitideuda', 'haiti', 'Fue el precio que puso Francia a la revolución.'],
+['lagrimas', 'eeuu', 'El país de la igualdad expulsó a quienes ya vivían allí.'],
+['lagrimas', 'civil', 'Las tierras vaciadas se llenaron de algodón y esclavos.'],
+['desierto', 'lagrimas', 'Dos Estados americanos ampliaron su tierra expulsando a pueblos indígenas.'],
+['desierto', 'tango', 'La tierra quedó en pocas manos, y los inmigrantes se amontonaron en la ciudad.'],
+['salitre', 'araucana', 'Al volver de esa guerra, el ejército chileno ocupó el país mapuche.'],
+['internados', 'waitangi', 'En los dos países se ha reconocido el daño a los pueblos originarios.'],
+['internados', 'iroquesa', 'También niños de estos pueblos fueron llevados a internados.'],
+['abolicion', 'trata', 'Cerró en América más de tres siglos de esclavitud.'],
+['abolicion', 'palmares', 'El movimiento negro prefiere recordar a Zumbi, jefe de Palmares, antes que a la princesa.'],
+['marti', 'bolivar', 'Quiso terminar lo que Bolívar dejó pendiente.'],
+['marti', 'cuba', 'La Revolución de 1959 se presentó como heredera suya.'],
+['rasta', 'adua', 'La Etiopía invencible era un símbolo para los negros de América.'],
+['rasta', 'trata', 'Lee la Biblia como la historia de un pueblo llevado a la esclavitud.'],
+['perejil', 'haitideuda', 'El empobrecimiento de Haití empujaba a su gente a cruzar la frontera.'],
+['costarica1948', 'guerrafria', 'Los comunistas estaban en el bando derrotado y su partido fue prohibido.'],
+['gaitan', 'marquez', 'García Márquez vivió aquel día en Bogotá, y la guerra entre partidos está en sus libros.'],
+['neruda', 'golpechile', 'Murió doce días después del golpe.'],
+['neruda', 'pachacuti', 'Alturas de Macchu Picchu habla a quienes levantaron la ciudad inca.'],
+['neruda', 'guernica', 'La guerra de España cambió su poesía.'],
+['guatemala1954', 'popol', 'Las víctimas fueron sobre todo del pueblo que había escrito el Popol Vuh y de otros pueblos mayas.'],
+['guatemala1954', 'cuba', 'El Che estaba en Guatemala durante el golpe y sacó de él sus conclusiones.'],
+['tranquila', 'revolucion', 'Quebec no vivió la Revolución francesa y se separó de su Iglesia casi dos siglos más tarde.'],
+['tranquila', 'nebrija', 'La lengua como centro de una nación es una idea que viene de lejos.'],
+['golpechile', 'guerrafria', 'Estados Unidos no quería otro gobierno socialista en América.'],
+['condor', 'golpechile', 'La reunión en que nació fue en Santiago.'],
+['condor', 'madres', 'Muchos desaparecidos en Buenos Aires eran exiliados de países vecinos.'],
+['madres', 'ddhh', 'Llevaron su caso a los organismos internacionales de derechos humanos.'],
+['madres', 'tragedia', 'Se las ha comparado con Antígona, que quiere enterrar a su hermano contra la ley.'],
+['sendero', 'mao', 'Su jefe había estado en la China de Mao.'],
+['sendero', 'tupacamaru', 'La guerra volvió a caer sobre los pueblos quechuas de los Andes.']
+);
+H.threads.push(
+['América antes y después de 1492', 'Lo que había, lo que se rompió y lo que siguió vivo.', ['olmecas', 'mayas', 'tenochtitlan', 'pachacuti', 'colon', 'cortes', 'guadalupe', 'pizarro', 'potosi', 'lascasas', 'popol', 'misiones', 'tupacamaru']],
+['Golpes y memoria en América Latina', 'La Guerra Fría en casa.', ['guatemala1954', 'cuba', 'golpechile', 'condor', 'madres', 'sendero']]
+);
+H.sources = Object.assign(H.sources || {}, {
+potosi: ['e:Potosí'], araucana: ['e:La Araucana'], palmares: ['e:Slavery in Brazil'], misiones: ['e:Jesuit missions among the Guaraní'], tupacamaru: ['e:Túpac Amaru II'],
+haitideuda: ['e:Haiti'], lagrimas: ['e:Trail of Tears'], guerraparaguay: ['e:Paraguayan War'], desierto: ['e:Argentina'], salitre: ['e:War of the Pacific'],
+tango: ['e:Tango'], internados: ['e:Canadian Indian residential school system'], abolicion: ['e:Slavery in Brazil'], marti: ['e:José Martí'], rasta: ['e:Rastafari'],
+perejil: ['e:Parsley massacre'], costarica1948: ['e:Costa Rica'], gaitan: ['e:Colombia'], neruda: ['e:Canto General'], guatemala1954: ['e:Guatemalan Civil War'],
+tranquila: ['e:Quiet Revolution'], golpechile: ["e:1973 Chilean coup d'état"], condor: ['e:Operation Condor'], madres: ['e:Mothers of the Plaza de Mayo'],
+sendero: ['e:Internal conflict in Peru'],
+// Hitos de js/historia-hitos.js
+olmecas: ['e:Olmecs'], mayas: ['e:Maya script'], popol: ['e:Popol Vuh'], tenochtitlan: ['e:Tenochtitlan'], nezahual: ['e:Nezahualcoyotl (tlatoani)'],
+pachacuti: ['e:Pachacuti'], iroquesa: ['e:Iroquois'], colon: ['e:Christopher Columbus'], cortes: ['e:Spanish conquest of the Aztec Empire'],
+pizarro: ['e:Spanish conquest of the Inca Empire'], lascasas: ['e:Valladolid debate'], guadalupe: ['e:Our Lady of Guadalupe'], sorjuana: ['e:Juana Inés de la Cruz'],
+eeuu: ['e:American Revolution'], haiti: ['e:Haitian Revolution'], bolivar: ['e:Spanish American wars of independence'], civil: ['e:American Civil War'],
+mexrev: ['e:Mexican Revolution'], marquez: ['e:One Hundred Years of Solitude'], king: ['e:Civil rights movement'], cuba: ['e:Cuban Missile Crisis']
+});
+})(window.HITOS);
