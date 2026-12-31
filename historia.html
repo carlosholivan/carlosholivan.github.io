@@ -50,7 +50,7 @@
 
 <section>
     <h2>Historia del mundo</h2>
-    <p>Los imperios y países del mundo, desde 3400 a. C. hasta hoy. Mueve la barra para cambiar de año y arrastra el globo para girarlo. Toca un imperio para ver su ficha, o un icono para leer qué pasó allí y con qué otras obras, ideas, religiones y guerras se relaciona.</p>
+    <p>Los imperios y países del mundo, desde 3400 a. C. hasta hoy. Mueve la barra para cambiar de año y arrastra el globo para girarlo. Toca un imperio para ver su ficha, o un icono para leer qué pasó allí y con qué otras obras, ideas, religiones y guerras se relaciona. Más abajo puedes elegir un país de hoy y ver cómo su pasado explica su lengua, su religión y su sociedad.</p>
 
     <div class="globe" id="globe">
         <canvas id="earthCanvas" aria-hidden="true"></canvas>
@@ -60,6 +60,7 @@
             <button type="button" id="spinBtn" aria-pressed="false">Girar</button>
             <button type="button" id="zoomOut" aria-label="Alejar">−</button>
             <button type="button" id="zoomIn" aria-label="Acercar">+</button>
+            <button type="button" id="backBtn" hidden></button>
         </div>
         <div class="trip-tip" id="tip" hidden></div>
         <div class="trip-panel empire-card" id="card" role="region" aria-label="Ficha" hidden></div>
@@ -88,6 +89,13 @@
         <input type="range" id="yearBar" min="0" max="1000" step="any" aria-label="Año">
         <div class="time-ticks" id="ticks" aria-hidden="true"></div>
     </div>
+
+    <h3>Por qué cada país es como es hoy</h3>
+    <p>Elige un país y sigue la cadena: qué cambió, por qué, qué hizo con la sociedad y qué queda de aquello. De momento están los del Mediterráneo antiguo y Oriente Próximo.</p>
+    <div class="choices" id="countries" role="group" aria-label="Países"></div>
+    <p class="choices-title">O sigue un cambio de país en país:</p>
+    <div class="choices" id="changes" role="group" aria-label="Cambios que comparten varios países"></div>
+    <article class="story" id="story" aria-live="off" hidden></article>
 
     <div class="find">
         <label for="findText">Buscar</label>
@@ -147,7 +155,7 @@
     <div id="gifResult"></div>
 
     <p class="sources">Las fronteras son aproximadas y recogen una sola versión de cada territorio. Donde no hay color también vivía gente: los datos solo incluyen entidades políticas documentadas. Los hitos son una selección, no toda la historia, y muchas fechas antiguas son aproximadas o discutidas («c.» significa «hacia»).<br>
-        Datos: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, simplificados y con los nombres traducidos. Imágenes de la Tierra: NASA. Fronteras de hoy: Natural Earth. Las fichas de los hitos de Mesopotamia, Egipto y el Mediterráneo antiguo enlazan una fuente para comprobarlos; los demás hitos, y las frases que explican las relaciones, aún no. Resúmenes de las fichas: Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
+        Datos: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, simplificados y con los nombres traducidos. Imágenes de la Tierra: NASA. Fronteras de hoy: Natural Earth. Las fichas de los hitos de Mesopotamia, Egipto y el Mediterráneo antiguo enlazan una fuente para comprobarlos; los demás hitos, y las frases que explican las relaciones, aún no. Las historias de los países resumen procesos largos y a menudo discutidos; cada paso enlaza sus fuentes, casi todas enciclopedias. Resúmenes de las fichas: Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
     <p><a href="others.html">Volver a Others</a></p>
 </section>
 
@@ -168,6 +176,7 @@
 <script src="js/world-map-data.js"></script>
 <script src="js/historia-hitos.js"></script>
 <script src="js/historia-hitos-antiguo.js"></script>
+<script src="js/historia-paises.js"></script>
 <script src="js/historia.js"></script>
 
 </body>

@@ -1,4 +1,4 @@
-/* Draws historia.html: the milestones of js/historia-hitos.js and the empires and countries of data/historia.json (made by .github/historia/build.js)
+/* Draws historia.html: the stories of js/historia-paises.js, the milestones of js/historia-hitos.js and the empires and countries of data/historia.json (made by .github/historia/build.js)
    on a globe, for the year of the time bar. Like js/my-trips.js, a WebGL canvas has the earth and a 2D
    canvas on top has the outline of the active empire and the names. */
 (function () {
@@ -154,6 +154,188 @@
         });
     }
 
+    // ---------- Countries of today ----------
+
+    var PAISES = window.PAISES, told = null;     // the country whose story is open
+    PAISES.list.forEach(function (c) {
+        c.steps = c.steps.map(function (s) {
+            return {
+                country: c, year: [].concat(s[0])[0], when: Array.isArray(s[0]) ? s[0][1] : yearText(s[0]), change: s[1],
+                title: s[2], why: s[3], did: s[4], left: s[5], events: s[6].map(function (id) { return events[id]; }), sources: s[7]
+            };
+        });
+    });
+    function allSteps(test) {
+        return PAISES.list.reduce(function (found, c) { return found.concat(c.steps.filter(test)); }, []);
+    }
+
+    // The border of a country of today, as a line on the globe.
+    var borders = {};
+    function borderOf(code) {
+        if (!borders[code]) borders[code] = window.WORLD_MAP.countries[code].map(function (steps) {
+            var x = 0, y = 0, ring = [];
+            for (var i = 0; i < steps.length; i += 2) {
+                x += steps[i]; y += steps[i + 1];
+                ring.push([x / window.WORLD_MAP.scale, y / window.WORLD_MAP.scale]);
+            }
+            return ring;
+        });
+        return borders[code];
+    }
+    function drawBorder(code) {
+        ctx.beginPath();
+        borderOf(code).forEach(function (ring) {
+            var down = false;
+            ring.concat([ring[0]]).forEach(function (at) {
+                var p = toScreen(at[0], at[1]);
+                if (p.z < 0) { down = false; return; }
+                ctx[down ? 'lineTo' : 'moveTo'](p.x, p.y);
+                down = true;
+            });
+        });
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 5;
+        ctx.strokeStyle = 'rgba(0, 0, 0, 0.5)';
+        ctx.stroke();
+        ctx.lineWidth = 2.6;
+        ctx.strokeStyle = '#ffb545';
+        ctx.stroke();
+    }
+
+    function citedLine(codes) {
+        var cited = el('p', 'cited', 'Fuentes (en inglés): ');
+        codes.forEach(function (code, i) {
+            var page = code.slice(2), where = SOURCES[code[0]], a = el('a', '', where[0] + ', «' + page.replace(/[-_]/g, ' ') + '»');
+            if (i) cited.appendChild(document.createTextNode(' · '));
+            a.href = where[1] + encodeURIComponent(page.replace(/ /g, '_')) + where[2];
+            a.target = '_blank';
+            a.rel = 'noopener';
+            cited.appendChild(a);
+        });
+        return cited;
+    }
+
+    function textButton(className, text, action) {
+        var button = el('button', className, text);
+        button.type = 'button';
+        button.addEventListener('click', action);
+        return button;
+    }
+
+    // One step of a story. In the story of a change, `from` is true and the country is named.
+    function storyStep(s, from) {
+        var box = el('section', 'story-step'), c = s.country;
+        box.id = 'paso-' + c.id + '-' + c.steps.indexOf(s);
+        box.appendChild(el('p', 'story-when', from ? c.name + ' · ' + s.when : s.when));
+        var title = el('h4', '', s.title);
+        title.tabIndex = -1;
+        box.appendChild(title);
+        var parts = el('dl');
+        [['Por qué', s.why], ['Qué hizo con la sociedad', s.did], ['Qué queda hoy', s.left]].forEach(function (part) {
+            var row = el('div', part[1] === s.left ? 'left' : '');
+            row.appendChild(el('dt', '', part[0]));
+            row.appendChild(el('dd', '', part[1]));
+            parts.appendChild(row);
+        });
+        box.appendChild(parts);
+        var links = el('div', 'story-links');
+        links.appendChild(textButton('jump', 'Ver ' + yearText(s.year) + ' en el globo', function () {
+            stop();
+            select(null);
+            told = c;
+            setYear(s.year);
+            flyTo(c.at[0], c.at[1], c.at[2]);
+            showGlobe();
+            backTo(box, c.name);
+        }));
+        s.events.forEach(function (e) {
+            links.appendChild(textButton('link-button', HITOS.kinds[e.kind][0] + ' ' + e.title, function () { openEvent(e); showGlobe(); backTo(box, c.name); }));
+        });
+        box.appendChild(links);
+        if (from) {
+            box.appendChild(textButton('link-button', 'Leer la historia completa: ' + c.name, function () { tellCountry(c, s); }));
+        } else if (s.change) {
+            var others = allSteps(function (o) { return o.change === s.change && o.country !== c; })
+                .map(function (o) { return o.country.name; }).filter(function (n, i, list) { return list.indexOf(n) === i; });
+            box.appendChild(textButton('link-button', PAISES.changes[s.change][0] + ' ' + PAISES.changes[s.change][1] +
+                ': compáralo con ' + others.join(', ').replace(/, ([^,]*)$/, ' y $1'), function () { tellChange(s.change); }));
+        }
+        box.appendChild(citedLine(s.sources));
+        return box;
+    }
+
+    // A button on the globe to go on reading where it was left.
+    var reading = null;
+    function backTo(box, name) {
+        reading = box;
+        $('backBtn').textContent = 'Seguir leyendo: ' + name;
+        $('backBtn').hidden = false;
+    }
+    $('backBtn').addEventListener('click', function () {
+        this.hidden = true;
+        select(null);
+        showStory(reading);
+    });
+    function closeStory() {
+        told = null;
+        dirty = true;
+        $('story').hidden = $('backBtn').hidden = true;
+        document.querySelectorAll('#countries button, #changes button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        history.replaceState(null, '', '#' + year);
+    }
+
+    function startStory(id, title, text, sources) {
+        var story = $('story');
+        story.textContent = '';
+        story.hidden = false;
+        $('backBtn').hidden = true;
+        document.querySelectorAll('#countries button, #changes button').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b.value === id));
+        });
+        var heading = el('h3', '', title);
+        heading.tabIndex = -1;
+        story.appendChild(heading);
+        story.appendChild(el('p', 'story-lead', text));
+        story.appendChild(citedLine(sources));
+        history.replaceState(null, '', '#' + id);
+        return story;
+    }
+    function showStory(target) {
+        target.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
+        target.querySelector('h3, h4').focus({ preventScroll: true });
+    }
+
+    function tellCountry(c, step) {
+        stop();
+        select(null);
+        told = c;
+        flyTo(c.at[0], c.at[1], c.at[2]);
+        var story = startStory('pais-' + c.id, c.name + ', hoy', c.today, c.sources);
+        story.appendChild(el('h3', 'story-how', 'Cómo se llegó hasta aquí'));
+        c.steps.forEach(function (s) { story.appendChild(storyStep(s)); });
+        var debate = el('section', 'story-debate');
+        debate.appendChild(el('h4', '', 'Lo que se discute'));
+        debate.appendChild(el('p', '', c.debate));
+        story.appendChild(debate);
+        showStory(step ? $('paso-' + c.id + '-' + c.steps.indexOf(step)) : story);
+    }
+
+    function tellChange(id) {
+        var change = PAISES.changes[id], steps = allSteps(function (s) { return s.change === id; });
+        told = null;
+        dirty = true;
+        var story = startStory('cambio-' + id, change[0] + ' ' + change[1], change[2], change[3]);
+        steps.sort(function (a, b) { return a.year - b.year; }).forEach(function (s) { story.appendChild(storyStep(s, true)); });
+        showStory(story);
+    }
+
+    // What the hash of the address opens: '#pais-irak' or '#cambio-arabe'.
+    function tellHash(hash) {
+        var c = PAISES.list.filter(function (x) { return 'pais-' + x.id === hash; })[0], change = hash.replace(/^cambio-/, '');
+        if (c) tellCountry(c);
+        else if (hash !== change && PAISES.changes.hasOwnProperty(change)) tellChange(change);
+    }
+
     function eventYears(e) {
         return (e.about ? 'c. ' : '') + yearText(e.from) + (e.to === e.from ? '' : ' – ' + yearText(e.to));
     }
@@ -217,7 +399,7 @@
         writeList();
         writeEvents();
         if (selected !== null) writeCard();
-        history.replaceState(null, '', '#' + (opened ? opened.id : year));
+        if (opened || selected !== null || !/^#(pais|cambio)-/.test(location.hash)) history.replaceState(null, '', '#' + (opened ? opened.id : year));
     }
 
     // ---------- Flat map of the empires ----------
@@ -491,6 +673,7 @@
             ctx.strokeStyle = STYLES[style].text;
             ctx.stroke();
         });
+        if (told) drawBorder(told.code);
         drawWays();
         shownPins = drawPins(ctx, pinned(), toScreen, W < 500 ? 22 : 45);
         if (withNames) writeNames(ctx, W, toScreen, R, W < 500 ? 12 : 24, shownPins.map(boxOf));
@@ -760,6 +943,10 @@
         });
         card.appendChild(jumps);
 
+        PAISES.list.forEach(function (c) {
+            if (c.polity === names[selected][1]) card.appendChild(textButton('link-button', 'Por qué ' + c.name + ' es así hoy', function () { tellCountry(c); }));
+        });
+
         var own = inOrder.filter(function (e) { return e.owners.indexOf(selected) >= 0; });
         if (own.length) {
             card.appendChild(el('h4', '', 'Su historia'));
@@ -879,21 +1066,23 @@
             });
             card.appendChild(where);
         }
+        var traces = allSteps(function (s) { return s.events.indexOf(e) >= 0; });
+        if (traces.length) {
+            card.appendChild(el('h4', '', 'Su huella hoy'));
+            var left = el('ul');
+            traces.forEach(function (s) {
+                var item = el('li');
+                item.appendChild(textButton('link-button', s.country.name + ': ' + s.title, function () { tellCountry(s.country, s); }));
+                left.appendChild(item);
+            });
+            card.appendChild(left);
+        }
         card.appendChild(el('h4', '', 'Se relaciona con'));
         var list = el('ul');
         e.links.forEach(function (l) { list.appendChild(eventRow(l.to, l.text)); });
         card.appendChild(list);
         if (HITOS.sources[e.id]) {
-            var cited = el('p', 'cited', 'Fuentes (en inglés): ');
-            HITOS.sources[e.id].forEach(function (code, i) {
-                var page = code.slice(2), where = SOURCES[code[0]], a = el('a', '', where[0]);
-                if (i) cited.appendChild(document.createTextNode(' · '));
-                a.href = where[1] + encodeURIComponent(page.replace(/ /g, '_')) + where[2];
-                a.target = '_blank';
-                a.rel = 'noopener';
-                cited.appendChild(a);
-            });
-            card.appendChild(cited);
+            card.appendChild(citedLine(HITOS.sources[e.id]));
         }
         var more = el('details'), box = el('div');
         more.appendChild(el('summary', '', 'Más en Wikipedia'));
@@ -1037,6 +1226,19 @@
         allKinds.textContent = anyKind() ? 'Quitar todos' : 'Poner todos';
         setYear(year, true);
     }
+
+    PAISES.list.forEach(function (c) {
+        var button = textButton('', c.name, function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellCountry(c); });
+        button.value = 'pais-' + c.id;
+        button.setAttribute('aria-pressed', 'false');
+        $('countries').appendChild(button);
+    });
+    Object.keys(PAISES.changes).forEach(function (id) {
+        var button = textButton('', PAISES.changes[id][0] + ' ' + PAISES.changes[id][1], function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellChange(id); });
+        button.value = 'cambio-' + id;
+        button.setAttribute('aria-pressed', 'false');
+        $('changes').appendChild(button);
+    });
 
     HITOS.threads.forEach(function (t) {
         var button = el('button', '', t[0]), tour = { title: t[0], steps: t[2].map(function (id) { return events[id]; }) };
@@ -1367,6 +1569,7 @@
         prepare(data);
         setYear(year);
         if (events.hasOwnProperty(asked)) openEvent(events[asked]);
+        else tellHash(asked);
     }).catch(function (error) {
         console.error(error);
         message.hidden = false;
