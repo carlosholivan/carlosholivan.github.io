@@ -3,7 +3,7 @@ window.RELATOS_INDICE = [
     ['Primeras civilizaciones', [['mesopotamia', 'Mesopotamia y Egipto']]],
     ['Oriente y Asia', [['persia-arabes-turcos', 'Persia, árabes y turcos'], ['india', 'La India'], ['china', 'China'], ['japon-corea', 'Japón y Corea'], ['estepa', 'Pueblos de la estepa'], ['sudeste', 'Sudeste asiático']]],
     ['África', [['africa', 'África']]],
-    ['América', [['mesoamerica', 'Mesoamérica'], ['andes', 'Los Andes y Sudamérica']]],
+    ['América', [['mesoamerica', 'Mesoamérica'], ['andes', 'Los Andes y Sudamérica'], ['norteamerica', 'Norteamérica y el Ártico']]],
     ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico']]],
     ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma'], ['espana', 'España']]]
 ];
