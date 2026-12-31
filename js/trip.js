@@ -190,14 +190,14 @@
 
     // ---------- Comments: giscus, kept in the Discussions of the repository ----------
 
-    // From https://giscus.app once its app is installed on the repository. Empty: no comments are loaded.
-    var CATEGORY_ID = '';
+    // The "Blog comments" category, from https://giscus.app. Empty: no comments are loaded.
+    var CATEGORY_ID = 'DIC_kwDOHAAyos4DA8SI';
 
     function comments(box) {
         function theme() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
         var script = document.createElement('script'), settings = {
             repo: 'carlosholivan/carlosholivan.github.io', repoId: 'R_kgDOHAAyog',
-            category: 'Announcements', categoryId: CATEGORY_ID,
+            category: 'Blog comments', categoryId: CATEGORY_ID,
             mapping: 'pathname', strict: '1', reactionsEnabled: '1', emitMetadata: '0',
             inputPosition: 'top', theme: theme(), lang: 'es', loading: 'lazy'
         };
