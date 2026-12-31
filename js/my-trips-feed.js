@@ -47,8 +47,8 @@
         return link;
     }
 
-    function names(codes) {
-        var list = codes.map(function (code) { return data.countries[code].es; });
+    function names(trip) {
+        var list = trip.countries.map(function (code) { return data.numbered(trip, code, data.countries[code].es); });
         var last = list.pop();
         return list.length ? list.join(', ') + (/^h?i/i.test(last) ? ' e ' : ' y ') + last : last;
     }
@@ -59,7 +59,7 @@
             return {
                 when: t.when,
                 kind: ['trip', 'Viaje'],
-                title: own.title || names(t.countries),
+                title: own.title || names(t),
                 text: own.text || Object.keys(t.places || {}).map(function (c) { return t.places[c]; }).join(', '),
                 image: folder + (own.image || 'mapa-ruta.jpg'),
                 page: 'trips/' + t.page + '.html'

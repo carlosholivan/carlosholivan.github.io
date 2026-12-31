@@ -162,7 +162,7 @@
         link.rel = side === 'before' ? 'prev' : 'next';
         link.textContent = text;
         detail.textContent = (trip.note === 'Cruise' ? 'Crucero' : trip.countries.map(function (code) {
-            return countries[code].es;
+            return window.MY_TRIPS.numbered(trip, code, countries[code].es);
         }).join(', ')) + ' · ' + (date.length > 4 ? MONTHS[date.slice(5) - 1] + ' ' : '') + date.slice(0, 4);
         link.appendChild(detail);
         return link;

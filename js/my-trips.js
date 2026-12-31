@@ -494,7 +494,7 @@
         var others = trip.countries.filter(function (c) { return c !== code; });
         if (others.length) {
             row.appendChild(el('p', 'also', 'Same trip: ' + others.map(function (c) {
-                return countries[c].name;
+                return data.numbered(trip, c, countries[c].name);
             }).join(', ')));
         }
         return row;
@@ -687,7 +687,7 @@
             trips.forEach(function (t) {
                 var item = el('li');
                 var link = el('a', '', (t.note === 'Cruise' ? 'Cruise: ' : '') + t.countries.map(function (code) {
-                    return data.countries[code].name;
+                    return data.numbered(t, code, data.countries[code].name);
                 }).join(' + '));
                 link.href = 'trips/' + t.page + '.html';
                 item.appendChild(link);

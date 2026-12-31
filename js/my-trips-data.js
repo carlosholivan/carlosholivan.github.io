@@ -160,11 +160,23 @@ window.MY_TRIPS = {
 
     // What the blog says about each trip, by page. The others show their places.
     blog: {
-        'vietnam-cambodia-2026': { title: 'Vietnam y Camboya en familia', text: 'De Hanói a Hội An, entre barcas redondas, farolillos y café con huevo. ¡Y la gente, majísima!', image: 'hoi-an-noche-barco.jpg' },
-        'canada-2026-08': { title: 'El este de Canadá en familia', text: 'De Toronto a Montreal en autobús, con las cataratas del Niágara y las ballenas de Tadoussac. Lo que más me gustó: los paisajes.' },
-        'south-korea-china-2026-05': { title: 'Corea con amigos y China por mi cuenta', text: 'Seúl, Gyeongju y Busan en tren, y después tres noches entre Shenzhen y Guangzhou.' },
-        'china-2025-05': { title: 'China con mi hermano y su novia', text: 'Diez días entre Chengdu, Zhangjiajie y Chongqing. ¡Los pandas nos gustaron mucho más de lo que creíamos!' },
-        'south-korea-2024-04': { title: 'Seúl en solitario', text: 'Fui por el congreso ICASSP y aproveché los ratos libres para ver la ciudad. También me dio tiempo a la frontera con Corea del Norte y a Suwon.' },
-        'china-2023-12': { title: 'China en solitario', text: "Lo que más me sorprendió fue un show enorme en Xi'an, con camellos y lobos de verdad. ¡Una barbaridad!" }
+        'vietnam-cambodia-2026': { title: 'Vietnam 1.0 y Camboya 1.0 en familia', text: 'De Hanói a Hội An, entre barcas redondas, farolillos y café con huevo. ¡Y la gente, majísima!', image: 'hoi-an-noche-barco.jpg' },
+        'canada-2026-08': { title: 'Canadá 1.0: el este en familia', text: 'De Toronto a Montreal en autobús, con las cataratas del Niágara y las ballenas de Tadoussac. Lo que más me gustó: los paisajes.' },
+        'south-korea-china-2026-05': { title: 'Corea del Sur 2.0 con amigos y China 5.0 por mi cuenta', text: 'Seúl, Gyeongju y Busan en tren, y después tres noches entre Shenzhen y Guangzhou.' },
+        'china-2025-05': { title: 'China 3.0 con mi hermano y su novia', text: 'Diez días entre Chengdu, Zhangjiajie y Chongqing. ¡Los pandas nos gustaron mucho más de lo que creíamos!' },
+        'south-korea-2024-04': { title: 'Corea del Sur 1.0: Seúl en solitario', text: 'Fui por el congreso ICASSP y aproveché los ratos libres para ver la ciudad. También me dio tiempo a la frontera con Corea del Norte y a Suwon.' },
+        'china-2023-12': { title: 'China 1.0, mi primera vez', text: "Lo que más me sorprendió fue un show enorme en Xi'an, con camellos y lobos de verdad. ¡Una barbaridad!" }
     }
+};
+
+// "China 3.0": the name of a country with the number of the trip there. A trip without a month
+// goes at the end of its year, and the times living in a country do not count.
+window.MY_TRIPS.numbered = function (trip, code, name) {
+    if (trip.living) return name;
+    var order = function (t) { var d = [].concat(t.when)[0]; return d.length === 4 ? d + '-99' : d; };
+    var before = window.MY_TRIPS.trips.filter(function (t, i, all) {
+        if (t.living || t === trip || t.countries.indexOf(code) < 0) return false;
+        return order(t) < order(trip) || order(t) === order(trip) && i < all.indexOf(trip);
+    });
+    return name + ' ' + (before.length + 1) + '.0';
 };
