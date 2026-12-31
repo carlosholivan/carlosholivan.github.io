@@ -1,0 +1,65 @@
+/* World history (historia.html). The globe, card and list use css/my-trips.css. */
+.globe-message {
+    position: absolute;
+    top: 45%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    text-align: center;
+    color: var(--trip-muted);
+    pointer-events: none;
+}
+.globe-message[hidden] { display: none; }
+
+.time { margin-top: 18px; }
+.time-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.time button, .time select, .time-go input,
+.gif-form button, .gif-form select, .gif-form input, .more, .empire-card .jump {
+    height: 36px;
+    box-sizing: border-box;
+    padding: 0 11px;
+    border: 1px solid var(--trip-border);
+    border-radius: 4px;
+    background: var(--trip-panel);
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.9rem;
+}
+.time button, .gif-form button, .more, .empire-card .jump { cursor: pointer; }
+.time .play, .gif-form button { background: #f69c12; border-color: #f69c12; color: #1e1e1e; font-weight: 600; }
+.time .play { min-width: 104px; }
+.gif-form button:disabled { opacity: 0.6; cursor: default; }
+.time-step { display: flex; align-items: center; gap: 8px; }
+.time-year { min-width: 6.2em; text-align: center; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.time label, .gif-form label { font-size: 0.85rem; color: var(--trip-muted); }
+.time-speed { margin-left: auto; }
+.time-go { display: flex; gap: 6px; }
+.time input[type="range"] { display: block; width: 100%; height: 32px; margin: 8px 0 0; accent-color: #f69c12; cursor: pointer; }
+.time-ticks { position: relative; height: 20px; margin: 0 8px; color: var(--trip-muted); font-size: 0.75rem; }
+.time-ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.time-ticks span:first-child { transform: none; }
+.time-ticks span:last-child { transform: translateX(-100%); }
+.moments { margin-top: 14px; }
+
+.empire-card { top: 0; right: 0; }
+.empire-card dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; margin: 0 0 10px; }
+.empire-card dt { color: var(--trip-muted); }
+.empire-card dd { margin: 0; }
+.empire-card p { margin: 0 0 10px; }
+.empire-card .original { margin-top: -6px; color: var(--trip-muted); font-size: 0.82rem; }
+.empire-card .jumps { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.empire-card .jump { height: 32px; padding: 0 9px; font-size: 0.82rem; }
+.empire-card img { float: right; max-width: 84px; max-height: 96px; margin: 2px 0 6px 10px; }
+.empire-card a { color: var(--link-color); }
+
+.more { margin: 0 0 28px; }
+.gif-form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; }
+.gif-form label { display: flex; flex-direction: column; gap: 3px; }
+#gifResult img { display: block; max-width: 100%; margin-bottom: 10px; }
+#gifResult a { color: var(--link-color); }
+.sources { margin-top: 32px; color: var(--trip-muted); font-size: 0.85rem; }
+
+@media (max-width: 600px) {
+    .time-speed { margin-left: 0; }
+    .time-ticks .minor { display: none; }
+}

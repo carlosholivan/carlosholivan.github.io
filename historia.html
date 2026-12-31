@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del mundo | C. Hernandez-Olivan</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/my-trips.css">
+    <link rel="stylesheet" href="css/historia.css">
+    <meta name="description" content="Un globo 3D con los imperios y países del mundo, año a año, desde 3400 a. C. hasta hoy.">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+<body>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3CDKKZRCVT');
+</script>
+
+<div class="nav-toggle" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+</div>
+
+<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
+
+<nav class="nav-menu" id="navMenu">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="curriculum.html">CV</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="community-service.html">Community Service</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="others.html">Others</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="header-text">
+        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
+        <p>Postdoctoral Fellow · NTT Kyoto</p>
+    </div>
+</header>
+
+<section>
+    <h2>Historia del mundo</h2>
+    <p>Los imperios y países del mundo, desde 3400 a. C. hasta hoy. Mueve la barra para cambiar de año, toca un imperio para ver su ficha y arrastra el globo para girarlo.</p>
+
+    <div class="globe" id="globe">
+        <canvas id="earthCanvas" aria-hidden="true"></canvas>
+        <canvas id="globeCanvas" role="img" aria-label="Globo con los imperios y países del año elegido. La lista de abajo tiene los mismos."></canvas>
+        <p class="globe-message" id="globeMessage" role="status">Cargando el mapa…</p>
+        <div class="globe-controls">
+            <button type="button" id="spinBtn" aria-pressed="false">Girar</button>
+            <button type="button" id="zoomOut" aria-label="Alejar">−</button>
+            <button type="button" id="zoomIn" aria-label="Acercar">+</button>
+        </div>
+        <div class="trip-tip" id="tip" hidden></div>
+        <div class="trip-panel empire-card" id="card" role="region" aria-label="Ficha" hidden></div>
+    </div>
+
+    <div class="time">
+        <div class="time-row">
+            <button type="button" class="play" id="playBtn">▶ Animar</button>
+            <div class="time-step">
+            <button type="button" id="prevBtn" aria-label="Cambio anterior en el mapa" title="Cambio anterior en el mapa">◀</button>
+            <output class="time-year" id="yearNow" for="yearBar"></output>
+            <button type="button" id="nextBtn" aria-label="Cambio siguiente en el mapa" title="Cambio siguiente en el mapa">▶</button>
+            </div>
+            <label class="time-speed">Velocidad
+                <select id="speed">
+                    <option value="0.5">Lenta</option>
+                    <option value="1" selected>Normal</option>
+                    <option value="2.5">Rápida</option>
+                </select>
+            </label>
+            <form class="time-go" id="goForm">
+                <label>Ir al año <input id="goYear" type="text" size="9" placeholder="323 a. C." autocomplete="off"></label>
+                <button type="submit">Ir</button>
+            </form>
+        </div>
+        <input type="range" id="yearBar" min="0" max="1000" step="any" aria-label="Año">
+        <div class="time-ticks" id="ticks" aria-hidden="true"></div>
+    </div>
+
+    <div class="choices moments" id="moments" role="group" aria-label="Momentos de la historia"></div>
+
+    <div class="globe-options">
+        <div class="globe-option" role="group" aria-label="Aspecto del mapa">
+            <div class="choices" id="styles">
+                <button type="button" class="theme-satellite" value="satellite" aria-pressed="true"><span class="ball"></span>Satélite</button>
+                <button type="button" class="theme-light" value="light" aria-pressed="false"><span class="ball"></span>Claro</button>
+            </div>
+            <label><input type="checkbox" id="showNames" checked> Nombres</label>
+            <label><input type="checkbox" id="showToday"> Fronteras de hoy</label>
+        </div>
+    </div>
+
+    <h3 id="listTitle"></h3>
+    <ul class="country-index" id="empireList"></ul>
+    <button type="button" class="more" id="moreBtn" hidden></button>
+
+    <h3>Crear un GIF</h3>
+    <form class="gif-form" id="gifForm">
+        <label>Vista
+            <select id="gifView">
+                <option value="flat">Mapa plano</option>
+                <option value="globe">Globo, como lo ves ahora</option>
+                <option value="spin">Globo girando</option>
+            </select>
+        </label>
+        <label>Desde <input id="gifFrom" type="text" size="9" value="3400 a. C."></label>
+        <label>Hasta <input id="gifTo" type="text" size="9" value="2024"></label>
+        <label>Duración
+            <select id="gifTime">
+                <option value="10">10 s</option>
+                <option value="20" selected>20 s</option>
+                <option value="40">40 s</option>
+            </select>
+        </label>
+        <button type="submit" id="gifBtn">Crear GIF</button>
+    </form>
+    <p id="gifStatus" role="status"></p>
+    <div id="gifResult"></div>
+
+    <p class="sources">Las fronteras son aproximadas y recogen una sola versión de cada territorio. Donde no hay color también vivía gente: los datos solo incluyen entidades políticas documentadas.<br>
+        Datos: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, simplificados y con los nombres traducidos. Imágenes de la Tierra: NASA. Fronteras de hoy: Natural Earth. Resúmenes de las fichas: Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
+    <p><a href="others.html">Volver a Others</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: December 2026.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+    }
+    function toggleDark() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+        localStorage.setItem('theme', isDark ? 'light' : 'dark');
+    }
+</script>
+<script src="js/world-map-data.js"></script>
+<script src="js/historia.js"></script>
+
+</body>
+</html>
