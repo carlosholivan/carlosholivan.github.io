@@ -122,7 +122,7 @@ steps: [
 ],
 debate: 'Se discute qué fue primero, la pobreza del campo o el narcotráfico, y si el acuerdo de 2016 fue justo con las víctimas. El país votó partido casi por la mitad.' },
 
-{ id: 'venezuela', region: SUR, name: 'Venezuela', code: 'VEN', polity: 'Republic of Venezuela', at: [-66, 7.5, 4.5],
+{ id: 'venezuela', region: SUR, name: 'Venezuela', code: 'VEN', polity: 'Venezuela', at: [-66, 7.5, 4.5],
 today: 'Tiene las mayores reservas de petróleo conocidas y una población empobrecida. Casi ocho millones de personas se han marchado. En 2026 fuerzas de Estados Unidos capturaron al presidente Maduro, y Delcy Rodríguez gobierna como presidenta interina.',
 sources: ['e:Venezuela'],
 steps: [
@@ -212,7 +212,7 @@ steps: [
 ],
 debate: 'Dos votaciones mantuvieron la ley que impedía juzgar a los militares. Se discute si fue prudencia o injusticia.' },
 
-{ id: 'brasil', region: SUR, name: 'Brasil', code: 'BRA', polity: 'Federated Republic of Brazil', at: [-52.5, -11.5, 1.9],
+{ id: 'brasil', region: SUR, name: 'Brasil', code: 'BRA', polity: 'Republic of Brazil', at: [-52.5, -11.5, 1.9],
 today: 'Es el único país de América de lengua portuguesa. El 45 % se declara pardo, el 43,5 % blanco y el 10 % negro. El 57 % es católico y el 27 %, protestante, casi siempre evangélico. Es una democracia muy desigual.',
 sources: ['e:Brazil'],
 steps: [
