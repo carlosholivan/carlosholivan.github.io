@@ -170,7 +170,7 @@
         if (bottom) section.insertBefore(bottom, section.querySelector('.back'));
     }
 
-    // ---------- Scores: <ul class="ratings"><li data-score="9">Comida</li></ul>, out of 10 ----------
+    // ---------- Scores: <ul class="ratings"><li data-score="9" data-note="...">Comida</li></ul>, out of 10; the note is optional ----------
 
     function spanish(number) { return String(Math.round(number * 10) / 10).replace('.', ','); }
 
@@ -180,7 +180,8 @@
             var score = Number(row.dataset.score);
             sum += score;
             row.innerHTML = '<span>' + row.textContent + '</span><span class="bar" aria-hidden="true"><i style="width:' +
-                score * 10 + '%"></i></span><span class="score">' + spanish(score) + '</span>';
+                score * 10 + '%"></i></span><span class="score">' + spanish(score) + '</span>' +
+                (row.dataset.note ? '<span class="note">' + row.dataset.note + '</span>' : '');
         });
         var mean = document.createElement('p');
         mean.className = 'rating-mean';
