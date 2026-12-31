@@ -12,7 +12,8 @@ var ROJO = '#a3271b', AZUL = '#1f5fa8', VERDE = '#2f7d4a', MORADO = '#6d3f94', O
 var TODA = [-10.2, 35.2, 4.6, 44.3], ANCHO = [-11, 32, 18, 48];
 
 var field = {
-span: 45,
+span: 45, box: [-10.2, 35.3, 4.6, 45.6], reach: 1.5,
+skip: function (x, y, my) { return y < my(36) + (x + 5.6) * 0.16 && x > -5.9; },     // Africa
 kinds: {
 ibe: ['ibérico', '#d9822b', [[-1.3, 38.6], [1.2, 41.6]]],
 cib: ['celtíbero', '#8f9c2f', [[-2.4, 41.3]]],
@@ -168,8 +169,9 @@ var medieval = {
 'Taifa of Zaragoza': ['Zaragoza', '#6aa38f', [[-0.7, 41.4]]], 'Taifa of Seville': ['Sevilla', '#2f8a5b', [[-6.2, 37.7]]], 'Taifa of Murcia': ['Murcia', '#86b04f', [[-1.5, 38.4]]]
 };
 
-window.RELATO = {
-id: 'espana', data: 'data/mapa-espana.json',
+(window.RELATOS = window.RELATOS || {}).espana = {
+maps: ['oeste', 'iberia'],
+rivers: ['Ebro', 'Duero', 'Douro', 'Tagus', 'Tajo', 'Tejo', 'Guadiana', 'Guadalquivir', 'Segura', 'Júcar', 'Miño', 'Minho', 'Segre', 'Genil', 'Garonne', 'Rhône', 'Pisuerga', 'Rhine', 'Loire', 'Po', 'Seine', 'Sil', 'Jalón', 'Turia', 'Esla', 'Tormes'],
 title: 'España, contada con mapas',
 lead: 'Once mapas que se mueven, de los fenicios a hoy. Mira de dónde vino cada pueblo, por dónde avanzó cada lengua y qué dejó en el país.',
 field: field, towns: towns,

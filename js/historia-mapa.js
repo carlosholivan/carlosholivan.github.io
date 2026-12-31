@@ -1,13 +1,19 @@
-/* Plays the story of js/historia-mapa-<country>.js on historia-mapa.html: scenes made of beats, drawn on a
-   relief map (images/historia, made by .github/historia/relieve.py) with the borders of each year from
-   data/mapa-<country>.json (made by .github/historia/mapa.py). */
+/* Plays the stories told with maps on historia-mapa.html. The list is in js/historia-mapa-indice.js and each story
+   in js/historia-mapa-<id>.js: scenes made of beats, drawn on relief maps (images/historia, made by
+   .github/historia/relieve.py) with the borders of each year from data/mapa-<id>.json (made by .github/historia/mapa.py).
+
+   A story: { title, lead, maps: names of the relief maps, the widest first, towns, field or fields, scenes }.
+   What a scene can have is explained at the top of js/historia-mapa-espana.js, and also:
+   polities: { name in the border data: '#colour' }: the label and its place come from the data;
+   areas: [{ label, color, names: [[lon, lat]], at: [[lon, lat, radius in km, from, to]], grow: years }]: places where a
+       people, crop or belief is known to have been, as spots that grow and join. For what never had drawn borders. */
 (function () {
     'use strict';
 
-    var STORY = window.RELATO, SCENES = STORY.scenes;
+    var STORIES = window.RELATOS = window.RELATOS || {}, LIST = window.RELATOS_INDICE, STORY = null, SCENES = [];
     var RAD = Math.PI / 180, FADE = 500;
-    // Base images: file, west, south, east, north. The finest one that covers the view goes on top.
-    var BASES = [['mundo', -180, -58, 180, 74], ['oeste', -14, 29.5, 20, 52.5], ['iberia', -10.6, 34.6, 5.2, 44.6]];
+    // Base images: file, west, south, east, north. Each one goes on top of the wider ones before it.
+    var MAPS = window.RELATOS_MAPAS, BASES = [];
     var FONT = '"Helvetica Neue", Helvetica, Arial, sans-serif', SERIF = 'Georgia, "Times New Roman", serif';
 
     function $(id) { return document.getElementById(id); }
@@ -65,11 +71,12 @@
         return path;
     }
     function borders(list, k) {
-        return list.map(function (b) { return { name: b[0], from: b[1], to: b[2], path: toPath(b[3], k) }; });
+        return (list || []).map(function (b) { return { name: b[0], from: b[1], to: b[2], path: toPath(b[3], k), at: b[4], label: b[5] }; });
     }
+    var worldLand = null;
     function prepare(data) {
         shapes = {
-            west: toPath(data.west, 1000), world: toPath(data.world, 100), rivers: toPath(data.rivers, 1000, true),
+            west: toPath(data.west, 1000), world: worldLand, rivers: toPath(data.rivers, 1000, true),
             borders: borders(data.borders, 200), empire: borders(data.empire, 50)
         };
     }
@@ -77,40 +84,44 @@
     // ---------- The areas of languages: known places, and the space between them filled in ----------
 
     var field = null;
-    function buildField() {
-        var f = STORY.field, w = 210, west = -10.2, east = 4.6, south = my(35.3), north = my(45.6);
-        var h = Math.round(w * (north - south) / (east - west)), cells = w * h, near = 7;
-        field = { w: w, h: h, west: west, east: east, south: south, north: north, key: '', near: near,
+    // A scene uses the story's only field (field: true) or one of several (field: 'name' in fields).
+    function fieldOf(scene) { return scene.field === true ? STORY.field : STORY.fields[scene.field]; }
+    function buildField(f) {
+        var box = f.box, w = 210, west = box[0], east = box[2], south = my(box[1]), north = my(box[3]), reach = f.reach || 1.5;
+        var h = Math.round(w * (north - south) / (east - west)), cells = w * h, near = Math.min(7, f.places.length);
+        field = f.built = { w: w, h: h, west: west, east: east, south: south, north: north, key: '', near: near,
             who: new Uint16Array(cells * near), share: new Float32Array(cells * near), known: new Float32Array(cells), picture: document.createElement('canvas') };
         field.picture.width = w;
         field.picture.height = h;
-        var px = f.places.map(function (p) { return [p[0], my(p[1])]; });
+        var px = f.places.map(function (p) { return [p[0], my(p[1])]; }), soft = 0.02 * Math.pow(reach / 1.5, 2);
         for (var c = 0; c < cells; c++) {
             var x = west + (c % w + 0.5) / w * (east - west), y = north - (Math.floor(c / w) + 0.5) / h * (north - south);
             var best = px.map(function (p, i) { return [(p[0] - x) * (p[0] - x) + (p[1] - y) * (p[1] - y), i]; })
                 .sort(function (a, b) { return a[0] - b[0]; }).slice(0, near);
-            // Far from every place, and in Africa, nothing is painted.
-            field.known[c] = y < my(36) + (x + 5.6) * 0.16 && x > -5.9 ? 0 : Math.max(0, Math.min(1, (1.5 - Math.sqrt(best[0][0])) / 0.7));
+            // Nothing is painted far from every place.
+            field.known[c] = f.skip && f.skip(x, y, my) ? 0 : Math.max(0, Math.min(1, (reach - Math.sqrt(best[0][0])) / reach * 2.1));
+            // It fades towards the sides of its box.
+            if (f.fade) field.known[c] *= Math.min(1, Math.min(x - west, east - x, y - south, north - y) / f.fade);
             var sum = 0;
-            best.forEach(function (b) { sum += b[2] = 1 / Math.pow(b[0] + 0.02, 2.2); });
+            best.forEach(function (b) { sum += b[2] = 1 / Math.pow(b[0] + soft, 2.2); });
             best.forEach(function (b, n) { field.who[c * near + n] = b[1]; field.share[c * near + n] = b[2] / sum; });
         }
     }
     // The language of a place at a time: [the one before, the new one, how far the change has gone].
-    function spoken(place, y) {
-        var line = place[2], span = STORY.field.span;
+    function spoken(place, y, span) {
+        var line = place[2];
         for (var i = line.length - 1; i > 0; i--) {
             if (y >= line[i][0] - span) return [line[i - 1][1], line[i][1], Math.min(1, (y - line[i][0] + span) / (2 * span))];
         }
         return [line[0][1], line[0][1], 1];
     }
-    function paintField(y) {
-        var f = STORY.field, step = Math.round(y / 4), ids = Object.keys(f.kinds);
-        if (!field) buildField();
+    function paintField(f, y) {
+        var step = Math.round(y / (f.span / 11)), ids = Object.keys(f.kinds);
+        if (f.built) field = f.built; else buildField(f);
         if (field.key === step) return;
         field.key = step;
         var colors = ids.map(function (id) { var c = f.kinds[id][1]; return [1, 3, 5].map(function (i) { return parseInt(c.substr(i, 2), 16); }); });
-        var now = f.places.map(function (p) { var s = spoken(p, y); return [ids.indexOf(s[0]), ids.indexOf(s[1]), s[2]]; });
+        var now = f.places.map(function (p) { var s = spoken(p, y, f.span); return [ids.indexOf(s[0]), ids.indexOf(s[1]), s[2]]; });
         var g = field.picture.getContext('2d'), image = g.createImageData(field.w, field.h), n = field.near, sums = new Float32Array(ids.length);
         for (var c = 0; c < field.w * field.h; c++) {
             sums.fill(0);
@@ -160,7 +171,7 @@
             sheetKey = key;
             sheet.width = canvas.width; sheet.height = canvas.height;
             var g = sheet.getContext('2d');
-            (scene.world ? [-360, 0] : [0]).forEach(function (shift) {
+            (scene.world ? [-360, 0, 360] : [0]).forEach(function (shift) {
                 g.save();
                 mapSpace(g, shift);
                 g.clip(shapes[scene.world ? 'world' : 'west'], 'evenodd');
@@ -196,8 +207,8 @@
         return alive;
     }
 
-    function drawField(y) {
-        paintField(y);
+    function drawField(f, y) {
+        paintField(f, y);
         ctx.save();
         mapSpace(ctx);
         ctx.clip(shapes.west, 'evenodd');
@@ -205,6 +216,59 @@
         ctx.imageSmoothingQuality = 'high';
         ctx.drawImage(field.picture, sx(field.west), H / 2 - (field.north - cam.y) * cam.k, (field.east - field.west) * cam.k, (field.north - field.south) * cam.k);
         ctx.restore();
+    }
+
+    // Spots that grow from their year and join. They are drawn small and enlarged, which leaves a soft edge.
+    var spots = document.createElement('canvas'), landed = document.createElement('canvas');
+    function drawAreas(scene, y) {
+        var shrink = 7, w = Math.ceil(W / shrink), h = Math.ceil(H / shrink), shifts = scene.world ? [-360, 0, 360] : [0];
+        landed.width = canvas.width; landed.height = canvas.height;
+        var g = landed.getContext('2d');
+        scene.areas.forEach(function (a) {
+            spots.width = w; spots.height = h;
+            var s = spots.getContext('2d'), some = false, grow = a.grow || 100;
+            a.at.forEach(function (p) {
+                var until = p[4] === undefined ? Infinity : p[4];
+                if (y < p[3] || y > until + grow) return;
+                var size = Math.min(1, (y - p[3]) / grow + 0.02) * (y > until ? 1 - (y - until) / grow : 1), r = p[2] / 111.3 / Math.cos(p[1] * RAD) * cam.k * Math.sqrt(size) / shrink;
+                shifts.forEach(function (shift) {
+                    var x = sx(p[0] + shift) / shrink, yy = sy(p[1]) / shrink;
+                    if (x < -r || x > w + r || yy < -r || yy > h + r) return;
+                    some = true;
+                    var glow = s.createRadialGradient(x, yy, 0, x, yy, r * 1.15);
+                    glow.addColorStop(0, a.color);
+                    glow.addColorStop(0.62, a.color);
+                    glow.addColorStop(1, a.color + '00');
+                    s.fillStyle = glow;
+                    s.beginPath();
+                    s.arc(x, yy, r * 1.15, 0, 7);
+                    s.fill();
+                });
+            });
+            if (!some) return;
+            screenSpace(g);
+            g.globalAlpha = 0.62;
+            g.imageSmoothingQuality = 'high';
+            g.drawImage(spots, 0, 0, w * shrink, h * shrink);
+        });
+        screenSpace(ctx);
+        shifts.forEach(function (shift) {
+            ctx.save();
+            mapSpace(ctx, shift);
+            ctx.clip(shapes[scene.world ? 'world' : 'west'], 'evenodd');
+            screenSpace(ctx);
+            ctx.drawImage(landed, 0, 0, W, H);
+            ctx.restore();
+        });
+    }
+    function areaNames(scene, y, small) {
+        scene.areas.forEach(function (a) {
+            var grow = a.grow || 100;
+            (a.names || []).forEach(function (n) {
+                var from = n[2] === undefined ? a.at[0][3] + grow * 0.4 : n[2];
+                if (y >= from && y <= (n[3] === undefined ? Infinity : n[3])) write(n[4] || a.label, sx(n[0]), sy(n[1]), { size: small ? 12 : 16, serif: true, style: 'italic', weight: 700, fixed: true });
+            });
+        });
     }
 
     function drawRivers() {
@@ -400,7 +464,8 @@
         drawBase(scene);
         labels = [];
         if (!shapes) return;
-        if (scene.field) drawField(y);
+        if (scene.field) drawField(fieldOf(scene), y);
+        if (scene.areas) drawAreas(scene, y);
         var alive = scene.polities ? drawBorders(scene, y, now) : [];
         if (!scene.world) drawRivers();
         (scene.roads || []).forEach(function (r) { strokeRoute(cutAt(route(r), y), r.color || '#7a3b16', small ? 1.6 : 2.2, r.rough ? [7, 4] : null, 0.95); });
@@ -417,19 +482,20 @@
         heads.slice().reverse().forEach(function (h) { if (h[0].label) write(h[0].label, h[1][0], h[1][1], { gap: small ? 17 : 19, size: small ? 12 : 14, weight: 700, color: h[0].color, alpha: Math.max(0.8, h[2]) }); });
 
         if (scene.field) {
-            Object.keys(STORY.field.kinds).forEach(function (id) {
-                var k = STORY.field.kinds[id];
+            var f = fieldOf(scene);
+            Object.keys(f.kinds).forEach(function (id) {
+                var k = f.kinds[id];
                 (k[2] || []).some(function (at) {
                     if (at[2] !== undefined && (y < at[2] || y > at[3])) return false;
-                    return kindAt(at[0], at[1]) === id && write(k[0], sx(at[0]), sy(at[1]), { size: small ? 12 : 16, serif: true, style: 'italic', weight: 700, fixed: true, color: k[3] || '#2a1d12' });
+                    return kindAt(f, at[0], at[1]) === id && write(k[0], sx(at[0]), sy(at[1]), { size: small ? 12 : 16, serif: true, style: 'italic', weight: 700, fixed: true, color: k[3] || '#2a1d12' });
                 });
             });
         }
         var named = {};
         alive.forEach(function (b) {
-            var k = scene.polities[b.name];
+            var k = scene.polities[b.name], own = k[2] && k[2].length ? k[2] : b.at ? [b.at] : [];
             if (!k[0] || named[k[0]]) return;
-            (k[2] || []).some(function (at) {
+            own.some(function (at) {
                 if (at[2] !== undefined && (y < at[2] || y >= at[3])) return false;
                 mapSpace(ctx, 0);
                 var hit = ctx.isPointInPath(b.path, K * sx(at[0]), K * sy(at[1]), 'evenodd');
@@ -437,6 +503,7 @@
                 return hit && (named[k[0]] = write(k[0], sx(at[0]), sy(at[1]), { size: small ? 12 : 16, serif: true, weight: 700, fixed: true }));
             });
         });
+        if (scene.areas) areaNames(scene, y, small);
         (scene.names || []).forEach(function (n) {
             if (y < n[3] || y > n[4]) return;
             write(n[2], sx(n[0]), sy(n[1]), { size: small ? 11 : 14, serif: true, style: 'italic', weight: 600, fixed: true });
@@ -464,11 +531,12 @@
         });
     }
     function cutAt(line, y) { return line.filter(function (p) { return p[2] <= y; }); }
-    function kindAt(lon, lat) {
+    function kindAt(f, lon, lat) {
+        if (lon < field.west || lon > field.east || my(lat) < field.south || my(lat) > field.north) return null;
         var c = Math.floor((lon - field.west) / (field.east - field.west) * field.w), r = Math.floor((field.north - my(lat)) / (field.north - field.south) * field.h);
         var sums = {}, y = yearAt(clock), best = null, i = (r * field.w + c) * field.near;
         for (var n = 0; n < field.near; n++) {
-            var s = spoken(STORY.field.places[field.who[i + n]], y);
+            var s = spoken(f.places[field.who[i + n]], y, f.span);
             sums[s[0]] = (sums[s[0]] || 0) + field.share[i + n] * (1 - s[2]);
             sums[s[1]] = (sums[s[1]] || 0) + field.share[i + n] * s[2];
         }
@@ -479,13 +547,6 @@
     // ---------- Time: a scene is a list of beats { from, to, seconds, text, box } ----------
 
     var index = 0, clock = 0, playing = false, rate = 1, dirty = true, before = 0, spoke = -1;
-    SCENES.forEach(function (s) {
-        var at = 0;
-        s.moves = s.moves || [];
-        s.events = s.events || [];
-        s.beats.forEach(function (b) { b.at = at; at += b.seconds; });
-        s.seconds = at;
-    });
     function beatAt(t) {
         var beats = SCENES[index].beats, i = beats.length - 1;
         while (i > 0 && beats[i].at > t + 1e-6) i--;
@@ -496,8 +557,9 @@
         var b = SCENES[index].beats[beatAt(t)], u = Math.min(1, (t - b.at) / (b.seconds * 0.78));
         return b.from + (b.to - b.from) * u;
     }
+    var MAIN = null;        // the widest map of the story
     function moveCamera(scene) {
-        var i = beatAt(clock), beats = scene.beats, box = null, last = null, base = BASES[scene.world ? 0 : 1];
+        var i = beatAt(clock), beats = scene.beats, box = null, last = null, base = scene.world ? BASES[0] : MAIN;
         for (var j = i; j >= 0 && !box; j--) box = beats[j].box && (j === i) ? beats[j].box : j < i && beats[j].box ? beats[j].box : null;
         for (j = i - 1; j >= 0 && !last; j--) last = beats[j].box || null;
         var to = inside(fit(box), base);
@@ -514,6 +576,7 @@
         if (y > 1400 && b.to - b.from <= 1) return MONTHS[Math.floor((y - Math.floor(y)) * 12)] + '\u00a0' + Math.floor(y);
         y = Math.floor(y);
         if (y === 0) y = 1;
+        if (y < -9999) return 'hace ' + String(Math.round((2000 - y) / 1000)) + '.000 años';
         return (y < 0 ? -y + ' a. C.' : y < 1000 ? y + ' d. C.' : String(y)).replace(/ /g, '\u00a0');
     }
 
@@ -540,7 +603,7 @@
             }
             tellBeat();
         }
-        if (dirty && W) { dirty = false; draw(now); }
+        if (dirty && W && STORY) { dirty = false; draw(now); }
     }
     function play(on) {
         playing = on;
@@ -582,7 +645,7 @@
             if (n) cited.appendChild(document.createTextNode(' · '));
             cited.appendChild(a);
         });
-        (s.world ? ['mundo'] : ['oeste', 'iberia']).forEach(picture);
+        (s.world ? ['mundo'] : STORY.maps).forEach(picture);
         if (SCENES[i + 1] && SCENES[i + 1].world) picture('mundo');
         if (!quiet) history.replaceState(null, '', '#' + STORY.id + '-' + (i + 1));
         dirty = true;
@@ -597,16 +660,99 @@
         dirty = true;
     }
 
+    // ---------- Stories ----------
+
+    // A colour alone takes the label and its place from the data.
+    function ready(story) {
+        if (story.ready) return;
+        story.ready = true;
+        story.scenes.forEach(function (s) {
+            var at = 0;
+            s.moves = s.moves || [];
+            s.events = s.events || [];
+            s.beats.forEach(function (b) { b.at = at; at += b.seconds; });
+            s.seconds = at;
+        });
+    }
+    function named(story) {
+        story.scenes.forEach(function (s) {
+            Object.keys(s.polities || {}).forEach(function (name) {
+                if (typeof s.polities[name] !== 'string') return;
+                var found = shapes[s.world ? 'empire' : 'borders'].filter(function (b) { return b.name === name; })[0];
+                s.polities[name] = [found ? found.label : '', s.polities[name], []];
+            });
+        });
+    }
+    function script(src) {
+        return new Promise(function (done, fail) {
+            var node = document.createElement('script');
+            node.src = src;
+            node.onload = done;
+            node.onerror = fail;
+            document.head.appendChild(node);
+        });
+    }
+    function json(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+    var loaded = {}, asked = '';
+    function openStory(id, scene, start) {
+        asked = id;
+        play(false);
+        shapes = null;
+        $('mapMessage').hidden = false;
+        $('mapMessage').textContent = 'Cargando el mapa…';
+        document.querySelectorAll('#stories a').forEach(function (a) { if (a.hash === '#' + id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+        (STORIES[id] ? Promise.resolve() : script('js/historia-mapa-' + id + '.js')).then(function () {
+            if (asked !== id) return;
+            var story = STORIES[id], world = story.scenes.some(function (s) { return s.world; });
+            ready(story);
+            story.id = id;
+            STORY = story;
+            SCENES = story.scenes;
+            field = null;
+            sheetKey = '';
+            BASES = [['mundo'].concat(MAPS.mundo)].concat(story.maps.map(function (m) { return [m].concat(MAPS[m]); }));
+            MAIN = BASES[1];
+            document.title = story.title + ' | C. Hernandez-Olivan';
+            $('storyTitle').textContent = story.title;
+            $('storyLead').textContent = story.lead;
+            $('scenes').textContent = '';
+            SCENES.forEach(function (s, i) {
+                var b = el('button', '', (i + 1) + '. ' + s.short);
+                b.type = 'button';
+                b.addEventListener('click', function () { openScene(i); play(!calm.matches); if (calm.matches) seek(s.beats[0].seconds * 0.8); });
+                $('scenes').appendChild(b);
+            });
+            openScene(SCENES[scene] ? scene : 0, !start);
+            return Promise.all([
+                loaded[id] || json('data/mapa-' + id + '.json').then(function (d) { return loaded[id] = d; }),
+                world && !worldLand ? json('data/mapa-mundo.json').then(function (d) { worldLand = toPath(d.world, 100); }) : null
+            ]).then(function (got) {
+                if (asked !== id) return;
+                prepare(got[0]);
+                named(story);
+                $('mapMessage').hidden = true;
+                dirty = true;
+                if (calm.matches) seek(SCENES[index].beats[0].seconds * 0.8); else if (start) play(true);
+            });
+        }).catch(function () { if (asked === id) $('mapMessage').textContent = 'No se ha podido cargar el mapa. Prueba a recargar la página.'; });
+    }
+
     // ---------- Start ----------
 
-    document.title = STORY.title + ' | C. Hernandez-Olivan';
-    $('storyTitle').textContent = STORY.title;
-    $('storyLead').textContent = STORY.lead;
-    SCENES.forEach(function (s, i) {
-        var b = el('button', '', (i + 1) + '. ' + s.short);
-        b.type = 'button';
-        b.addEventListener('click', function () { openScene(i); play(!calm.matches); if (calm.matches) seek(s.beats[0].seconds * 0.8); });
-        $('scenes').appendChild(b);
+    LIST.forEach(function (group) {
+        var row = el('div', 'group');
+        row.appendChild(el('h3', '', group[0]));
+        group[1].forEach(function (s) {
+            var a = el('a', '', s[1]);
+            a.href = '#' + s[0];
+            a.addEventListener('click', function (e) {
+                e.preventDefault();
+                openStory(s[0], 0, true);
+                $('storyTitle').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
+            });
+            row.appendChild(a);
+        });
+        $('stories').appendChild(row);
     });
     $('playBtn').addEventListener('click', function () {
         if (!playing && index === SCENES.length - 1 && clock > SCENES[index].seconds - 0.1) openScene(0);
@@ -616,15 +762,15 @@
     $('nextBtn').addEventListener('click', function () { step(1); });
     $('speed').addEventListener('change', function () { rate = Number(this.value); });
     $('scrub').addEventListener('input', function () { play(false); seek(this.value / 1000 * SCENES[index].seconds); });
+    function fromHash() {
+        var m = /^#([a-z-]+?)(?:-(\d+))?$/.exec(location.hash), all = [].concat.apply([], LIST.map(function (g) { return g[1]; }));
+        var known = m && all.some(function (s) { return s[0] === m[1]; });
+        return known ? [m[1], Number(m[2] || 1) - 1] : null;
+    }
+    window.addEventListener('hashchange', function () { var h = fromHash(); if (h) openStory(h[0], h[1], false); });
     new ResizeObserver(resize).observe(canvas);
     resize();
-    var wanted = Number((/-(\d+)$/.exec(location.hash) || [])[1]) - 1;
-    openScene(SCENES[wanted] ? wanted : 0, true);
+    var first = fromHash() || [LIST[0][1][0][0], 0];
+    openStory(first[0], first[1], false);
     requestAnimationFrame(frame);
-    fetch(STORY.data).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
-        prepare(data);
-        $('mapMessage').hidden = true;
-        dirty = true;
-        if (calm.matches) seek(SCENES[index].beats[0].seconds * 0.8);
-    }).catch(function () { $('mapMessage').textContent = 'No se ha podido cargar el mapa. Prueba a recargar la página.'; });
 })();

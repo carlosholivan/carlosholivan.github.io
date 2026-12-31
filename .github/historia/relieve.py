@@ -1,8 +1,8 @@
-"""Makes the shaded relief maps of images/historia (iberia, oeste, mundo).
+"""Makes the shaded relief maps of images/historia.
 
-usage: python3 relieve.py   in a folder with ne/ (Natural Earth ne_10m_land.shp and ne_10m_lakes.shp) and an empty tiles/
-Heights: Terrain Tiles (Mapzen, on AWS open data). The three images are left in out/, in Web Mercator."""
-import math,struct,os,concurrent.futures as cf,urllib.request
+usage: python3 relieve.py [names]   in a folder with ne/ (Natural Earth ne_10m_land.shp and ne_10m_lakes.shp) and an empty tiles/
+Heights: Terrain Tiles (Mapzen, on AWS open data). The images are left in out/, in Web Mercator."""
+import math,struct,os,sys,concurrent.futures as cf,urllib.request
 import numpy as np
 from PIL import Image,ImageDraw,ImageFilter
 def tx(lon,z):return (lon+180)/360*2**z*256
@@ -36,6 +36,12 @@ def shp(path):
     return out
 def ramp(v,stops):
     xs=[s[0] for s in stops];return np.stack([np.interp(v,xs,[s[1][k] for s in stops]) for k in range(3)],-1)
+# west, south, east, north; zoom of the heights; how much the relief is raised; JPEG quality. The boxes are also in js/historia-mapa-indice.js
+MAPS={
+    'mundo':((-180,-58,180,74),4,14,76),'oeste':((-14,29.5,20,52.5),7,3,72),'iberia':((-10.6,34.6,5.2,44.6),8,2.2,74),
+    'oriente':((22,12,66,43),6,4.5,72),'mediterraneo':((-11,24,46,56),6,4.5,70),'islam':((-12,0,92,52),5,8,72),'india':((60,3,102,39),6,4.5,72),'china':((72,16,137,54),6,4.5,66),
+    'japon':((122,28,148,46.5),7,3,70),'sudeste':((88,-13,156,30),6,4.5,66),'estepa':((-12,18,146,64),5,8,68),'africa':((-20,-36,55,38),5,8,74),'mesoamerica':((-108,11,-81,26),7,3,70),
+    'andes':((-84,-42,-56,12),6,4,72),'norteamerica':((-170,14,-50,74),5,8,68),'europa':((-26,33,62,71),5,8,74),'australia':((108,-47,180,2),5,8,72)}
 def make(name,box,z,scale,q):
     A,X0,Y0=elev(box,z);H,W=A.shape
     ss=2;m=Image.new('L',(W*ss,H*ss));d=ImageDraw.Draw(m)
@@ -56,7 +62,7 @@ def make(name,box,z,scale,q):
     nrm=np.sqrt(gx*gx+gy*gy+1);az=math.radians(315);al=math.radians(45)
     sh=(math.sin(al)-(gx*math.sin(az)-gy*math.cos(az))*math.cos(al))/nrm
     sh=np.clip(sh/math.sin(al),0.35,1.5)
-    land=ramp(np.maximum(A,0),[(0,(203,207,168)),(200,(216,212,172)),(600,(226,213,172)),(1000,(214,190,146)),(1600,(190,160,122)),(2300,(205,190,172)),(3000,(246,244,240))])
+    land=ramp(np.maximum(A,0),[(0,(203,207,168)),(200,(216,212,172)),(600,(226,213,172)),(1000,(214,190,146)),(1600,(190,160,122)),(2300,(192,168,140)),(3400,(196,180,160)),(4600,(222,214,204)),(5600,(246,244,240))])
     sea=ramp(np.minimum(A,0),[(-5500,(74,108,130)),(-3000,(92,128,148)),(-1000,(118,152,166)),(-200,(146,176,182)),(0,(172,196,194))])
     land=np.clip(land*(0.25+0.75*sh)[...,None],0,255);sea=np.clip(sea*(0.75+0.25*sh)[...,None],0,255)
     # darker water at the coast, as in engraved maps
@@ -66,6 +72,4 @@ def make(name,box,z,scale,q):
     im=Image.fromarray(img.astype(np.uint8));os.makedirs('out',exist_ok=True);im.save(f'out/{name}.jpg',quality=q,optimize=True,progressive=True)
     print(name,W,H,os.path.getsize(f'out/{name}.jpg')//1024,'KB')
 if __name__=='__main__':
-    make('iberia',(-10.6,34.6,5.2,44.6),8,2.2,74)
-    make('oeste',(-14,29.5,20,52.5),7,3,72)
-    make('mundo',(-180,-58,180,74),4,14,76)
+    for n in sys.argv[1:] or MAPS: make(n,*MAPS[n])

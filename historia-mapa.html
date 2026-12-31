@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>España, contada con mapas | C. Hernandez-Olivan</title>
+    <title>La historia, contada con mapas | C. Hernandez-Olivan</title>
     <link rel="shortcut icon" href="favicon.ico">
     <link rel="stylesheet" href="css/site.css">
     <link rel="stylesheet" href="css/historia-mapa.css">
-    <meta name="description" content="La historia de España en mapas animados: pueblos, ejércitos, lenguas, fronteras y rutas, año a año.">
+    <meta name="description" content="La historia de las culturas del mundo en mapas animados: pueblos, ejércitos, lenguas, fronteras y rutas, año a año.">
 <script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
 </head>
 <body>
@@ -48,6 +48,7 @@
 </header>
 
 <section class="relato">
+    <nav class="stories" id="stories" aria-label="Historias"></nav>
     <h2 id="storyTitle"></h2>
     <p id="storyLead"></p>
     <ol class="scenes" id="scenes" aria-label="Mapas"></ol>
@@ -94,7 +95,7 @@
         localStorage.setItem('theme', isDark ? 'light' : 'dark');
     }
 </script>
-<script src="js/historia-mapa-espana.js"></script>
+<script src="js/historia-mapa-indice.js"></script>
 <script src="js/historia-mapa.js"></script>
 </body>
 </html>

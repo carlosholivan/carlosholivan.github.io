@@ -65,3 +65,11 @@
     .relato .stage h3 { top: 8px; right: 8px; font-size: 0.85rem; }
     #caption { min-height: 7.6em; font-size: 1.05rem; }
 }
+
+/* The list of stories. */
+.stories { margin: 0 0 26px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
+.stories .group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 3px 0; }
+.relato .stories h3 { flex: 0 0 11em; margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--soft); }
+.stories a { padding: 5px 0; }
+.stories a[aria-current] { font-weight: 700; color: var(--text-color); text-decoration: underline; text-decoration-color: #f69c12; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+@media (max-width: 600px) { .relato .stories h3 { flex-basis: 100%; } }
