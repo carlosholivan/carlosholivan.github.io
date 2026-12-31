@@ -66,6 +66,7 @@
 .empire-card .steps { display: flex; align-items: center; gap: 6px; margin: 0 32px 12px 0; }
 .empire-card .steps span { flex: 1; font-size: 0.82rem; }
 .empire-card details summary { cursor: pointer; color: var(--link-color); }
+.empire-card .cited { margin-top: 10px; color: var(--trip-muted); font-size: 0.82rem; }
 .empire-card details { margin-top: 10px; }
 .empire-card img { float: right; max-width: 84px; max-height: 96px; margin: 2px 0 6px 10px; }
 .empire-card a { color: var(--link-color); }

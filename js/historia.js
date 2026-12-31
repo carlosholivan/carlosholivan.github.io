@@ -26,6 +26,12 @@
         [1790, 'Imperios coloniales', -65, 10], [1914, 'Primera Guerra Mundial', 15, 45],
         [1942, 'Segunda Guerra Mundial', 15, 45], [2024, 'Hoy', 10, 25]
     ];
+    // The sites behind HITOS.sources: name, start and end of the address.
+    var SOURCES = {
+        w: ['World History Encyclopedia', 'https://www.worldhistory.org/', '/'],
+        e: ['Wikipedia', 'https://en.wikipedia.org/wiki/', ''],
+        m: ['Museo Metropolitano', 'https://www.metmuseum.org/essays/', '']
+    };
     var SPIN = 7;                   // degrees per second
     var PLAY = 1000 / 75;           // bar positions per second: 75 s from end to end
     var MIN_ZOOM = 1, MAX_ZOOM = 8;
@@ -386,15 +392,15 @@
         for (var i = 0; i < list.length && pins.length < most; i++) {
             var e = list[i], p = place(e.at[0], e.at[1]);
             if (!p || p.z < 0.12) continue;
-            for (var k = 0, x = p.x, y = p.y; k <= 18; k++) {
+            for (var k = 0, x = p.x, y = p.y; k <= 36; k++) {
                 if (k) {
-                    var ring = k <= 6 ? 1 : 2, angle = (k * (ring === 1 ? 60 : 30) - 90) * RAD;
+                    var ring = k <= 6 ? 1 : k <= 18 ? 2 : 3, angle = (k * 60 / ring - 90) * RAD;
                     x = p.x + Math.cos(angle) * 25 * ring;
                     y = p.y + Math.sin(angle) * 25 * ring;
                 }
                 if (!pins.some(function (q) { return Math.hypot(q.x - x, q.y - y) < size * 2 + 1; })) break;
             }
-            if (k <= 18) pins.push({ event: e, x: x, y: y, px: p.x, py: p.y });
+            if (k <= 36) pins.push({ event: e, x: x, y: y, px: p.x, py: p.y });
         }
         g.strokeStyle = 'rgba(255, 255, 255, 0.9)';
         g.lineWidth = 1.5;
@@ -877,6 +883,18 @@
         var list = el('ul');
         e.links.forEach(function (l) { list.appendChild(eventRow(l.to, l.text)); });
         card.appendChild(list);
+        if (HITOS.sources[e.id]) {
+            var cited = el('p', 'cited', 'Fuentes (en inglés): ');
+            HITOS.sources[e.id].forEach(function (code, i) {
+                var page = code.slice(2), where = SOURCES[code[0]], a = el('a', '', where[0]);
+                if (i) cited.appendChild(document.createTextNode(' · '));
+                a.href = where[1] + encodeURIComponent(page.replace(/ /g, '_')) + where[2];
+                a.target = '_blank';
+                a.rel = 'noopener';
+                cited.appendChild(a);
+            });
+            card.appendChild(cited);
+        }
         var more = el('details'), box = el('div');
         more.appendChild(el('summary', '', 'Más en Wikipedia'));
         more.appendChild(box);

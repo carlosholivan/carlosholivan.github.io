@@ -1,10 +1,11 @@
-/* Checks js/historia-hitos.js against data/historia.json: node .github/historia/check.js */
+/* Checks js/historia-hitos*.js against data/historia.json: node .github/historia/check.js */
 'use strict';
 const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '../..');
 global.window = {};
-require(path.join(root, 'js/historia-hitos.js'));
-const { kinds, list, links, threads } = window.HITOS;
+fs.readdirSync(path.join(root, 'js')).filter(f => /^historia-hitos.*\.js$/.test(f)).sort((a, b) => a.length - b.length)
+    .forEach(f => require(path.join(root, 'js', f)));
+const { kinds, list, links, threads, sources } = window.HITOS;
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data/historia.json')));
 const nameId = new Map(data.names.map((n, i) => [n[1], i]));
 const problems = [], ids = new Map(), linked = new Set(), pairs = new Set();
@@ -39,6 +40,11 @@ for (const id of ids.keys()) if (!linked.has(id)) bad(id + ': no links');
 for (const [title, , steps] of threads) {
     steps.forEach(id => { if (!ids.has(id)) bad(title + ': unknown ' + id); });
 }
+for (const id of Object.keys(sources)) {
+    if (!ids.has(id)) bad('source for unknown ' + id);
+    if (!sources[id].length || !sources[id].every(s => /^[wem]:./.test(s))) bad(id + ': source');
+}
+console.log(Object.keys(sources).length, 'milestones with sources');
 console.log(list.length, 'milestones,', links.length, 'links,', threads.length, 'threads');
 problems.forEach(p => console.log('PROBLEM', p));
 process.exitCode = problems.length ? 1 : 0;
