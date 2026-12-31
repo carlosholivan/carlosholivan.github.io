@@ -170,6 +170,50 @@
         if (bottom) section.insertBefore(bottom, section.querySelector('.back'));
     }
 
+    // ---------- Scores: <ul class="ratings"><li data-score="9">Comida</li></ul>, out of 10 ----------
+
+    function spanish(number) { return String(Math.round(number * 10) / 10).replace('.', ','); }
+
+    document.querySelectorAll('.ratings').forEach(function (list) {
+        var rows = Array.from(list.children), sum = 0;
+        rows.forEach(function (row) {
+            var score = Number(row.dataset.score);
+            sum += score;
+            row.innerHTML = '<span>' + row.textContent + '</span><span class="bar" aria-hidden="true"><i style="width:' +
+                score * 10 + '%"></i></span><span class="score">' + spanish(score) + '</span>';
+        });
+        var mean = document.createElement('p');
+        mean.className = 'rating-mean';
+        mean.innerHTML = '<strong>' + spanish(sum / rows.length) + '</strong><span>de 10, nota media</span>';
+        list.before(mean);
+    });
+
+    // ---------- Comments: giscus, kept in the Discussions of the repository ----------
+
+    // The "Blog comments" category, from https://giscus.app. Empty: no comments are loaded.
+    var CATEGORY_ID = 'DIC_kwDOHAAyos4DA8SI';
+
+    function comments(box) {
+        function theme() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+        var script = document.createElement('script'), settings = {
+            repo: 'carlosholivan/carlosholivan.github.io', repoId: 'R_kgDOHAAyog',
+            category: 'Blog comments', categoryId: CATEGORY_ID,
+            mapping: 'pathname', strict: '1', reactionsEnabled: '1', emitMetadata: '0',
+            inputPosition: 'top', theme: theme(), lang: 'es', loading: 'lazy'
+        };
+        Object.keys(settings).forEach(function (key) { script.dataset[key] = settings[key]; });
+        script.src = 'https://giscus.app/client.js';
+        script.crossOrigin = 'anonymous';
+        script.async = true;
+        box.after(script);
+        new MutationObserver(function () {   // the page's own dark mode button
+            var frame = document.querySelector('iframe.giscus-frame');
+            if (frame) frame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme() } } }, 'https://giscus.app');
+        }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    }
+    var commentBox = document.querySelector('.giscus');
+    if (commentBox && CATEGORY_ID) comments(commentBox);
+
     // ---------- Vertical index: the sections of the page and the one on screen ----------
 
     // "Lunes 21 de Diciembre - Hanói" is too long for the index: "21 dic · Hanói"
