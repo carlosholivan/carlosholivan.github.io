@@ -137,6 +137,12 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
     font-size: 0.85rem;
 }
 
+/* The places I have lived in, with the time there */
+.stays { margin: 12px 0 22px; padding: 0; list-style: none; }
+.stays li { display: flex; gap: 14px; margin: 0; padding: 9px 0; border-bottom: 1px solid var(--photo-back); line-height: 1.4; }
+.stays a { flex: 0 0 80px; }
+.stays span { color: var(--trip-muted); }
+
 /* Illustrated map of one day */
 .trip .day-map { display: block; width: 100%; height: auto; margin: 6px 0 20px; border-radius: 8px; }
 
@@ -297,6 +303,7 @@ html[data-theme="dark"] .plants::after { opacity: 0.22; }
 .left-linden::before, .right-linden::after { background-image: url(../images/plants/linden.svg); }
 .left-lotus::before, .right-lotus::after { background-image: url(../images/plants/lotus.svg); }
 .left-maple::before, .right-maple::after { background-image: url(../images/plants/maple.svg); }
+.left-momiji::before, .right-momiji::after { background-image: url(../images/plants/momiji.svg); }
 .left-mugunghwa::before, .right-mugunghwa::after { background-image: url(../images/plants/mugunghwa.svg); }
 .left-oak::before, .right-oak::after { background-image: url(../images/plants/oak.svg); }
 .left-olive::before, .right-olive::after { background-image: url(../images/plants/olive.svg); }

@@ -73,7 +73,7 @@
 
     function showBlog() {
         var year = null;
-        trips().concat(tagged(data.local, ['local', 'Excursión']), tagged(data.news, ['news', 'Noticias']))
+        trips().concat(tagged(data.living, ['living', 'Vida fuera']), tagged(data.local, ['local', 'Excursión']), tagged(data.news, ['news', 'Noticias']))
             .sort(newestFirst).forEach(function (entry) {
                 var y = start(entry).slice(0, 4);
                 if (y !== year) feed.appendChild(el('h3', 'feed-year', year = y));
@@ -90,7 +90,10 @@
             if (!outings.length && until !== 'now') return;
             feed.appendChild(el('h3', 'feed-year', stay.city + ', ' + data.countries[stay.country].es));
             feed.appendChild(el('p', 'feed-when', until === 'now' ? 'Desde ' + month(start(stay)).toLowerCase() : month(start(stay)) + ' - ' + month(until).toLowerCase()));
-            if (!outings.length) feed.appendChild(el('p', '', 'Próximamente.'));
+            // The page about the country goes once, under the place where I live now
+            var about = until === 'now' ? data.living.filter(function (p) { return p.country === stay.country; }) : [];
+            about.forEach(function (p) { feed.appendChild(card(p)); });
+            if (!outings.length && !about.length) feed.appendChild(el('p', '', 'Próximamente.'));
             outings.sort(newestFirst).forEach(function (o) { feed.appendChild(card(o)); });
         });
     }

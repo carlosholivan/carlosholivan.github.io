@@ -148,6 +148,11 @@ window.MY_TRIPS = {
         { country: 'JPN', when: ['2025-09', 'now'], city: 'Osaka', at: [135.5, 34.69] }
     ],
 
+    // Pages about a country where I live, not trips: first in Local trips, and in the blog by date
+    living: [
+        { country: 'JPN', when: '2026-12', title: 'Viviendo en Japón', text: 'Cultura, costumbres, momiji y escapadas desde donde vivo.', image: 'images/trips/japan/mapa-ruta.jpg', page: 'trips/japan.html' }
+    ],
+
     // Outings in the country where I live: { when: '2026-11', title, text, image, page }
     local: [],
 

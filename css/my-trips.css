@@ -209,6 +209,7 @@ a.feed-card:hover { border-color: #f69c12; text-decoration: none; }
 .feed-line { display: flex; align-items: center; gap: 10px; color: var(--trip-muted); font-size: 0.85rem; }
 .feed-kind { padding: 1px 9px; border-radius: 10px; background: #f69c12; color: #1e1e1e; font-weight: 600; }
 .feed-kind.local { background: #7cbf6b; }
+.feed-kind.living { background: #f0a3b5; }
 .feed-kind.news { background: #6fb7e0; }
 @media (max-width: 600px) {
     .feed-card { flex-direction: column; }
