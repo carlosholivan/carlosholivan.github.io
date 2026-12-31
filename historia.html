@@ -2,16 +2,20 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Historia del mundo | C. Hernandez-Olivan</title>
-    <link rel="shortcut icon" href="favicon.ico">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/my-trips.css">
-    <link rel="stylesheet" href="css/historia.css">
     <meta name="description" content="Un globo 3D con los imperios y países del mundo, año a año, desde 3400 a. C. hasta hoy.">
+    <meta name="theme-color" content="#faf8f5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Historia">
+    <link rel="manifest" href="historia.webmanifest">
+    <link rel="icon" type="image/png" href="images/historia/icono-192.png">
+    <link rel="apple-touch-icon" href="images/historia/icono-180.png">
+    <link rel="stylesheet" href="css/historia-app.css">
+    <link rel="stylesheet" href="css/historia.css">
 <script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
 </head>
-<body>
+<body data-page="historia.html">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
 <script>
@@ -21,118 +25,77 @@
     gtag('config', 'G-3CDKKZRCVT');
 </script>
 
-<div class="nav-toggle" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-</div>
-
-<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
-
-<nav class="nav-menu" id="navMenu">
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="curriculum.html">CV</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="talks.html">Talks</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-            <li><a href="community-service.html">Community Service</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="others.html">Others</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-
-<header>
-    <div class="header-text">
-        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
-        <p>Postdoctoral Fellow · NTT Kyoto</p>
-    </div>
-</header>
-
-<section>
-    <h2>Historia del mundo</h2>
-    <p>Los imperios y países del mundo, desde 3400 a. C. hasta hoy. Mueve la barra para cambiar de año y arrastra el globo para girarlo. Toca un imperio para ver su ficha, o un icono para leer qué pasó allí y con qué otras obras, ideas, religiones y guerras se relaciona. Más abajo puedes elegir un país de hoy y ver cómo su pasado explica su lengua, su religión y su sociedad.</p>
-
+<main>
+<section class="view earth" data-view="globo" hidden>
     <div class="globe" id="globe">
         <canvas id="earthCanvas" aria-hidden="true"></canvas>
         <canvas id="globeCanvas" role="img" aria-label="Globo con los imperios y países del año elegido. La lista de abajo tiene los mismos."></canvas>
         <p class="globe-message" id="globeMessage" role="status">Cargando el mapa…</p>
+        <div class="find">
+            <label class="search" data-icon="search"><input id="findText" type="search" placeholder="Un imperio, una persona, una obra…" autocomplete="off" aria-label="Buscar en el globo"></label>
+            <ul id="findList" class="find-list"></ul>
+        </div>
         <div class="globe-controls">
-            <button type="button" id="spinBtn" aria-pressed="false">Girar</button>
-            <button type="button" id="zoomOut" aria-label="Alejar">−</button>
-            <button type="button" id="zoomIn" aria-label="Acercar">+</button>
-            <button type="button" id="backBtn" hidden></button>
+            <button type="button" class="round" id="zoomIn" aria-label="Acercar">+</button>
+            <button type="button" class="round" id="zoomOut" aria-label="Alejar">−</button>
+            <button type="button" class="round" id="spinBtn" aria-pressed="false">Girar</button>
         </div>
+        <button type="button" class="btn" id="backBtn" hidden></button>
         <div class="trip-tip" id="tip" hidden></div>
-        <div class="trip-panel empire-card" id="card" role="region" aria-label="Ficha" hidden></div>
+        <div class="empire-card" id="card" role="region" aria-label="Ficha" hidden></div>
     </div>
-
-    <div class="time">
-        <div class="time-row">
-            <button type="button" class="play" id="playBtn">▶ Animar</button>
-            <div class="time-step">
-            <button type="button" id="prevBtn" aria-label="Cambio anterior en el mapa" title="Cambio anterior en el mapa">◀</button>
-            <output class="time-year" id="yearNow" for="yearBar"></output>
-            <button type="button" id="nextBtn" aria-label="Cambio siguiente en el mapa" title="Cambio siguiente en el mapa">▶</button>
+    <div class="panel">
+        <h1 class="off">Historia del mundo</h1>
+        <div class="time">
+            <div class="controls">
+                <button type="button" class="rate" id="speed" value="1" aria-label="Velocidad: normal">1×</button>
+                <button type="button" class="round" id="prevBtn" aria-label="Cambio anterior en el mapa" data-icon="back"></button>
+                <output class="time-year" id="yearNow" for="yearBar"></output>
+                <button type="button" class="round" id="nextBtn" aria-label="Cambio siguiente en el mapa" data-icon="next"></button>
+                <button type="button" class="play" id="playBtn" aria-label="Animar"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z"/><path class="halt" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
             </div>
-            <label class="time-speed">Velocidad
-                <select id="speed">
-                    <option value="0.5">Lenta</option>
-                    <option value="1" selected>Normal</option>
-                    <option value="2.5">Rápida</option>
-                </select>
-            </label>
-            <form class="time-go" id="goForm">
-                <label>Ir al año <input id="goYear" type="text" size="9" placeholder="323 a. C." autocomplete="off"></label>
-                <button type="submit">Ir</button>
-            </form>
+            <input type="range" id="yearBar" min="0" max="1000" step="any" aria-label="Año">
+            <div class="time-ticks" id="ticks" aria-hidden="true"></div>
         </div>
-        <input type="range" id="yearBar" min="0" max="1000" step="any" aria-label="Año">
-        <div class="time-ticks" id="ticks" aria-hidden="true"></div>
-    </div>
-
-    <h3>Por qué cada país es como es hoy</h3>
-    <p>Elige un país y sigue la cadena: qué cambió, por qué, qué hizo con la sociedad y qué queda de aquello. Hay 130 países.</p>
-    <p class="told"><a href="historia-mapa.html"><strong>La historia, contada con mapas que se mueven</strong></a>: veintiuna historias, de Mesopotamia a hoy, con pueblos, ejércitos, lenguas, religiones, fronteras y rutas. Cada una tiene un texto para leer y sus personajes.</p>
-    <div id="countries"></div>
-    <p class="choices-title">O sigue un cambio de país en país:</p>
-    <div class="choices" id="changes" role="group" aria-label="Cambios que comparten varios países"></div>
-    <article class="story" id="story" aria-live="off" hidden></article>
-
-    <div class="find">
-        <label for="findText">Buscar</label>
-        <input id="findText" type="search" placeholder="Un imperio, una persona, una obra…" autocomplete="off">
-        <ul id="findList" class="find-list"></ul>
-    </div>
-
-    <h3>Qué ver en el globo</h3>
-    <div class="choices" id="kinds" role="group" aria-label="Temas"></div>
-
-    <h3>Recorridos</h3>
-    <p>Cada recorrido sigue una idea de un lugar a otro, paso a paso.</p>
-    <div class="choices" id="threads" role="group" aria-label="Recorridos"></div>
-
-    <h3>Momentos</h3>
-    <div class="choices" id="moments" role="group" aria-label="Momentos de la historia"></div>
-
-    <div class="globe-options">
-        <div class="globe-option" role="group" aria-label="Aspecto del mapa">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Qué ver">
+            <button type="button" role="tab" id="tabEvents" aria-controls="paneEvents">Hechos</button>
+            <button type="button" role="tab" id="tabEmpires" aria-controls="paneEmpires">Imperios</button>
+            <button type="button" role="tab" id="tabTours" aria-controls="paneTours">Recorridos</button>
+            <button type="button" role="tab" id="tabMore" aria-controls="paneMore">Ajustes</button>
+        </div>
+        <div class="pane" id="paneEvents" role="tabpanel" aria-labelledby="tabEvents">
+            <h2 id="eventTitle"></h2>
+            <ul class="event-list" id="eventList"></ul>
+        </div>
+        <div class="pane" id="paneEmpires" role="tabpanel" aria-labelledby="tabEmpires">
+            <h2 id="listTitle"></h2>
+            <ul class="country-index" id="empireList"></ul>
+            <button type="button" class="btn soft wide" id="moreBtn" hidden></button>
+        </div>
+        <div class="pane" id="paneTours" role="tabpanel" aria-labelledby="tabTours">
+            <h2>Recorridos</h2>
+            <p class="quiet">Cada uno sigue una idea de un lugar a otro, paso a paso.</p>
+            <div class="choices" id="threads" role="group" aria-label="Recorridos"></div>
+            <h2>Momentos</h2>
+            <div class="choices" id="moments" role="group" aria-label="Momentos de la historia"></div>
+        </div>
+        <div class="pane" id="paneMore" role="tabpanel" aria-labelledby="tabMore">
+            <h2>Ir a un año</h2>
+            <form class="time-go" id="goForm">
+                <input id="goYear" type="text" placeholder="323 a. C." autocomplete="off" aria-label="Año">
+                <button type="submit" class="btn">Ir</button>
+            </form>
+            <h2>Temas de los hechos</h2>
+            <div class="choices" id="kinds" role="group" aria-label="Temas"></div>
+            <h2>Aspecto</h2>
             <div class="choices" id="styles">
                 <button type="button" class="theme-satellite" value="satellite" aria-pressed="true"><span class="ball"></span>Satélite</button>
                 <button type="button" class="theme-light" value="light" aria-pressed="false"><span class="ball"></span>Claro</button>
             </div>
             <label><input type="checkbox" id="showNames" checked> Nombres</label>
             <label><input type="checkbox" id="showToday"> Fronteras de hoy</label>
-        </div>
-    </div>
-
-    <h3 id="eventTitle"></h3>
-    <ul class="event-list" id="eventList"></ul>
-
-    <h3 id="listTitle"></h3>
-    <ul class="country-index" id="empireList"></ul>
-    <button type="button" class="more" id="moreBtn" hidden></button>
-
-    <h3>Crear un GIF</h3>
+            <button type="button" class="btn soft" data-dark data-icon="moon">Modo claro u oscuro</button>
+            <h2>Crear un GIF</h2>
     <form class="gif-form" id="gifForm">
         <label>Vista
             <select id="gifView">
@@ -155,25 +118,29 @@
     <p id="gifStatus" role="status"></p>
     <div id="gifResult"></div>
 
-    <p class="sources">Las fronteras son aproximadas y recogen una sola versión de cada territorio. Donde no hay color también vivía gente: los datos solo incluyen entidades políticas documentadas. Los hitos son una selección, no toda la historia, y muchas fechas antiguas son aproximadas o discutidas («c.» significa «hacia»).<br>
+            <h2>Sobre los datos</h2>
+            <p class="small">Las fronteras son aproximadas y recogen una sola versión de cada territorio. Donde no hay color también vivía gente: los datos solo incluyen entidades políticas documentadas. Los hitos son una selección, no toda la historia, y muchas fechas antiguas son aproximadas o discutidas («c.» significa «hacia»).<br>
         Datos: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, simplificados y con los nombres traducidos. Imágenes de la Tierra: NASA. Fronteras de hoy: Natural Earth. Las fichas de los hitos enlazan una fuente para comprobarlos; las frases que explican las relaciones, aún no. Las historias de los países resumen procesos largos y a menudo discutidos; cada paso enlaza sus fuentes, casi todas enciclopedias. Resúmenes de las fichas: Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.</p>
-    <p><a href="others.html">Volver a Others</a></p>
+            <p class="small about"><a href="others.html">Volver a carlosholivan.github.io</a></p>
+        </div>
+    </div>
 </section>
 
-<footer>
-    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: December 2026.</p>
-</footer>
+<section class="view wrap lands" data-view="paises" hidden>
+    <div class="pick">
+        <div class="head"><div><p class="quiet">Por qué cada uno es como es hoy</p><h1>Países</h1></div></div>
+        <label class="search" data-icon="search"><input type="search" id="findLand" placeholder="Busca entre 130 países" autocomplete="off" aria-label="Buscar un país"></label>
+        <h2 class="label" id="changesTitle">Un cambio, de país en país</h2>
+        <div class="chips tall" id="changes" role="group" aria-labelledby="changesTitle"></div>
+        <div id="countries"></div>
+        <p class="small" id="noLand" hidden>No hay ningún país con ese nombre.</p>
+    </div>
+    <button type="button" class="round" id="closeStory" aria-label="Volver a los países" data-icon="back"></button>
+    <article class="story" id="story" aria-live="off" hidden></article>
+</section>
+</main>
 
-<script>
-    function toggleMenu() {
-        document.getElementById('navMenu').classList.toggle('active');
-    }
-    function toggleDark() {
-        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
-        localStorage.setItem('theme', isDark ? 'light' : 'dark');
-    }
-</script>
+<script src="js/historia-app.js"></script>
 <script src="js/world-map-data.js"></script>
 <script src="js/historia-hitos.js"></script>
 <script src="js/historia-hitos-antiguo.js"></script>
@@ -194,6 +161,5 @@
 <script src="js/historia-paises-europa.js"></script>
 <script src="js/historia-paises-este.js"></script>
 <script src="js/historia.js"></script>
-
 </body>
 </html>

@@ -1,0 +1,84 @@
+/* The shell of the history pages (historia-mapa.html and historia.html): colours, type, cards, bottom bar and sheets.
+   Same look as Mochigo: warm paper, serif titles, gold, round cards and a floating bar. Each page adds its own sheet. */
+:root {
+    color-scheme: light;
+    --bg: #faf8f5; --card: #ffffff; --ink: #2b2722; --ink2: #6b6358; --line: #e8e2d9; --soft: #f3ede4;
+    --accent: #80602f; --accent2: #9c7842; --on-accent: #ffffff; --battle: #a3271b;
+    --shadow: 0 1px 3px rgba(60, 50, 40, .06), 0 8px 24px rgba(60, 50, 40, .07);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, "SF Pro Text", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --r: 20px; --gap: 18px;
+    --text-color: var(--ink); --link-color: var(--accent);
+    --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
+}
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #16140f; --card: #211e17; --ink: #ece6db; --ink2: #aaa294; --line: #353026; --soft: #29251c;
+    --accent: #d3b478; --accent2: #b9924f; --on-accent: #1d1810; --battle: #ff8a78;
+    --shadow: 0 1px 3px rgba(0, 0, 0, .4), 0 8px 28px rgba(0, 0, 0, .35);
+}
+*, *::before, *::after { box-sizing: border-box; }
+* { -webkit-tap-highlight-color: transparent; }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--sans); overflow-x: clip; padding-bottom: calc(112px + var(--safe-b)); }
+[hidden] { display: none !important; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--serif); font-weight: 600; line-height: 1.2; text-wrap: balance; }
+p { margin: 0; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+button { padding: 0; border: 0; background: none; text-align: inherit; cursor: pointer; }
+button, a, input, summary { touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+svg.i { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 var(--gap); }
+.view { padding-top: var(--safe-t); }
+body.ready .view { animation: rise .3s cubic-bezier(.2, .8, .2, 1); }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+.quiet { color: var(--ink2); font-size: .9rem; }
+.small { color: var(--ink2); font-size: .82rem; line-height: 1.5; }
+.label { margin: 28px 0 12px; font: 600 1.25rem/1.2 var(--serif); }
+
+.head { display: flex; align-items: center; gap: 10px; padding: 18px 0 14px; }
+.head > div { flex: 1; min-width: 0; }
+.head h1 { font-size: 1.85rem; letter-spacing: -.01em; }
+.round { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; flex: none; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
+.card { border: 1px solid var(--line); border-radius: var(--r); background: var(--card); box-shadow: var(--shadow); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 16px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+.btn.soft { background: var(--soft); color: var(--ink); }
+.btn:active, .round:active, .cover:active, .chip:active, .row:active { transform: scale(.975); }
+.btn, .round, .cover, .chip, .row { transition: transform .14s ease; }
+.chips { display: flex; gap: 8px; margin: 0 calc(-1 * var(--gap)); padding: 3px var(--gap) 10px; overflow-x: auto; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; min-height: 40px; padding: 0 15px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); color: var(--ink2); font-size: .88rem; font-weight: 500; white-space: nowrap; }
+.chip[aria-pressed="true"], .chip[aria-current="true"] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+.search { display: flex; align-items: center; gap: 10px; min-height: 52px; margin-bottom: 14px; padding: 0 16px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); color: var(--ink2); }
+.search:focus-within { border-color: var(--accent2); }
+.search input { flex: 1; min-width: 0; height: 50px; padding: 0; border: 0; outline: 0; background: none; color: var(--ink); font-size: 1rem; -webkit-appearance: none; appearance: none; }
+.tabs { display: flex; gap: 4px; padding: 4px; border-radius: 16px; background: var(--soft); }
+.tabs button { flex: 1; min-width: 0; min-height: 42px; padding: 0 6px; border-radius: 13px; color: var(--ink2); font-size: .88rem; font-weight: 500; text-align: center; }
+.tabs button[aria-selected="true"] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: var(--shadow); }
+.bar { height: 6px; border-radius: 4px; background: var(--soft); overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+
+/* The bar at the bottom. The open tab stands out in a circle. */
+.nav { position: fixed; z-index: 50; left: max(12px, calc(50% - 250px)); right: max(12px, calc(50% - 250px)); bottom: calc(10px + var(--safe-b)); display: flex; padding: 8px 8px; border: 1px solid var(--line); border-radius: 30px; background: color-mix(in srgb, var(--card) 90%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 10px 34px rgba(40, 30, 15, .2); }
+.nav a { flex: 1 1 0; min-width: 0; min-height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; color: var(--ink2); font-size: .69rem; line-height: 1.2; text-decoration: none; }
+.nav a > span { display: inline-flex; border: 4px solid transparent; border-radius: 50%; }
+.nav a[aria-current] { color: var(--ink); font-weight: 700; }
+.nav a[aria-current] > span { margin-top: -34px; padding: 13px; border-color: var(--bg); background: linear-gradient(145deg, var(--accent), var(--accent2)); color: var(--on-accent); }
+
+/* Sheet from the bottom. */
+.sheet { width: min(100%, 560px); max-width: none; max-height: 86dvh; margin: auto auto 0; padding: 0; border: 0; border-radius: 26px 26px 0 0; background: var(--bg); color: var(--ink); overflow: hidden; }
+.sheet[open] { display: flex; flex-direction: column; animation: up .32s cubic-bezier(.2, .8, .2, 1); }
+.sheet::backdrop { background: rgba(20, 14, 6, .45); }
+.sheet .grip { flex: none; display: flex; align-items: center; justify-content: center; width: 100%; height: 30px; touch-action: none; }
+.sheet .grip::before { content: ""; width: 40px; height: 5px; border-radius: 3px; background: var(--line); }
+.sheet .inside { overflow-y: auto; overscroll-behavior: contain; padding: 0 20px calc(26px + var(--safe-b)); }
+@keyframes up { from { transform: translateY(60%); opacity: .4; } }
+@media (min-width: 700px) { .sheet { margin: auto; border-radius: 26px; } .nav { bottom: 18px; } }
+/* On a wide screen the map fills the left part and the panel has 430px: the bar stays over the map. */
+@media (min-width: 960px) { body[data-open="mapa"] .nav, body[data-open="globo"] .nav { left: calc(50% - 215px - 230px); right: calc(50% + 215px - 230px); } }
+[data-theme="dark"] .tabs button[aria-selected="true"] { background: #4a4031; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

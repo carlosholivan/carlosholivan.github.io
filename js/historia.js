@@ -40,6 +40,7 @@
     var LINGER = 14;                // bar positions that a milestone stays after it ends
 
     function $(id) { return document.getElementById(id); }
+    var App = window.HistoriaApp;      // the bottom bar and the views, in js/historia-app.js
     function el(tag, className, text) {
         var node = document.createElement(tag);
         if (className) node.className = className;
@@ -265,7 +266,7 @@
     }
 
     // A button on the globe to go on reading where it was left.
-    var reading = null;
+    var reading = null, storyId = '';
     function backTo(box, name) {
         reading = box;
         $('backBtn').textContent = 'Seguir leyendo: ' + name;
@@ -274,6 +275,7 @@
     $('backBtn').addEventListener('click', function () {
         this.hidden = true;
         select(null);
+        history.replaceState(null, '', '#' + storyId);
         showStory(reading);
     });
     function closeStory() {
@@ -281,11 +283,14 @@
         dirty = true;
         $('story').hidden = $('backBtn').hidden = true;
         document.querySelectorAll('#countries button, #changes button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-        history.replaceState(null, '', '#' + year);
+        history.replaceState(null, '', '#paises');
+        window.scrollTo(0, 0);
     }
+    $('closeStory').addEventListener('click', closeStory);
 
     function startStory(id, title, text, sources) {
         var story = $('story');
+        storyId = id;
         story.textContent = '';
         story.hidden = false;
         $('backBtn').hidden = true;
@@ -297,11 +302,13 @@
         story.appendChild(heading);
         story.appendChild(el('p', 'story-lead', text));
         story.appendChild(citedLine(sources));
-        history.replaceState(null, '', '#' + id);
+        if (App.view() === 'paises' && !/^#(pais|cambio)-/.test(location.hash)) history.pushState(null, '', '#' + id);
+        else history.replaceState(null, '', '#' + id);
         return story;
     }
     function showStory(target) {
-        target.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
+        App.show('paises');
+        target.scrollIntoView({ behavior: 'auto', block: 'start' });
         target.querySelector('h3, h4').focus({ preventScroll: true });
     }
 
@@ -364,6 +371,7 @@
         year = clampYear(y);
         if (!keepPosition) position = toBar(year);
         bar.value = position;
+        bar.style.setProperty('--done', position / 10 + '%');
         bar.setAttribute('aria-valuetext', yearText(year));
         $('yearNow').textContent = yearText(year);
         happening = inOrder.filter(function (e) {
@@ -399,7 +407,7 @@
         writeList();
         writeEvents();
         if (selected !== null) writeCard();
-        if (opened || selected !== null || !/^#(pais|cambio)-/.test(location.hash)) history.replaceState(null, '', '#' + (opened ? opened.id : year));
+        if (App.view() === 'globo') history.replaceState(null, '', '#' + (opened ? opened.id : year));
     }
 
     // ---------- Flat map of the empires ----------
@@ -730,6 +738,7 @@
         var image = images[name] = new Image();
         image.onload = done;
         image.onerror = function () { message.textContent = 'No se han podido cargar las imágenes de la Tierra. Recarga la página.'; };
+        image.crossOrigin = 'anonymous';
         image.src = src;
     }
 
@@ -1100,7 +1109,8 @@
     }
 
     function showGlobe() {
-        $('globe').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'nearest' });
+        if (App.view() !== 'globo' && location.hash) history.pushState(null, '', '#globo');
+        App.show('globo', true);
     }
 
     function select(id, part, focus) {
@@ -1161,13 +1171,22 @@
     function play() {
         if (position >= 1000) { position = 0; setYear(FIRST, true); }
         playing = true;
-        $('playBtn').textContent = '❚❚ Pausa';
+        $('playBtn').classList.add('on');
+        $('playBtn').setAttribute('aria-label', 'Pausar');
     }
     function stop() {
         playing = false;
-        $('playBtn').textContent = '▶ Animar';
+        $('playBtn').classList.remove('on');
+        $('playBtn').setAttribute('aria-label', 'Animar');
     }
     $('playBtn').addEventListener('click', function () { if (playing) stop(); else play(); });
+    var RATES = [['1', '1×', 'normal'], ['2.5', '2,5×', 'rápida'], ['0.5', '0,5×', 'lenta']], pace = 0;
+    $('speed').addEventListener('click', function () {
+        pace = (pace + 1) % RATES.length;
+        this.value = RATES[pace][0];
+        this.textContent = RATES[pace][1];
+        this.setAttribute('aria-label', 'Velocidad: ' + RATES[pace][2]);
+    });
     bar.addEventListener('input', function () { stop(); position = Number(bar.value); setYear(toYear(position), true); });
     $('prevBtn').addEventListener('click', function () {
         stop();
@@ -1227,13 +1246,25 @@
         setYear(year, true);
     }
 
+    $('findLand').addEventListener('input', function () {
+        var q = plain(this.value.trim()), any = false;
+        Object.keys(regions).forEach(function (name) {
+            var left = 0;
+            Array.prototype.forEach.call(regions[name].children, function (b) { b.hidden = plain(b.textContent).indexOf(q) < 0; if (!b.hidden) left++; });
+            regions[name].hidden = regions[name].previousElementSibling.hidden = !left;
+            any = any || left > 0;
+        });
+        $('noLand').hidden = any;
+        $('changes').hidden = $('changesTitle').hidden = !!q;
+    });
+    App.tabs($('tabs'));
     var regions = {};
     function regionBox(name) {
         if (!regions[name]) {
             regions[name] = el('div', 'choices');
             regions[name].setAttribute('role', 'group');
             regions[name].setAttribute('aria-label', name);
-            $('countries').appendChild(el('p', 'choices-title', name));
+            $('countries').appendChild(el('h2', 'label', name));
             $('countries').appendChild(regions[name]);
         }
         return regions[name];
@@ -1245,7 +1276,7 @@
         regionBox(c.region || 'Mediterráneo y Oriente Próximo').appendChild(button);
     });
     Object.keys(PAISES.changes).forEach(function (id) {
-        var button = textButton('', PAISES.changes[id][0] + ' ' + PAISES.changes[id][1], function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellChange(id); });
+        var button = textButton('chip', PAISES.changes[id][0] + ' ' + PAISES.changes[id][1], function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellChange(id); });
         button.value = 'cambio-' + id;
         button.setAttribute('aria-pressed', 'false');
         $('changes').appendChild(button);
@@ -1261,6 +1292,12 @@
 
     // Search in milestones and empires, without accents.
     function plain(text) { return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+    // A choice closes the list, so that the globe is seen.
+    $('findList').addEventListener('click', function (e) {
+        if (!e.target.closest('button')) return;
+        $('findText').value = this.textContent = '';
+        $('findText').blur();
+    });
     $('findText').addEventListener('input', function () {
         var list = $('findList'), q = plain(this.value.trim());
         list.textContent = '';
@@ -1568,6 +1605,16 @@
         loadImage('color', 'images/earth-color.jpg', function () {});
     }
     var asked = decodeURIComponent(location.hash.slice(1)), askedYear = readYear(asked);
+    // '#paises', '#pais-irak' and '#cambio-arabe' open the countries; '#globo', a year or a milestone, the globe.
+    function tab(hash) { App.show(/^(pais|cambio)/.test(hash) ? 'paises' : 'globo'); }
+    tab(asked);
+    window.addEventListener('hashchange', function () {
+        var hash = decodeURIComponent(location.hash.slice(1)), y = readYear(hash);
+        tab(hash);
+        if (hash === 'paises') { if (!$('story').hidden) closeStory(); }
+        else if (/^(pais|cambio)-/.test(hash)) tellHash(hash);
+        else if (y !== null && y !== year) { stop(); setYear(y); }
+    });
     showKinds();
     setYear(askedYear === null ? year : askedYear);
     new ResizeObserver(resize).observe(canvas);
