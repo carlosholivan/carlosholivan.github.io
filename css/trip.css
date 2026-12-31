@@ -139,6 +139,26 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 /* Illustrated map of one day */
 .trip .day-map { display: block; width: 100%; height: auto; margin: 6px 0 20px; border-radius: 8px; }
 
+/* Scores of the trip out of 10, as bars; js/trip.js draws them and works out the mean */
+.ratings { margin: 14px 0 22px; padding: 0; list-style: none; }
+.ratings li {
+    display: grid;
+    grid-template-columns: 110px 1fr 34px;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    padding: 7px 0;
+}
+.ratings .bar { height: 8px; border-radius: 4px; background: var(--index-pale); overflow: hidden; }
+.ratings .bar i { display: block; height: 100%; border-radius: 4px; background: var(--index-strong); }
+.ratings .score { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.trip .rating-mean { display: flex; align-items: baseline; gap: 8px; margin: 10px 0 0; }
+.rating-mean strong { font-size: 2.4rem; line-height: 1; }
+.rating-mean span { color: var(--trip-muted); }
+
+/* Comments (giscus) */
+.giscus { margin: 18px 0 0; }
+
 /* Vertical index, made by js/trip.js: a white capsule with a line and a dot per section, which opens with their names */
 .trip-index {
     --index-width: 34px;
