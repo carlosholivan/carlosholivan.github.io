@@ -1,7 +1,8 @@
 /* The stories told with maps, by group: [id, name]. Each one is in js/historia-mapa-<id>.js and data/mapa-<id>.json. */
 window.RELATOS_INDICE = [
     ['Primeras civilizaciones', [['mesopotamia', 'Mesopotamia y Egipto']]],
-    ['Oriente y Asia', [['persia-arabes-turcos', 'Persia, árabes y turcos'], ['india', 'La India'], ['china', 'China'], ['japon-corea', 'Japón y Corea'], ['estepa', 'Pueblos de la estepa']]],
+    ['Oriente y Asia', [['persia-arabes-turcos', 'Persia, árabes y turcos'], ['india', 'La India'], ['china', 'China'], ['japon-corea', 'Japón y Corea'], ['estepa', 'Pueblos de la estepa'], ['sudeste', 'Sudeste asiático']]],
+    ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico']]],
     ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma'], ['espana', 'España']]]
 ];
 /* Relief maps of images/historia: west, south, east, north. */

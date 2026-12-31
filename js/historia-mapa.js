@@ -6,7 +6,7 @@
    What a scene can have is explained at the top of js/historia-mapa-espana.js, and also:
    polities: { name in the border data: '#colour' }: the label and its place come from the data;
    areas: [{ label, color, names: [[lon, lat]], at: [[lon, lat, radius in km, from, to]], grow: years }]: places where a
-       people, crop or belief is known to have been, as spots that grow and join. For what never had drawn borders. */
+       people, crop or belief is known to have been, as spots that grow and join. For what never had drawn borders. With sea: true on the scene the spots also cover the sea. */
 (function () {
     'use strict';
 
@@ -252,6 +252,7 @@
             g.drawImage(spots, 0, 0, w * shrink, h * shrink);
         });
         screenSpace(ctx);
+        if (scene.sea) { ctx.drawImage(landed, 0, 0, W, H); return; }
         shifts.forEach(function (shift) {
             ctx.save();
             mapSpace(ctx, shift);
