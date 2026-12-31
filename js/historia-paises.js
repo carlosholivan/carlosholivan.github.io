@@ -1,6 +1,6 @@
 /* Why each country of today is as it is: the past of historia.html, told as causes and consequences.
    changes: changes that several countries share. id: [symbol, title, what the change was, sources]
-   list: one country per entry.
+   list: one country per entry. region: the heading it goes under; js/historia-paises-*.js add the other regions
      at: longitude, latitude and zoom; code: its shape in js/world-map-data.js
      today: what its society is like now; sources: of that text
      polity: its name in data/historia.json, if the map has it
@@ -11,13 +11,13 @@
    Write only what the sources say; .github/historia/check.js checks the rest. */
 window.PAISES = {
 changes: {
-lenguas: ['🔤', 'La lengua del imperio', 'Un imperio necesita una lengua para mandar, cobrar y comerciar. Primero la aprende quien trata con el poder y, con los siglos, pasa a ser la de todos. Ocurrió con el arameo, el griego y el latín, y volvió a ocurrir con el árabe.', ['e:Aramaic', 'e:Romance languages']],
+lenguas: ['🔤', 'La lengua del imperio', 'Un imperio necesita una lengua para mandar, cobrar y comerciar. Primero la aprende quien trata con el poder y, con los siglos, pasa a ser la de todos. Ocurrió con el arameo, el griego y el latín, y volvió a ocurrir con el árabe. Otras veces la lengua nueva llega con grupos que se mezclan con los que ya estaban, como en la India.', ['e:Aramaic', 'e:Romance languages']],
 cristianismo: ['✝️', 'El Imperio romano se hace cristiano', 'En 380 el cristianismo de Nicea pasa a ser la religión oficial. Desde entonces, discutir sobre la fe es también discutir quién manda, y las comunidades que no aceptan un concilio acaban formando iglesias propias.', ['e:Edict of Thessalonica', 'e:Copts']],
 arabe: ['🗣️', 'La llegada del árabe', 'Las conquistas del siglo VII pusieron el árabe en el gobierno. Que la gente lo hablara en casa llevó siglos, y no siguió el mismo ritmo que el islam: hay cristianos de lengua árabe y musulmanes que nunca la adoptaron, como los iraníes o los turcos.', ['e:Arabization']],
 islam: ['☪️', 'La conversión al islam', 'La conquista fue rápida y la conversión, lenta. Influyeron los impuestos a los no musulmanes, las ventajas sociales, las persecuciones de algunas épocas y la convivencia de generaciones.', ['e:Islamization of Egypt', 'e:Islamization of Iran']],
 chiismo: ['🕌', 'Suníes y chiíes', 'La división nació de quién debía dirigir a los musulmanes tras Mahoma. Se convirtió en una frontera entre sociedades cuando los Estados la usaron: sobre todo desde el siglo XVI, con los safávidas chiíes frente a los otomanos suníes.', ['e:Safavid conversion of Iran to Shia Islam']],
 millet: ['⚖️', 'Cada religión con su ley', 'En el Imperio otomano, cada comunidad religiosa llevaba sus matrimonios, herencias y tribunales. Daba autonomía, pero también desigualdad: los no musulmanes estaban subordinados. En varios países aún depende de la religión con quién y cómo te casas.', ['e:Millet (Ottoman Empire)']],
-europa: ['📐', 'Estados bajo control europeo', 'Entre 1881 y 1948, Francia y el Reino Unido ocuparon o administraron gran parte de la región. Decidieron qué provincias se juntaban, con qué grupos gobernaban y qué lengua daba acceso a los buenos empleos.', ['e:Sykes–Picot Agreement', 'e:Tunisia']],
+europa: ['📐', 'Estados bajo control europeo', 'Entre los siglos XVI y XX, potencias europeas, sobre todo el Reino Unido y Francia, ocuparon o administraron muchos de estos países. Decidieron qué provincias se juntaban, con qué grupos gobernaban y qué lengua daba acceso a los buenos empleos.', ['e:Sykes–Picot Agreement', 'e:Tunisia']],
 nacion: ['🏫', 'Una nación, una lengua', 'En los siglos XIX y XX los Estados quisieron ciudadanos con una misma lengua. La escuela, la prensa y las leyes unieron a millones de personas y empujaron otras lenguas a la casa o al silencio.', ['e:Italian language', "e:Atatürk's reforms", 'e:Revival of the Hebrew language']],
 expulsiones: ['🧳', 'Pueblos expulsados o intercambiados', 'Muchos países parecen homogéneos porque antes echaron a quienes eran distintos. Los que se fueron cambiaron también los lugares donde los recibieron.', ['e:Population exchange between Greece and Turkey', 'e:Expulsion of Jews from Spain']],
 estado: ['🏛️', 'Religión y Estado', 'Unos Estados modernos apartaron la religión de las leyes, otros la pusieron en el centro y otros pactaron con ella. Esa elección marca hoy la vida de las mujeres, la escuela y la política.', ["e:Atatürk's reforms", 'e:Lateran Treaty', 'e:Guardianship of the Islamic Jurist']]

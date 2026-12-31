@@ -46,6 +46,7 @@ for (const id of Object.keys(sources)) {
 }
 // js/historia-paises.js
 require(path.join(root, 'js/historia-paises.js'));
+fs.readdirSync(path.join(root, 'js')).filter(f => /^historia-paises-.*\.js$/.test(f)).forEach(f => require(path.join(root, 'js', f)));
 require(path.join(root, 'js/world-map-data.js'));
 const { changes, list: countries } = window.PAISES, uses = {}, known = new Set();
 const cited = (where, codes) => { if (!codes || !codes.length || !codes.every(s => /^[wem]:./.test(s))) bad(where + ': source'); };

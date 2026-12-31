@@ -1227,11 +1227,22 @@
         setYear(year, true);
     }
 
+    var regions = {};
+    function regionBox(name) {
+        if (!regions[name]) {
+            regions[name] = el('div', 'choices');
+            regions[name].setAttribute('role', 'group');
+            regions[name].setAttribute('aria-label', name);
+            $('countries').appendChild(el('p', 'choices-title', name));
+            $('countries').appendChild(regions[name]);
+        }
+        return regions[name];
+    }
     PAISES.list.forEach(function (c) {
         var button = textButton('', c.name, function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellCountry(c); });
         button.value = 'pais-' + c.id;
         button.setAttribute('aria-pressed', 'false');
-        $('countries').appendChild(button);
+        regionBox(c.region || 'Mediterráneo y Oriente Próximo').appendChild(button);
     });
     Object.keys(PAISES.changes).forEach(function (id) {
         var button = textButton('', PAISES.changes[id][0] + ' ' + PAISES.changes[id][1], function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellChange(id); });
