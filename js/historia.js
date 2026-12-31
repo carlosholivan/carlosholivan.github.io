@@ -1,4 +1,4 @@
-/* Draws historia.html: the empires and countries of data/historia.json (made by .github/historia/build.js)
+/* Draws historia.html: the milestones of js/historia-hitos.js and the empires and countries of data/historia.json (made by .github/historia/build.js)
    on a globe, for the year of the time bar. Like js/my-trips.js, a WebGL canvas has the earth and a 2D
    canvas on top has the outline of the active empire and the names. */
 (function () {
@@ -31,6 +31,7 @@
     var MIN_ZOOM = 1, MAX_ZOOM = 8;
     var SPAIN = 506000;             // km²
     var LISTED = 24;
+    var LINGER = 14;                // bar positions that a milestone stays after it ends
 
     function $(id) { return document.getElementById(id); }
     function el(tag, className, text) {
@@ -109,6 +110,46 @@
                 if (sum > life[owner].area) { life[owner].area = sum; life[owner].best = clampYear(y); }
             });
         });
+        joinEvents();
+    }
+
+    // ---------- Milestones ----------
+
+    var HITOS = window.HITOS, events = {}, happening = [], kindsOn = {};
+    var opened = null, thread = null;       // the milestone of the card, and { steps, title } of the tour
+    Object.keys(HITOS.kinds).forEach(function (kind) { kindsOn[kind] = true; });
+    HITOS.list.forEach(function (m) {
+        events[m[0]] = {
+            id: m[0], kind: m[1], from: m[2], to: m[3], at: [m[4], m[5]], title: m[6], text: m[7],
+            polities: m[8], wiki: m[9], about: !!m[10], links: [], owners: [], start: m[2], hides: toBar(m[3]) + LINGER
+        };
+    });
+    HITOS.links.forEach(function (l) {
+        events[l[0]].links.push({ to: events[l[1]], text: l[2] });
+        events[l[1]].links.push({ to: events[l[0]], text: l[2] });
+    });
+    var inOrder = Object.keys(events).map(function (id) { return events[id]; })
+        .sort(function (a, b) { return a.from - b.from; });
+    inOrder.forEach(function (e) { e.links.sort(function (a, b) { return a.to.from - b.to.from; }); });
+
+    // Finds the empires of each milestone on the map.
+    function joinEvents() {
+        inOrder.forEach(function (e) {
+            e.polities.forEach(function (name) {
+                var rows = records.concat(unions).filter(function (r) { return names[r.id][1] === name; });
+                var then = rows.filter(function (r) { return r.from <= e.to && e.from <= r.to; });
+                if (then.length && !e.owners.length) {
+                    // If its empire appears on the map a good while later, the card opens in that year.
+                    var first = Math.min.apply(null, then.map(function (r) { return r.from; }));
+                    if (first > e.from + 5) e.start = first;
+                }
+                (then.length ? then : rows).forEach(function (r) { if (e.owners.indexOf(r.owner) < 0) e.owners.push(r.owner); });
+            });
+        });
+    }
+
+    function eventYears(e) {
+        return (e.about ? 'c. ' : '') + yearText(e.from) + (e.to === e.from ? '' : ' – ' + yearText(e.to));
     }
 
     function alive(y) { return function (r) { return r.from <= y && y <= r.to; }; }
@@ -127,6 +168,7 @@
     var view = { lon: 20, lat: 40, zoom: 1 };
     var W = 0, H = 0, R = 0, m = null;
     var selected = null, picked = null, hovered = null, flight = null, drag = null;
+    var pointed = null, shownPins = [];     // the milestone under the mouse, and the discs on the globe
     var spinning = false, playing = false, inside = false, busy = false;
     var dirty = true, last = 0, painted = '', settleAt = 0;
 
@@ -136,6 +178,9 @@
         bar.value = position;
         bar.setAttribute('aria-valuetext', yearText(year));
         $('yearNow').textContent = yearText(year);
+        happening = inOrder.filter(function (e) {
+            return kindsOn[e.kind] && e.from <= year && toBar(year) <= e.hides;
+        }).reverse();
         if (!records) return;
         var now = records.filter(alive(year));
         now.sort(function (a, b) { return b.area - a.area; });
@@ -164,8 +209,9 @@
         settleAt = 0;
         dirty = true;
         writeList();
+        writeEvents();
         if (selected !== null) writeCard();
-        history.replaceState(null, '', '#' + year);
+        history.replaceState(null, '', '#' + (opened ? opened.id : year));
     }
 
     // ---------- Flat map of the empires ----------
@@ -300,12 +346,13 @@
     }
 
     // Writes the names of the largest empires that fit. `place` turns a longitude and latitude into a point.
-    function writeNames(g, width, place, scale, most) {
-        var boxes = [], look = STYLES[style];
+    // `taken` are the boxes of the milestones.
+    function writeNames(g, width, place, scale, most, taken) {
+        var boxes = taken.slice(), look = STYLES[style];
         g.textAlign = 'center';
         g.textBaseline = 'middle';
         g.lineJoin = 'round';
-        for (var i = 0; i < owners.length && boxes.length < most; i++) {
+        for (var i = 0; i < owners.length && boxes.length < most + taken.length; i++) {
             var o = owners[i], p = place(o.at[0], o.at[1]);
             if (!p || p.z < 0.3) continue;
             // The width that the empire has on the map, more or less, sets the size of its name.
@@ -314,9 +361,15 @@
             g.font = (bold ? '700 ' : '600 ') + size.toFixed(1) + 'px "Helvetica Neue", Helvetica, Arial, sans-serif';
             var w = g.measureText(text).width / 2 + 4, h = size * 0.7;
             if (w * 2 > Math.sqrt(o.area) / 6371 * scale * 3 + 30) continue;
-            var box = [p.x - w, p.y - h, p.x + w, p.y + h];
-            if (box[0] < 0 || box[2] > width) continue;
-            if (boxes.some(function (b) { return box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]; })) continue;
+            if (p.x - w < 0 || p.x + w > width) continue;
+            var box = null;
+            [0, 20, -20].some(function (dy) {
+                var b = [p.x - w, p.y + dy - h, p.x + w, p.y + dy + h];
+                if (boxes.some(function (c) { return b[0] < c[2] && b[2] > c[0] && b[1] < c[3] && b[3] > c[1]; })) return false;
+                p.y += dy;
+                return box = b;
+            });
+            if (!box) continue;
             boxes.push(box);
             g.lineWidth = 3;
             g.strokeStyle = look.halo;
@@ -324,6 +377,94 @@
             g.fillStyle = look.text;
             g.fillText(text, p.x, p.y);
         }
+    }
+
+    // Draws a milestone as a white disc with its symbol. Those that would overlap move aside, tied to
+    // their place with a line. Returns the discs, for picking and to keep the names away.
+    function drawPins(g, list, place, most) {
+        var pins = [], size = 11;
+        for (var i = 0; i < list.length && pins.length < most; i++) {
+            var e = list[i], p = place(e.at[0], e.at[1]);
+            if (!p || p.z < 0.12) continue;
+            for (var k = 0, x = p.x, y = p.y; k <= 18; k++) {
+                if (k) {
+                    var ring = k <= 6 ? 1 : 2, angle = (k * (ring === 1 ? 60 : 30) - 90) * RAD;
+                    x = p.x + Math.cos(angle) * 25 * ring;
+                    y = p.y + Math.sin(angle) * 25 * ring;
+                }
+                if (!pins.some(function (q) { return Math.hypot(q.x - x, q.y - y) < size * 2 + 1; })) break;
+            }
+            if (k <= 18) pins.push({ event: e, x: x, y: y, px: p.x, py: p.y });
+        }
+        g.strokeStyle = 'rgba(255, 255, 255, 0.9)';
+        g.lineWidth = 1.5;
+        pins.forEach(function (p) {
+            if (p.x === p.px && p.y === p.py) return;
+            g.beginPath();
+            g.moveTo(p.px, p.py);
+            g.lineTo(p.x, p.y);
+            g.stroke();
+        });
+        g.textAlign = 'center';
+        g.textBaseline = 'middle';
+        pins.forEach(function (p) {
+            var active = p.event === opened || p.event === pointed;
+            g.beginPath();
+            g.arc(p.x, p.y, active ? size + 3 : size, 0, 2 * Math.PI);
+            g.fillStyle = '#ffffff';
+            g.fill();
+            g.lineWidth = active ? 3 : 1;
+            g.strokeStyle = active ? '#f69c12' : 'rgba(0, 0, 0, 0.55)';
+            g.stroke();
+            g.font = '13px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+            g.fillStyle = '#1e1e1e';
+            g.fillText(HITOS.kinds[p.event.kind][0], p.x, p.y + 1);
+        });
+        return pins;
+    }
+    function boxOf(p) { return [p.x - 13, p.y - 13, p.x + 13, p.y + 13]; }
+
+    // The shortest way over the globe between two places, on the visible side.
+    function drawWay(a, b) {
+        var u = [a, b].map(function (at) {
+            var c = Math.cos(at[1] * RAD);
+            return [c * Math.cos(at[0] * RAD), c * Math.sin(at[0] * RAD), Math.sin(at[1] * RAD)];
+        });
+        var dot = Math.max(-1, Math.min(1, u[0][0] * u[1][0] + u[0][1] * u[1][1] + u[0][2] * u[1][2])), angle = Math.acos(dot);
+        if (angle < 0.003 || angle > 3.13) return;
+        var down = false;
+        for (var i = 0; i <= 40; i++) {
+            var s = Math.sin((1 - i / 40) * angle) / Math.sin(angle), t = Math.sin(i / 40 * angle) / Math.sin(angle);
+            var v = [0, 1, 2].map(function (k) { return u[0][k] * s + u[1][k] * t; });
+            var p = toScreen(Math.atan2(v[1], v[0]) / RAD, Math.asin(Math.max(-1, Math.min(1, v[2]))) / RAD);
+            if (p.z < 0) { down = false; continue; }
+            ctx[down ? 'lineTo' : 'moveTo'](p.x, p.y);
+            down = true;
+        }
+    }
+
+    // The milestones to draw: first the open one and its relations, or its tour, whatever their year.
+    function pinned() {
+        if (!opened) return happening;
+        var first = [opened].concat(thread ? thread.steps : opened.links.map(function (l) { return l.to; }));
+        return first.concat(happening).filter(function (e, i, list) { return list.indexOf(e) === i; });
+    }
+
+    function drawWays() {
+        if (!opened) return;
+        ctx.beginPath();
+        if (thread) {
+            thread.steps.forEach(function (e, i) { if (i) drawWay(thread.steps[i - 1].at, e.at); });
+        } else {
+            opened.links.forEach(function (l) { drawWay(opened.at, l.to.at); });
+        }
+        ctx.lineCap = 'round';
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = 'rgba(0, 0, 0, 0.45)';
+        ctx.stroke();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = '#ffb545';
+        ctx.stroke();
     }
 
     function draw(quick) {
@@ -344,7 +485,9 @@
             ctx.strokeStyle = STYLES[style].text;
             ctx.stroke();
         });
-        if (withNames) writeNames(ctx, W, toScreen, R, W < 500 ? 12 : 24);
+        drawWays();
+        shownPins = drawPins(ctx, pinned(), toScreen, W < 500 ? 22 : 45);
+        if (withNames) writeNames(ctx, W, toScreen, R, W < 500 ? 12 : 24, shownPins.map(boxOf));
     }
 
     // ---------- Earth (WebGL) ----------
@@ -524,15 +667,26 @@
         return n >= 1.5 ? ' (unas ' + (n < 10 ? n.toLocaleString('es-ES', { maximumFractionDigits: 1 }) : Math.round(n)) + ' veces España)' : '';
     }
 
-    function showTip(r, x, y) {
+    function pinAt(x, y, reach) {
+        var best = null, near = reach;
+        shownPins.forEach(function (p) {
+            var d = Math.hypot(p.x - x, p.y - y);
+            if (d < near) { near = d; best = p.event; }
+        });
+        return best;
+    }
+
+    function showTip(r, x, y, e) {
         var id = r ? r.owner : null;
-        if (hovered !== id) { hovered = id; dirty = true; }
-        canvas.classList.toggle('over', !!r);
-        tip.hidden = !r;
-        if (!r) return;
+        e = e || null;
+        if (hovered !== id || pointed !== e) { hovered = id; pointed = e; dirty = true; }
+        canvas.classList.toggle('over', !!(r || e));
+        tip.hidden = !r && !e;
+        if (tip.hidden) return;
         tip.textContent = '';
-        tip.appendChild(el('strong', '', names[r.owner][0]));
-        if (r.id !== r.owner) tip.appendChild(el('span', '', names[r.id][0]));
+        tip.appendChild(el('strong', '', e ? e.title : names[r.owner][0]));
+        if (e) tip.appendChild(el('span', '', eventYears(e)));
+        else if (r.id !== r.owner) tip.appendChild(el('span', '', names[r.id][0]));
         var left = Math.min(x + 14, W - tip.offsetWidth), top = Math.min(y + 14, H - tip.offsetHeight);
         tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + Math.max(0, top) + 'px)';
     }
@@ -573,11 +727,7 @@
         title.tabIndex = -1;
         card.appendChild(title);
         if (names[selected][1] !== names[selected][0]) card.appendChild(el('p', 'original', 'En inglés: ' + names[selected][1]));
-        var closeBtn = el('button', 'trip-close', '×');
-        closeBtn.type = 'button';
-        closeBtn.setAttribute('aria-label', 'Cerrar');
-        closeBtn.addEventListener('click', function () { select(null); });
-        card.appendChild(closeBtn);
+        card.appendChild(closeButton());
 
         var facts = el('dl');
         var fact = function (name, text) { facts.appendChild(el('dt', '', name)); facts.appendChild(el('dd', '', text)); };
@@ -603,6 +753,14 @@
             jumps.appendChild(button);
         });
         card.appendChild(jumps);
+
+        var own = inOrder.filter(function (e) { return e.owners.indexOf(selected) >= 0; });
+        if (own.length) {
+            card.appendChild(el('h4', '', 'Su historia'));
+            var ownList = el('ul');
+            own.forEach(function (e) { ownList.appendChild(eventRow(e)); });
+            card.appendChild(ownList);
+        }
 
         // Its article changes with the years for some empires; the one of the current year is used.
         var all = unions.concat(records).filter(function (r) { return r.id === selected; });
@@ -643,7 +801,103 @@
         return a;
     }
 
+    function eventRow(e, text, options) {
+        var item = el('li'), button = el('button', 'link-button', HITOS.kinds[e.kind][0] + ' ' + e.title + ' ');
+        button.type = 'button';
+        button.appendChild(el('span', '', eventYears(e)));
+        button.addEventListener('click', function () { stop(); openEvent(e, options); showGlobe(); });
+        item.appendChild(button);
+        if (text) item.appendChild(el('p', '', text));
+        return item;
+    }
+
+    // Opens the card of a milestone. The year changes to its own, unless `stay` and it is on show already.
+    function openEvent(e, options) {
+        options = options || {};
+        select(null);
+        thread = options.thread || null;
+        opened = e;
+        pointed = null;
+        card.hidden = false;
+        writeEventCard();
+        card.scrollTop = 0;
+        stop();
+        if (!options.stay || happening.indexOf(e) < 0) {
+            setYear(e.start);
+            flyTo(e.at[0], e.at[1], Math.min(2.2, Math.max(1.3, view.zoom)));
+        }
+        settleAt = performance.now() + 250;
+        dirty = true;
+    }
+
+    function closeButton() {
+        var button = el('button', 'trip-close', '×');
+        button.type = 'button';
+        button.setAttribute('aria-label', 'Cerrar');
+        button.addEventListener('click', function () { select(null); });
+        return button;
+    }
+
+    function writeEventCard() {
+        var e = opened;
+        card.textContent = '';
+        if (thread) {
+            var steps = el('div', 'steps'), n = thread.steps.indexOf(e);
+            [['‹', 'Paso anterior', n - 1], ['›', 'Paso siguiente', n + 1]].forEach(function (move, i) {
+                if (i) steps.appendChild(el('span', '', thread.title + ' · ' + (n + 1) + ' de ' + thread.steps.length));
+                var button = el('button', 'jump', move[0]), to = thread.steps[move[2]], tour = thread;
+                button.type = 'button';
+                button.setAttribute('aria-label', move[1]);
+                button.disabled = !to;
+                button.addEventListener('click', function () {
+                    openEvent(to, { thread: tour });
+                    card.querySelectorAll('.steps button')[i].focus({ preventScroll: true });
+                });
+                steps.appendChild(button);
+            });
+            card.appendChild(steps);
+        }
+        card.appendChild(el('p', 'kind-line', HITOS.kinds[e.kind].join(' ') + ' · ' + eventYears(e)));
+        var title = el('h3', '', e.title);
+        title.tabIndex = -1;
+        card.appendChild(title);
+        card.appendChild(closeButton());
+        card.appendChild(el('p', '', e.text));
+        if (names && e.owners.length) {
+            var where = el('div', 'jumps');
+            e.owners.forEach(function (id) {
+                var button = el('button', 'jump', names[id][0]);
+                button.type = 'button';
+                button.addEventListener('click', function () { select(id, null, true); });
+                where.appendChild(button);
+            });
+            card.appendChild(where);
+        }
+        card.appendChild(el('h4', '', 'Se relaciona con'));
+        var list = el('ul');
+        e.links.forEach(function (l) { list.appendChild(eventRow(l.to, l.text)); });
+        card.appendChild(list);
+        var more = el('details'), box = el('div');
+        more.appendChild(el('summary', '', 'Más en Wikipedia'));
+        more.appendChild(box);
+        more.addEventListener('toggle', function () { if (more.open && !box.firstChild) fillSummary(box, e.wiki); });
+        card.appendChild(more);
+    }
+
+    function writeEvents() {
+        $('eventTitle').textContent = 'Qué pasaba hacia ' + yearText(year);
+        var list = $('eventList');
+        list.textContent = '';
+        happening.forEach(function (e) { list.appendChild(eventRow(e)); });
+        if (!happening.length) list.appendChild(el('li', '', 'No hay hitos de los temas elegidos en estos años.'));
+    }
+
+    function showGlobe() {
+        $('globe').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'nearest' });
+    }
+
     function select(id, part, focus) {
+        opened = thread = null;
         selected = id;
         picked = part === undefined ? null : part;
         cardTitle = cardText = null;
@@ -685,7 +939,7 @@
                 stop();
                 select(o.id, null, true);
                 lookAt(o.id);
-                $('globe').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'nearest' });
+                showGlobe();
             });
             item.appendChild(button);
             list.appendChild(item);
@@ -743,6 +997,65 @@
         $('moments').appendChild(button);
     });
 
+    Object.keys(HITOS.kinds).forEach(function (kind) {
+        var button = el('button', 'kind', HITOS.kinds[kind].join(' '));
+        button.type = 'button';
+        button.value = kind;
+        button.setAttribute('aria-pressed', 'true');
+        button.addEventListener('click', function () { kindsOn[kind] = !kindsOn[kind]; showKinds(); });
+        $('kinds').appendChild(button);
+    });
+    var allKinds = el('button');
+    allKinds.type = 'button';
+    allKinds.addEventListener('click', function () {
+        var on = !anyKind();
+        Object.keys(kindsOn).forEach(function (kind) { kindsOn[kind] = on; });
+        showKinds();
+    });
+    $('kinds').appendChild(allKinds);
+    function anyKind() { return Object.keys(kindsOn).some(function (kind) { return kindsOn[kind]; }); }
+    function showKinds() {
+        document.querySelectorAll('#kinds .kind').forEach(function (b) { b.setAttribute('aria-pressed', String(kindsOn[b.value])); });
+        allKinds.textContent = anyKind() ? 'Quitar todos' : 'Poner todos';
+        setYear(year, true);
+    }
+
+    HITOS.threads.forEach(function (t) {
+        var button = el('button', '', t[0]), tour = { title: t[0], steps: t[2].map(function (id) { return events[id]; }) };
+        button.type = 'button';
+        button.title = t[1];
+        button.addEventListener('click', function () { openEvent(tour.steps[0], { thread: tour }); showGlobe(); });
+        $('threads').appendChild(button);
+    });
+
+    // Search in milestones and empires, without accents.
+    function plain(text) { return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+    $('findText').addEventListener('input', function () {
+        var list = $('findList'), q = plain(this.value.trim());
+        list.textContent = '';
+        if (q.length < 2 || !names) return;
+        inOrder.filter(function (e) { return plain(e.title).indexOf(q) >= 0; })
+            .concat(inOrder.filter(function (e) { return plain(e.title).indexOf(q) < 0 && plain(e.text).indexOf(q) >= 0; }))
+            .slice(0, 6).forEach(function (e) { list.appendChild(eventRow(e)); });
+        life.map(function (l, id) { return { id: id, l: l }; })
+            .filter(function (o) { return o && plain(names[o.id][0]).indexOf(q) >= 0; })
+            .sort(function (a, b) { return b.l.area - a.l.area; }).slice(0, 6).forEach(function (o) {
+                var item = el('li'), button = el('button', 'link-button', names[o.id][0] + ' ');
+                button.type = 'button';
+                button.appendChild(el('span', '', yearText(clampYear(o.l.from)) + ' – ' + (o.l.to >= LAST ? 'hoy' : yearText(o.l.to))));
+                button.addEventListener('click', function () {
+                    stop();
+                    setYear(o.l.best);
+                    select(o.id, null, true);
+                    lookAt(o.id);
+                    showGlobe();
+                });
+                item.appendChild(button);
+                list.appendChild(item);
+            });
+        if (!list.firstChild) list.appendChild(el('li', '', 'No hay resultados.'));
+    });
+
     $('spinBtn').addEventListener('click', function () {
         spinning = !spinning;
         this.setAttribute('aria-pressed', String(spinning));
@@ -765,7 +1078,7 @@
             dirty = true;
         });
     });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && selected !== null) select(null); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !card.hidden) select(null); });
 
     function local(e) {
         var box = canvas.getBoundingClientRect();
@@ -783,7 +1096,9 @@
         var p = local(e);
         inside = e.pointerType === 'mouse';
         if (!drag) {
-            if (inside) showTip(shapeAt(p[0], p[1]), p[0], p[1]);
+            if (!inside) return;
+            var e1 = pinAt(p[0], p[1], 14);
+            showTip(e1 ? null : shapeAt(p[0], p[1]), p[0], p[1], e1);
             return;
         }
         var dx = p[0] - drag.x, dy = p[1] - drag.y;
@@ -797,8 +1112,10 @@
     });
     canvas.addEventListener('pointerup', function (e) {
         if (drag && !drag.moved) {
-            var p = local(e), r = shapeAt(p[0], p[1]);
-            select(r ? r.owner : null, r ? r.id : null);
+            var p = local(e), found = pinAt(p[0], p[1], e.pointerType === 'mouse' ? 14 : 20);
+            var r = found ? null : shapeAt(p[0], p[1]);
+            if (found) openEvent(found, { stay: true });
+            else select(r ? r.owner : null, r ? r.id : null);
         }
         endDrag();
     });
@@ -846,11 +1163,11 @@
             g.globalAlpha = STYLES[style].cover;
             g.drawImage(base.layer, 0, shift);
             g.globalAlpha = 1;
-            if (withNames) {
-                writeNames(g, size.width, function (lon, lat) {
-                    return { x: (lon + 180) / 360 * size.width, y: (90 - lat) / 180 * full + shift, z: 1 };
-                }, size.width / 2 / Math.PI, 22);
-            }
+            var place = function (lon, lat) {
+                return { x: (lon + 180) / 360 * size.width, y: (90 - lat) / 180 * full + shift, z: 1 };
+            };
+            var pins = drawPins(g, happening, place, 14);
+            if (withNames) writeNames(g, size.width, place, size.width / 2 / Math.PI, 22, pins.map(boxOf));
         } else {
             setView();
             draw(true);
@@ -1002,7 +1319,7 @@
             });
             if (t === 1) flight = null;
             dirty = true;
-        } else if (spinning && selected === null && !drag && !inside) {
+        } else if (spinning && card.hidden && !drag && !inside) {
             view.lon -= SPIN * dt / view.zoom;
             dirty = true;
         }
@@ -1019,8 +1336,9 @@
         message.textContent = 'Tu navegador no puede dibujar el globo 3D (necesita WebGL 2). La lista y el GIF del mapa plano sí funcionan.';
         loadImage('color', 'images/earth-color.jpg', function () {});
     }
-    var asked = readYear(decodeURIComponent(location.hash.slice(1)));
-    setYear(asked === null ? year : asked);
+    var asked = decodeURIComponent(location.hash.slice(1)), askedYear = readYear(asked);
+    showKinds();
+    setYear(askedYear === null ? year : askedYear);
     new ResizeObserver(resize).observe(canvas);
     resize();
     requestAnimationFrame(frame);
@@ -1030,6 +1348,7 @@
     }).then(function (data) {
         prepare(data);
         setYear(year);
+        if (events.hasOwnProperty(asked)) openEvent(events[asked]);
     }).catch(function (error) {
         console.error(error);
         message.hidden = false;

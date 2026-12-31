@@ -39,7 +39,16 @@
 .time-ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
 .time-ticks span:first-child { transform: none; }
 .time-ticks span:last-child { transform: translateX(-100%); }
-.moments { margin-top: 14px; }
+
+.find { position: relative; margin-top: 14px; }
+.find label { font-size: 0.85rem; color: var(--trip-muted); }
+.find input { width: min(100%, 340px); height: 36px; box-sizing: border-box; padding: 0 11px; border: 1px solid var(--trip-border); border-radius: 4px; background: var(--trip-panel); color: var(--text-color); font: inherit; font-size: 0.9rem; }
+.find-list { list-style: none; margin: 4px 0 0; padding: 0; }
+.link-button { padding: 5px 0; border: 0; background: none; color: var(--link-color); font: inherit; text-align: left; cursor: pointer; }
+.link-button:hover { text-decoration: underline; }
+.link-button span { color: var(--trip-muted); font-size: 0.85em; }
+.event-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 20px; list-style: none; margin: 0 0 24px; padding: 0; }
+.choices button[aria-pressed="false"].kind { opacity: 0.55; }
 
 .empire-card { top: 0; right: 0; }
 .empire-card dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; margin: 0 0 10px; }
@@ -49,6 +58,15 @@
 .empire-card .original { margin-top: -6px; color: var(--trip-muted); font-size: 0.82rem; }
 .empire-card .jumps { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .empire-card .jump { height: 32px; padding: 0 9px; font-size: 0.82rem; }
+.empire-card h4 { margin: 14px 0 4px; font-size: 0.9rem; }
+.empire-card ul { list-style: none; margin: 0 0 10px; padding: 0; }
+.empire-card li + li { margin-top: 6px; }
+.empire-card li p { margin: 0; color: var(--trip-muted); }
+.empire-card .kind-line { margin: 0 32px 4px 0; color: var(--trip-muted); font-size: 0.82rem; }
+.empire-card .steps { display: flex; align-items: center; gap: 6px; margin: 0 32px 12px 0; }
+.empire-card .steps span { flex: 1; font-size: 0.82rem; }
+.empire-card details summary { cursor: pointer; color: var(--link-color); }
+.empire-card details { margin-top: 10px; }
 .empire-card img { float: right; max-width: 84px; max-height: 96px; margin: 2px 0 6px 10px; }
 .empire-card a { color: var(--link-color); }
 
