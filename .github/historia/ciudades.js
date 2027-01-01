@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), root = path.join(__dirname, '.
 (async () => {
     const load = f => import('file://' + path.join(root, 'js', f));
     globalThis.window = {}; require(path.join(root, 'js', 'historia-mapa-indice.js')); require(path.join(root, 'js', 'historia-ciudades-indice.js')); const CIUDADES = window.CIUDADES_INDICE;
-    const code = ['historia-ciudad-formas.js', 'historia-ciudad-formas2.js', 'historia-ciudad-formas3.js', 'historia-ciudad-formas4.js'].map(f => fs.readFileSync(path.join(root, 'js', f), 'utf8')).join('\n');
+    const code = ['historia-ciudad-formas.js', 'historia-ciudad-formas2.js', 'historia-ciudad-formas3.js', 'historia-ciudad-formas4.js', 'historia-ciudad-formas5.js'].map(f => fs.readFileSync(path.join(root, 'js', f), 'utf8')).join('\n');
     const bad = [], titles = {}; let places = 0, phases = 0;
     const say = (c, t) => bad.push(c + ': ' + t);
     // Two files of shapes must not use the same name: the later one would silently replace the earlier one.

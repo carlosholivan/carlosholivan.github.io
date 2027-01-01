@@ -5,10 +5,11 @@ import { Pluma, FORMAS as FORMAS1, PIEZAS as PIEZAS1, muralla, AGUA } from './hi
 import { FORMAS2, PIEZAS2 } from './historia-ciudad-formas2.js';
 import { FORMAS3, PIEZAS3 } from './historia-ciudad-formas3.js';
 import { FORMAS4, PIEZAS4 } from './historia-ciudad-formas4.js';
+import { FORMAS5, PIEZAS5 } from './historia-ciudad-formas5.js';
 import { ruido, cielo, HORAS } from './historia-ciudad-detalle.js';
 import { Cerca, relieves, ocupacion, conDetalle, esArbol } from './historia-ciudad-cerca.js';
 import { Paseo } from './historia-ciudad-paseo.js';
-const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4 };
+const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4, ...FORMAS5 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4, ...PIEZAS5 };
 
 const App = window.HistoriaApp, el = App.el, $ = id => document.getElementById(id), LISTA = window.CIUDADES_INDICE;
 const CERT = [['Seguro', 'El edificio existe o se ha excavado, y su sitio y su tamaño se conocen.'], ['Probable', 'Se sabe que existió. Parte del sitio, de la altura o de la forma es una deducción.'], ['Hipótesis', 'Colocado para dar una idea. Así pudo ser, pero no hay prueba de este detalle.']];

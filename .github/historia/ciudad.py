@@ -39,6 +39,10 @@ CITIES = {
     'petra': ((35.4440, 30.3290), (35.4265, 30.3150, 35.4655, 30.3410), {}),
     'changan': ((108.9425, 34.2600), (108.862, 34.190, 109.008, 34.315), {'qujiang': ['9990b786', '2b2ad83b'], 'xingqing': ['e7cf7b0a']}),
     'cordoba': ((-4.7794, 37.8790), (-4.806, 37.862, -4.753, 37.898), {}),
+    'alejandria': ((29.9050, 31.1980), (29.857, 31.172, 29.945, 31.224), {'mar': ['da1e1349']}),
+    'bagdad': ((44.3500, 33.3450), (44.300, 33.312, 44.415, 33.388), {}),
+    'chichen': ((-88.5686, 20.6830), (-88.585, 20.667, -88.552, 20.698), {}),
+    'zimbabue': ((30.9335, -20.2700), (30.913, -20.290, 30.954, -20.250), {}),
 }
 # Coasts that have moved: what was sea then and is land now, drawn by us in metres from the centre (approximate).
 OLD_SEA = {
@@ -52,15 +56,16 @@ HARBOUR = {'cartago': ([(-260, -640), (190, -700), (230, -900), (210, -1300), (1
 LINES = {
     'pompeya': [('calles', 'transportation/type=segment', ['pedestrian'], (-520, -210, 800, 480)), ('paredes', 'base/type=infrastructure', ['wall'], (-520, -215, 800, 460)), ('muralla', 'base/type=infrastructure', ['city_wall'], (-520, -300, 800, 480))],
     'machupicchu': [('andenes', 'base/type=infrastructure', ['retaining_wall', 'wall'], (-130, -240, 240, 170)), ('escaleras', 'transportation/type=segment', ['steps', 'footway', 'path'], (-330, -420, 420, 420))],
+    'zimbabue': [('muros', 'base/type=infrastructure', ['wall'], (-250, -450, 300, 200)), ('recinto', 'buildings/type=building', ['wall', None], (30, -420, 190, -270))],
     'petra': [('uadis', 'base/type=water', ['stream'], (-1500, -1400, 2050, 1300))],
     'cordoba': [('calles', 'transportation/type=segment', ['pedestrian', 'residential', 'living_street', 'unclassified'], (-460, -380, 1120, 1420))],
 }
 RELIEF = {'roma': (170, 146, 14, 4), 'atenas': (150, 140, 14, 3), 'tebas': (180, 130, 13, 2), 'jerusalen': (160, 140, 14, 3),
           'guiza': (160, 125, 14, 2), 'teotihuacan': (170, 160, 13, 2), 'tikal': (150, 120, 14, 3),
           'constantinopla': (215, 190, 13, 2), 'pompeya': (240, 270, 13, 1), 'persepolis': (260, 270, 14, 2), 'machupicchu': (230, 235, 14, 1),
-          'cartago': (175, 165, 14, 3), 'petra': (270, 210, 14, 1), 'changan': (150, 155, 13, 3), 'cordoba': (150, 130, 14, 3)}   # points east and north, zoom, smoothing
-BASE = {'persepolis': 1600, 'machupicchu': 1900, 'petra': 850, 'changan': 360, 'cordoba': 80}   # metres above the sea taken away, so that the numbers stay small
-RAW = ['machupicchu', 'pompeya', 'petra']                    # no roofs of today to take away: the low filter would shave the ridge
+          'cartago': (175, 165, 14, 3), 'petra': (270, 210, 14, 1), 'changan': (150, 155, 13, 3), 'cordoba': (150, 130, 14, 3), 'zimbabue': (230, 235, 14, 1), 'chichen': (230, 230, 14, 12)}   # points east and north, zoom, smoothing
+BASE = {'persepolis': 1600, 'machupicchu': 1900, 'petra': 850, 'changan': 360, 'cordoba': 80, 'zimbabue': 1000}   # metres above the sea taken away, so that the numbers stay small
+RAW = ['machupicchu', 'pompeya', 'petra', 'zimbabue']                    # no roofs of today to take away: the low filter would shave the ridge
 TYPES = ['water', 'land', 'infrastructure']
 
 def table(box, kind, theme=None):

@@ -20,7 +20,11 @@ window.CIUDADES_INDICE = [
     { id: 'cartago', ll: [10.326, 36.8525], nombre: 'Cartago', años: '650 a. C. a hoy', epocas: 6, relatos: [['cartago', 1], ['cartago', 2], ['cartago', 5]] },
     { id: 'petra', ll: [35.444, 30.329], nombre: 'Petra', años: '250 a. C. a hoy', epocas: 6, relatos: [['grecia-roma', 3]] },
     { id: 'changan', ll: [108.9425, 34.26], nombre: 'Chang’an', años: '600 a hoy', epocas: 6, relatos: [['china', 4], ['budismo', 2], ['poesia', 1]] },
-    { id: 'cordoba', ll: [-4.7794, 37.879], nombre: 'Córdoba', años: '100 a hoy', epocas: 6, relatos: [['espana', 4], ['filosofia-media', 2], ['islam', 2]] }
+    { id: 'cordoba', ll: [-4.7794, 37.879], nombre: 'Córdoba', años: '100 a hoy', epocas: 6, relatos: [['espana', 4], ['filosofia-media', 2], ['islam', 2]] },
+    { id: 'alejandria', ll: [29.905, 31.198], nombre: 'Alejandría', años: '240 a. C. a hoy', epocas: 6, relatos: [['grecia-roma', 2], ['filosofia-griega', 4], ['un-solo-dios', 2]] },
+    { id: 'bagdad', ll: [44.35, 33.345], nombre: 'Bagdad', años: '766 a hoy', epocas: 6, relatos: [['islam', 2], ['persia-arabes-turcos', 3], ['filosofia-media', 0], ['estepa', 4]] },
+    { id: 'chichen', ll: [-88.5686, 20.683], nombre: 'Chichén Itzá', años: '890 a hoy', epocas: 5, relatos: [['mesoamerica', 2]] },
+    { id: 'zimbabue', ll: [30.9335, -20.27], nombre: 'Gran Zimbabue', años: '1150 a hoy', epocas: 5, relatos: [['africa', 4]] }
 ];
 // The cities in 3D that belong to a map of a story, and the card that opens one.
 window.CIUDADES_EN = function (story, map) { return window.CIUDADES_INDICE.filter(function (c) { return c.relatos.some(function (r) { return r[0] === story && r[1] === map; }); }); };
