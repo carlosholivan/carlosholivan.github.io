@@ -2,8 +2,10 @@
 (function () {
     'use strict';
     var App = window.HistoriaApp, el = App.el, LIST = window.CIUDADES_INDICE, box = document.getElementById('cityCovers');
-    LIST.forEach(function (c) {
-        var a = el('a', 'cover card'), img = el('img'), t = el('span', 'cover-text');
+    // In order of age, each one with its periods marked on the scale of time.
+    box.appendChild(App.axis());
+    LIST.slice().sort(function (a, b) { return window.TIEMPO.ciudades[a.id][0][0] - window.TIEMPO.ciudades[b.id][0][0]; }).forEach(function (c) {
+        var a = el('a', 'line photo'), img = el('img'), t = el('span'), f = window.TIEMPO.ciudades[c.id];
         a.href = '#' + c.id;
         img.src = 'images/historia/ciudades/' + c.id + '.jpg';
         img.alt = '';
@@ -12,7 +14,8 @@
         img.height = 400;
         a.appendChild(img);
         t.appendChild(el('strong', '', c.nombre));
-        t.appendChild(el('span', 'small', c.años + ' · ' + c.epocas + ' épocas'));
+        t.appendChild(el('span', 'small', c.años));
+        t.appendChild(App.span([[f[0][0], 2027]], f.map(function (x) { return x[0]; })));
         a.appendChild(t);
         box.appendChild(a);
     });

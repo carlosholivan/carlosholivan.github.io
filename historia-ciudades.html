@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Ciudades antiguas en 3D | C. Hernandez-Olivan</title>
     <meta name="description" content="Ciudades antiguas reconstruidas en 3D a partir de planos y datos abiertos, época por época, con lo que es seguro y lo que es hipótesis.">
-    <meta name="theme-color" content="#faf8f5">
+    <meta name="theme-color" content="#17475a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Historia">
     <link rel="manifest" href="historia.webmanifest">
@@ -29,10 +29,10 @@
 <main>
 <section class="view wrap" data-view="ciudades" hidden>
     <div class="head">
-        <div><p class="quiet">Reconstruidas con planos y datos abiertos</p><h1>Ciudades en 3D</h1></div>
+        <div><h1>Ciudades</h1><p class="quiet">En 3D, con planos y datos abiertos. La más antigua va primero.</p></div>
         <button type="button" class="round" data-dark aria-label="Modo claro u oscuro" data-icon="moon"></button>
     </div>
-    <div class="covers" id="cityCovers"></div>
+    <div id="cityCovers"></div>
     <h2 class="label">Cómo están hechas</h2>
     <p>Murallas, ríos, fosos y templos están en su sitio real y a escala, según mapas abiertos y medidas publicadas. Las casas son inventadas: siguen las calles y la densidad que calculan los arqueólogos. En cada ciudad, el botón «¿Qué es seguro?» colorea lo probado y lo supuesto.</p>
 </section>
@@ -77,7 +77,7 @@
             <button type="button" role="tab" id="tabCityList" aria-controls="paneCityList">Monumentos</button>
             <button type="button" role="tab" id="tabCityDocs" aria-controls="paneCityDocs">Fuentes</button>
         </div>
-        <div id="paneCityRead" class="pane reading" role="tabpanel" aria-labelledby="tabCityRead"><div id="cityRead"></div></div>
+        <div id="paneCityRead" class="pane reading" role="tabpanel" aria-labelledby="tabCityRead"><div id="cityRead"></div><section class="world-then" id="worldThen" aria-label="El mundo en esa época"></section></div>
         <div id="paneCityList" class="pane" role="tabpanel" aria-labelledby="tabCityList"><div id="cityList"></div></div>
         <div id="paneCityDocs" class="pane" role="tabpanel" aria-labelledby="tabCityDocs"><div id="cityDocs"></div></div>
     </div>
@@ -85,7 +85,10 @@
 </main>
 
 <script src="js/historia-app.js"></script>
+<script src="js/historia-mapa-indice.js"></script>
+<script src="js/historia-tiempo.js"></script>
 <script src="js/historia-ciudades-indice.js"></script>
+<script src="js/historia-ciudad-epoca.js"></script>
 <script src="js/historia-ciudades.js"></script>
 </body>
 </html>

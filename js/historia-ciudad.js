@@ -400,6 +400,7 @@ function openPhase(i, move) {
     $('cityPhaseTitle').textContent = f.titulo; $('cityCaption').textContent = f.texto; $('cityStep').textContent = i + 1 + ' de ' + city.C.fases.length;
     Array.from(list.children).forEach((li, k) => { const b = li.firstChild; if (k === i) { b.setAttribute('aria-current', 'true'); list.scrollTo({ left: li.offsetLeft - list.clientWidth / 2 + li.offsetWidth / 2, behavior: calm ? 'auto' : 'smooth' }); } else b.removeAttribute('aria-current'); });
     const read = $('cityRead'); read.textContent = ''; if (f.gente) { const p = el('p', 'people-line'); p.appendChild(el('strong', '', 'Habitantes: ')); p.appendChild(document.createTextNode(f.gente)); read.appendChild(p); } f.lee.split('\n').forEach(t => read.appendChild(el('p', '', t)));
+    if (window.epocaDeCiudad) window.epocaDeCiudad(city.id, i);
     monumentRows(); if (move !== false && f.vista && !paseo.on) fly(f.vista, 2.4);
     history.replaceState(null, '', '#' + city.id + '-' + (i + 1));
     document.title = city.C.nombre + ', ' + yearText(f.año) + ' | Ciudades en 3D';

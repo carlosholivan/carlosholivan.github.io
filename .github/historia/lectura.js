@@ -34,7 +34,7 @@ for (const id of ids) {
 // The cards of the subjects.
 window.SABER = {};
 let cards = 0;
-for (const [id, , groups] of window.RELATOS_TEMAS) {
+for (const [id, groups] of window.RELATOS_TEMAS) {
     for (const g of groups) if (!window.RELATOS_INDICE.some(x => x[0] === g)) wrong.push(`${id}: no group ${g}`);
     load(`js/historia-saber-${id}.js`);
     for (const g of window.SABER[id].grupos) for (const f of g[1]) {

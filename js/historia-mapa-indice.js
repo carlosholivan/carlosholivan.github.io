@@ -12,12 +12,12 @@ window.RELATOS_INDICE = [
     ['Filosofía', [['filosofia-griega', 'Grecia y Roma: la filosofía', 5], ['filosofia-asia', 'Pensar en la India, China y Japón', 5], ['filosofia-media', 'Filósofos del islam, judíos y cristianos', 5], ['filosofia-moderna', 'De Descartes a Nietzsche', 5], ['filosofia-siglo-xx', 'La filosofía desde 1900', 5], ['filosofia-sur', 'El pensamiento de África y América', 5]]],
     ['Literatura', [['epopeyas', 'Las grandes epopeyas', 6], ['poesia', 'La poesía del mundo', 5], ['cuentos-teatro', 'Cuentos que viajan y teatros', 5], ['novela', 'La novela, de Genji a hoy', 6]]]
 ];
-/* The subjects, with their cards in js/historia-saber-<id>.js: [id, sign, groups of stories]. */
+/* The subjects, with their cards in js/historia-saber-<id>.js: [id, groups of stories]. */
 window.RELATOS_TEMAS = [
-    ['religiones', '🛕', ['Religiones y mitos']],
-    ['lenguas', '🗣️', ['Lenguas y escrituras']],
-    ['filosofia', '💭', ['Filosofía']],
-    ['literatura', '📚', ['Literatura']]
+    ['religiones', ['Religiones y mitos']],
+    ['lenguas', ['Lenguas y escrituras']],
+    ['filosofia', ['Filosofía']],
+    ['literatura', ['Literatura']]
 ];
 /* Relief maps of images/historia: west, south, east, north. */
 window.RELATOS_MAPAS = {

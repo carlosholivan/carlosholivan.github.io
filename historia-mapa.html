@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>La historia, contada con mapas | C. Hernandez-Olivan</title>
     <meta name="description" content="La historia de las culturas del mundo en mapas animados: pueblos, ejércitos, lenguas, fronteras y rutas, año a año.">
-    <meta name="theme-color" content="#faf8f5">
+    <meta name="theme-color" content="#17475a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Historia">
     <link rel="manifest" href="historia.webmanifest">
@@ -28,21 +28,24 @@
 <main>
 <section class="view wrap" data-view="inicio" hidden>
     <div class="head">
-        <div><p class="quiet" id="howMany">El mundo en mapas</p><h1>Historia</h1></div>
+        <div><h1>Historia</h1><p class="quiet" id="howMany">El mundo en mapas</p></div>
         <a class="round" href="#personajes" aria-label="Buscar un personaje" data-icon="search"></a>
         <button type="button" class="round" data-dark aria-label="Modo claro u oscuro" data-icon="moon"></button>
     </div>
-    <div class="rings" id="rings" role="group" aria-label="Personajes de hoy"></div>
     <a class="hero" id="hero" href="#mapa">
         <img id="heroCover" alt="">
         <span class="hero-text"><span id="heroLabel"></span><strong id="heroTitle"></strong><span id="heroMap"></span><span class="bar"><i id="heroBar"></i></span></span>
     </a>
-    <h2 class="label">Ciudades en 3D</h2>
+    <h2 class="label">Ciudades por las que pasear</h2>
     <div class="city-strip" id="cityStrip"></div>
-    <h2 class="label">Por temas</h2>
+    <a class="more" href="historia-ciudades.html#ciudades">Todas las ciudades en el tiempo</a>
+    <h2 class="label">Persona del día</h2>
+    <div id="person"></div>
+    <h2 class="label">Ideas</h2>
     <div class="tiles" id="tiles"></div>
-    <h2 class="label">Por lugares y pueblos</h2>
+    <h2 class="label">Cinco mil años en mapas</h2>
     <div class="chips" id="groups" role="group" aria-label="Partes del mundo"></div>
+    <div id="axis" class="sticky"></div>
     <div id="stories"></div>
     <p class="about small"><a href="others.html">Volver a carlosholivan.github.io</a></p>
 </section>
@@ -80,7 +83,6 @@
             <span id="step"></span>
         </div>
         <ol class="chips" id="scenes" aria-label="Mapas de esta historia"></ol>
-        <div class="rows" id="cityLinks"></div>
         <div class="tabs" id="tabs" role="tablist" aria-label="Más sobre este mapa">
             <button type="button" role="tab" id="tabRead" aria-controls="paneRead">Leer</button>
             <button type="button" role="tab" id="tabCast" aria-controls="paneCast">Personajes</button>
@@ -88,6 +90,7 @@
         </div>
         <div id="paneRead" class="pane reading" role="tabpanel" aria-labelledby="tabRead">
             <div id="readText"></div>
+            <div id="cityLinks"></div>
             <button type="button" class="btn soft wide" id="nextMap"></button>
         </div>
         <div id="paneCast" class="pane" role="tabpanel" aria-labelledby="tabCast"><div class="rows" id="cast"></div></div>
@@ -114,6 +117,7 @@
 <script src="js/historia-app.js"></script>
 <script src="js/historia-mapa-indice.js"></script>
 <script src="js/historia-lectura.js"></script>
+<script src="js/historia-tiempo.js"></script>
 <script src="js/historia-ciudades-indice.js"></script>
 <script src="js/historia-inicio.js"></script>
 <script src="js/historia-saber-religiones.js"></script>

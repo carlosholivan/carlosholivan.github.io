@@ -681,8 +681,7 @@
         if (SCENES[i + 1] && SCENES[i + 1].world) picture('mundo');
         pins = window.CIUDADES_EN(STORY.id, i).map(function (c) {
             var a = el('a', '', '3D');
-            a.href = 'historia-ciudades.html#' + c.id;
-            a.insertBefore(window.HistoriaApp.icon('city'), a.firstChild);
+            a.href = 'historia-ciudades.html#' + c.id + '-' + (c.fase + 1);
             a.setAttribute('aria-label', 'Entrar en ' + c.nombre + ' en 3D');
             return [a, c.ll];
         });

@@ -7,12 +7,10 @@
 
     function open(f) {
         App.sheet(function (box) {
-            var top = el('div', 'who'), title = el('h2', '', f[1]), names = el('div'), sign = el('span', 'disc sign', f[0]);
+            var top = el('div', 'who'), title = el('h2', '', f[1]), names = el('div');
             title.tabIndex = -1;
-            sign.setAttribute('aria-hidden', 'true');
             names.appendChild(title);
             names.appendChild(el('p', 'small', f[2]));
-            top.appendChild(sign);
             top.appendChild(names);
             box.appendChild(top);
             f[3].forEach(function (x) {
@@ -36,14 +34,11 @@
         });
     }
     function row(f) {
-        var b = el('button', 'row'), text = el('span', 'row-text'), sign = el('span', 'disc sign', f[0]);
+        var b = el('button', 'row'), text = el('span', 'row-text');
         b.type = 'button';
-        sign.setAttribute('aria-hidden', 'true');
-        b.appendChild(sign);
         text.appendChild(el('strong', '', f[1]));
         text.appendChild(el('span', 'small', f[2]));
         b.appendChild(text);
-        b.appendChild(App.icon('next'));
         b.addEventListener('click', function () { open(f); });
         return b;
     }
@@ -55,8 +50,9 @@
         $('themeLine').textContent = s.line;
         box.textContent = '';
         box.appendChild(el('h2', 'label', 'En mapas'));
-        var covers = el('div', 'covers');
-        window.RELATOS_INDICE.filter(function (g) { return t[2].indexOf(g[0]) >= 0; }).forEach(function (g) {
+        var covers = el('div');
+        covers.appendChild(App.axis());
+        window.RELATOS_INDICE.filter(function (g) { return t[1].indexOf(g[0]) >= 0; }).forEach(function (g) {
             g[1].forEach(function (x) { covers.appendChild(window.portada(x)); });
         });
         box.appendChild(covers);
@@ -71,10 +67,8 @@
     };
     // The tiles of the start.
     TEMAS.forEach(function (t) {
-        var a = el('a', 'tile'), sign = el('span', 'tile-sign', t[1]);
-        sign.setAttribute('aria-hidden', 'true');
+        var a = el('a', 'tile');
         a.href = '#tema-' + t[0];
-        a.appendChild(sign);
         a.appendChild(el('strong', '', SABER[t[0]].name));
         a.appendChild(el('span', 'small', SABER[t[0]].grupos.reduce(function (n, g) { return n + g[1].length; }, 0) + ' fichas'));
         $('tiles').appendChild(a);

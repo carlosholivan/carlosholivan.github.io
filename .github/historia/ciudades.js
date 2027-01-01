@@ -29,6 +29,10 @@ const fs = require('fs'), path = require('path'), root = path.join(__dirname, '.
         for (const t of C.fuentes) { if (!/^https:\/\//.test(t[1])) say(i.id, 'bad link ' + t); if (/en\.wikipedia/.test(t[1])) (titles[decodeURIComponent(t[1].split('/wiki/')[1]).replace(/_/g, ' ')] ??= new Set()).add(i.id); }
         if (!C.documento || !C.documento.length) say(i.id, 'nothing in documento');
     }
+    // The joins of cities, maps and countries: the years file is up to date, every country exists and every city has maps to show.
+    const tiempo = require('child_process').spawnSync('node', [require('path').join(__dirname, 'tiempo.js'), '--check'], { encoding: 'utf8' }); if (tiempo.status) bad.push(tiempo.stdout);
+    const paises = fs.readdirSync('js').filter(f => /^historia-paises/.test(f)).map(f => fs.readFileSync('js/' + f, 'utf8')).join('');
+    for (const c of CIUDADES) { if (!c.pais?.length || !c.pais.every(p => paises.includes(`id: '${p}'`))) say(c.id, 'country'); if (!c.relatos.length) say(c.id, 'no story'); }
     if (process.argv.includes('--titulos')) for (const [t, s] of Object.entries(titles).sort()) console.log(t + ' | ' + [...s].join(' '));
     console.log(`${CIUDADES.length} cities, ${phases} phases, ${places} places, ${Object.keys(titles).length} Wikipedia pages`);
     if (bad.length) { console.log(bad.join('\n')); process.exit(1); }
