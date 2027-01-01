@@ -7,7 +7,7 @@ export default {
     nombre: 'Ur', desde: -3800, semilla: 23, puntos: 'metros', caja: [-3000, -3000, 3200, 3000], niebla: 7000, lejos: 6000, empieza: 2,
     campo: { a: '#9ca85c', b: '#c0b56f', celda: [140, 42] }, suelo: '#d0b17e', monte: '#d3b886', desierto: (x, y, h, año) => año < -450 ? 0 : 1,
     fases: [
-        { año: -3800, corto: 'Hacia 3800 a. C.', titulo: 'Un pueblo entre marismas', vista: { en: [150, -60], dist: 1300, az: 25, el: 28 },
+        { año: -3799, corto: 'Hacia 3800 a. C.', titulo: 'Un pueblo entre marismas', vista: { en: [150, -60], dist: 1300, az: 25, el: 28 },
             texto: 'Casas de barro y caña en una loma, cerca del río y del golfo. La gente pesca, cultiva cebada y hace una cerámica muy fina.', gente: 'unos cientos o pocos miles.',
             lee: 'Al excavar, Leonard Woolley encontró una capa de barro limpio de varios metros y anunció que era el Diluvio de la Biblia. Hoy se cree que fue una inundación local, porque en otras ciudades cercanas no aparece.\nSí es verdad que los sumerios contaban un diluvio con un hombre que se salva en un barco, mucho antes de que se escribiera la Biblia.' },
         { año: -2599, corto: 'Hacia 2600 a. C.', titulo: 'Las tumbas reales', vista: { en: [200, -90], dist: 900, az: 20, el: 30 },

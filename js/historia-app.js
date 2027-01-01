@@ -1,11 +1,12 @@
 /* The shell of the history pages: icons, bottom bar, light and dark, the views of a page and the sheet from the bottom.
-   A view is an element with data-view; the hash of the address opens it. Used by historia-mapa.html and historia.html. */
+   A view is an element with data-view; the hash of the address opens it. Used by historia-mapa.html, historia-ciudades.html and historia.html. */
 window.HistoriaApp = (function () {
     'use strict';
     var ICONS = {
         home: 'M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19zM10 20v-6h4v6',
         map: 'M9 4 3 6.5v13L9 17l6 3 6-2.5v-13L15 7zM9 4v13M15 7v13',
         people: 'M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c.4-3.6 3-5.5 6.5-5.5s6.1 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.9c2 .7 3.2 2.4 3.5 5.1',
+        city: 'M3 20.5h18M5 20.5v-9M9.7 20.5v-9M14.3 20.5v-9M19 20.5v-9M3.5 11.5h17L12 4.5z',
         flag: 'M5 21V4M5 4.5c4-2 7 2 14 0v9c-7 2-10-2-14 0',
         globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 2.7 4 5.7 4 9s-1 6.3-4 9c-3-2.7-4-5.7-4-9s1-6.3 4-9',
         search: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16.2 16.2 21 21',
@@ -14,6 +15,7 @@ window.HistoriaApp = (function () {
     };
     var TABS = [
         ['inicio', 'Inicio', 'home', 'historia-mapa.html', '#inicio'], ['mapa', 'Mapas', 'map', 'historia-mapa.html', '#mapa'],
+        ['ciudades', 'Ciudades', 'city', 'historia-ciudades.html', '#ciudades'],
         ['personajes', 'Personajes', 'people', 'historia-mapa.html', '#personajes'],
         ['paises', 'Países', 'flag', 'historia.html', '#paises'], ['globo', 'Globo', 'globe', 'historia.html', '#globo']
     ];
@@ -64,7 +66,7 @@ window.HistoriaApp = (function () {
             open = view;
             document.body.dataset.open = view;
             document.querySelectorAll('[data-view]').forEach(function (n) { n.hidden = n.dataset.view !== view; });
-            nav.querySelectorAll('a').forEach(function (a) { if (a.dataset.tab === (view === 'tema' ? 'inicio' : view)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+            nav.querySelectorAll('a').forEach(function (a) { if (a.dataset.tab === (view === 'tema' ? 'inicio' : view === 'ciudad' ? 'ciudades' : view)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
             if (!top) window.scrollTo(0, scrolls[view] || 0);
         }
         if (top) window.scrollTo(0, 0);

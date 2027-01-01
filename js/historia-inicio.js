@@ -73,6 +73,35 @@
         })(all[(day * 67 + i * 29) % all.length]);
     });
 
+    // The cities in 3D: all of them here, and under each map the ones that belong to it.
+    window.CIUDADES_INDICE.forEach(function (c) {
+        var a = el('a', 'city-card'), img = el('img');
+        a.href = 'historia-ciudades.html#' + c.id;
+        img.src = 'images/historia/ciudades/' + c.id + '.jpg';
+        img.alt = '';
+        img.loading = 'lazy';
+        img.width = 560;
+        img.height = 400;
+        a.appendChild(img);
+        a.appendChild(el('strong', '', c.nombre));
+        $('cityStrip').appendChild(a);
+    });
+    function cityLinks(map) {
+        $('cityLinks').textContent = '';
+        window.CIUDADES_EN(story.id, map).forEach(function (c) {
+            var a = el('a', 'row city-row'), img = el('img'), t = el('span', 'row-text');
+            a.href = 'historia-ciudades.html#' + c.id;
+            img.src = 'images/historia/ciudades/' + c.id + '.jpg';
+            img.alt = '';
+            a.appendChild(img);
+            t.appendChild(el('strong', '', c.nombre));
+            t.appendChild(el('span', 'small', 'Entra en la ciudad en 3D · ' + c.epocas + ' épocas'));
+            a.appendChild(t);
+            a.appendChild(App.icon('next'));
+            $('cityLinks').appendChild(a);
+        });
+    }
+
     document.addEventListener('relato', function (e) { story = e.detail; });
     document.addEventListener('escena', function (e) {
         var maps = seen[story.id] = seen[story.id] || [];
@@ -81,6 +110,7 @@
         App.store('ultimo', [story.id, e.detail]);
         hero();
         list();
+        cityLinks(e.detail);
     });
     hero();
     list();

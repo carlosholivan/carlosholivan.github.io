@@ -1,13 +1,18 @@
-/* The cities in 3D: id, name, years shown, number of periods, and the map stories from which each one opens ([story, map]).
+/* The cities in 3D: id, place on the map, name, years shown, number of periods, and the map stories from which each one opens ([story, map]).
    Each city is in js/historia-ciudad-<id>.js and data/ciudad-<id>.json; its cover, images/historia/ciudades/<id>.jpg. */
 window.CIUDADES_INDICE = [
-    { id: 'angkor', nombre: 'Angkor', años: '880 a hoy', epocas: 7, relatos: [['sudeste', 3], ['hinduismo', 4], ['budismo', 5]] },
-    { id: 'roma', nombre: 'Roma', años: '753 a. C. a hoy', epocas: 9, relatos: [['grecia-roma', 4], ['cartago', 1], ['cristianismo', 2]] },
-    { id: 'babilonia', nombre: 'Babilonia', años: '1755 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 2], ['persia-arabes-turcos', 1]] },
-    { id: 'jerusalen', nombre: 'Jerusalén', años: '950 a. C. a hoy', epocas: 10, relatos: [['un-solo-dios', 3], ['diaspora', 1], ['cristianismo', 1], ['islam', 2]] },
-    { id: 'atenas', nombre: 'Atenas', años: '1250 a. C. a hoy', epocas: 7, relatos: [['grecia-roma', 2], ['filosofia-griega', 2], ['cuentos-teatro', 2]] },
-    { id: 'guiza', nombre: 'Guiza y las pirámides', años: '2570 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 1], ['africa', 1]] },
-    { id: 'tebas', nombre: 'Tebas: Karnak y Luxor', años: '1950 a. C. a hoy', epocas: 7, relatos: [['mesopotamia', 3], ['africa', 1], ['mitos', 1]] },
-    { id: 'ur', nombre: 'Ur', años: '3800 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 0]] },
-    { id: 'pekin', nombre: 'Pekín y la Ciudad Prohibida', años: '1293 a hoy', epocas: 6, relatos: [['china', 5], ['china', 6], ['estepa', 4]] }
+    { id: 'angkor', ll: [103.86, 13.43], nombre: 'Angkor', años: '880 a hoy', epocas: 7, relatos: [['sudeste', 1], ['sudeste', 2], ['hinduismo', 3], ['budismo', 4]] },
+    { id: 'roma', ll: [12.4853, 41.8925], nombre: 'Roma', años: '753 a. C. a hoy', epocas: 9, relatos: [['grecia-roma', 3], ['grecia-roma', 4], ['cartago', 2], ['cristianismo', 1], ['un-solo-dios', 2], ['filosofia-griega', 3]] },
+    { id: 'babilonia', ll: [44.4215, 32.5385], nombre: 'Babilonia', años: '1755 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 2], ['mesopotamia', 5], ['persia-arabes-turcos', 0], ['mitos', 0]] },
+    { id: 'jerusalen', ll: [35.2345, 31.7767], nombre: 'Jerusalén', años: '950 a. C. a hoy', epocas: 10, relatos: [['mesopotamia', 5], ['cristianismo', 0], ['diaspora', 0], ['islam', 1], ['un-solo-dios', 1]] },
+    { id: 'atenas', ll: [23.7262, 37.9715], nombre: 'Atenas', años: '1250 a. C. a hoy', epocas: 7, relatos: [['grecia-roma', 0], ['grecia-roma', 1], ['filosofia-griega', 1], ['filosofia-griega', 2], ['cuentos-teatro', 2], ['mitos', 1]] },
+    { id: 'guiza', ll: [31.1325, 29.9765], nombre: 'Guiza y las pirámides', años: '2570 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 1], ['africa', 1]] },
+    { id: 'tebas', ll: [32.64, 25.72], nombre: 'Tebas: Karnak y Luxor', años: '1950 a. C. a hoy', epocas: 7, relatos: [['mesopotamia', 3], ['africa', 1], ['un-solo-dios', 0]] },
+    { id: 'ur', ll: [46.1031, 30.9625], nombre: 'Ur', años: '3800 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 1]] },
+    { id: 'pekin', ll: [116.391, 39.9165], nombre: 'Pekín y la Ciudad Prohibida', años: '1293 a hoy', epocas: 6, relatos: [['china', 5], ['china', 6], ['estepa', 4], ['estepa', 5]] },
+    { id: 'teotihuacan', ll: [-98.844, 19.6925], nombre: 'Teotihuacán', años: '100 a. C. a hoy', epocas: 6, relatos: [['mesoamerica', 1]] },
+    { id: 'tikal', ll: [-89.6236, 17.222], nombre: 'Tikal', años: '350 a. C. a hoy', epocas: 6, relatos: [['mesoamerica', 2]] },
+    { id: 'tenochtitlan', ll: [-99.1318, 19.435], nombre: 'Tenochtitlan', años: '1325 a hoy', epocas: 6, relatos: [['mesoamerica', 3], ['mesoamerica', 4], ['corona-espanola', 2]] }
 ];
+// The cities in 3D that belong to a map of a story, and the card that opens one.
+window.CIUDADES_EN = function (story, map) { return window.CIUDADES_INDICE.filter(function (c) { return c.relatos.some(function (r) { return r[0] === story && r[1] === map; }); }); };

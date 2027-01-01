@@ -78,7 +78,7 @@ body.ready .view { animation: rise .3s cubic-bezier(.2, .8, .2, 1); }
 @keyframes up { from { transform: translateY(60%); opacity: .4; } }
 @media (min-width: 700px) { .sheet { margin: auto; border-radius: 26px; } .nav { bottom: 18px; } }
 /* On a wide screen the map fills the left part and the panel has 430px: the bar stays over the map. */
-@media (min-width: 960px) { body[data-open="mapa"] .nav, body[data-open="globo"] .nav { left: calc(50% - 215px - 230px); right: calc(50% + 215px - 230px); } }
+@media (min-width: 960px) { body[data-open="mapa"] .nav, body[data-open="ciudad"] .nav, body[data-open="globo"] .nav { left: calc(50% - 215px - 230px); right: calc(50% + 215px - 230px); } }
 [data-theme="dark"] .tabs button[aria-selected="true"] { background: #4a4031; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

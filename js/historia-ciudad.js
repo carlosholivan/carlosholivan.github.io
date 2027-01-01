@@ -109,7 +109,7 @@ async function build(id) {
     const forma = n => (D.formas[n] || []).map(rings => rings.map(pairs));
     const linea = v => typeof v === 'string' ? (D.lineas[v] || []).map(pairs) : [v.map(p => Math.abs(p[0]) < 180 && Math.abs(p[1]) < 90 && C.puntos !== 'metros' ? ll(...p) : p)];
     // Rivers go down into the ground.
-    const aguas = (C.agua || []).map(a => ({ ...a, polys: a.forma ? forma(a.forma) : a.linea ? linea(a.linea).map(l => [ribbon(l, a.ancho)]) : [[a.poli.map(p => ll(...p))]] }));
+    const aguas = (C.agua || []).map(a => ({ ...a, polys: a.forma ? forma(a.forma) : a.linea ? linea(a.linea).map(l => [ribbon(l, a.ancho)]) : [[a.poli, ...a.huecos || []].map(l => l.map(p => ll(...p)))] }));
     aguas.forEach(a => { a.boxes = a.polys.map(p => boxOf(p[0])); });
     const islands = (C.islas || []).flatMap(n => forma(n).map(p => p[0]));
     const wet = (x, y, pad = 0, year) => aguas.some(a => (year === undefined || year >= (a.de ?? -1e5) && year < (a.a ?? 1e5)) && a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] - pad && x < b[2] + pad && y > b[1] - pad && y < b[3] + pad && (inside([x, y], p[0]) && !p.slice(1).some(h => inside([x, y], h)) || pad && p[0].some((q, k) => toSeg([x, y], q, p[0][(k + 1) % p[0].length]) < pad)); })) && !islands.some(p => inside([x, y], p));
@@ -182,7 +182,7 @@ function groundMesh(C, G, D, wet) {
     const colors = new Float32Array(all.length), field = new Float32Array(all.length / 3).fill(1);
     g.setAttribute('position', new T.BufferAttribute(all, 3)); g.setAttribute('color', new T.BufferAttribute(colors, 3)); g.setAttribute('aField', new T.BufferAttribute(field, 1)); g.setIndex(idx); g.computeVertexNormals();
     const nor = g.attributes.normal; for (let i = 0; i < nor.count; i++) if (nor.getY(i) < 0) nor.setXYZ(i, -nor.getX(i), -nor.getY(i), -nor.getZ(i));
-    const campo = C.campo || {}, mat = new T.MeshLambertMaterial({ vertexColors: true, side: T.DoubleSide });
+    const campo = C.campo || {}, mat = new T.MeshLambertMaterial({ vertexColors: true, side: T.DoubleSide, polygonOffset: !D.relieve, polygonOffsetFactor: 1, polygonOffsetUnits: 60 });
     mat.onBeforeCompile = s => {
         s.uniforms.uCell = { value: new T.Vector2(...(campo.celda || [90, 55])) }; s.uniforms.uA = { value: new T.Color(campo.a || '#a9ad68') }; s.uniforms.uB = { value: new T.Color(campo.b || '#c2b878') }; s.uniforms.uAmt = { value: campo.fuerza ?? 1 };
         s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute float aField; varying float vField; varying vec2 vXZ;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvField = aField; vXZ = position.xz;');
