@@ -29,7 +29,10 @@ window.CIUDADES_INDICE = [
     { id: 'cuzco', pais: ['peru'], ll: [-71.9785, -13.5165], nombre: 'Cuzco', años: '1400 a hoy', epocas: 6, relatos: [['andes', 2], ['andes', 3], ['corona-espanola', 2]] },
     { id: 'mohenjodaro', pais: ['pakistan'], ll: [68.136, 27.3265], nombre: 'Mohenjo-daro', años: '2450 a. C. a hoy', epocas: 6, relatos: [['india', 0], ['escrituras', 0], ['budismo', 2]] },
     { id: 'cnosos', pais: ['grecia'], ll: [25.1631, 35.298], nombre: 'Cnosos', años: '1800 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 3], ['escrituras', 0], ['mitos', 1]] },
-    { id: 'kioto', pais: ['japon'], ll: [135.748, 35.003], nombre: 'Kioto', años: '830 a hoy', epocas: 6, relatos: [['japon-corea', 1], ['japon-corea', 2], ['japon-corea', 4], ['novela', 0], ['filosofia-asia', 4]] }
+    { id: 'kioto', pais: ['japon'], ll: [135.748, 35.003], nombre: 'Kioto', años: '830 a hoy', epocas: 6, relatos: [['japon-corea', 1], ['japon-corea', 2], ['japon-corea', 4], ['novela', 0], ['filosofia-asia', 4]] },
+    { id: 'tombuctu', pais: ['mali'], ll: [-3.0074, 16.7735], nombre: 'Tombuctú', años: '1120 a hoy', epocas: 7, relatos: [['africa', 3], ['filosofia-sur', 2], ['islam', 3]] },
+    { id: 'venecia', pais: ['italia'], ll: [12.3345, 45.436], nombre: 'Venecia', años: '900 a hoy', epocas: 8, relatos: [['estepa', 5], ['cuentos-teatro', 4], ['islam', 4]] },
+    { id: 'ninive', pais: ['irak'], ll: [43.156, 36.36], nombre: 'Nínive', años: '1350 a. C. a hoy', epocas: 7, relatos: [['mesopotamia', 5], ['epopeyas', 0], ['mitos', 0]] }
 ];
 // The cities in 3D of a map: those linked to it above, and those of its story that stood then. `fase` is the period nearest to the years of the map.
 window.CIUDADES_EN = function (story, map) {

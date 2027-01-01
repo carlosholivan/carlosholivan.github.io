@@ -7,10 +7,11 @@ import { FORMAS3, PIEZAS3 } from './historia-ciudad-formas3.js';
 import { FORMAS4, PIEZAS4 } from './historia-ciudad-formas4.js';
 import { FORMAS5, PIEZAS5 } from './historia-ciudad-formas5.js';
 import { FORMAS6, PIEZAS6 } from './historia-ciudad-formas6.js';
+import { FORMAS7, PIEZAS7 } from './historia-ciudad-formas7.js';
 import { ruido, cielo, HORAS } from './historia-ciudad-detalle.js';
 import { Cerca, relieves, ocupacion, conDetalle, esArbol } from './historia-ciudad-cerca.js';
 import { Paseo } from './historia-ciudad-paseo.js';
-const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4, ...FORMAS5, ...FORMAS6 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4, ...PIEZAS5, ...PIEZAS6 };
+const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4, ...FORMAS5, ...FORMAS6, ...FORMAS7 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4, ...PIEZAS5, ...PIEZAS6, ...PIEZAS7 };
 
 const App = window.HistoriaApp, el = App.el, $ = id => document.getElementById(id), LISTA = window.CIUDADES_INDICE;
 const CERT = [['Seguro', 'El edificio existe o se ha excavado, y su sitio y su tamaño se conocen.'], ['Probable', 'Se sabe que existió. Parte del sitio, de la altura o de la forma es una deducción.'], ['Hipótesis', 'Colocado para dar una idea. Así pudo ser, pero no hay prueba de este detalle.']];
@@ -167,6 +168,16 @@ function toSeg(p, a, b) { const dx = b[0] - a[0], dy = b[1] - a[1], t = clamp(((
 const boxOf = poly => poly.reduce((b, p) => [Math.min(b[0], p[0]), Math.min(b[1], p[1]), Math.max(b[2], p[0]), Math.max(b[3], p[1])], [1e9, 1e9, -1e9, -1e9]);
 const LL = d => (lon, lat) => [(lon - d.centro[0]) * d.escala[0], (lat - d.centro[1]) * d.escala[1]];
 
+// Is a place in the water, or nearer than `pad` to it? The edges of the land are kept in squares of 30 m.
+function costa(suelos) {
+    const Q = 30, P = suelos.flatMap(s => s.polys.map(p => ({ p, b: boxOf(p[0]), de: s.de ?? -1e5 }))), E = new Map();
+    for (const q of P) for (const l of q.p) l.forEach((a, i) => { const b = l[(i + 1) % l.length], e = [a, b, q.de]; for (let x = Math.floor(Math.min(a[0], b[0]) / Q); x <= Math.floor(Math.max(a[0], b[0]) / Q); x++) for (let y = Math.floor(Math.min(a[1], b[1]) / Q); y <= Math.floor(Math.max(a[1], b[1]) / Q); y++) { const k = x * 9999 + y; E.has(k) ? E.get(k).push(e) : E.set(k, [e]); } });
+    return (x, y, pad = 0, year = 1e5) => {
+        if (!P.some(({ p, b, de }) => de <= year && x > b[0] && x < b[2] && y > b[1] && y < b[3] && inside([x, y], p[0]) && !p.slice(1).some(h => inside([x, y], h)))) return true; if (!pad) return false;
+        for (let i = Math.floor((x - pad) / Q); i <= Math.floor((x + pad) / Q); i++) for (let j = Math.floor((y - pad) / Q); j <= Math.floor((y + pad) / Q); j++) for (const [a, b, de] of E.get(i * 9999 + j) || []) if (de <= year && toSeg([x, y], a, b) < pad) return true; return false;
+    };
+}
+
 function ground(C, D) {
     // Height of the ground at a place. Under each monument the ground is made flat, so that it stands level.
     const r = D.relieve, [w, s, e, n] = r ? r.caja : C.caja, nx = r ? r.nx : 150, ny = r ? r.ny : Math.round(150 * (n - s) / (e - w)), H = new Float32Array(nx * ny);
@@ -186,7 +197,9 @@ async function build(id) {
     const aguas = (C.agua || []).map(a => ({ ...a, polys: a.forma ? forma(a.forma).filter((p, i) => a.solo === undefined || i === a.solo) : a.linea ? linea(a.linea).map(l => [ribbon(l, a.ancho)]) : [[a.poli, ...a.huecos || []].map(l => l.map(p => ll(...p)))] }));
     aguas.forEach(a => { a.boxes = a.polys.map(p => boxOf(p[0])); });
     const islands = (C.islas || []).flatMap(n => forma(n).map(p => p[0]));
-    const wet = (x, y, pad = 0, year) => aguas.some(a => (year === undefined || year >= (a.de ?? -1e5) && year < (a.a ?? 1e5)) && a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] - pad && x < b[2] + pad && y > b[1] - pad && y < b[3] + pad && (inside([x, y], p[0]) && !p.slice(1).some(h => inside([x, y], h)) || pad && p[0].some((q, k) => toSeg([x, y], q, p[0][(k + 1) % p[0].length]) < pad)); })) && !islands.some(p => inside([x, y], p));
+    // `tierra`: a city on islands. Its outline is the land, with quays; all the rest is water, and the bed of it lies under the ground.
+    const suelos = (C.tierra || []).map(t => ({ ...t, polys: forma(t.forma) })), orillas = suelos.length && costa(suelos.filter(t => !t.z));
+    const wet = orillas ? (x, y, pad = 0, year) => orillas(x, y, pad, year) : (x, y, pad = 0, year) => aguas.some(a => (year === undefined || year >= (a.de ?? -1e5) && year < (a.a ?? 1e5)) && a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] - pad && x < b[2] + pad && y > b[1] - pad && y < b[3] + pad && (inside([x, y], p[0]) && !p.slice(1).some(h => inside([x, y], h)) || pad && p[0].some((q, k) => toSeg([x, y], q, p[0][(k + 1) % p[0].length]) < pad)); })) && !islands.some(p => inside([x, y], p));
     // `sigue`: a mountain river, whose water goes down with its valley instead of lying flat.
     const cuestas = aguas.filter(a => a.sigue), sigue = (x, y) => cuestas.some(a => a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] && x < b[2] && y > b[1] && y < b[3] && inside([x, y], p[0]); }));
     cuestas.forEach(a => { a.orilla = a.polys.map(p => p.map(l => l.map(q => G.at(...q)))); });
@@ -221,6 +234,7 @@ async function build(id) {
     }));
     cuestas.forEach(a => a.polys.forEach((p, i) => { water.start(0, 0, 0, 0, [-1e5, -1e5 + 5, 1e5, 0], 0); const pts = p[0], h = a.orilla[i][0]; for (const t of T.ShapeUtils.triangulateShape(pts.map(q => new T.Vector2(...q)), [])) { let [u, v, w] = t; if ((pts[v][0] - pts[u][0]) * (pts[w][1] - pts[u][1]) - (pts[v][1] - pts[u][1]) * (pts[w][0] - pts[u][0]) < 0) [v, w] = [w, v]; water.face([u, v, w].map(k => [...pts[k], h[k] - (C.cauce === undefined ? 2.5 : C.cauce ? C.cauce * .36 : -.8)]), a.color || '#6d98a0', AGUA, 1, [pts[u], pts[v], pts[w]]); } }));
     aguas.filter(a => !a.sigue).forEach(a => a.polys.forEach(p => { water.start(0, 0, 0, (a.z ?? (D.relieve ? C.rio : .3)) - 4, [a.de ?? -1e5, (a.de ?? -1e5) + 5, a.a ?? 1e5, 0], a.cert ?? 0); water.lid(p[0], 4, a.color || '#6d98a0', AGUA, p.slice(1)); }));
+    const land = new Pluma(); suelos.forEach(t => { land.start(0, 0, 0, 0, [t.de ?? -1e5, (t.de ?? -1e5) + 5, t.a ?? 1e5, 0], 0); t.polys.forEach(P => { land.lid(P[0], t.z || 0, t.color || '#b9b0a0', t.pat ?? 27, P.slice(1)); if (!t.z) P.forEach((l, k) => { if (T.ShapeUtils.area(l.map(q => new T.Vector2(...q))) < 0 === !k) l = l.slice().reverse(); l.forEach((a, i) => { const b = l[(i + 1) % l.length]; land.wall(a, b, -C.hondo, C.hondo - .35, '#8f8878', 5, 1.1); land.wall(a, b, -.35, .35, '#e4ddca', 0, 1); }); }); }); });
     await new Promise(r => setTimeout(r, 10));
 
     const group = new T.Scene(), disposables = [];
@@ -230,7 +244,7 @@ async function build(id) {
     const add = (geo, cast) => { const m = new T.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = true; m.customDepthMaterial = dep; m.frustumCulled = false; group.add(m); disposables.push(geo); return m; };
     const relieve = relieves(pen.muros); pen.muros = null;
     let tris = pen.i.length / 3;
-    const malla = pen.geometry(); trozos(malla, 260).forEach(g => { add(g, true).frustumCulled = true; }); disposables.push(malla); if (water.i.length) add(water.geometry(), false);
+    const malla = pen.geometry(); trozos(malla, 260).forEach(g => { add(g, true).frustumCulled = true; }); disposables.push(malla); if (water.i.length) add(water.geometry(), false); if (land.i.length) add(land.geometry(), true);
 
     /* Ground */
     const gm = groundMesh(C, G, D, wet); gm.receiveShadow = true; group.add(gm); disposables.push(gm.geometry, gm.material);
@@ -258,7 +272,7 @@ async function build(id) {
     c.calleCerca = (x, y, far, year) => { let best = null, at = far; const I = Math.floor(x / Q), J = Math.floor(y / Q); for (let i = I - 1; i <= I + 1; i++) for (let j = J - 1; j <= J + 1; j++) for (const r of cells.get(i * 9999 + j) || []) { if ((r.k.de ?? C.desde) > year || (r.k.a ?? 1e5) < year) continue; const d = toSeg([x, y], r.a, r.b) - r.w / 2; if (d < at) { at = d; best = r; } } if (!best) return null; const L = Math.hypot(best.b[0] - best.a[0], best.b[1] - best.a[1]) || 1, ux = (best.b[0] - best.a[0]) / L, uy = (best.b[1] - best.a[1]) / L, t = clamp((x - best.a[0]) * ux + (y - best.a[1]) * uy, 0, L); return { x: best.a[0] + ux * t, y: best.a[1] + uy * t, ux, uy, w: best.w, d: (y - best.a[1]) * ux - (x - best.a[0]) * uy }; };
     c.suelo = (x, y) => c.sol ? c.sol.suelo(x, y, G.at(x, y) + 3.4) : G.at(x, y) + (c.calleCerca(x, y, 0, uni.uYear.value) ? D.relieve ? .7 : .22 : 0);
     c.cerca = new Cerca(c, group, mats, uni, innerWidth < 800 || navigator.hardwareConcurrency < 5);
-    const rios = aguas.filter(a => a.barcas !== false && !/foso/.test(a.forma || '') && !/estanque|baray|canal/.test(a.nombre || '') && (a.ancho ?? 99) > 40).flatMap(a => a.polys.map((p, i) => ({ box: a.boxes[i] }))); if (rios.length && C.barcas !== 0) c.cerca.barcas(rios, C.barcas ?? 22, D.relieve ? C.rio + .1 : .4);
+    const rios = aguas.filter(a => a.barcas !== false && !/foso/.test(a.forma || '') && !/estanque|baray|canal/.test(a.nombre || '') && (a.ancho ?? 99) > 40).flatMap(a => a.polys.map((p, i) => ({ box: orillas ? C.caja : a.boxes[i] }))); if (rios.length && C.barcas !== 0) c.cerca.barcas(rios, C.barcas ?? 22, D.relieve ? C.rio + .1 : orillas ? .1 - C.hondo * .5 : .4);
     c.aves = c.cerca.aves(mats.aves);
     c.dispose = () => { c.cerca.dispose(); disposables.forEach(d => d.dispose()); light.dispose(); group.children.forEach(q => q.isInstancedMesh && q.dispose()); };
     return c;
@@ -274,10 +288,10 @@ function ribbon(l, w) { const L = [], Rr = []; l.forEach((p, i) => { const a = l
 function density(b, y) { const t = b.llena; if (y < t[0][0]) return 0; for (let i = 0; i < t.length - 1; i++) if (y < t[i + 1][0]) return mix(t[i][1], t[i + 1][1], (y - t[i][0]) / (t[i + 1][0] - t[i][0])); return t[t.length - 1][1]; }
 function groundMesh(C, G, D, wet) {
     const g = new T.BufferGeometry(), N = G.nx * G.ny, P = new Float32Array(N * 3), K = new Float32Array(N * 3), F = new Float32Array(N), idx = [], big = Math.max(G.e - G.w, G.n - G.s);
-    for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const q = j * G.nx + i; P.set([G.X(i), G.H[q] + (D.relieve ? 0 : 0), -G.Y(j)], q * 3); if (i && j) { const a = q - G.nx - 1, b = q - G.nx, c = q - 1; idx.push(a, c, b, b, c, q); } }
+    for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const q = j * G.nx + i; P.set([G.X(i), G.H[q] - (C.hondo || 0), -G.Y(j)], q * 3); if (i && j) { const a = q - G.nx - 1, b = q - G.nx, c = q - 1; idx.push(a, c, b, b, c, q); } }
     // A wide skirt so that the plain goes on to the horizon.
     const S = [], k0 = N, far = big * 2.2, cx = (G.w + G.e) / 2, cy = (G.n + G.s) / 2, edge = []; for (let i = 0; i < G.nx; i++) edge.push(i); for (let j = 1; j < G.ny; j++) edge.push(j * G.nx + G.nx - 1); for (let i = G.nx - 2; i >= 0; i--) edge.push((G.ny - 1) * G.nx + i); for (let j = G.ny - 2; j > 0; j--) edge.push(j * G.nx);
-    edge.forEach(q => { const x = P[q * 3] - cx, z = P[q * 3 + 2] + cy, l = Math.max(Math.abs(x), Math.abs(z)); S.push(cx + x / l * far, D.relieve ? C.borde ?? C.rio + 12 : 0, -cy + z / l * far); });
+    edge.forEach(q => { const x = P[q * 3] - cx, z = P[q * 3 + 2] + cy, l = Math.max(Math.abs(x), Math.abs(z)); S.push(cx + x / l * far, D.relieve ? C.borde ?? C.rio + 12 : -(C.hondo || 0), -cy + z / l * far); });
     const all = new Float32Array(N * 3 + S.length); all.set(P); all.set(S, N * 3); edge.forEach((q, i) => { const j = (i + 1) % edge.length; idx.push(q, edge[j], k0 + i, edge[j], k0 + j, k0 + i); });
     const colors = new Float32Array(all.length), field = new Float32Array(all.length / 3).fill(1);
     g.setAttribute('position', new T.BufferAttribute(all, 3)); g.setAttribute('color', new T.BufferAttribute(colors, 3)); g.setAttribute('aField', new T.BufferAttribute(field, 1)); g.setIndex(idx); g.computeVertexNormals();
@@ -318,7 +332,7 @@ vec2 g3 = vec2(texture2D(tNoise, vXZ * .61 + vec2(.006, 0.)).a, texture2D(tNoise
 function houses(C, G, D, { ll, linea, roads, solids, wet, rnd, aguas }) {
     const sets = {}, small = innerWidth < 800 || navigator.hardwareConcurrency < 5, share = small ? .85 : 1; let n = 0;
     const sol = solids.filter(m => m.planta).map(m => ({ m, c: Math.cos((m.ang || 0) * Math.PI / 180), s: Math.sin((m.ang || 0) * Math.PI / 180) }));
-    function lives(b, x, y, pad) {
+    function lives(b, x, y, pad, orilla = pad) {
         // The stretches of years in which a house stands here: a town can be emptied and built again.
         const u = rnd(), t = b.llena, out = []; let de = null;
         for (let i = 0; i < t.length; i++) { const v = t[i][1], p = i ? t[i - 1] : [t[0][0] - 1, 0]; if (de === null && v > u) de = p[1] === v ? p[0] : mix(p[0], t[i][0], clamp((u - p[1]) / (v - p[1]), 0, 1)); else if (de !== null && v <= u) { out.push([de, mix(p[0], t[i][0], clamp((p[1] - u) / (p[1] - v || 1), 0, 1))]); de = null; } }
@@ -326,15 +340,20 @@ function houses(C, G, D, { ll, linea, roads, solids, wet, rnd, aguas }) {
         const near = out.length ? sol.filter(({ m, c, s }) => { const dx = x - m.at[0], dy = y - m.at[1]; if (Math.abs(dx) > m.r + pad || Math.abs(dy) > m.r + pad || m.dentro && b.dentro === m.id) return false; const lx = Math.abs(dx * c + dy * s), ly = Math.abs(-dx * s + dy * c); return lx < m.planta[0] / 2 + pad && ly < m.planta[1] / 2 + pad && !(m.hueco && lx < m.hueco[0] / 2 - pad && ly < m.hueco[1] / 2 - pad); }) : [];
         return out.map(([d, a]) => {
             for (const { m } of near) { if (m.de > d + 1) a = Math.min(a, m.de); else if ((m.a ?? 1e5) > 9e4 || !m.libera) return null; else if (m.a < a) d = Math.max(d, m.a + 20); else return null; }
-            return a - d > 5 && !wet(x, y, pad, d + 1) && !wet(x, y, pad, Math.min(a - 1, 2027)) ? [d, a] : null;
+            return a - d > 5 && !wet(x, y, orilla, d + 1) && !wet(x, y, orilla, Math.min(a - 1, 2027)) ? [d, a] : null;
         }).filter(Boolean);
     }
     const put = (kind, h) => { (sets[kind] = sets[kind] || []).push(h); n++; };
     (C.barrios || []).filter(b => b.pieza).forEach(b => {
-        const Z = b.zona.map(p => ll(...p)), [x0, y0, x1, y1] = boxOf(Z), sep = b.paso, [w, d, h] = b.casa, colors = b.colores || ['#e6d3ae', '#dcc39a', '#e9dcc0', '#d2b68c'];
+        const Z = b.zona.map(p => ll(...p)), [x0, y0, x1, y1] = boxOf(Z), sep = b.paso, [w, d, h] = b.casa || b.tallas[0], colors = b.colores || ['#e6d3ae', '#dcc39a', '#e9dcc0', '#d2b68c'];
         const lane = b.manzana || [5, 2], alley = b.calleja ?? sep * .45;
         const try1 = (x, y, ang) => { if (!inside([x, y], Z) || rnd() > share) return; for (const l of lives(b, x, y, sep * .42)) { const k = .82 + rnd() * .36; put(b.pieza, { casa: b.casa, x, y, z: G.at(x, y), ang: ang + (rnd() < .5 ? Math.PI / 2 : 0) * (Math.abs(w - d) < 2), w: w * (.85 + rnd() * .25), d: d * (.85 + rnd() * .25), h: h * (b.varia ? .55 + rnd() * b.varia : k), de: l[0], a: l[1], ruina: b.ruina, c: colors[Math.floor(rnd() * colors.length)] }); } };
-        if (b.modo === 'calles') {
+        if (b.modo === 'lista') { // The outlines of the houses of today, as rectangles. `tallas`: the sizes of the houses drawn from near.
+            const L = D.casas; for (let i = 0; i < L.length; i += 5) {
+                const [x, y, a, c, g] = L.slice(i, i + 5); if (!inside([x, y], Z) || b.fuera && inside([x, y], b.fuera)) continue; const S = b.tallas.reduce((p, q) => Math.abs(Math.sqrt(a * c) - Math.sqrt(q[0] * q[1])) < Math.abs(Math.sqrt(a * c) - Math.sqrt(p[0] * p[1])) ? q : p), giro = a < c ? 1 : 0;
+                for (const l of lives(b, x, y, Math.min(a, c) * .2, 0)) put(b.pieza, { casa: S, x, y, z: G.at(x, y), ang: (g + (giro ? 90 : 0) + (rnd() < .5 ? 180 : 0)) * Math.PI / 180, w: giro ? c : a, d: giro ? a : c, h: S[2] * (b.varia ? 1 - b.varia / 2 + rnd() * b.varia : .85 + rnd() * .3), de: l[0], a: l[1], ruina: b.ruina, c: colors[Math.floor(rnd() * colors.length)] });
+            }
+        } else if (b.modo === 'calles') {
             const near = roads.filter(r => toSeg([(x0 + x1) / 2, (y0 + y1) / 2], r.a, r.b) < Math.hypot(x1 - x0, y1 - y0) / 2 + 400), reach = b.alcance || 260;
             near.forEach(r => {
                 const L = Math.hypot(r.b[0] - r.a[0], r.b[1] - r.a[1]), ux = (r.b[0] - r.a[0]) / L, uy = (r.b[1] - r.a[1]) / L, rows = Math.floor(reach / sep);

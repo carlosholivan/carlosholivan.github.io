@@ -89,7 +89,7 @@ export class Paseo {
         if (moving) {
             let dx = this.vx * dt, dy = this.vy * dt; const ux = this.vx / v, uy = this.vy / v; let blocked = false;
             for (let i = 0; i < 2; i++) { const L = Math.hypot(dx, dy); if (L < 1e-5) break; const h = this.sol.muro(P.x, -P.z, P.y + ALTO + .05, dx / L, dy / L, L + RADIO); if (!h) break; blocked = true; const k = dx * h[1] + dy * h[2]; if (!i) this.hit = [h[1], h[2], -(ux * h[1] + uy * h[2])]; dx -= h[1] * k; dy -= h[2] * k; if (i) dx = dy = 0; }
-            const [w, so, e, n] = this.city.caja, nx = clamp(P.x + dx, w + 4, e - 4), ny = clamp(-P.z + dy, so + 4, n - 4); if (!this.city.wet(nx, ny, 0, this.sol.year) || this.sol.suelo(nx, ny, P.y + ALTO) > this.city.G.at(nx, ny) + 1) { P.x = nx; P.z = -ny; }
+            const [w, so, e, n] = this.city.caja, nx = clamp(P.x + dx, w + 4, e - 4), ny = clamp(-P.z + dy, so + 4, n - 4); if (!this.city.wet(nx, ny, 0, this.sol.year) || this.sol.suelo(nx, ny, P.y + ALTO) > this.city.G.at(nx, ny) + (this.city.C.tierra ? .15 : 1)) { P.x = nx; P.z = -ny; }
             if (blocked && this.hit[2] > .55 && m > .5) { this.push += dt; if (this.push > .22) { this.climbing = true; P.y += TREPAR * dt * (run ? 1.5 : 1); this.fall = 0; this.face = Math.atan2(this.hit[0], -this.hit[1]); } } else this.push = Math.max(0, this.push - dt * 3);
             if (!this.climbing) { let t = Math.atan2(-this.vx, this.vy) - this.face; t = Math.atan2(Math.sin(t), Math.cos(t)); this.face += t * (1 - Math.exp(-dt * 11)); }
         } else this.push = 0;

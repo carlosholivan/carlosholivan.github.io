@@ -4,11 +4,11 @@ const fs = require('fs'), path = require('path'), root = path.join(__dirname, '.
 (async () => {
     const load = f => import('file://' + path.join(root, 'js', f));
     globalThis.window = {}; require(path.join(root, 'js', 'historia-mapa-indice.js')); require(path.join(root, 'js', 'historia-ciudades-indice.js')); const CIUDADES = window.CIUDADES_INDICE;
-    const code = ['historia-ciudad-formas.js', 'historia-ciudad-formas2.js', 'historia-ciudad-formas3.js', 'historia-ciudad-formas4.js', 'historia-ciudad-formas5.js', 'historia-ciudad-formas6.js'].map(f => fs.readFileSync(path.join(root, 'js', f), 'utf8')).join('\n');
+    const code = ['historia-ciudad-formas.js', 'historia-ciudad-formas2.js', 'historia-ciudad-formas3.js', 'historia-ciudad-formas4.js', 'historia-ciudad-formas5.js', 'historia-ciudad-formas6.js', 'historia-ciudad-formas7.js'].map(f => fs.readFileSync(path.join(root, 'js', f), 'utf8')).join('\n');
     const bad = [], titles = {}; let places = 0, phases = 0;
     const say = (c, t) => bad.push(c + ': ' + t);
     // Two files of shapes must not use the same name: the later one would silently replace the earlier one.
-    for (const key of ['FORMAS', 'PIEZAS']) { const seen = new Set(); for (const n of ['', '2', '3', '4', '5', '6']) for (const k of Object.keys((await load(`historia-ciudad-formas${n}.js`))[key + n])) { if (seen.has(k)) say('formas' + n, 'repeated name ' + k); seen.add(k); } }
+    for (const key of ['FORMAS', 'PIEZAS']) { const seen = new Set(); for (const n of ['', '2', '3', '4', '5', '6', '7']) for (const k of Object.keys((await load(`historia-ciudad-formas${n}.js`))[key + n])) { if (seen.has(k)) say('formas' + n, 'repeated name ' + k); seen.add(k); } }
     for (const i of CIUDADES) {
         const C = (await load(`historia-ciudad-${i.id}.js`)).default, D = JSON.parse(fs.readFileSync(path.join(root, 'data', `ciudad-${i.id}.json`))), ids = new Set();
         if (!fs.existsSync(path.join(root, 'images/historia/ciudades', i.id + '.jpg'))) say(i.id, 'no cover');

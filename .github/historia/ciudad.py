@@ -6,7 +6,7 @@ Heights: Terrain Tiles (Mapzen, AWS open data). The cities of the plains have no
 heights show trees and modern hills more than the ground."""
 import io, json, math, os, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-import numpy as np, pyarrow.compute as pc, pyarrow.dataset as ds, pyarrow.fs as fs, shapely
+import numpy as np, pyarrow.compute as pc, pyarrow.dataset as ds, pyarrow.fs as fs, shapely, shapely.ops
 from PIL import Image
 from scipy.ndimage import gaussian_filter, percentile_filter
 from shapely.affinity import affine_transform
@@ -47,6 +47,9 @@ CITIES = {
     'mohenjodaro': ((68.1360, 27.3265), (68.106, 27.302, 68.166, 27.349), {}),
     'cnosos': ((25.1631, 35.2980), (25.147, 35.285, 25.180, 35.313), {}),
     'kioto': ((135.7480, 35.0030), (135.7020, 34.9690, 135.8000, 35.0450), {'foso': ['80508a80'], 'foso2': ['d1723882'], 'kamo': ['a48852da', '85c6ed9d', '596e01d9', '8a489d22', '861e8478', 'd235e749', '303e0ae6', '67fa2680', '9f6f9585', '85a7f11c', 'c04eaf42', 'cfdb6a81', '2530c69a', '5f8ae839', '3fc57309', '81f34774', 'e3fcb2b0', '426136ce', 'a81f692b', 'cc479880']}),
+    'tombuctu': ((-3.0074, 16.7735), (-3.030, 16.750, -2.985, 16.795), {}),
+    'venecia': ((12.3345, 45.4360), (12.302, 45.420, 12.372, 45.450), {}),
+    'ninive': ((43.1560, 36.3600), (43.118, 36.320, 43.200, 36.398), {}),
 }
 # Coasts that have moved: what was sea then and is land now, drawn by us in metres from the centre (approximate).
 OLD_SEA = {
@@ -74,13 +77,55 @@ RELIEF = {'roma': (170, 146, 14, 4), 'atenas': (150, 140, 14, 3), 'tebas': (180,
 BASE = {'persepolis': 1600, 'machupicchu': 1900, 'petra': 850, 'changan': 360, 'cordoba': 80, 'zimbabue': 1000, 'cuzco': 3300}   # metres above the sea taken away, so that the numbers stay small
 RAW = ['machupicchu', 'pompeya', 'petra', 'zimbabue', 'cuzco', 'cnosos']                    # no roofs of today to take away: the low filter would shave the ridge
 # Cities of the plain that stood on platforms of brick: centre, half width and half depth, height, width of the slope (metres, drawn by us from the satellite picture).
-MOUNDS = {'mohenjodaro': [(-325, -95, 105, 75, 11, 32), (-335, -290, 80, 130, 8.5, 34), (70, -90, 150, 250, 4.5, 70), (30, -500, 170, 170, 5, 60), (360, -200, 220, 330, 3, 90)]}
+MOUNDS = {'mohenjodaro': [(-325, -95, 105, 75, 11, 32), (-335, -290, 80, 130, 8.5, 34), (70, -90, 150, 250, 4.5, 70), (30, -500, 170, 170, 5, 60), (360, -200, 220, 330, 3, 90)],
+          'ninive': [(-330, -20, 225, 300, 20, 60), (-420, -180, 160, 200, 20, 60), (-190, 170, 110, 120, 20, 60), (490, -1185, 120, 105, 15, 70)]}
+# Cities whose houses are the outlines of today, each cut into rectangles: [x, y, width, depth, angle] in metres. The polygon is the part that is old.
+HOUSES = {'tombuctu': [(-420, -330), (-300, -400), (120, -330), (330, -180), (420, 60), (380, 360), (250, 470), (20, 480), (-160, 380), (-360, 240), (-440, 0)], 'venecia': None}
+# Venice: the land is what is not water. What was filled in after 1850 (station, port, Tronchetto, Sant'Elena, Sacca Fisola) is kept apart, by our own line on the map.
+NEW_LAND = {'venecia': [[(-3000, -900), (-1900, -900), (-1830, -380), (-1480, -300), (-1440, 330), (-1130, 620), (-1160, 1100), (-3000, 2200)], [(1950, -450), (2250, -380), (3200, -300), (3200, -2000), (1900, -2000), (1880, -800)], [(-2400, -900), (-1420, -860), (-1440, -1400), (-2400, -1400)]]}
 TYPES = ['water', 'land', 'infrastructure']
 
 def table(box, kind, theme=None):
     s3 = fs.S3FileSystem(anonymous=True, region='us-west-2', proxy_options=os.environ.get('HTTPS_PROXY'), tls_ca_file_path=os.environ.get('SSL_CERT_FILE', ''))
     f = (pc.field('bbox', 'xmin') < box[2]) & (pc.field('bbox', 'xmax') > box[0]) & (pc.field('bbox', 'ymin') < box[3]) & (pc.field('bbox', 'ymax') > box[1])
     return ds.dataset(RELEASE + f'theme={theme or "base/type=" + kind}/', filesystem=s3, format='parquet').to_table(columns=['id', 'geometry', 'class', 'names'], filter=f).to_pylist()
+
+def rectangles(g, depth=0):
+    # A house with wings becomes several rectangles: cut in two halves while it fills its box badly or is very long.
+    r = g.minimum_rotated_rectangle
+    if r.geom_type != 'Polygon' or g.area < 14: return []
+    c = list(r.exterior.coords); a, b = np.subtract(c[1], c[0]), np.subtract(c[2], c[1]); w, d = np.hypot(*a), np.hypot(*b)
+    if depth < 5 and (g.area / r.area < .78 and g.area > 70 or max(w, d) > 30 or max(w, d) / min(w, d) > 2.6):
+        u, v, l = (a, b, 0) if w >= d else (b, a, 1); o = np.array(c[l]); m = o + u / 2
+        half = shapely.Polygon([o - v * 3 - u, m - v * 3, m + v * 3, o + v * 3 - u])
+        return [x for k in (g.intersection(half), g.difference(half)) for q in getattr(k, 'geoms', [k]) if q.geom_type == 'Polygon' for x in rectangles(q, depth + 1)]
+    f = (g.area / r.area) ** .5; x, y = r.centroid.coords[0]
+    return [[round(x, 1), round(y, 1), round(w * f, 1), round(d * f, 1), round(math.degrees(math.atan2(a[1], a[0])) % 180)]]
+
+def venice(out, box, local, frame):
+    water = shapely.union_all([local(shapely.from_wkb(r['geometry'])) for r in table(box, 'water') if 'Polygon' in shapely.from_wkb(r['geometry']).geom_type and r['class'] not in ('fountain', 'swimming_pool')])
+    land = frame.difference(water.buffer(0)); new = shapely.union_all([shapely.Polygon(p) for p in NEW_LAND['venecia']]); flat = lambda g: [[[round(v, 1) for p in r.coords[:-1] for v in p] for r in [q.exterior, *q.interiors]] for q in getattr(g, 'geoms', [g]) if q.geom_type == 'Polygon' and q.area > 60]
+    out['formas'] = {'tierra': flat(land.difference(new).simplify(.6)), 'nueva': flat(land.intersection(new).simplify(.8))}
+    s3 = fs.S3FileSystem(anonymous=True, region='us-west-2', proxy_options=os.environ.get('HTTPS_PROXY'), tls_ca_file_path=os.environ.get('SSL_CERT_FILE', '')); f = (pc.field('bbox', 'xmin') < box[2]) & (pc.field('bbox', 'xmax') > box[0]) & (pc.field('bbox', 'ymin') < box[3]) & (pc.field('bbox', 'ymax') > box[1])
+    parts = []
+    for r in ds.dataset(RELEASE + 'theme=transportation/type=segment/', filesystem=s3, format='parquet').to_table(columns=['geometry', 'class', 'road_flags'], filter=f).to_pylist():
+        for k in r['road_flags'] or []:
+            if 'is_bridge' in k['values'] and r['class'] in ('pedestrian', 'footway', 'steps', 'path'): a, b = k['between'] or (0, 1); parts.append(shapely.ops.substring(local(shapely.from_wkb(r['geometry'])), a, b, normalized=True))
+    for g in shapely.union_all([p.buffer(.8) for p in parts]).geoms:   # the steps and the deck of one bridge touch each other: keep the line between its two far ends
+        c = [q for p in parts if p.intersects(g) for q in (p.coords[0], p.coords[-1])]; a, b = max(((p, q) for p in c for q in c), key=lambda k: math.dist(*k)); l = shapely.LineString([a, b]) if a != b else None
+        far = lambda x, y: l.centroid.distance(shapely.Point(x, y)) > 40   # the four bridges of the Grand Canal: Rialto is a monument, the others are modern
+        if l and far(111, 236) and 4 < l.length < 62 and not land.contains(l): out['lineas'].setdefault('puentes' if far(-434, -484) and far(-912, 560) and far(-1177, 316) else 'nuevos', []).append([round(v, 1) for p in l.coords for v in p])
+
+def houses(name, out, box, local):
+    zone = HOUSES[name] and shapely.Polygon(HOUSES[name]); out['casas'] = []; out['iglesias'] = []
+    for r in table(box, '', 'buildings/type=building'):
+        g = local(shapely.from_wkb(r['geometry'])).buffer(0)
+        if zone and not zone.contains(g.centroid) or r['class'] in ('hut', 'shed', 'kiosk', 'roof', 'industrial'): continue
+        big = [q for q in getattr(g, 'geoms', [g]) if q.geom_type == 'Polygon']
+        if r['class'] == 'church' and g.area > 200: q = list(g.minimum_rotated_rectangle.exterior.coords); a, b = np.subtract(q[1], q[0]), np.subtract(q[2], q[1]); a, b = (a, b) if np.hypot(*a) < np.hypot(*b) else (b, a); c = g.minimum_rotated_rectangle.centroid; out['iglesias'].append([round(c.x), round(c.y), round(np.hypot(*a)), round(np.hypot(*b)), round(math.degrees(math.atan2(a[1], a[0])) % 360), (r['names'] or {}).get('primary') or ''])
+        else: out['casas'] += [v for q in big for v in rectangles(q)]
+    if not out['iglesias']: del out['iglesias']
+    out['casas'] = [v for h in out['casas'] for v in h]
 
 def heights(box, z, nx, ny, smooth, raw):
     w, s, e, n = box
@@ -150,6 +195,8 @@ def make(name):
         for x, y, a, b, h, t in MOUNDS[name]:
             k = np.clip(1 - np.hypot(np.maximum(np.abs(X - x) - a, 0), np.maximum(np.abs(Y - y) - b, 0)) / t, 0, 1); H = np.maximum(H, 4 + h * k * k * (3 - 2 * k))
         out['relieve'] = {'caja': [w, s, e, n], 'nx': nx, 'ny': ny, 'dm': [int(v) for v in np.round(H * 10).ravel()]}
+    if name == 'venecia': venice(out, box, local, frame)
+    if name in HOUSES: houses(name, out, box, local)
     os.makedirs('data', exist_ok=True)
     with open(f'data/ciudad-{name}.json', 'w') as f: json.dump(out, f, separators=(',', ':'))
     print(name, {k: len(v) for k, v in {**out['formas'], **out['lineas']}.items()}, os.path.getsize(f'data/ciudad-{name}.json') // 1024, 'KB')
