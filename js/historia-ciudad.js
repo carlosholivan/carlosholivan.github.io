@@ -3,10 +3,11 @@
 import * as T from './historia-three.js';
 import { Pluma, FORMAS as FORMAS1, PIEZAS as PIEZAS1, muralla, AGUA } from './historia-ciudad-formas.js';
 import { FORMAS2, PIEZAS2 } from './historia-ciudad-formas2.js';
+import { FORMAS3, PIEZAS3 } from './historia-ciudad-formas3.js';
 import { ruido, cielo, HORAS } from './historia-ciudad-detalle.js';
 import { Cerca, relieves, ocupacion, conDetalle, esArbol } from './historia-ciudad-cerca.js';
 import { Paseo } from './historia-ciudad-paseo.js';
-const FORMAS = { ...FORMAS1, ...FORMAS2 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2 };
+const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3 };
 
 const App = window.HistoriaApp, el = App.el, $ = id => document.getElementById(id), LISTA = window.CIUDADES_INDICE;
 const CERT = [['Seguro', 'El edificio existe o se ha excavado, y su sitio y su tamaño se conocen.'], ['Probable', 'Se sabe que existió. Parte del sitio, de la altura o de la forma es una deducción.'], ['Hipótesis', 'Colocado para dar una idea. Así pudo ser, pero no hay prueba de este detalle.']];
@@ -183,7 +184,10 @@ async function build(id) {
     aguas.forEach(a => { a.boxes = a.polys.map(p => boxOf(p[0])); });
     const islands = (C.islas || []).flatMap(n => forma(n).map(p => p[0]));
     const wet = (x, y, pad = 0, year) => aguas.some(a => (year === undefined || year >= (a.de ?? -1e5) && year < (a.a ?? 1e5)) && a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] - pad && x < b[2] + pad && y > b[1] - pad && y < b[3] + pad && (inside([x, y], p[0]) && !p.slice(1).some(h => inside([x, y], h)) || pad && p[0].some((q, k) => toSeg([x, y], q, p[0][(k + 1) % p[0].length]) < pad)); })) && !islands.some(p => inside([x, y], p));
-    if (D.relieve) for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); if (wet(x, y, 12)) G.H[j * G.nx + i] = C.rio - 7; else if (G.H[j * G.nx + i] < C.rio + 3) G.H[j * G.nx + i] = C.rio + 3; }
+    // `sigue`: a mountain river, whose water goes down with its valley instead of lying flat.
+    const cuestas = aguas.filter(a => a.sigue), sigue = (x, y) => cuestas.some(a => a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] && x < b[2] && y > b[1] && y < b[3] && inside([x, y], p[0]); }));
+    cuestas.forEach(a => { a.orilla = a.polys.map(p => p.map(l => l.map(q => G.at(...q)))); });
+    if (D.relieve) for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); if (sigue(x, y)) G.H[j * G.nx + i] -= 7; else if (wet(x, y, 12)) G.H[j * G.nx + i] = C.rio - 7; else if (G.H[j * G.nx + i] < C.rio + 3) G.H[j * G.nx + i] = C.rio + 3; }
     const M = C.monumentos.map(m => {
         const at = place(m), [fw, fd] = m.planta || [30, 30], r = Math.hypot(fw, fd) / 2;
         let base = m.z !== undefined ? m.z : D.relieve ? G.at(...at) : 0;
@@ -209,7 +213,8 @@ async function build(id) {
         pen.start(0, 0, 0, 0, [k.de ?? C.desde, (k.de ?? C.desde) + 5, k.a ?? 1e5, 0], k.cert ?? 1);
         for (let i = 0; i < l.length - 1; i++) { const a = l[i], b = l[i + 1], L = Math.hypot(b[0] - a[0], b[1] - a[1]), n = D.relieve ? Math.ceil(L / 25) : 1, nx = -(b[1] - a[1]) / L * (k.ancho || 8) / 2, ny = (b[0] - a[0]) / L * (k.ancho || 8) / 2; for (let j = 0; j < n; j++) { const p = f => [mix(a[0], b[0], f), mix(a[1], b[1], f)], p0 = p(j / n), p1 = p((j + 1) / n); if (wet(...p0) || wet(...p1)) continue; const h = (x, y) => G.at(x, y) + (D.relieve ? .7 : .22); pen.face([[p0[0] - nx, p0[1] - ny, h(p0[0] - nx, p0[1] - ny)], [p1[0] - nx, p1[1] - ny, h(p1[0] - nx, p1[1] - ny)], [p1[0] + nx, p1[1] + ny, h(p1[0] + nx, p1[1] + ny)], [p0[0] + nx, p0[1] + ny, h(p0[0] + nx, p0[1] + ny)]], k.color || '#d3c19c', k.losas ?? C.losas ? 27 : 30, 1, [[-1, L * j / n], [-1, L * (j + 1) / n], [1, L * (j + 1) / n], [1, L * j / n]].map(q => k.losas ?? C.losas ? [q[0] * (k.ancho || 8) / 2, q[1]] : q)); } }
     }));
-    aguas.forEach(a => a.polys.forEach(p => { water.start(0, 0, 0, (a.z ?? (D.relieve ? C.rio : .3)) - 4, [a.de ?? -1e5, (a.de ?? -1e5) + 5, a.a ?? 1e5, 0], a.cert ?? 0); water.lid(p[0], 4, a.color || '#6d98a0', AGUA, p.slice(1)); }));
+    cuestas.forEach(a => a.polys.forEach((p, i) => { water.start(0, 0, 0, 0, [-1e5, -1e5 + 5, 1e5, 0], 0); const pts = p[0], h = a.orilla[i][0]; for (const t of T.ShapeUtils.triangulateShape(pts.map(q => new T.Vector2(...q)), [])) { let [u, v, w] = t; if ((pts[v][0] - pts[u][0]) * (pts[w][1] - pts[u][1]) - (pts[v][1] - pts[u][1]) * (pts[w][0] - pts[u][0]) < 0) [v, w] = [w, v]; water.face([u, v, w].map(k => [...pts[k], h[k] - 2.5]), a.color || '#6d98a0', AGUA, 1, [pts[u], pts[v], pts[w]]); } }));
+    aguas.filter(a => !a.sigue).forEach(a => a.polys.forEach(p => { water.start(0, 0, 0, (a.z ?? (D.relieve ? C.rio : .3)) - 4, [a.de ?? -1e5, (a.de ?? -1e5) + 5, a.a ?? 1e5, 0], a.cert ?? 0); water.lid(p[0], 4, a.color || '#6d98a0', AGUA, p.slice(1)); }));
     await new Promise(r => setTimeout(r, 10));
 
     const group = new T.Scene(), disposables = [];
@@ -336,7 +341,7 @@ function houses(C, G, D, { ll, linea, roads, solids, wet, rnd, aguas }) {
     });
     (C.arboles || []).forEach(t => {
         const Z = t.zona.map(p => ll(...p)), [x0, y0, x1, y1] = boxOf(Z), N = Math.round(t.n * share), lle = { llena: t.llena || [[-1e5, 1]], dentro: t.dentro };
-        for (let i = 0, k = 0; i < N * 6 && k < N; i++) { const x = mix(x0, x1, rnd()), y = mix(y0, y1, rnd()); if (!inside([x, y], Z) || roads.some(r => toSeg([x, y], r.a, r.b) < r.w / 2 + 3)) continue; k++; const l = lives(lle, x, y, 6)[0]; if (!l) continue; const H = t.alto * (.7 + rnd() * .6), W = H * (t.ancho || .9); put(t.pieza, { casa: [t.alto * (t.ancho || .9), t.alto * (t.ancho || .9), t.alto], x, y, z: G.at(x, y), ang: rnd() * 6, w: W, d: W, h: H, de: l[0], a: l[1], c: ['#ffffff', '#eef2dc', '#dfe8cf'][k % 3] }); }
+        for (let i = 0, k = 0; i < N * 6 && k < N; i++) { const x = mix(x0, x1, rnd()), y = mix(y0, y1, rnd()); if (!inside([x, y], Z) || t.fuera && inside([x, y], t.fuera.map(p => ll(...p))) || roads.some(r => toSeg([x, y], r.a, r.b) < r.w / 2 + 3)) continue; k++; const l = lives(lle, x, y, 6)[0]; if (!l) continue; const H = t.alto * (.7 + rnd() * .6), W = H * (t.ancho || .9); put(t.pieza, { casa: [t.alto * (t.ancho || .9), t.alto * (t.ancho || .9), t.alto], x, y, z: G.at(x, y), ang: rnd() * 6, w: W, d: W, h: H, de: l[0], a: l[1], c: ['#ffffff', '#eef2dc', '#dfe8cf'][k % 3] }); }
     });
     return { sets, n };
 }

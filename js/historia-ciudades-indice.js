@@ -12,7 +12,11 @@ window.CIUDADES_INDICE = [
     { id: 'pekin', ll: [116.391, 39.9165], nombre: 'Pekín y la Ciudad Prohibida', años: '1293 a hoy', epocas: 6, relatos: [['china', 5], ['china', 6], ['estepa', 4], ['estepa', 5]] },
     { id: 'teotihuacan', ll: [-98.844, 19.6925], nombre: 'Teotihuacán', años: '100 a. C. a hoy', epocas: 6, relatos: [['mesoamerica', 1]] },
     { id: 'tikal', ll: [-89.6236, 17.222], nombre: 'Tikal', años: '350 a. C. a hoy', epocas: 6, relatos: [['mesoamerica', 2]] },
-    { id: 'tenochtitlan', ll: [-99.1318, 19.435], nombre: 'Tenochtitlan', años: '1325 a hoy', epocas: 6, relatos: [['mesoamerica', 3], ['mesoamerica', 4], ['corona-espanola', 2]] }
+    { id: 'tenochtitlan', ll: [-99.1318, 19.435], nombre: 'Tenochtitlan', años: '1325 a hoy', epocas: 6, relatos: [['mesoamerica', 3], ['mesoamerica', 4], ['corona-espanola', 2]] },
+    { id: 'constantinopla', ll: [28.976, 41.0085], nombre: 'Constantinopla', años: '320 a hoy', epocas: 8, relatos: [['grecia-roma', 5], ['cristianismo', 1], ['cristianismo', 3], ['persia-arabes-turcos', 5], ['islam', 4]] },
+    { id: 'pompeya', ll: [14.487, 40.75], nombre: 'Pompeya', años: '300 a. C. a hoy', epocas: 6, relatos: [['grecia-roma', 3], ['romances', 0]] },
+    { id: 'persepolis', ll: [52.8905, 29.9355], nombre: 'Persépolis', años: '505 a. C. a hoy', epocas: 6, relatos: [['persia-arabes-turcos', 0], ['grecia-roma', 1], ['grecia-roma', 2]] },
+    { id: 'machupicchu', ll: [-72.545, -13.1631], nombre: 'Machu Picchu', años: '1430 a hoy', epocas: 6, relatos: [['andes', 2], ['andes', 3]] }
 ];
 // The cities in 3D that belong to a map of a story, and the card that opens one.
 window.CIUDADES_EN = function (story, map) { return window.CIUDADES_INDICE.filter(function (c) { return c.relatos.some(function (r) { return r[0] === story && r[1] === map; }); }); };

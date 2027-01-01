@@ -31,17 +31,34 @@ CITIES = {
     'teotihuacan': ((-98.8440, 19.6925), (-98.875, 19.665, -98.815, 19.72), {}),
     'tenochtitlan': ((-99.1318, 19.4350), (-99.20, 19.37, -99.06, 19.50), {}),
     'tikal': ((-89.6236, 17.2220), (-89.645, 17.205, -89.60, 17.238), {}),
+    'constantinopla': ((28.9760, 41.0085), (28.896, 40.978, 29.012, 41.056), {'mar': ['5885c435', 'f55fe20d', '094736ce']}),
+    'pompeya': ((14.4870, 40.7500), (14.3945, 40.723, 14.5345, 40.8445), {'mar': ['80d8341a', 'd9f2afc3'], 'sarno': ['ec8f3232', '7c2ac034']}),
+    'persepolis': ((52.8905, 29.9355), (52.865, 29.91, 52.925, 29.965), {}),
+    'machupicchu': ((-72.5450, -13.1631), (-72.562, -13.180, -72.528, -13.146), {}),
+}
+# Coasts that have moved: what was sea then and is land now, drawn by us in metres from the centre (approximate).
+OLD_SEA = {
+    'constantinopla': [(-4700, -2230), (-4560, -2160), (-4250, -1960), (-3990, -1730), (-3780, -1440), (-3650, -1040), (-3430, -915), (-3150, -810), (-2700, -740), (-2450, -660), (-1650, -660), (-1300, -655), (-1050, -655), (-700, -685), (-319, -710), (31, -695), (310, -640), (580, -490), (790, -270), (1500, -400), (2000, -1500), (1000, -2800), (-4700, -2800)],
+    'pompeya': [(-3900, 250), (-3000, 180), (-2100, 60), (-1500, -120), (-1180, -420), (-1000, -800), (-1120, -1300), (-1350, -2000), (-1500, -3000), (-7800, -3000), (-7800, 0)],
+}
+# Lines taken whole: name, theme/type, classes, and the box (metres) they must be in.
+LINES = {
+    'pompeya': [('calles', 'transportation/type=segment', ['pedestrian'], (-520, -210, 800, 480)), ('paredes', 'base/type=infrastructure', ['wall'], (-520, -215, 800, 460)), ('muralla', 'base/type=infrastructure', ['city_wall'], (-520, -300, 800, 480))],
+    'machupicchu': [('andenes', 'base/type=infrastructure', ['retaining_wall', 'wall'], (-130, -240, 240, 170)), ('escaleras', 'transportation/type=segment', ['steps', 'footway', 'path'], (-330, -420, 420, 420))],
 }
 RELIEF = {'roma': (170, 146, 14, 4), 'atenas': (150, 140, 14, 3), 'tebas': (180, 130, 13, 2), 'jerusalen': (160, 140, 14, 3),
-          'guiza': (160, 125, 14, 2), 'teotihuacan': (170, 160, 13, 2), 'tikal': (150, 120, 14, 3)}   # points east and north, zoom, smoothing
+          'guiza': (160, 125, 14, 2), 'teotihuacan': (170, 160, 13, 2), 'tikal': (150, 120, 14, 3),
+          'constantinopla': (215, 190, 13, 2), 'pompeya': (240, 270, 13, 1), 'persepolis': (260, 270, 14, 2), 'machupicchu': (230, 235, 14, 1)}   # points east and north, zoom, smoothing
+BASE = {'persepolis': 1600, 'machupicchu': 1900}   # metres above the sea taken away, so that the numbers stay small
+RAW = ['machupicchu', 'pompeya']                    # no roofs of today to take away: the low filter would shave the ridge
 TYPES = ['water', 'land', 'infrastructure']
 
-def table(box, kind):
+def table(box, kind, theme=None):
     s3 = fs.S3FileSystem(anonymous=True, region='us-west-2', proxy_options=os.environ.get('HTTPS_PROXY'), tls_ca_file_path=os.environ.get('SSL_CERT_FILE', ''))
     f = (pc.field('bbox', 'xmin') < box[2]) & (pc.field('bbox', 'xmax') > box[0]) & (pc.field('bbox', 'ymin') < box[3]) & (pc.field('bbox', 'ymax') > box[1])
-    return ds.dataset(RELEASE + f'theme=base/type={kind}/', filesystem=s3, format='parquet').to_table(columns=['id', 'geometry', 'class', 'names'], filter=f).to_pylist()
+    return ds.dataset(RELEASE + f'theme={theme or "base/type=" + kind}/', filesystem=s3, format='parquet').to_table(columns=['id', 'geometry', 'class', 'names'], filter=f).to_pylist()
 
-def heights(box, z, nx, ny, smooth):
+def heights(box, z, nx, ny, smooth, raw):
     w, s, e, n = box
     fx = lambda l: (l + 180) / 360 * 2 ** z
     fy = lambda l: (1 - math.asinh(math.tan(math.radians(l))) / math.pi) / 2 * 2 ** z
@@ -57,7 +74,7 @@ def heights(box, z, nx, ny, smooth):
     A = np.zeros(((y1 - y0 + 1) * 256, (x1 - x0 + 1) * 256))
     with ThreadPoolExecutor(12) as p:
         for (x, y), a in p.map(tile, [(x, y) for x in range(x0, x1 + 1) for y in range(y0, y1 + 1)]): A[(y - y0) * 256:(y - y0 + 1) * 256, (x - x0) * 256:(x - x0 + 1) * 256] = a
-    A = gaussian_filter(percentile_filter(A[::2, ::2], 12, 17), smooth).repeat(2, 0).repeat(2, 1)   # the heights see the roofs of today: keep the streets
+    A = gaussian_filter(A, smooth) if raw else gaussian_filter(percentile_filter(A[::2, ::2], 12, 17), smooth).repeat(2, 0).repeat(2, 1)   # the heights see the roofs of today: keep the streets
     X = ((fx(np.linspace(w, e, nx)) - x0) * 256).astype(int)
     Y = np.array([int((fy(l) - y0) * 256) for l in np.linspace(n, s, ny)])
     return A[np.ix_(Y, X)]
@@ -82,10 +99,22 @@ def make(name):
             if name == 'angkor' and kind == 'water' and r['id'][:8] in ('c4c1fbaa', 'bc70475a'):
                 q = local(g).intersection(frame).simplify(8)
                 for l in getattr(q, 'geoms', [q]): out['lineas'].setdefault('rio', []).append([round(v) for p in l.coords for v in p])
+    if name in OLD_SEA:
+        g = shapely.union_all([shapely.Polygon([(r[i], r[i + 1]) for i in range(0, len(r), 2)]).buffer(0) for p in out['formas']['mar'] for r in p[:1]] + [shapely.Polygon(OLD_SEA[name]).intersection(frame)]).simplify(4)
+        out['formas']['mar'] = [[[round(v) for p in r.coords[:-1] for v in p] for r in [q.exterior, *q.interiors]] for q in getattr(g, 'geoms', [g]) if q.area > 400]
+    for key, theme, classes, lim in LINES.get(name, []):
+        keep = shapely.box(*lim)
+        for r in table(box, '', theme):
+            g = local(shapely.from_wkb(r['geometry']))
+            if r['class'] not in classes or not keep.contains(g.centroid): continue
+            g = g.simplify(.3)
+            for l in getattr(g, 'geoms', [g]):
+                l = l.exterior if l.geom_type == 'Polygon' else l
+                if l.length > 2: out['lineas'].setdefault(key, []).append([round(v, 1) for p in l.coords for v in p])
     if name in RELIEF:
         if name == 'roma': out['formas'].setdefault('rio', []).extend(out['formas'].pop('tiber', []))
         nx, ny, z, smooth = RELIEF[name]
-        h = heights(box, z, nx, ny, smooth)
+        h = heights(box, z, nx, ny, smooth, name in RAW) - BASE.get(name, 0)
         out['relieve'] = {'caja': [round(v) for v in frame.bounds], 'nx': nx, 'ny': ny, 'dm': [int(v) for v in np.round(h * 10).ravel()]}
     os.makedirs('data', exist_ok=True)
     with open(f'data/ciudad-{name}.json', 'w') as f: json.dump(out, f, separators=(',', ':'))
