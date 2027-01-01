@@ -28,7 +28,7 @@
 <main>
 <section class="view wrap" data-view="inicio" hidden>
     <div class="head">
-        <div><p class="quiet">El mundo en 21 historias</p><h1>Historia</h1></div>
+        <div><p class="quiet" id="howMany">El mundo en mapas</p><h1>Historia</h1></div>
         <a class="round" href="#personajes" aria-label="Buscar un personaje" data-icon="search"></a>
         <button type="button" class="round" data-dark aria-label="Modo claro u oscuro" data-icon="moon"></button>
     </div>
@@ -37,9 +37,19 @@
         <img id="heroCover" alt="">
         <span class="hero-text"><span id="heroLabel"></span><strong id="heroTitle"></strong><span id="heroMap"></span><span class="bar"><i id="heroBar"></i></span></span>
     </a>
+    <h2 class="label">Por temas</h2>
+    <div class="tiles" id="tiles"></div>
+    <h2 class="label">Por lugares y pueblos</h2>
     <div class="chips" id="groups" role="group" aria-label="Partes del mundo"></div>
     <div id="stories"></div>
     <p class="about small"><a href="others.html">Volver a carlosholivan.github.io</a></p>
+</section>
+
+<section class="view wrap" data-view="tema" hidden>
+    <div class="head">
+        <div><a class="back" href="#inicio" data-icon="back">Inicio</a><h1 id="themeTitle"></h1><p class="quiet" id="themeLine"></p></div>
+    </div>
+    <div id="themeBox"></div>
 </section>
 
 <section class="view player" data-view="mapa" hidden>
@@ -101,6 +111,8 @@
 <script src="js/historia-mapa-indice.js"></script>
 <script src="js/historia-lectura.js"></script>
 <script src="js/historia-inicio.js"></script>
+<script src="js/historia-saber-religiones.js"></script>
+<script src="js/historia-saber.js"></script>
 <script src="js/historia-mapa.js"></script>
 </body>
 </html>

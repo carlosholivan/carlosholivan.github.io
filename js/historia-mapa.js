@@ -87,7 +87,7 @@
     // A scene uses the story's only field (field: true) or one of several (field: 'name' in fields).
     function fieldOf(scene) { return scene.field === true ? STORY.field : STORY.fields[scene.field]; }
     function buildField(f) {
-        var box = f.box, w = 210, west = box[0], east = box[2], south = my(box[1]), north = my(box[3]), reach = f.reach || 1.5;
+        var box = f.box, w = f.wide || 210, west = box[0], east = box[2], south = my(box[1]), north = my(box[3]), reach = f.reach || 1.5;
         var h = Math.round(w * (north - south) / (east - west)), cells = w * h, near = Math.min(7, f.places.length);
         field = f.built = { w: w, h: h, west: west, east: east, south: south, north: north, key: '', near: near,
             who: new Uint16Array(cells * near), share: new Float32Array(cells * near), known: new Float32Array(cells), picture: document.createElement('canvas') };
@@ -96,8 +96,14 @@
         var px = f.places.map(function (p) { return [p[0], my(p[1])]; }), soft = 0.02 * Math.pow(reach / 1.5, 2);
         for (var c = 0; c < cells; c++) {
             var x = west + (c % w + 0.5) / w * (east - west), y = north - (Math.floor(c / w) + 0.5) / h * (north - south);
-            var best = px.map(function (p, i) { return [(p[0] - x) * (p[0] - x) + (p[1] - y) * (p[1] - y), i]; })
-                .sort(function (a, b) { return a[0] - b[0]; }).slice(0, near);
+            var best = [];
+            for (var i = 0; i < px.length; i++) {
+                var d = (px[i][0] - x) * (px[i][0] - x) + (px[i][1] - y) * (px[i][1] - y), at = best.length;
+                if (at === near && d >= best[near - 1][0]) continue;
+                while (at && best[at - 1][0] > d) at--;
+                best.splice(at, 0, [d, i]);
+                if (best.length > near) best.pop();
+            }
             // Nothing is painted far from every place.
             field.known[c] = f.skip && f.skip(x, y, my) ? 0 : Math.max(0, Math.min(1, (reach - Math.sqrt(best[0][0])) / reach * 2.1));
             // It fades towards the sides of its box.
@@ -806,6 +812,11 @@
         var h = fromHash(), tab = location.hash.slice(1);
         window.HistoriaApp.shut();
         if (tab === 'mapa' && !STORY) h = window.HistoriaApp.store('ultimo') || [LIST[0][1][0][0], 0];
+        if (tab.indexOf('tema-') === 0 && window.abrirTema(tab.slice(5))) {
+            play(false);
+            window.HistoriaApp.show('tema', true);
+            return;
+        }
         if (h || tab === 'mapa') {
             window.HistoriaApp.show('mapa', !!fromHash());
             if (h && !(STORY && STORY.id === h[0] && index === h[1])) openStory(h[0], h[1], !!fromHash());
