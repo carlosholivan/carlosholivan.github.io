@@ -6,6 +6,8 @@ import { ShapeUtils, Vector2, BufferGeometry, BufferAttribute, Color } from './h
 export const MURO = 0, VENTANAS = 1, ARCOS = 2, COLUMNAS = 3, NICHOS = 4, SILLARES = 5, AGUA = 7, AZUL = 8;
 const TAU = Math.PI * 2, rad = a => a * Math.PI / 180, cache = new Map();
 function rgb(c) { if (!cache.has(c)) { const k = new Color(c); cache.set(c, [k.r, k.g, k.b]); } return cache.get(c); }
+// Straw is pale yellow; every other roof is of tiles.
+function tejaDe(c) { const [r, g, b] = rgb(c); return g / r > .62 && g / r < .8 && b / r < .38 && b / r > .15 && r > .22 && r < .56 ? 21 : 20; }
 
 export class Pluma {
     constructor() { this.p = []; this.n = []; this.c = []; this.u = []; this.l = []; this.b = []; this.i = []; this.stack = []; this.o = { x: 0, y: 0, c: 1, s: 0, z: 0 }; }
@@ -23,8 +25,10 @@ export class Pluma {
     pop() { this.o = this.stack.pop(); return this; }
     at(x, y, z) { const o = this.o; return [o.x + x * o.c - y * o.s, o.z + z, -(o.y + x * o.s + y * o.c)]; }
     // A flat face with any number of corners, anticlockwise seen from outside. uv in metres for the patterns of the shader.
-    face(pts, color, pat = 0, cell = 4, uv) {
-        const q = pts.map(p => this.at(p[0], p[1], p[2])), a = q[0], b = q[1], k = rgb(color), first = this.p.length / 3;
+    face(pts, color, pat = 0, cell = 4, uv, nor) {
+        const q = pts.map(p => this.at(p[0], p[1], p[2]));
+        if (this.muros && pat > 0 && pat < 5 && uv && q.length === 4) this.muros.push({ q, x: [uv[0][0], uv[1][0]], h: uv[2][1], pat, cell, k: rgb(color), life: this.life, base: this.base });
+        const a = q[0], b = q[1], k = rgb(color), first = this.p.length / 3;
         let c = q[2], i = 2;
         const cross = () => { const x1 = b[0] - a[0], y1 = b[1] - a[1], z1 = b[2] - a[2], x2 = c[0] - a[0], y2 = c[1] - a[1], z2 = c[2] - a[2]; return [y1 * z2 - z1 * y2, z1 * x2 - x1 * z2, x1 * y2 - y1 * x2]; };
         let n = cross(), m = Math.hypot(...n);
@@ -32,7 +36,7 @@ export class Pluma {
         if (m < 1e-6) return;
         n = n.map(v => v / m);
         q.forEach((v, j) => {
-            this.p.push(v[0], v[1], v[2]); this.n.push(n[0], n[1], n[2]); this.c.push(k[0], k[1], k[2]);
+            this.p.push(v[0], v[1], v[2]); if (nor) { const o = this.o, [x, y, z] = nor[j], l = Math.hypot(x, y, z) || 1; this.n.push((x * o.c - y * o.s) / l, z / l, -(x * o.s + y * o.c) / l); } else this.n.push(n[0], n[1], n[2]); this.c.push(k[0], k[1], k[2]);
             this.u.push(uv ? uv[j][0] : 0, uv ? uv[j][1] : 0, pat, cell); this.l.push(...this.life); this.b.push(this.base, this.cert);
         });
         for (let j = 1; j < q.length - 1; j++) this.i.push(first, first + j, first + j + 1);
@@ -65,23 +69,26 @@ export class Pluma {
         if (o.cap !== false) this.face(T.map(p => [...p, z0 + h]), o.top || color);
     }
     // Roof with its ridge along x. `hip` shortens the ridge at both ends.
-    gable(x, y, w, d, z0, h, color, hip = 0, end = color) {
-        const a = w / 2, b = d / 2, r = a - hip;
-        this.face([[x - a, y - b, z0], [x + a, y - b, z0], [x + r, y, z0 + h], [x - r, y, z0 + h]], color);
-        this.face([[x + a, y + b, z0], [x - a, y + b, z0], [x - r, y, z0 + h], [x + r, y, z0 + h]], color);
-        this.face([[x + a, y - b, z0], [x + a, y + b, z0], [x + r, y, z0 + h]], hip ? color : end);
-        this.face([[x - a, y + b, z0], [x - a, y - b, z0], [x - r, y, z0 + h]], hip ? color : end);
+    // The shader draws tiles or straw on it, by its colour; the uv is in metres, along the eaves and up the slope.
+    gable(x, y, w, d, z0, h, color, hip = 0, end = color, pat = tejaDe(color)) {
+        const a = w / 2, b = d / 2, r = a - hip, S = Math.hypot(b, h), E = Math.hypot(hip, h), up = [[0, 0], [w, 0], [w - hip, S], [hip, S]], side = [[0, 0], [d, 0], [b, hip ? E : h]];
+        this.face([[x - a, y - b, z0], [x + a, y - b, z0], [x + r, y, z0 + h], [x - r, y, z0 + h]], color, pat, 1, up);
+        this.face([[x + a, y + b, z0], [x - a, y + b, z0], [x - r, y, z0 + h], [x + r, y, z0 + h]], color, pat, 1, up);
+        this.face([[x + a, y - b, z0], [x + a, y + b, z0], [x + r, y, z0 + h]], hip ? color : end, hip ? pat : 0, 1, side);
+        this.face([[x - a, y + b, z0], [x - a, y - b, z0], [x - r, y, z0 + h]], hip ? color : end, hip ? pat : 0, 1, side);
     }
     gableY(x, y, w, d, z0, h, color, hip = 0, end = color) { this.push(x, y, 90); this.gable(0, 0, d, w, z0, h, color, hip, end); this.pop(); }
+    // Round things are lit as round from seven sides up. s0, s1: how much the light turns up at the foot and at the top.
     cyl(x, y, r0, r1, z0, h, n, color, o = {}) {
-        const k = o.ry || 1, P = (r, i) => [x + r * Math.cos(i / n * TAU), y + r * k * Math.sin(i / n * TAU)], L = TAU * r0 / n;
-        for (let i = 0; i < n; i++) this.face([[...P(r0, i), z0], [...P(r0, i + 1), z0], [...P(r1, i + 1), z0 + h], [...P(r1, i), z0 + h]], color, o.pat || 0, o.cell || 4, [[i * L, 0], [i * L + L, 0], [i * L + L, h], [i * L, h]]);
+        const k = o.ry || 1, P = (r, i) => [x + r * Math.cos(i / n * TAU), y + r * k * Math.sin(i / n * TAU)], L = TAU * r0 / n, e = (r0 - r1) / (h || 1), a = o.s0 ?? e, b = o.s1 ?? e, N = (i, t) => [Math.cos(i / n * TAU), Math.sin(i / n * TAU) / k, t], round = n > 6 && Math.abs(e) < 4 || o.s0 !== undefined;
+        for (let i = 0; i < n; i++) this.face([[...P(r0, i), z0], [...P(r0, i + 1), z0], [...P(r1, i + 1), z0 + h], [...P(r1, i), z0 + h]], color, o.pat || 0, o.cell || 4, [[i * L, 0], [i * L + L, 0], [i * L + L, h], [i * L, h]], round && [N(i, a), N(i + 1, a), N(i + 1, b), N(i, b)]);
         if (r1 > .05 && o.cap !== false) this.face(Array.from({ length: n }, (_, i) => [...P(r1, i), z0 + h]), o.top || color);
     }
     dome(x, y, r, z0, h, color, n = 20, rings = 5, from = 0) {
+        const s0 = Math.sqrt(1 - from * from), R = a => r * Math.sqrt(Math.max(0, 1 - a * a)) / s0, up = a => Math.min(30, a / Math.sqrt(Math.max(1e-4, 1 - a * a)) * r / s0 / (h / (1 - from)));
         for (let j = 0; j < rings; j++) {
-            const a = from + (1 - from) * j / rings, b = from + (1 - from) * (j + 1) / rings, s0 = Math.sqrt(1 - from * from);
-            this.cyl(x, y, r * Math.sqrt(1 - a * a) / s0, r * Math.sqrt(Math.max(0, 1 - b * b)) / s0, z0 + h * (a - from) / (1 - from), h * (b - a) / (1 - from), n, color, { cap: false });
+            const q = k => from + (1 - from) * Math.sin(k / rings * TAU / 4), a = q(j), b = q(j + 1);
+            this.cyl(x, y, R(a), R(b), z0 + h * (a - from) / (1 - from), h * (b - a) / (1 - from), n, color, { cap: false, s0: up(a), s1: up(b) });
         }
     }
     // Four wings around a court: outer size w x d, thickness t.

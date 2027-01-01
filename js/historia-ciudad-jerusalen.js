@@ -7,7 +7,7 @@ const SEGUNDA = [[-385, 5], [-385, 540], [-190, 560], [-75, 385], [-60, 0]], TER
 const VIEJA = [[-650, -10], [-805, 260], [-640, 335], [-395, 545], [-140, 670], [205, 765], [238, 410], [-75, 380], [-22, -115], [118, -178], [-120, -262], [-200, -365], [-360, -412], [-636, -412]];
 const piedra = ['#e3d3ae', '#d9c69b', '#eadcba', '#d2bd90'];
 export default {
-    nombre: 'Jerusalén', desde: -1800, semilla: 21, relieve: true, puntos: 'metros', rio: 540, borde: 700, niebla: 7000, lejos: 6500, empieza: 3,
+    nombre: 'Jerusalén', desde: -1800, losas: true, semilla: 21, relieve: true, puntos: 'metros', rio: 540, borde: 700, niebla: 7000, lejos: 6500, empieza: 3,
     campo: { a: '#aaa672', b: '#c6b685', celda: [70, 26], fuerza: .55 }, suelo: '#d8c69c', monte: '#b3a873',
     fases: [
         { año: -949, corto: 'Hacia 950 a. C.', titulo: 'Una colina con un manantial', vista: { en: [110, -250], dist: 1250, az: 55, el: 28 },

@@ -3,7 +3,7 @@ const W = 'https://en.wikipedia.org/wiki/';
 const AMON = [[1744, 134], [2182, -159], [1949, -606], [1660, -480], [1455, -395], [1590, -175], [1690, 15]];
 const barro = ['#cfae7c', '#c4a06c', '#d8bb8c', '#bd9a68'];
 export default {
-    nombre: 'Tebas', desde: -2100, semilla: 31, relieve: true, puntos: 'metros', rio: 68, borde: 84, niebla: 13000, lejos: 14000, empieza: 3,
+    nombre: 'Tebas', desde: -2100, glifos: true, semilla: 31, relieve: true, puntos: 'metros', rio: 68, borde: 84, niebla: 13000, lejos: 14000, empieza: 3,
     campo: { a: '#8fa456', b: '#b3ac62', celda: [170, 60] }, suelo: '#d2b988', monte: '#b9ae72', desierto: (x, y, h) => x < -7000 || x > 6000 ? (x < 0 ? 1 : (h - 86) / 5) : x < -2400 ? Math.max((h - 79.5) / 3, (-3700 - x + y * .4) / 300 ) : x > 2500 ? (h - 84) / 5 : 0,
     fases: [
         { año: -1949, corto: '1950 a. C.', titulo: 'Un dios de provincia', vista: { en: [1700, -250], dist: 1900, az: -30, el: 27 },

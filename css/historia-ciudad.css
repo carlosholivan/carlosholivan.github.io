@@ -41,3 +41,11 @@ body.city-full .city-key { bottom: calc(72px + var(--safe-b)); }
     .stage.city canvas { height: 100vh; }
     .tools, .stage.city .year { bottom: 112px; } .city-key { bottom: 164px; }
 }
+/* Walking */
+#cityWalk { background: var(--accent, #9a7036); color: #fff8ea; }
+#cityWalk[aria-pressed="true"] { background: #2b2722; }
+.stick { position: absolute; width: 124px; height: 124px; margin: -62px 0 0 -62px; border-radius: 50%; border: 2px solid rgba(255, 252, 244, .55); background: rgba(30, 25, 18, .2); pointer-events: none; z-index: 2; }
+.stick i { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; background: rgba(255, 252, 244, .8); }
+.city-hint { position: absolute; left: 50%; top: calc(86px + var(--safe-t)); width: min(340px, 86%); margin: 0; padding: 9px 15px; border-radius: 16px; transform: translateX(-50%); background: rgba(30, 25, 18, .78); color: #fff8ea; font-size: .86rem; line-height: 1.4; text-align: center; pointer-events: none; z-index: 3; }
+body.city-walk #citySure { display: none; }
+@media (max-width: 560px) { .stage.city .year, body.city-full .stage.city .year { top: calc(70px + var(--safe-t)); bottom: auto; padding: 4px 12px; font-size: 1.05rem; } .city-hint { top: calc(116px + var(--safe-t)); } .tools { gap: 6px; right: 10px; } .tools button { padding: 0 11px; font-size: .78rem; } .tools .icon-only { width: 40px; padding: 0; } #citySure { max-width: 84px; line-height: 1.1; } }

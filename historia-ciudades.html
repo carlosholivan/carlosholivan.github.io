@@ -49,11 +49,14 @@
             </div>
         </div>
         <p class="message" id="cityMessage" role="status"></p>
+        <p class="city-hint" id="cityHint" role="status" hidden></p>
         <output class="year" id="cityYear"></output>
         <ul class="city-key" id="cityKey" hidden><li><span class="sure-dot sure-0"></span>Seguro</li><li><span class="sure-dot sure-1"></span>Probable</li><li><span class="sure-dot sure-2"></span>Hipótesis</li></ul>
         <div class="tools">
+            <button type="button" id="cityWalk" aria-pressed="false">Pasear</button>
             <button type="button" id="citySure" aria-pressed="false">¿Qué es seguro?</button>
             <button type="button" id="cityTags" class="icon-only" aria-pressed="true" aria-label="Nombres de los monumentos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8l8 7-8 7H4zM8 12h.01"/></svg></button>
+            <button type="button" id="cityHour" class="icon-only" aria-label="Hora: día"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></button>
             <button type="button" id="cityFull" class="icon-only" aria-pressed="false" aria-label="Pantalla completa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
         </div>
     </div>

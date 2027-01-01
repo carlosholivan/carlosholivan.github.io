@@ -9,7 +9,7 @@ const TIBERIM = [[12.4735, 41.884], [12.4700, 41.8848], [12.4655, 41.887], [12.4
 const PAL = [[12.4845, 41.8905], [12.4880, 41.8903], [12.4895, 41.8885], [12.4882, 41.8868], [12.4850, 41.8880]];
 
 export default {
-    nombre: 'Roma', desde: -760, semilla: 5, relieve: true, rio: 8, niebla: 9000, lejos: 9500, empieza: 5,
+    nombre: 'Roma', desde: -760, losas: true, semilla: 5, relieve: true, rio: 8, niebla: 9000, lejos: 9500, empieza: 5,
     campo: { a: '#97a06c', b: '#b9ae7c', celda: [110, 70] }, suelo: '#c9b492', monte: '#98a06c',
     fases: [
         { año: -752, corto: '753 a. C.', titulo: 'Cabañas sobre una colina', vista: { en: [20, -380], dist: 1100, az: -35, el: 25 },
