@@ -70,7 +70,7 @@ H.links.push(
 ['industrial', 'darwin', 'La riqueza industrial y la competencia dieron el ambiente en que pensó Darwin.'],
 ['particiones', 'napoleon', 'Muchos polacos lucharon con Napoleón con la esperanza de recuperar su país.'],
 ['particiones', 'ww1', 'Los tres imperios que se la repartieron cayeron a la vez.'],
-['kalevala', 'homero', 'Lönnrot pensaba en los poemas de Homero, también nacidos de cantos orales.'],
+['kalevala', 'homero', 'Ya antes de Lönnrot se deseaba una epopeya finlandesa como la Ilíada, hecha con cantos orales.'],
 ['hambreirlanda', 'joyce', 'El Dublín de Joyce es el de un país vaciado y sin su lengua.'],
 ['hambreirlanda', 'pascua1916', 'El rencor por la hambruna alimentó la causa de la independencia.'],
 ['siervos1861', 'guerraypaz', 'Tolstói abrió una escuela para los hijos de sus campesinos.'],
