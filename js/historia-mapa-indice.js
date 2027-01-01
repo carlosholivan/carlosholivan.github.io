@@ -6,7 +6,12 @@ window.RELATOS_INDICE = [
     ['América', [['mesoamerica', 'Mesoamérica', 7], ['andes', 'Los Andes y Sudamérica', 7], ['norteamerica', 'Norteamérica y el Ártico', 7]]],
     ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico', 6], ['australia', 'Australia y Nueva Guinea', 6]]],
     ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma', 7], ['cartago', 'Cartago y las guerras púnicas', 7], ['norte-europa', 'Celtas, germanos, eslavos y vikingos', 7], ['espana', 'España', 11], ['corona-espanola', 'La Corona española y su imperio', 8], ['corona-britanica', 'La Corona británica y su imperio', 7], ['diaspora', 'Judíos y romaníes', 7]]],
-    ['El mundo entero', [['mundo-moderno', 'El mundo desde 1492', 9]]]
+    ['El mundo entero', [['mundo-moderno', 'El mundo desde 1492', 9]]],
+    ['Religiones y mitos', [['religiones', 'Las religiones del mundo', 6], ['mitos', 'Mitos del mundo', 8], ['un-solo-dios', 'El Dios único: Zoroastro, Israel y Mani', 5], ['hinduismo', 'Hinduismo, jainismo y sijismo', 6], ['budismo', 'El budismo', 7], ['tao', 'Confucio, el tao y los kami', 5], ['cristianismo', 'El cristianismo', 8], ['islam', 'El islam', 7]]]
+];
+/* The subjects, with their cards in js/historia-saber-<id>.js: [id, sign, groups of stories]. */
+window.RELATOS_TEMAS = [
+    ['religiones', '🛕', ['Religiones y mitos']]
 ];
 /* Relief maps of images/historia: west, south, east, north. */
 window.RELATOS_MAPAS = {

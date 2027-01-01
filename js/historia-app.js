@@ -64,7 +64,7 @@ window.HistoriaApp = (function () {
             open = view;
             document.body.dataset.open = view;
             document.querySelectorAll('[data-view]').forEach(function (n) { n.hidden = n.dataset.view !== view; });
-            nav.querySelectorAll('a').forEach(function (a) { if (a.dataset.tab === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+            nav.querySelectorAll('a').forEach(function (a) { if (a.dataset.tab === (view === 'tema' ? 'inicio' : view)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
             if (!top) window.scrollTo(0, scrolls[view] || 0);
         }
         if (top) window.scrollTo(0, 0);

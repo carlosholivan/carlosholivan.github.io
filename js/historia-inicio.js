@@ -84,4 +84,6 @@
     });
     hero();
     list();
+    window.portada = function (s) { return card(s); };
+    $('howMany').textContent = 'El mundo en ' + STORIES.length + ' historias';
 })();

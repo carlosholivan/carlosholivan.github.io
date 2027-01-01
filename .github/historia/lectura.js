@@ -31,6 +31,24 @@ for (const id of ids) {
     }
     for (const o of t.otros || []) { if (!people.has(o[0])) wrong.push(`${id}: ${o[0]} does not exist`); at(...o); }
 }
+// The cards of the subjects.
+window.SABER = {};
+let cards = 0;
+for (const [id, , groups] of window.RELATOS_TEMAS) {
+    for (const g of groups) if (!window.RELATOS_INDICE.some(x => x[0] === g)) wrong.push(`${id}: no group ${g}`);
+    load(`js/historia-saber-${id}.js`);
+    for (const g of window.SABER[id].grupos) for (const f of g[1]) {
+        cards++;
+        if (f.length !== 6 || !f[3].every(x => x[0] && x[1])) { wrong.push(`${id}, ${f[1]}: badly written`); continue; }
+        f[3].forEach(x => words += x[1].split(/\s+/).length);
+        if (!f[4]) continue;
+        const s = window.RELATOS[f[4][0]] && window.RELATOS[f[4][0]].scenes[f[4][1] - 1];
+        if (!s) wrong.push(`${id}, ${f[1]}: no map ${f[4]}`);
+        else if (f[4][2] < s.beats[0].from || f[4][2] > s.beats[s.beats.length - 1].to) wrong.push(`${id}, ${f[1]}: ${f[4][2]} is outside ${f[4][0]} ${f[4][1]} (${s.beats[0].from} to ${s.beats[s.beats.length - 1].to})`);
+    }
+}
+for (const id of ids) if (!fs.existsSync(`images/historia/portadas/${id}.jpg`)) wrong.push(`${id}: no cover`);
+console.log(`${cards} cards of subjects`);
 console.log(`${people.size} people, ${words} words to read`);
 wrong.forEach(w => console.log(w));
 process.exit(wrong.length ? 1 : 0);
