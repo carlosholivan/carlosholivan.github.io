@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Ciudades antiguas en 3D | C. Hernandez-Olivan</title>
+    <meta name="description" content="Ciudades antiguas reconstruidas en 3D a partir de planos y datos abiertos, época por época, con lo que es seguro y lo que es hipótesis.">
+    <meta name="theme-color" content="#17475a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Historia">
+    <link rel="manifest" href="historia.webmanifest">
+    <link rel="icon" type="image/png" href="images/historia/icono-192.png">
+    <link rel="apple-touch-icon" href="images/historia/icono-180.png">
+    <link rel="stylesheet" href="css/historia-app.css">
+    <link rel="stylesheet" href="css/historia-mapa.css">
+    <link rel="stylesheet" href="css/historia-ciudad.css">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
+</head>
+<body data-page="historia-ciudades.html">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3CDKKZRCVT');
+</script>
+
+<main>
+<section class="view wrap" data-view="ciudades" hidden>
+    <div class="head">
+        <div><h1>Ciudades</h1><p class="quiet">En 3D, con planos y datos abiertos. La más antigua va primero.</p></div>
+        <button type="button" class="round" data-dark aria-label="Modo claro u oscuro" data-icon="moon"></button>
+    </div>
+    <div id="cityCovers"></div>
+    <h2 class="label">Cómo están hechas</h2>
+    <p>Murallas, ríos, fosos y templos están en su sitio real y a escala, según mapas abiertos y medidas publicadas. Las casas son inventadas: siguen las calles y la densidad que calculan los arqueólogos. En cada ciudad, el botón «¿Qué es seguro?» colorea lo probado y lo supuesto.</p>
+</section>
+
+<section class="view player" data-view="ciudad" hidden>
+    <div class="stage city" id="cityStage">
+        <canvas id="cityCanvas" role="img" tabindex="0" aria-label="Maqueta de la ciudad en 3D. Arrastra para girarla y pellizca para acercarte. El texto de debajo cuenta lo que se ve."></canvas>
+        <div class="tags" id="cityNames"></div>
+        <div class="over">
+            <ol class="segments" id="citySegments" aria-hidden="true"></ol>
+            <div class="over-row">
+                <a class="round" href="#ciudades" aria-label="Volver a las ciudades" data-icon="back"></a>
+                <h1 id="cityTitle"></h1>
+            </div>
+        </div>
+        <p class="message" id="cityMessage" role="status"></p>
+        <p class="city-hint" id="cityHint" role="status" hidden></p>
+        <output class="year" id="cityYear"></output>
+        <ul class="city-key" id="cityKey" hidden><li><span class="sure-dot sure-0"></span>Seguro</li><li><span class="sure-dot sure-1"></span>Probable</li><li><span class="sure-dot sure-2"></span>Hipótesis</li></ul>
+        <div class="tools">
+            <button type="button" id="cityWalk" aria-pressed="false">Pasear</button>
+            <button type="button" id="citySure" aria-pressed="false">¿Qué es seguro?</button>
+            <button type="button" id="cityTags" class="icon-only" aria-pressed="true" aria-label="Nombres de los monumentos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8l8 7-8 7H4zM8 12h.01"/></svg></button>
+            <button type="button" id="cityHour" class="icon-only" aria-label="Hora: día"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></button>
+            <button type="button" id="cityFull" class="icon-only" aria-pressed="false" aria-label="Pantalla completa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+        </div>
+    </div>
+    <div class="panel">
+        <h2 id="cityPhaseTitle"></h2>
+        <p id="cityCaption" aria-live="polite"></p>
+        <input type="range" id="cityScrub" min="0" max="1000" step="any" value="0" aria-label="Año">
+        <div class="controls">
+            <button type="button" class="rate" id="citySpeed" aria-label="Velocidad: normal">1×</button>
+            <button type="button" class="round" id="cityPrev" aria-label="Época anterior" data-icon="back"></button>
+            <button type="button" class="play" id="cityPlay" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z"/><path class="halt" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+            <button type="button" class="round" id="cityNext" aria-label="Época siguiente" data-icon="next"></button>
+            <span id="cityStep"></span>
+        </div>
+        <ol class="chips" id="cityPhases" aria-label="Épocas de la ciudad"></ol>
+        <div class="tabs" id="cityTabs" role="tablist" aria-label="Más sobre la ciudad">
+            <button type="button" role="tab" id="tabCityRead" aria-controls="paneCityRead">Leer</button>
+            <button type="button" role="tab" id="tabCityList" aria-controls="paneCityList">Monumentos</button>
+            <button type="button" role="tab" id="tabCityDocs" aria-controls="paneCityDocs">Fuentes</button>
+        </div>
+        <div id="paneCityRead" class="pane reading" role="tabpanel" aria-labelledby="tabCityRead"><div id="cityRead"></div><section class="world-then" id="worldThen" aria-label="El mundo en esa época"></section></div>
+        <div id="paneCityList" class="pane" role="tabpanel" aria-labelledby="tabCityList"><div id="cityList"></div></div>
+        <div id="paneCityDocs" class="pane" role="tabpanel" aria-labelledby="tabCityDocs"><div id="cityDocs"></div></div>
+    </div>
+</section>
+</main>
+
+<script src="js/historia-app.js"></script>
+<script src="js/historia-mapa-indice.js"></script>
+<script src="js/historia-tiempo.js"></script>
+<script src="js/historia-ciudades-indice.js"></script>
+<script src="js/historia-ciudad-epoca.js"></script>
+<script src="js/historia-ciudades.js"></script>
+</body>
+</html>

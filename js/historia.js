@@ -251,7 +251,7 @@
             backTo(box, c.name);
         }));
         s.events.forEach(function (e) {
-            links.appendChild(textButton('link-button', HITOS.kinds[e.kind][0] + ' ' + e.title, function () { openEvent(e); showGlobe(); backTo(box, c.name); }));
+            links.appendChild(textButton('link-button', e.title, function () { openEvent(e); showGlobe(); backTo(box, c.name); }));
         });
         box.appendChild(links);
         if (from) {
@@ -259,7 +259,7 @@
         } else if (s.change) {
             var others = allSteps(function (o) { return o.change === s.change && o.country !== c; })
                 .map(function (o) { return o.country.name; }).filter(function (n, i, list) { return list.indexOf(n) === i; });
-            box.appendChild(textButton('link-button', PAISES.changes[s.change][0] + ' ' + PAISES.changes[s.change][1] +
+            box.appendChild(textButton('link-button', PAISES.changes[s.change][1] +
                 ': compáralo con ' + others.join(', ').replace(/, ([^,]*)$/, ' y $1'), function () { tellChange(s.change); }));
         }
         box.appendChild(citedLine(s.sources));
@@ -325,6 +325,22 @@
         debate.appendChild(el('h4', '', 'Lo que se discute'));
         debate.appendChild(el('p', '', c.debate));
         story.appendChild(debate);
+        // Its ancient cities in 3D.
+        var cities = window.CIUDADES_INDICE.filter(function (x) { return x.pais.indexOf(c.id) >= 0; });
+        if (cities.length) {
+            story.appendChild(el('h3', 'story-how', cities.length > 1 ? 'Pasea por sus ciudades antiguas' : 'Pasea por su ciudad antigua'));
+            cities.forEach(function (x) {
+                var a = el('a', 'line photo'), img = el('img'), t = el('span');
+                a.href = 'historia-ciudades.html#' + x.id;
+                img.src = 'images/historia/ciudades/' + x.id + '.jpg';
+                img.alt = '';
+                a.appendChild(img);
+                t.appendChild(el('strong', '', x.nombre));
+                t.appendChild(el('span', 'small', x.años + ', ' + x.epocas + ' épocas'));
+                a.appendChild(t);
+                story.appendChild(a);
+            });
+        }
         showStory(step ? $('paso-' + c.id + '-' + c.steps.indexOf(step)) : story);
     }
 
@@ -332,7 +348,7 @@
         var change = PAISES.changes[id], steps = allSteps(function (s) { return s.change === id; });
         told = null;
         dirty = true;
-        var story = startStory('cambio-' + id, change[0] + ' ' + change[1], change[2], change[3]);
+        var story = startStory('cambio-' + id, change[1], change[2], change[3]);
         steps.sort(function (a, b) { return a.year - b.year; }).forEach(function (s) { story.appendChild(storyStep(s, true)); });
         showStory(story);
     }
@@ -608,17 +624,22 @@
             var active = p.event === opened || p.event === pointed;
             g.beginPath();
             g.arc(p.x, p.y, active ? size + 3 : size, 0, 2 * Math.PI);
-            g.fillStyle = '#ffffff';
+            g.fillStyle = HITOS.kinds[p.event.kind][0];
             g.fill();
-            g.lineWidth = active ? 3 : 1;
-            g.strokeStyle = active ? '#f69c12' : 'rgba(0, 0, 0, 0.55)';
+            g.lineWidth = active ? 3 : 1.2;
+            g.strokeStyle = active ? '#ffd24d' : '#ffffff';
             g.stroke();
-            g.font = '13px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
-            g.fillStyle = '#1e1e1e';
-            g.fillText(HITOS.kinds[p.event.kind][0], p.x, p.y + 1);
+            g.save();
+            g.translate(p.x - 8, p.y - 8);
+            g.scale(16 / 24, 16 / 24);
+            g.lineWidth = 2;
+            g.strokeStyle = '#ffffff';
+            g.stroke(ICON[p.event.kind] = ICON[p.event.kind] || new Path2D(App.paths[p.event.kind]));
+            g.restore();
         });
         return pins;
     }
+    var ICON = {};
     function boxOf(p) { return [p.x - 13, p.y - 13, p.x + 13, p.y + 13]; }
 
     // The shortest way over the globe between two places, on the visible side.
@@ -1005,7 +1026,7 @@
     }
 
     function eventRow(e, text, options) {
-        var item = el('li'), button = el('button', 'link-button', HITOS.kinds[e.kind][0] + ' ' + e.title + ' ');
+        var item = el('li'), button = el('button', 'link-button', e.title + ' ');
         button.type = 'button';
         button.appendChild(el('span', '', eventYears(e)));
         button.addEventListener('click', function () { stop(); openEvent(e, options); showGlobe(); });
@@ -1060,7 +1081,7 @@
             });
             card.appendChild(steps);
         }
-        card.appendChild(el('p', 'kind-line', HITOS.kinds[e.kind].join(' ') + ' · ' + eventYears(e)));
+        card.appendChild(el('p', 'kind-line', HITOS.kinds[e.kind][1] + ' · ' + eventYears(e)));
         var title = el('h3', '', e.title);
         title.tabIndex = -1;
         card.appendChild(title);
@@ -1232,7 +1253,8 @@
     });
 
     Object.keys(HITOS.kinds).forEach(function (kind) {
-        var button = el('button', 'kind', HITOS.kinds[kind].join(' '));
+        var button = el('button', 'kind', HITOS.kinds[kind][1]);
+        button.insertBefore(App.icon(kind), button.firstChild);
         button.type = 'button';
         button.value = kind;
         button.setAttribute('aria-pressed', 'true');
@@ -1284,7 +1306,7 @@
         regionBox(c.region || 'Mediterráneo y Oriente Próximo').appendChild(button);
     });
     Object.keys(PAISES.changes).forEach(function (id) {
-        var button = textButton('chip', PAISES.changes[id][0] + ' ' + PAISES.changes[id][1], function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellChange(id); });
+        var button = textButton('chip', PAISES.changes[id][1], function () { if (this.getAttribute('aria-pressed') === 'true') closeStory(); else tellChange(id); });
         button.value = 'cambio-' + id;
         button.setAttribute('aria-pressed', 'false');
         $('changes').appendChild(button);

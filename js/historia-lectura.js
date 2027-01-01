@@ -58,20 +58,12 @@
             .filter(function (c) { return c.one; }).sort(function (a, b) { return a.map - b.map || a.year - b.year; });
     }
 
-    // A disc with the initials: 'Gengis Kan' is GK, 'Alejandro Magno' is AM.
-    function disc(p) {
-        var words = p.name.split(/[ -]+/).filter(function (w) { return /^[A-ZÁÉÍÓÚÑ]/.test(w) && !/^[IVX]+$/.test(w); });
-        var d = el('span', 'disc kind-' + p.kind, words.slice(0, 2).map(function (w) { return w[0]; }).join(''));
-        d.setAttribute('aria-hidden', 'true');
-        return d;
-    }
     function row(c, where) {
         var b = button('', function () { open(c); }, 'row'), text = el('span', 'row-text');
-        b.appendChild(disc(c.one));
+        b.appendChild(el('span', 'when', App.year(c.year)));
         text.appendChild(el('strong', '', c.one.name));
         text.appendChild(el('span', 'small', c.one.dates + ' · ' + (where ? NAMES[c.one.id] : ONE[c.one.kind])));
         b.appendChild(text);
-        b.appendChild(App.icon('next'));
         return b;
     }
     // The sheet of a person. `c` also says where to find them: their own story or the open one.
@@ -82,7 +74,6 @@
             title.tabIndex = -1;
             names.appendChild(title);
             names.appendChild(el('p', 'small', p.dates + ' · ' + ONE[p.kind] + ' · ' + NAMES[p.id]));
-            top.appendChild(disc(p));
             top.appendChild(names);
             box.appendChild(top);
             [['Quién fue', p.who], ['Qué cambió', p.changed], ['Qué queda hoy', p.left]].forEach(function (x, i) {
@@ -160,5 +151,5 @@
     ready.then(search);
     document.addEventListener('relato', function (e) { story = e.detail; map = 0; });
     document.addEventListener('escena', function (e) { map = e.detail; ready.then(function () { if (story) read(); }); });
-    window.HistoriaGente = { ready: ready, all: ALL, open: function (p) { open(own(p)); }, disc: disc };
+    window.HistoriaGente = { ready: ready, all: ALL, open: function (p) { open(own(p)); } };
 })();

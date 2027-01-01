@@ -1,13 +1,18 @@
 /* Milestones of historia.html and how they relate. Add one line to `list` and at least one to `links`.
    list: [id, kind, first year, last year, longitude, latitude, title, text, polities, English Wikipedia article, approximate date?]
          Polities are the English names in data/historia.json. Years before the common era are negative.
+   kinds: colour and name; the icon is the one of that name in js/historia-app.js
    links: [id, id, sentence that explains the relation]
    threads: a title, a line about it, and the milestones in order. .github/historia/check.js checks it all. */
 window.HITOS = {
 kinds: {
-    religion: ['🛐', 'Religión y mitología'], filosofia: ['💭', 'Filosofía y ciencia'], literatura: ['📖', 'Literatura'],
-    lengua: ['🔤', 'Lengua y escritura'], guerra: ['⚔️', 'Guerras'], politica: ['🏛️', 'Política y sociedad'],
-    exploracion: ['🧭', 'Viajes y geografía']
+    religion: ['#7a5418', 'Religión y mitología'],
+    filosofia: ['#17475a', 'Filosofía y ciencia'],
+    literatura: ['#6a3d73', 'Literatura'],
+    lengua: ['#2f6b4a', 'Lengua y escritura'],
+    guerra: ['#b8321a', 'Guerras'],
+    politica: ['#3b4a52', 'Política y sociedad'],
+    exploracion: ['#1f6f7c', 'Viajes y geografía']
 },
 list: [
 // Antiguo Oriente y Egipto

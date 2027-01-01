@@ -460,6 +460,22 @@
         return function () { write(e.text, x, yy, { size: 13, weight: 700, color: e.kind === 'batalla' ? '#8e1a0f' : '#123f4e' }); };
     }
 
+    // The door to a city in 3D, under its place on the map.
+    var pins = [];
+    function placePins() {
+        pins.forEach(function (p, n) {
+            var x = sx(p[1][0]), y = sy(p[1][1]), w = p[0].offsetWidth || 62, out = x < 4 || x > W - 4 || y < 50 || y > H - 20;
+            x = Math.max(6, Math.min(W - w - 6, x - w / 2));
+            y = y + 13 > H - 90 ? y - 49 : y + 13;
+            // Two cities very near one another: the second goes above.
+            pins.slice(0, n).forEach(function (q) { if (!q[2] && Math.abs(q[3] - x) < w && Math.abs(q[4] - y) < 38) y = q[4] - 62; });
+            p[2] = out;
+            p[3] = x;
+            p[4] = y;
+            p[0].hidden = out;
+            p[0].style.transform = 'translate(' + x + 'px,' + y + 'px)';
+        });
+    }
     function draw(now) {
         var scene = SCENES[index], y = yearAt(clock), small = W < 520;
         moveCamera(scene);
@@ -470,6 +486,7 @@
         ctx.imageSmoothingQuality = 'high';
         drawBase(scene);
         labels = [];
+        placePins();
         if (!shapes) return;
         if (scene.field) drawField(fieldOf(scene), y);
         if (scene.areas) drawAreas(scene, y);
@@ -662,6 +679,14 @@
         });
         (s.world ? ['mundo'] : STORY.maps).forEach(picture);
         if (SCENES[i + 1] && SCENES[i + 1].world) picture('mundo');
+        pins = window.CIUDADES_EN(STORY.id, i).map(function (c) {
+            var a = el('a', '', '3D');
+            a.href = 'historia-ciudades.html#' + c.id + '-' + (c.fase + 1);
+            a.setAttribute('aria-label', 'Entrar en ' + c.nombre + ' en 3D');
+            return [a, c.ll];
+        });
+        $('cityPins').textContent = '';
+        pins.forEach(function (p) { $('cityPins').appendChild(p[0]); });
         if (!quiet) history.replaceState(null, '', '#' + STORY.id + '-' + (i + 1));
         dirty = true;
         tellBeat();

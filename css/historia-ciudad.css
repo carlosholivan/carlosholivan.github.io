@@ -1,0 +1,43 @@
+/* historia-ciudades.html: the cities in 3D. Adds to historia-app.css and historia-mapa.css. */
+.stage.city { background: #dfe3dc; }
+.stage.city canvas { height: calc(50dvh + var(--safe-t)); min-height: 340px; touch-action: none; cursor: grab; outline-offset: -4px; }
+.stage.city canvas:active { cursor: grabbing; }
+.stage.city .message { top: 44%; margin: 0 30px; color: #2b2722; font-weight: 600; }
+.stage.city.loading canvas { opacity: .35; }
+.tags { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.tag { position: absolute; top: 0; left: 0; padding: 2px 8px 0; background: #fff; color: #10222b; font: 500 1rem/1.3 var(--serif); white-space: nowrap; pointer-events: auto; }
+.tag::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1.5px; height: 8px; background: #fff; }
+.tools { position: absolute; right: 0; bottom: 0; display: flex; background: #fff; }
+.tools button { min-height: 46px; padding: 0 14px; border-right: 1px solid #c8d0d2; background: #fff; color: #10222b; font-size: .88rem; font-weight: 600; } .tools button:last-child { border: 0; }
+.tools button[aria-pressed="true"] { background: #17475a; color: #fff; }
+.tools .icon-only { display: inline-flex; align-items: center; justify-content: center; width: 46px; padding: 0; }
+.tools svg { width: 20px; height: 20px; }
+.city-key { position: absolute; right: 0; bottom: 46px; display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 10px 14px; background: #fff; color: #10222b; font-size: .88rem; list-style: none; }
+.city-key li { display: flex; align-items: center; gap: 8px; }
+.sure-dot { flex: none; width: 14px; height: 14px; border-radius: 50%; }
+.sure-dot.sure-0 { background: #3f8f6b; } .sure-dot.sure-1 { background: #d9a13b; } .sure-dot.sure-2 { background: #8f7fc0; }
+.row .sure-dot { margin-left: 6px; }
+h3.sure-0::before, h3.sure-1::before, h3.sure-2::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 7px; border-radius: 50%; }
+h3.sure-0::before { background: #3f8f6b; } h3.sure-1::before { background: #d9a13b; } h3.sure-2::before { background: #8f7fc0; }
+#cityCaption { min-height: 4.6em; margin: 7px 0 4px; font-size: 1.04rem; line-height: 1.52; }
+.people-line { margin-bottom: 14px; padding-bottom: 13px; border-bottom: 1px solid var(--line); font-size: 1rem; line-height: 1.5; }
+.world-then { margin-top: 30px; border-top: 3px solid var(--ink); } .world-then > h3 { margin: 10px 0 2px; font-size: 1.7rem; } .world-then h4 { margin: 20px 0 0; color: var(--accent); font: 600 .98rem/1.3 var(--sans); }
+.sources { margin: 0 0 14px; padding-left: 20px; font-size: .92rem; line-height: 1.6; }
+#cityDocs p + p { margin-top: 10px; }
+#cityDocs .key { margin-bottom: 6px; } #cityDocs .key li { align-items: flex-start; } #cityDocs .key .sure-dot { margin-top: 5px; }
+body.city-full { overflow: hidden; }
+body.city-full .stage.city { position: fixed; inset: 0; z-index: 60; }
+body.city-full .stage.city canvas { height: 100dvh; }
+body.city-full .tools, body.city-full .stage.city .year { bottom: 0; margin-bottom: var(--safe-b); }
+body.city-full .city-key { bottom: calc(46px + var(--safe-b)); }
+@media (min-width: 960px) {
+    .stage.city canvas { height: calc(100vh - var(--navh)); }
+}
+/* Walking */
+#cityWalk, .tools button#cityWalk { background: #b8321a; color: #fff; }
+.tools button#cityWalk[aria-pressed="true"] { background: #17475a; }
+.stick { position: absolute; width: 124px; height: 124px; margin: -62px 0 0 -62px; border-radius: 50%; border: 2px solid rgba(255, 252, 244, .55); background: rgba(30, 25, 18, .2); pointer-events: none; z-index: 2; }
+.stick i { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; background: rgba(255, 252, 244, .8); }
+.city-hint { position: absolute; left: 50%; top: calc(86px + var(--safe-t)); width: min(340px, 86%); margin: 0; padding: 9px 15px; transform: translateX(-50%); background: #17475a; color: #fff; font-size: .9rem; line-height: 1.4; text-align: center; pointer-events: none; z-index: 3; }
+body.city-walk #citySure { display: none; }
+@media (max-width: 560px) { .stage.city .year, body.city-full .stage.city .year { top: calc(50px + var(--safe-t)); bottom: auto; margin: 0; padding: 6px 14px 4px var(--gap); font-size: 1.7rem; } .city-hint { top: calc(104px + var(--safe-t)); } .tools { left: 0; } .tools button { flex: 1 1 auto; padding: 0 8px; text-align: center; } .tools .icon-only { flex: 0 0 46px; } }
