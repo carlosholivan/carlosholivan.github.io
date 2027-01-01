@@ -1,0 +1,142 @@
+/* The search of js/search.js. Sizes in px, because the older pages change the size of rem. */
+
+.site-search-open, .site-search {
+    --s-text: #333;
+    --s-quiet: #6b7280;
+    --s-link: #0071bc;
+    --s-bg: #fff;
+    --s-line: #e6e9ee;
+    --s-hover: #f2f8fd;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+html[data-theme="dark"] .site-search-open, html[data-theme="dark"] .site-search {
+    --s-text: #d8d8d8;
+    --s-quiet: #a3a3a3;
+    --s-link: #6fb3ff;
+    --s-bg: #2a2a2a;
+    --s-line: #444;
+    --s-hover: #333c46;
+}
+
+.site-search-open {
+    position: fixed;
+    top: 22px;
+    right: 112px;
+    z-index: 10001;
+    box-sizing: border-box;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 9px;
+    border: 1px solid transparent;
+    border-radius: 18px;
+    background: none;
+    color: var(--s-quiet);
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+}
+.site-search-open span { display: none; }
+.site-search-open:hover { color: var(--s-link); }
+.site-search svg, .site-search-open svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+/* A bar where there is room beside the text */
+@media (min-width: 1270px) {
+    .site-search-open { background: var(--s-bg); border-color: var(--s-line); padding: 0 16px 0 11px; }
+    .site-search-open span { display: inline; }
+    .site-search-open:hover { border-color: var(--s-link); }
+}
+
+.site-search {
+    box-sizing: border-box;
+    width: min(680px, calc(100vw - 24px));
+    max-width: none;
+    max-height: min(80vh, 760px);
+    margin: 9vh auto auto;
+    padding: 0;
+    border: 1px solid var(--s-line);
+    border-radius: 16px;
+    background: var(--s-bg);
+    color: var(--s-text);
+    box-shadow: 0 18px 60px rgba(0, 0, 0, .28);
+    font-size: 15px;
+    line-height: 1.5;
+    overflow: hidden;
+}
+.site-search[open] { display: flex; flex-direction: column; }
+.site-search::backdrop { background: rgba(15, 23, 32, .45); }
+
+.site-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 12px 12px 12px 18px;
+    border-bottom: 1px solid var(--s-line);
+    color: var(--s-quiet);
+}
+.site-search-bar input {
+    flex: 1;
+    min-width: 0;
+    height: 36px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: none;
+    box-shadow: none;
+    color: var(--s-text);
+    font: inherit;
+    font-size: 18px;
+    -webkit-appearance: none;
+    appearance: none;
+}
+.site-search-close {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: var(--s-quiet);
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+.site-search-close:hover { background: var(--s-hover); color: var(--s-link); }
+
+.site-search-status { flex-shrink: 0; margin: 0; padding: 10px 18px; color: var(--s-quiet); font-size: 13px; }
+.site-search-status:empty { display: none; }
+.site-search-results { overflow-y: auto; overscroll-behavior: contain; padding: 0 8px 12px; }
+.site-search-results:empty { display: none; }
+
+.site-search-page { margin: 0 0 10px; }
+.site-search-page h3 { margin: 0; padding: 6px 10px 2px; border: 0; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.35; }
+.site-search-page h3 a { color: var(--s-link); text-decoration: none; }
+.site-search-page h3 a:hover { text-decoration: underline; }
+.site-search-page ul { list-style: none; margin: 0; padding: 0; }
+.site-search-page li { margin: 0; padding: 0; }
+.site-search-hit { display: block; padding: 7px 10px; border-radius: 10px; color: var(--s-text); font-size: 14px; text-decoration: none; overflow-wrap: anywhere; }
+.site-search-hit:hover, .site-search-hit:focus-visible { background: var(--s-hover); color: var(--s-text); text-decoration: none; }
+.site-search-section { display: block; color: var(--s-quiet); font-size: 12px; }
+.site-search-hit strong { font-weight: 700; color: var(--s-link); }
+.site-search-more { margin: 2px 0 0; padding: 4px 10px; border: 0; background: none; color: var(--s-link); font: inherit; font-size: 13px; cursor: pointer; }
+.site-search-more:hover { text-decoration: underline; }
+.site-search :focus-visible, .site-search-open:focus-visible { outline: 2px solid var(--s-link); outline-offset: 1px; }
+.site-search-bar input:focus-visible { outline: 0; }
+
+@media (max-width: 600px) {
+    .site-search { margin-top: 12px; max-height: calc(100dvh - 24px); }
+    .site-search-open { right: 104px; padding: 0 8px; }
+    /* The name leaves room for a third button */
+    header:not(:has(.profile-pic)) h1 { font-size: clamp(0.95rem, 5vw, 1.6rem); padding-right: 134px; }
+}
