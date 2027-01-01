@@ -16,7 +16,11 @@ window.CIUDADES_INDICE = [
     { id: 'constantinopla', ll: [28.976, 41.0085], nombre: 'Constantinopla', años: '320 a hoy', epocas: 8, relatos: [['grecia-roma', 5], ['cristianismo', 1], ['cristianismo', 3], ['persia-arabes-turcos', 5], ['islam', 4]] },
     { id: 'pompeya', ll: [14.487, 40.75], nombre: 'Pompeya', años: '300 a. C. a hoy', epocas: 6, relatos: [['grecia-roma', 3], ['romances', 0]] },
     { id: 'persepolis', ll: [52.8905, 29.9355], nombre: 'Persépolis', años: '505 a. C. a hoy', epocas: 6, relatos: [['persia-arabes-turcos', 0], ['grecia-roma', 1], ['grecia-roma', 2]] },
-    { id: 'machupicchu', ll: [-72.545, -13.1631], nombre: 'Machu Picchu', años: '1430 a hoy', epocas: 6, relatos: [['andes', 2], ['andes', 3]] }
+    { id: 'machupicchu', ll: [-72.545, -13.1631], nombre: 'Machu Picchu', años: '1430 a hoy', epocas: 6, relatos: [['andes', 2], ['andes', 3]] },
+    { id: 'cartago', ll: [10.326, 36.8525], nombre: 'Cartago', años: '650 a. C. a hoy', epocas: 6, relatos: [['cartago', 1], ['cartago', 2], ['cartago', 5]] },
+    { id: 'petra', ll: [35.444, 30.329], nombre: 'Petra', años: '250 a. C. a hoy', epocas: 6, relatos: [['grecia-roma', 3]] },
+    { id: 'changan', ll: [108.9425, 34.26], nombre: 'Chang’an', años: '600 a hoy', epocas: 6, relatos: [['china', 4], ['budismo', 2], ['poesia', 1]] },
+    { id: 'cordoba', ll: [-4.7794, 37.879], nombre: 'Córdoba', años: '100 a hoy', epocas: 6, relatos: [['espana', 4], ['filosofia-media', 2], ['islam', 2]] }
 ];
 // The cities in 3D that belong to a map of a story, and the card that opens one.
 window.CIUDADES_EN = function (story, map) { return window.CIUDADES_INDICE.filter(function (c) { return c.relatos.some(function (r) { return r[0] === story && r[1] === map; }); }); };

@@ -4,10 +4,11 @@ import * as T from './historia-three.js';
 import { Pluma, FORMAS as FORMAS1, PIEZAS as PIEZAS1, muralla, AGUA } from './historia-ciudad-formas.js';
 import { FORMAS2, PIEZAS2 } from './historia-ciudad-formas2.js';
 import { FORMAS3, PIEZAS3 } from './historia-ciudad-formas3.js';
+import { FORMAS4, PIEZAS4 } from './historia-ciudad-formas4.js';
 import { ruido, cielo, HORAS } from './historia-ciudad-detalle.js';
 import { Cerca, relieves, ocupacion, conDetalle, esArbol } from './historia-ciudad-cerca.js';
 import { Paseo } from './historia-ciudad-paseo.js';
-const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3 };
+const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4 };
 
 const App = window.HistoriaApp, el = App.el, $ = id => document.getElementById(id), LISTA = window.CIUDADES_INDICE;
 const CERT = [['Seguro', 'El edificio existe o se ha excavado, y su sitio y su tamaño se conocen.'], ['Probable', 'Se sabe que existió. Parte del sitio, de la altura o de la forma es una deducción.'], ['Hipótesis', 'Colocado para dar una idea. Así pudo ser, pero no hay prueba de este detalle.']];
@@ -180,7 +181,7 @@ async function build(id) {
     const forma = n => (D.formas[n] || []).map(rings => rings.map(pairs));
     const linea = v => typeof v === 'string' ? (D.lineas[v] || []).map(pairs) : [v.map(p => Math.abs(p[0]) < 180 && Math.abs(p[1]) < 90 && C.puntos !== 'metros' ? ll(...p) : p)];
     // Rivers go down into the ground.
-    const aguas = (C.agua || []).map(a => ({ ...a, polys: a.forma ? forma(a.forma) : a.linea ? linea(a.linea).map(l => [ribbon(l, a.ancho)]) : [[a.poli, ...a.huecos || []].map(l => l.map(p => ll(...p)))] }));
+    const aguas = (C.agua || []).map(a => ({ ...a, polys: a.forma ? forma(a.forma).filter((p, i) => a.solo === undefined || i === a.solo) : a.linea ? linea(a.linea).map(l => [ribbon(l, a.ancho)]) : [[a.poli, ...a.huecos || []].map(l => l.map(p => ll(...p)))] }));
     aguas.forEach(a => { a.boxes = a.polys.map(p => boxOf(p[0])); });
     const islands = (C.islas || []).flatMap(n => forma(n).map(p => p[0]));
     const wet = (x, y, pad = 0, year) => aguas.some(a => (year === undefined || year >= (a.de ?? -1e5) && year < (a.a ?? 1e5)) && a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] - pad && x < b[2] + pad && y > b[1] - pad && y < b[3] + pad && (inside([x, y], p[0]) && !p.slice(1).some(h => inside([x, y], h)) || pad && p[0].some((q, k) => toSeg([x, y], q, p[0][(k + 1) % p[0].length]) < pad)); })) && !islands.some(p => inside([x, y], p));
@@ -188,6 +189,9 @@ async function build(id) {
     const cuestas = aguas.filter(a => a.sigue), sigue = (x, y) => cuestas.some(a => a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] && x < b[2] && y > b[1] && y < b[3] && inside([x, y], p[0]); }));
     cuestas.forEach(a => { a.orilla = a.polys.map(p => p.map(l => l.map(q => G.at(...q)))); });
     if (D.relieve) for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); if (sigue(x, y)) G.H[j * G.nx + i] -= 7; else if (wet(x, y, 12)) G.H[j * G.nx + i] = C.rio - 7; else if (G.H[j * G.nx + i] < C.rio + 3) G.H[j * G.nx + i] = C.rio + 3; }
+    // `cortes`: gorges too narrow for the relief. The ground goes down along a line; the rock on both sides is a monument that knows the old height (`cima`).
+    const cima = C.cortes ? ground(C, D).at : G.at;
+    (C.cortes || []).forEach(k => { const l = k.pts, L = [0]; l.forEach((p, i) => { if (i) L.push(L[i - 1] + Math.hypot(p[0] - l[i - 1][0], p[1] - l[i - 1][1])); }); for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); let d = 1e9, f = 0; for (let n = 1; n < l.length; n++) { const q = toSeg([x, y], l[n - 1], l[n]); if (q < d) { d = q; f = (L[n - 1] + clamp(Math.hypot(x - l[n - 1][0], y - l[n - 1][1]), 0, L[n] - L[n - 1])) / L[L.length - 1]; } } if (d < k.ancho) { const z = k.z, a = f * (z.length - 1), m = Math.min(z.length - 2, Math.floor(a)); G.H[j * G.nx + i] = Math.min(G.H[j * G.nx + i], mix(z[m], z[m + 1], a - m)); } } });
     const M = C.monumentos.map(m => {
         const at = place(m), [fw, fd] = m.planta || [30, 30], r = Math.hypot(fw, fd) / 2;
         let base = m.z !== undefined ? m.z : D.relieve ? G.at(...at) : 0;
@@ -201,7 +205,7 @@ async function build(id) {
     for (const m of M) {
         if (m.tipo) {
             const args = { ...(m.con || {}) };
-            if (args.pts) { const P = linea(args.pts); args.pts = null; for (const pts of P) { pen.start(0, 0, 0, m.z ?? 0, m.life, m.cert ?? 0); (m.tipo === 'muralla' ? muralla : FORMAS[m.tipo])(pen, { ...args, pts, suelo: (x, y) => pen.base = G.at(x, y) }); } }
+            if (args.pts) { const P = linea(args.pts); args.pts = null; for (const pts of P) { pen.start(0, 0, 0, m.z ?? 0, m.life, m.cert ?? 0); (m.tipo === 'muralla' ? muralla : FORMAS[m.tipo])(pen, { ...args, pts, cima, suelo: (x, y) => pen.base = G.at(x, y) }); } }
             else { pen.start(m.at[0], m.at[1], m.ang || 0, m.base, m.life, m.cert ?? 0); if (!FORMAS[m.tipo]) throw new Error('no shape ' + m.tipo); FORMAS[m.tipo](pen, { ...args, suelo: (x, y) => 0 }); }
         }
         if (m.planta) solids.push(m);
@@ -483,9 +487,9 @@ function message(t) { $('cityMessage').textContent = t || ''; $('cityMessage').h
 /* ---------- Walking ---------- */
 function pasear(m) {
     const f = city.C.fases[phase], y = uni.uYear.value; play(false); flying = null;
-    let at, to; if (m) { const a = ((m.ang || 0) - 90) * Math.PI / 180, r = (m.planta ? m.planta[1] / 2 : 10) + clamp(m.alto * 1.1, 14, 70); to = m.at; at = [to[0] + Math.cos(a) * r, to[1] + Math.sin(a) * r]; }
+    let at, to; if (m) { const a = ((m.ang || 0) - 90) * Math.PI / 180, r = (m.planta ? m.planta[1] / 2 : 10) + clamp(m.alto * 1.1, 14, 70); to = m.at; at = m.entra || [to[0] + Math.cos(a) * r, to[1] + Math.sin(a) * r]; }
     else { const v = f.paseo || {}, c = v.en || f.vista.en || LL(city.D)(...f.vista.ll), big = city.M.filter(q => q.nombre && alive(q, y)).sort((p, q) => ((q.peso || 1) * 900 - Math.hypot(q.at[0] - c[0], q.at[1] - c[1])) - ((p.peso || 1) * 900 - Math.hypot(p.at[0] - c[0], p.at[1] - c[1])))[0]; if (v.a) { at = c; to = v.a; } else if (big) return pasear(big); else { at = c; to = [c[0], c[1] + 50]; } }
-    if (!document.body.classList.contains('city-full')) $('cityFull').click(); ctl.enabled = false; paseo.start(city, y, city.mats.fijo, city.mats.fijoDep, at[0], at[1], to[0], to[1]); document.body.classList.add('city-walk'); $('cityWalk').setAttribute('aria-pressed', 'true'); $('cityWalk').firstChild.data = 'Salir'; size(); shadowAt = null; city.sol = paseo.sol; city.cerca.rutas.clear(); acerca(true); dirty = true;
+    if (!document.body.classList.contains('city-full')) $('cityFull').click(); ctl.enabled = false; paseo.start(city, y, city.mats.fijo, city.mats.fijoDep, at[0], at[1], to[0], to[1], m && m.encima); document.body.classList.add('city-walk'); $('cityWalk').setAttribute('aria-pressed', 'true'); $('cityWalk').firstChild.data = 'Salir'; size(); shadowAt = null; city.sol = paseo.sol; city.cerca.rutas.clear(); acerca(true); dirty = true;
     aviso(matchMedia('(pointer: coarse)').matches ? 'Pulgar izquierdo para andar, derecho para mirar. Empuja contra un muro para treparlo.' : 'Flechas o WASD para andar, mayúsculas para correr, arrastra para mirar. Empuja contra un muro para treparlo.');
 }
 function salir() {

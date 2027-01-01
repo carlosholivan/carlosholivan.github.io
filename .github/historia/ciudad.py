@@ -35,22 +35,32 @@ CITIES = {
     'pompeya': ((14.4870, 40.7500), (14.3945, 40.723, 14.5345, 40.8445), {'mar': ['80d8341a', 'd9f2afc3'], 'sarno': ['ec8f3232', '7c2ac034']}),
     'persepolis': ((52.8905, 29.9355), (52.865, 29.91, 52.925, 29.965), {}),
     'machupicchu': ((-72.5450, -13.1631), (-72.562, -13.180, -72.528, -13.146), {}),
+    'cartago': ((10.3260, 36.8525), (10.290, 36.830, 10.352, 36.876), {'mar': ['8e18010b', '706f8683'], 'lago': ['156682c8']}),
+    'petra': ((35.4440, 30.3290), (35.4265, 30.3150, 35.4655, 30.3410), {}),
+    'changan': ((108.9425, 34.2600), (108.862, 34.190, 109.008, 34.315), {'qujiang': ['9990b786', '2b2ad83b'], 'xingqing': ['e7cf7b0a']}),
+    'cordoba': ((-4.7794, 37.8790), (-4.806, 37.862, -4.753, 37.898), {}),
 }
 # Coasts that have moved: what was sea then and is land now, drawn by us in metres from the centre (approximate).
 OLD_SEA = {
     'constantinopla': [(-4700, -2230), (-4560, -2160), (-4250, -1960), (-3990, -1730), (-3780, -1440), (-3650, -1040), (-3430, -915), (-3150, -810), (-2700, -740), (-2450, -660), (-1650, -660), (-1300, -655), (-1050, -655), (-700, -685), (-319, -710), (31, -695), (310, -640), (580, -490), (790, -270), (1500, -400), (2000, -1500), (1000, -2800), (-4700, -2800)],
     'pompeya': [(-3900, 250), (-3000, 180), (-2100, 60), (-1500, -120), (-1180, -420), (-1000, -800), (-1120, -1300), (-1350, -2000), (-1500, -3000), (-7800, -3000), (-7800, 0)],
 }
+# The harbours of Carthage, silted up today: land given back, then the two basins and their channel (round one 300 m across, with its island).
+HARBOUR = {'cartago': ([(-260, -640), (190, -700), (230, -900), (210, -1300), (150, -1640), (-100, -1760), (-260, -1700)], (-45, -840, 150, 62),
+                       [[(-165, -1030), (15, -1030), (15, -1450), (-165, -1450)], [(-62, -975), (-34, -975), (-34, -1040), (-62, -1040)], [(-62, -1440), (-34, -1440), (-20, -1900), (-50, -1900)]])}
 # Lines taken whole: name, theme/type, classes, and the box (metres) they must be in.
 LINES = {
     'pompeya': [('calles', 'transportation/type=segment', ['pedestrian'], (-520, -210, 800, 480)), ('paredes', 'base/type=infrastructure', ['wall'], (-520, -215, 800, 460)), ('muralla', 'base/type=infrastructure', ['city_wall'], (-520, -300, 800, 480))],
     'machupicchu': [('andenes', 'base/type=infrastructure', ['retaining_wall', 'wall'], (-130, -240, 240, 170)), ('escaleras', 'transportation/type=segment', ['steps', 'footway', 'path'], (-330, -420, 420, 420))],
+    'petra': [('uadis', 'base/type=water', ['stream'], (-1500, -1400, 2050, 1300))],
+    'cordoba': [('calles', 'transportation/type=segment', ['pedestrian', 'residential', 'living_street', 'unclassified'], (-460, -380, 1120, 1420))],
 }
 RELIEF = {'roma': (170, 146, 14, 4), 'atenas': (150, 140, 14, 3), 'tebas': (180, 130, 13, 2), 'jerusalen': (160, 140, 14, 3),
           'guiza': (160, 125, 14, 2), 'teotihuacan': (170, 160, 13, 2), 'tikal': (150, 120, 14, 3),
-          'constantinopla': (215, 190, 13, 2), 'pompeya': (240, 270, 13, 1), 'persepolis': (260, 270, 14, 2), 'machupicchu': (230, 235, 14, 1)}   # points east and north, zoom, smoothing
-BASE = {'persepolis': 1600, 'machupicchu': 1900}   # metres above the sea taken away, so that the numbers stay small
-RAW = ['machupicchu', 'pompeya']                    # no roofs of today to take away: the low filter would shave the ridge
+          'constantinopla': (215, 190, 13, 2), 'pompeya': (240, 270, 13, 1), 'persepolis': (260, 270, 14, 2), 'machupicchu': (230, 235, 14, 1),
+          'cartago': (175, 165, 14, 3), 'petra': (270, 210, 14, 1), 'changan': (150, 155, 13, 3), 'cordoba': (150, 130, 14, 3)}   # points east and north, zoom, smoothing
+BASE = {'persepolis': 1600, 'machupicchu': 1900, 'petra': 850, 'changan': 360, 'cordoba': 80}   # metres above the sea taken away, so that the numbers stay small
+RAW = ['machupicchu', 'pompeya', 'petra']                    # no roofs of today to take away: the low filter would shave the ridge
 TYPES = ['water', 'land', 'infrastructure']
 
 def table(box, kind, theme=None):
@@ -101,6 +111,11 @@ def make(name):
                 for l in getattr(q, 'geoms', [q]): out['lineas'].setdefault('rio', []).append([round(v) for p in l.coords for v in p])
     if name in OLD_SEA:
         g = shapely.union_all([shapely.Polygon([(r[i], r[i + 1]) for i in range(0, len(r), 2)]).buffer(0) for p in out['formas']['mar'] for r in p[:1]] + [shapely.Polygon(OLD_SEA[name]).intersection(frame)]).simplify(4)
+        out['formas']['mar'] = [[[round(v) for p in r.coords[:-1] for v in p] for r in [q.exterior, *q.interiors]] for q in getattr(g, 'geoms', [g]) if q.area > 400]
+    if name in HARBOUR:
+        land, (x, y, r, r0), basins = HARBOUR[name]
+        g = shapely.union_all([shapely.Polygon([(p[0][i], p[0][i + 1]) for i in range(0, len(p[0]), 2)], [[(h[i], h[i + 1]) for i in range(0, len(h), 2)] for h in p[1:]]).buffer(0) for p in out['formas']['mar']]).difference(shapely.Polygon(land))
+        g = shapely.union_all([g, shapely.Point(x, y).buffer(r, 12).difference(shapely.Point(x, y).buffer(r0, 8)), *map(shapely.Polygon, basins)]).simplify(1.5)
         out['formas']['mar'] = [[[round(v) for p in r.coords[:-1] for v in p] for r in [q.exterior, *q.interiors]] for q in getattr(g, 'geoms', [g]) if q.area > 400]
     for key, theme, classes, lim in LINES.get(name, []):
         keep = shapely.box(*lim)

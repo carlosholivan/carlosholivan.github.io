@@ -73,11 +73,11 @@ export class Paseo {
         canvas.addEventListener('wheel', e => { if (this.on) { e.preventDefault(); this.back = clamp(this.back * (1 + e.deltaY * .001), 0, 14); if (this.back < 1) this.back = e.deltaY > 0 ? 1.4 : .01; } }, { passive: false });
     }
     // Starts at the free place nearest to (x, y), looking to (lx, ly).
-    start(city, year, mat, dep, x, y, lx, ly) {
+    start(city, year, mat, dep, x, y, lx, ly, encima) {
         if (!this.sol || this.sol.city !== city) this.sol = new Solidos(city, year); else if (Math.abs(this.sol.year - year) > .5) this.sol.hacer(year);
         if (!this.cuerpo) this.cuerpo = viajero(); this.cuerpo.meshes.forEach(m => { m.material = mat; m.customDepthMaterial = dep; m.castShadow = m.receiveShadow = true; }); city.group.add(this.cuerpo.root); this.city = city;
-        let best = [x, y], ok = false; for (let r = 0; r < 320 && !ok; r += 3) for (let i = 0; i < 12 && !ok; i++) { const a = i / 12 * 6.283 + r, X = x + r * Math.cos(a), Y = y + r * Math.sin(a), z = city.G.at(X, Y); if (!city.ocupa.casa(X, Y, year, 1.6) && !city.wet(X, Y, 1.5, year) && this.sol.suelo(X, Y, z + 90) < z + 2.4 && ![0, 1.57, 3.14, 4.71].some(q => this.sol.muro(X, Y, z + 1.2, Math.cos(q), Math.sin(q), 2.2))) { best = [X, Y]; ok = true; } }
-        this.pos.set(best[0], this.sol.suelo(best[0], best[1], city.G.at(...best) + 2.5), -best[1]); this.yaw = Math.atan2(-(lx - best[0]), ly - best[1]); this.face = this.yaw; this.pitch = .1; this.on = true; this.fall = this.push = this.climb = this.vx = this.vy = 0; this.back = Math.min(5, Math.max(3.6, this.back)); this.d = this.back; this.camera(1);
+        let best = [x, y], ok = !!encima; for (let r = 0; r < 320 && !ok; r += 3) for (let i = 0; i < 12 && !ok; i++) { const a = i / 12 * 6.283 + r, X = x + r * Math.cos(a), Y = y + r * Math.sin(a), z = city.G.at(X, Y); if (!city.ocupa.casa(X, Y, year, 1.6) && !city.wet(X, Y, 1.5, year) && this.sol.suelo(X, Y, z + 90) < z + 2.4 && ![0, 1.57, 3.14, 4.71].some(q => this.sol.muro(X, Y, z + 1.2, Math.cos(q), Math.sin(q), 2.2))) { best = [X, Y]; ok = true; } }
+        this.pos.set(best[0], this.sol.suelo(best[0], best[1], city.G.at(...best) + (encima ? 60 : 2.5)), -best[1]); this.yaw = Math.atan2(-(lx - best[0]), ly - best[1]); this.face = this.yaw; this.pitch = .1; this.on = true; this.fall = this.push = this.climb = this.vx = this.vy = 0; this.back = Math.min(5, Math.max(3.6, this.back)); this.d = this.back; this.camera(1);
     }
     stop() { this.on = false; this.keys.clear(); this.stick = this.look = null; this.pad.hidden = true; if (this.cuerpo) this.cuerpo.root.removeFromParent(); }
     año(y) { if (this.on && this.sol && Math.abs(this.sol.year - y) > 1) { this.sol.hacer(y); const z = this.sol.suelo(this.pos.x, -this.pos.z, this.pos.y + 3); if (z > this.pos.y) this.pos.y = z; } }
