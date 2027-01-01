@@ -25,7 +25,11 @@ window.CIUDADES_INDICE = [
     { id: 'alejandria', pais: ['egipto'], ll: [29.905, 31.198], nombre: 'Alejandría', años: '240 a. C. a hoy', epocas: 6, relatos: [['grecia-roma', 2], ['filosofia-griega', 4], ['un-solo-dios', 2]] },
     { id: 'bagdad', pais: ['irak'], ll: [44.35, 33.345], nombre: 'Bagdad', años: '766 a hoy', epocas: 6, relatos: [['islam', 2], ['persia-arabes-turcos', 3], ['filosofia-media', 0], ['estepa', 4]] },
     { id: 'chichen', pais: ['mexico'], ll: [-88.5686, 20.683], nombre: 'Chichén Itzá', años: '890 a hoy', epocas: 5, relatos: [['mesoamerica', 2]] },
-    { id: 'zimbabue', pais: ['zimbabue'], ll: [30.9335, -20.27], nombre: 'Gran Zimbabue', años: '1150 a hoy', epocas: 5, relatos: [['africa', 4]] }
+    { id: 'zimbabue', pais: ['zimbabue'], ll: [30.9335, -20.27], nombre: 'Gran Zimbabue', años: '1150 a hoy', epocas: 5, relatos: [['africa', 4]] },
+    { id: 'cuzco', pais: ['peru'], ll: [-71.9785, -13.5165], nombre: 'Cuzco', años: '1400 a hoy', epocas: 6, relatos: [['andes', 2], ['andes', 3], ['corona-espanola', 2]] },
+    { id: 'mohenjodaro', pais: ['pakistan'], ll: [68.136, 27.3265], nombre: 'Mohenjo-daro', años: '2450 a. C. a hoy', epocas: 6, relatos: [['india', 0], ['escrituras', 0], ['budismo', 2]] },
+    { id: 'cnosos', pais: ['grecia'], ll: [25.1631, 35.298], nombre: 'Cnosos', años: '1800 a. C. a hoy', epocas: 6, relatos: [['mesopotamia', 3], ['escrituras', 0], ['mitos', 1]] },
+    { id: 'kioto', pais: ['japon'], ll: [135.748, 35.003], nombre: 'Kioto', años: '830 a hoy', epocas: 6, relatos: [['japon-corea', 1], ['japon-corea', 2], ['japon-corea', 4], ['novela', 0], ['filosofia-asia', 4]] }
 ];
 // The cities in 3D of a map: those linked to it above, and those of its story that stood then. `fase` is the period nearest to the years of the map.
 window.CIUDADES_EN = function (story, map) {

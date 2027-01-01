@@ -5,7 +5,7 @@
     var App = window.HistoriaApp, el = App.el, NAMES = {}, loading = {}, now = '';
     window.TEXTOS = window.TEXTOS || {};
     window.RELATOS_INDICE.forEach(function (g) { g[1].forEach(function (s) { NAMES[s[0]] = s[1]; }); });
-    var PAIS = { camboya: 'Camboya', italia: 'Italia', irak: 'Irak', israel: 'Israel', palestina: 'Palestina', grecia: 'Grecia', egipto: 'Egipto', china: 'China', mexico: 'México', guatemala: 'Guatemala', turquia: 'Turquía', iran: 'Irán', peru: 'Perú', tunez: 'Túnez', jordania: 'Jordania', espana: 'España', zimbabue: 'Zimbabue' };
+    var PAIS = { camboya: 'Camboya', italia: 'Italia', irak: 'Irak', israel: 'Israel', palestina: 'Palestina', grecia: 'Grecia', egipto: 'Egipto', china: 'China', mexico: 'México', guatemala: 'Guatemala', turquia: 'Turquía', iran: 'Irán', peru: 'Perú', tunez: 'Túnez', jordania: 'Jordania', espana: 'España', zimbabue: 'Zimbabue', pakistan: 'Pakistán', japon: 'Japón' };
     function text(id) {
         return loading[id] = loading[id] || new Promise(function (done) { var s = document.createElement('script'); s.src = 'js/historia-texto-' + id + '.js'; s.onload = s.onerror = done; document.head.appendChild(s); });
     }

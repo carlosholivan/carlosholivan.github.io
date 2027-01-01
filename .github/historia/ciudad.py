@@ -43,6 +43,10 @@ CITIES = {
     'bagdad': ((44.3500, 33.3450), (44.300, 33.312, 44.415, 33.388), {}),
     'chichen': ((-88.5686, 20.6830), (-88.585, 20.667, -88.552, 20.698), {}),
     'zimbabue': ((30.9335, -20.2700), (30.913, -20.290, 30.954, -20.250), {}),
+    'cuzco': ((-71.9785, -13.5165), (-71.9983, -13.5330, -71.9590, -13.4965), {}),
+    'mohenjodaro': ((68.1360, 27.3265), (68.106, 27.302, 68.166, 27.349), {}),
+    'cnosos': ((25.1631, 35.2980), (25.147, 35.285, 25.180, 35.313), {}),
+    'kioto': ((135.7480, 35.0030), (135.7020, 34.9690, 135.8000, 35.0450), {'foso': ['80508a80'], 'foso2': ['d1723882'], 'kamo': ['a48852da', '85c6ed9d', '596e01d9', '8a489d22', '861e8478', 'd235e749', '303e0ae6', '67fa2680', '9f6f9585', '85a7f11c', 'c04eaf42', 'cfdb6a81', '2530c69a', '5f8ae839', '3fc57309', '81f34774', 'e3fcb2b0', '426136ce', 'a81f692b', 'cc479880']}),
 }
 # Coasts that have moved: what was sea then and is land now, drawn by us in metres from the centre (approximate).
 OLD_SEA = {
@@ -57,15 +61,20 @@ LINES = {
     'pompeya': [('calles', 'transportation/type=segment', ['pedestrian'], (-520, -210, 800, 480)), ('paredes', 'base/type=infrastructure', ['wall'], (-520, -215, 800, 460)), ('muralla', 'base/type=infrastructure', ['city_wall'], (-520, -300, 800, 480))],
     'machupicchu': [('andenes', 'base/type=infrastructure', ['retaining_wall', 'wall'], (-130, -240, 240, 170)), ('escaleras', 'transportation/type=segment', ['steps', 'footway', 'path'], (-330, -420, 420, 420))],
     'zimbabue': [('muros', 'base/type=infrastructure', ['wall'], (-250, -450, 300, 200)), ('recinto', 'buildings/type=building', ['wall', None], (30, -420, 190, -270))],
+    'cuzco': [('muros', 'base/type=infrastructure', ['wall', 'retaining_wall', None], (-620, 580, -130, 1080))],
+    'cnosos': [('muros', 'base/type=infrastructure', ['wall', 'retaining_wall'], (-95, -66, 75, 60))],
     'petra': [('uadis', 'base/type=water', ['stream'], (-1500, -1400, 2050, 1300))],
     'cordoba': [('calles', 'transportation/type=segment', ['pedestrian', 'residential', 'living_street', 'unclassified'], (-460, -380, 1120, 1420))],
 }
 RELIEF = {'roma': (170, 146, 14, 4), 'atenas': (150, 140, 14, 3), 'tebas': (180, 130, 13, 2), 'jerusalen': (160, 140, 14, 3),
           'guiza': (160, 125, 14, 2), 'teotihuacan': (170, 160, 13, 2), 'tikal': (150, 120, 14, 3),
           'constantinopla': (215, 190, 13, 2), 'pompeya': (240, 270, 13, 1), 'persepolis': (260, 270, 14, 2), 'machupicchu': (230, 235, 14, 1),
-          'cartago': (175, 165, 14, 3), 'petra': (270, 210, 14, 1), 'changan': (150, 155, 13, 3), 'cordoba': (150, 130, 14, 3), 'zimbabue': (230, 235, 14, 1), 'chichen': (230, 230, 14, 12)}   # points east and north, zoom, smoothing
-BASE = {'persepolis': 1600, 'machupicchu': 1900, 'petra': 850, 'changan': 360, 'cordoba': 80, 'zimbabue': 1000}   # metres above the sea taken away, so that the numbers stay small
-RAW = ['machupicchu', 'pompeya', 'petra', 'zimbabue']                    # no roofs of today to take away: the low filter would shave the ridge
+          'cartago': (175, 165, 14, 3), 'petra': (270, 210, 14, 1), 'changan': (150, 155, 13, 3), 'cordoba': (150, 130, 14, 3), 'zimbabue': (230, 235, 14, 1), 'chichen': (230, 230, 14, 12),
+          'cuzco': (240, 222, 14, 3), 'cnosos': (200, 207, 14, 2), 'kioto': (190, 180, 13, 2)}   # points east and north, zoom, smoothing
+BASE = {'persepolis': 1600, 'machupicchu': 1900, 'petra': 850, 'changan': 360, 'cordoba': 80, 'zimbabue': 1000, 'cuzco': 3300}   # metres above the sea taken away, so that the numbers stay small
+RAW = ['machupicchu', 'pompeya', 'petra', 'zimbabue', 'cuzco', 'cnosos']                    # no roofs of today to take away: the low filter would shave the ridge
+# Cities of the plain that stood on platforms of brick: centre, half width and half depth, height, width of the slope (metres, drawn by us from the satellite picture).
+MOUNDS = {'mohenjodaro': [(-325, -95, 105, 75, 11, 32), (-335, -290, 80, 130, 8.5, 34), (70, -90, 150, 250, 4.5, 70), (30, -500, 170, 170, 5, 60), (360, -200, 220, 330, 3, 90)]}
 TYPES = ['water', 'land', 'infrastructure']
 
 def table(box, kind, theme=None):
@@ -136,6 +145,11 @@ def make(name):
         nx, ny, z, smooth = RELIEF[name]
         h = heights(box, z, nx, ny, smooth, name in RAW) - BASE.get(name, 0)
         out['relieve'] = {'caja': [round(v) for v in frame.bounds], 'nx': nx, 'ny': ny, 'dm': [int(v) for v in np.round(h * 10).ravel()]}
+    if name in MOUNDS:
+        w, s, e, n = (round(v) for v in frame.bounds); nx, ny = 250, 220; X, Y = np.meshgrid(np.linspace(w, e, nx), np.linspace(n, s, ny)); H = np.full(X.shape, 4.)
+        for x, y, a, b, h, t in MOUNDS[name]:
+            k = np.clip(1 - np.hypot(np.maximum(np.abs(X - x) - a, 0), np.maximum(np.abs(Y - y) - b, 0)) / t, 0, 1); H = np.maximum(H, 4 + h * k * k * (3 - 2 * k))
+        out['relieve'] = {'caja': [w, s, e, n], 'nx': nx, 'ny': ny, 'dm': [int(v) for v in np.round(H * 10).ravel()]}
     os.makedirs('data', exist_ok=True)
     with open(f'data/ciudad-{name}.json', 'w') as f: json.dump(out, f, separators=(',', ':'))
     print(name, {k: len(v) for k, v in {**out['formas'], **out['lineas']}.items()}, os.path.getsize(f'data/ciudad-{name}.json') // 1024, 'KB')

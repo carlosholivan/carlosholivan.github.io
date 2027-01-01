@@ -6,10 +6,11 @@ import { FORMAS2, PIEZAS2 } from './historia-ciudad-formas2.js';
 import { FORMAS3, PIEZAS3 } from './historia-ciudad-formas3.js';
 import { FORMAS4, PIEZAS4 } from './historia-ciudad-formas4.js';
 import { FORMAS5, PIEZAS5 } from './historia-ciudad-formas5.js';
+import { FORMAS6, PIEZAS6 } from './historia-ciudad-formas6.js';
 import { ruido, cielo, HORAS } from './historia-ciudad-detalle.js';
 import { Cerca, relieves, ocupacion, conDetalle, esArbol } from './historia-ciudad-cerca.js';
 import { Paseo } from './historia-ciudad-paseo.js';
-const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4, ...FORMAS5 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4, ...PIEZAS5 };
+const FORMAS = { ...FORMAS1, ...FORMAS2, ...FORMAS3, ...FORMAS4, ...FORMAS5, ...FORMAS6 }, PIEZAS = { ...PIEZAS1, ...PIEZAS2, ...PIEZAS3, ...PIEZAS4, ...PIEZAS5, ...PIEZAS6 };
 
 const App = window.HistoriaApp, el = App.el, $ = id => document.getElementById(id), LISTA = window.CIUDADES_INDICE;
 const CERT = [['Seguro', 'El edificio existe o se ha excavado, y su sitio y su tamaño se conocen.'], ['Probable', 'Se sabe que existió. Parte del sitio, de la altura o de la forma es una deducción.'], ['Hipótesis', 'Colocado para dar una idea. Así pudo ser, pero no hay prueba de este detalle.']];
@@ -189,7 +190,7 @@ async function build(id) {
     // `sigue`: a mountain river, whose water goes down with its valley instead of lying flat.
     const cuestas = aguas.filter(a => a.sigue), sigue = (x, y) => cuestas.some(a => a.polys.some((p, i) => { const b = a.boxes[i]; return x > b[0] && x < b[2] && y > b[1] && y < b[3] && inside([x, y], p[0]); }));
     cuestas.forEach(a => { a.orilla = a.polys.map(p => p.map(l => l.map(q => G.at(...q)))); });
-    if (D.relieve) for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); if (sigue(x, y)) G.H[j * G.nx + i] -= 7; else if (wet(x, y, 12)) G.H[j * G.nx + i] = C.rio - 7; else if (G.H[j * G.nx + i] < C.rio + 3) G.H[j * G.nx + i] = C.rio + 3; }
+    if (D.relieve) for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); if (sigue(x, y)) G.H[j * G.nx + i] -= C.cauce ?? 7; else if (wet(x, y, 12)) G.H[j * G.nx + i] = C.rio - 7; else if (G.H[j * G.nx + i] < C.rio + 3) G.H[j * G.nx + i] = C.rio + 3; }
     // `cortes`: gorges too narrow for the relief. The ground goes down along a line; the rock on both sides is a monument that knows the old height (`cima`).
     const cima = C.cortes ? ground(C, D).at : G.at;
     (C.cortes || []).forEach(k => { const l = k.pts, L = [0]; l.forEach((p, i) => { if (i) L.push(L[i - 1] + Math.hypot(p[0] - l[i - 1][0], p[1] - l[i - 1][1])); }); for (let j = 0; j < G.ny; j++) for (let i = 0; i < G.nx; i++) { const x = G.X(i), y = G.Y(j); let d = 1e9, f = 0; for (let n = 1; n < l.length; n++) { const q = toSeg([x, y], l[n - 1], l[n]); if (q < d) { d = q; f = (L[n - 1] + clamp(Math.hypot(x - l[n - 1][0], y - l[n - 1][1]), 0, L[n] - L[n - 1])) / L[L.length - 1]; } } if (d < k.ancho) { const z = k.z, a = f * (z.length - 1), m = Math.min(z.length - 2, Math.floor(a)); G.H[j * G.nx + i] = Math.min(G.H[j * G.nx + i], mix(z[m], z[m + 1], a - m)); } } });
@@ -218,7 +219,7 @@ async function build(id) {
         pen.start(0, 0, 0, 0, [k.de ?? C.desde, (k.de ?? C.desde) + 5, k.a ?? 1e5, 0], k.cert ?? 1);
         for (let i = 0; i < l.length - 1; i++) { const a = l[i], b = l[i + 1], L = Math.hypot(b[0] - a[0], b[1] - a[1]), n = D.relieve ? Math.ceil(L / 25) : 1, nx = -(b[1] - a[1]) / L * (k.ancho || 8) / 2, ny = (b[0] - a[0]) / L * (k.ancho || 8) / 2; for (let j = 0; j < n; j++) { const p = f => [mix(a[0], b[0], f), mix(a[1], b[1], f)], p0 = p(j / n), p1 = p((j + 1) / n); if (wet(...p0) || wet(...p1)) continue; const h = (x, y) => G.at(x, y) + (D.relieve ? .7 : .22); pen.face([[p0[0] - nx, p0[1] - ny, h(p0[0] - nx, p0[1] - ny)], [p1[0] - nx, p1[1] - ny, h(p1[0] - nx, p1[1] - ny)], [p1[0] + nx, p1[1] + ny, h(p1[0] + nx, p1[1] + ny)], [p0[0] + nx, p0[1] + ny, h(p0[0] + nx, p0[1] + ny)]], k.color || '#d3c19c', k.losas ?? C.losas ? 27 : 30, 1, [[-1, L * j / n], [-1, L * (j + 1) / n], [1, L * (j + 1) / n], [1, L * j / n]].map(q => k.losas ?? C.losas ? [q[0] * (k.ancho || 8) / 2, q[1]] : q)); } }
     }));
-    cuestas.forEach(a => a.polys.forEach((p, i) => { water.start(0, 0, 0, 0, [-1e5, -1e5 + 5, 1e5, 0], 0); const pts = p[0], h = a.orilla[i][0]; for (const t of T.ShapeUtils.triangulateShape(pts.map(q => new T.Vector2(...q)), [])) { let [u, v, w] = t; if ((pts[v][0] - pts[u][0]) * (pts[w][1] - pts[u][1]) - (pts[v][1] - pts[u][1]) * (pts[w][0] - pts[u][0]) < 0) [v, w] = [w, v]; water.face([u, v, w].map(k => [...pts[k], h[k] - 2.5]), a.color || '#6d98a0', AGUA, 1, [pts[u], pts[v], pts[w]]); } }));
+    cuestas.forEach(a => a.polys.forEach((p, i) => { water.start(0, 0, 0, 0, [-1e5, -1e5 + 5, 1e5, 0], 0); const pts = p[0], h = a.orilla[i][0]; for (const t of T.ShapeUtils.triangulateShape(pts.map(q => new T.Vector2(...q)), [])) { let [u, v, w] = t; if ((pts[v][0] - pts[u][0]) * (pts[w][1] - pts[u][1]) - (pts[v][1] - pts[u][1]) * (pts[w][0] - pts[u][0]) < 0) [v, w] = [w, v]; water.face([u, v, w].map(k => [...pts[k], h[k] - (C.cauce === undefined ? 2.5 : C.cauce ? C.cauce * .36 : -.8)]), a.color || '#6d98a0', AGUA, 1, [pts[u], pts[v], pts[w]]); } }));
     aguas.filter(a => !a.sigue).forEach(a => a.polys.forEach(p => { water.start(0, 0, 0, (a.z ?? (D.relieve ? C.rio : .3)) - 4, [a.de ?? -1e5, (a.de ?? -1e5) + 5, a.a ?? 1e5, 0], a.cert ?? 0); water.lid(p[0], 4, a.color || '#6d98a0', AGUA, p.slice(1)); }));
     await new Promise(r => setTimeout(r, 10));
 
