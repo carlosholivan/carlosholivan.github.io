@@ -309,4 +309,9 @@
     }
 
     if (section) index();
+
+    // The search of the whole site, here so that every trip page has it.
+    var search = document.createElement('script');
+    search.src = '../js/search.js';
+    document.body.appendChild(search);
 }());
