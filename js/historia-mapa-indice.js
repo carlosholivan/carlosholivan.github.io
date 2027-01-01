@@ -1,12 +1,12 @@
-/* The stories told with maps, by group: [id, name]. Each one is in js/historia-mapa-<id>.js and data/mapa-<id>.json. */
+/* The stories told with maps, by group: [id, name, number of maps]. Each one is in js/historia-mapa-<id>.js and data/mapa-<id>.json; its cover, images/historia/portadas/<id>.jpg. */
 window.RELATOS_INDICE = [
-    ['Primeras civilizaciones', [['mesopotamia', 'Mesopotamia y Egipto']]],
-    ['Oriente y Asia', [['persia-arabes-turcos', 'Persia, árabes y turcos'], ['india', 'La India'], ['china', 'China'], ['japon-corea', 'Japón y Corea'], ['estepa', 'Pueblos de la estepa'], ['sudeste', 'Sudeste asiático']]],
-    ['África', [['africa', 'África']]],
-    ['América', [['mesoamerica', 'Mesoamérica'], ['andes', 'Los Andes y Sudamérica'], ['norteamerica', 'Norteamérica y el Ártico']]],
-    ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico'], ['australia', 'Australia y Nueva Guinea']]],
-    ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma'], ['cartago', 'Cartago y las guerras púnicas'], ['norte-europa', 'Celtas, germanos, eslavos y vikingos'], ['espana', 'España'], ['corona-espanola', 'La Corona española y su imperio'], ['corona-britanica', 'La Corona británica y su imperio'], ['diaspora', 'Judíos y romaníes']]],
-    ['El mundo entero', [['mundo-moderno', 'El mundo desde 1492']]]
+    ['Primeras civilizaciones', [['mesopotamia', 'Mesopotamia y Egipto', 7]]],
+    ['Oriente y Asia', [['persia-arabes-turcos', 'Persia, árabes y turcos', 7], ['india', 'La India', 6], ['china', 'China', 8], ['japon-corea', 'Japón y Corea', 7], ['estepa', 'Pueblos de la estepa', 7], ['sudeste', 'Sudeste asiático', 6]]],
+    ['África', [['africa', 'África', 8]]],
+    ['América', [['mesoamerica', 'Mesoamérica', 7], ['andes', 'Los Andes y Sudamérica', 7], ['norteamerica', 'Norteamérica y el Ártico', 7]]],
+    ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico', 6], ['australia', 'Australia y Nueva Guinea', 6]]],
+    ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma', 7], ['cartago', 'Cartago y las guerras púnicas', 7], ['norte-europa', 'Celtas, germanos, eslavos y vikingos', 7], ['espana', 'España', 11], ['corona-espanola', 'La Corona española y su imperio', 8], ['corona-britanica', 'La Corona británica y su imperio', 7], ['diaspora', 'Judíos y romaníes', 7]]],
+    ['El mundo entero', [['mundo-moderno', 'El mundo desde 1492', 9]]]
 ];
 /* Relief maps of images/historia: west, south, east, north. */
 window.RELATOS_MAPAS = {

@@ -558,6 +558,7 @@
         var b = SCENES[index].beats[beatAt(t)], u = Math.min(1, (t - b.at) / (b.seconds * 0.78));
         return b.from + (b.to - b.from) * u;
     }
+    var bars = [];          // one bar for each map of the story, at the top of the map
     var MAIN = null;        // the widest map of the story
     function moveCamera(scene) {
         var i = beatAt(clock), beats = scene.beats, box = null, last = null, base = scene.world ? BASES[0] : MAIN;
@@ -585,6 +586,8 @@
         var i = beatAt(clock), s = SCENES[index];
         $('year').textContent = yearText(yearAt(clock));
         $('scrub').value = clock / s.seconds * 1000;
+        $('scrub').style.setProperty('--done', clock / s.seconds * 100 + '%');
+        if (bars[index]) bars[index].style.width = clock / s.seconds * 100 + '%';
         $('scrub').setAttribute('aria-valuetext', yearText(yearAt(clock)));
         if (spoke === index * 100 + i) return;
         spoke = index * 100 + i;
@@ -608,7 +611,8 @@
     }
     function play(on) {
         playing = on;
-        $('playBtn').textContent = on ? '❚❚ Pausa' : '▶ Reproducir';
+        $('playBtn').classList.toggle('on', on);
+        $('playBtn').setAttribute('aria-label', on ? 'Pausar' : 'Reproducir');
     }
     function seek(t) { clock = Math.max(0, Math.min(SCENES[index].seconds - 1e-3, t)); dirty = true; tellBeat(); }
     // Stops at the end of a beat, where everything it tells is already drawn.
@@ -625,7 +629,11 @@
         spoke = -1;
         var s = SCENES[i];
         $('sceneTitle').textContent = s.title;
-        document.querySelectorAll('#scenes button').forEach(function (b, n) { b.setAttribute('aria-pressed', String(n === i)); });
+        document.querySelectorAll('#scenes button').forEach(function (b, n) {
+            b.setAttribute('aria-pressed', String(n === i));
+            if (n === i) b.parentNode.parentNode.scrollTo({ left: b.offsetLeft - 60, behavior: calm.matches ? 'auto' : 'smooth' });
+        });
+        bars.forEach(function (b, n) { b.style.width = n < i ? '100%' : '0%'; });
         var key = $('key');
         key.textContent = '';
         s.key.forEach(function (k) {
@@ -665,7 +673,8 @@
             seek(b.at + Math.max(0.05, u) * b.seconds * 0.78);
         }
         if (STORY && STORY.id === at.id && shapes) there(); else openStory(at.id, at.scene, false).then(there);
-        document.querySelector('.stage').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'center' });
+        if (window.HistoriaApp.view() !== 'mapa') history.pushState(null, '', '#' + at.id + '-' + (at.scene + 1));
+        window.HistoriaApp.show('mapa', true);
     }
     window.mostrarEnMapa = show;
 
@@ -717,7 +726,6 @@
         shapes = null;
         $('mapMessage').hidden = false;
         $('mapMessage').textContent = 'Cargando el mapa…';
-        document.querySelectorAll('#stories a').forEach(function (a) { if (a.hash === '#' + id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
         return (STORIES[id] ? Promise.resolve() : script('js/historia-mapa-' + id + '.js')).then(function () {
             if (asked !== id) return;
             var story = STORIES[id], world = story.scenes.some(function (s) { return s.world; });
@@ -731,13 +739,17 @@
             MAIN = BASES[1];
             document.title = story.title + ' | C. Hernandez-Olivan';
             $('storyTitle').textContent = story.title;
-            $('storyLead').textContent = story.lead;
-            $('scenes').textContent = '';
+            $('scenes').textContent = $('segments').textContent = '';
+            bars = [];
             SCENES.forEach(function (s, i) {
-                var b = el('button', '', (i + 1) + '. ' + s.short);
+                var b = el('button', 'chip', (i + 1) + '. ' + s.short), item = el('li'), part = el('li'), bar = el('i');
                 b.type = 'button';
-                b.addEventListener('click', function () { openScene(i); play(!calm.matches); if (calm.matches) seek(s.beats[0].seconds * 0.8); });
-                $('scenes').appendChild(b);
+                b.addEventListener('click', function () { goScene(i); });
+                item.appendChild(b);
+                $('scenes').appendChild(item);
+                part.appendChild(bar);
+                $('segments').appendChild(part);
+                bars.push(bar);
             });
             tell('relato', story);
             openScene(SCENES[scene] ? scene : 0, !start);
@@ -757,38 +769,54 @@
 
     // ---------- Start ----------
 
-    LIST.forEach(function (group) {
-        var row = el('div', 'group');
-        row.appendChild(el('h3', '', group[0]));
-        group[1].forEach(function (s) {
-            var a = el('a', '', s[1]);
-            a.href = '#' + s[0];
-            a.addEventListener('click', function (e) {
-                e.preventDefault();
-                openStory(s[0], 0, true);
-                $('storyTitle').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
-            });
-            row.appendChild(a);
-        });
-        $('stories').appendChild(row);
-    });
     $('playBtn').addEventListener('click', function () {
         if (!playing && index === SCENES.length - 1 && clock > SCENES[index].seconds - 0.1) openScene(0);
         play(!playing);
     });
     $('prevBtn').addEventListener('click', function () { step(-1); });
     $('nextBtn').addEventListener('click', function () { step(1); });
-    $('speed').addEventListener('change', function () { rate = Number(this.value); });
+    var RATES = [[1, '1×', 'normal'], [1.7, '1,7×', 'rápida'], [0.6, '0,6×', 'lenta']], pace = 0;
+    $('speed').addEventListener('click', function () {
+        pace = (pace + 1) % RATES.length;
+        rate = RATES[pace][0];
+        this.textContent = RATES[pace][1];
+        this.setAttribute('aria-label', 'Velocidad: ' + RATES[pace][2]);
+    });
+    // On the map: a touch plays or stops, a swipe goes to the map before or after.
+    var touch = null;
+    canvas.addEventListener('pointerdown', function (e) { touch = [e.clientX, e.clientY]; });
+    canvas.addEventListener('pointercancel', function () { touch = null; });
+    canvas.addEventListener('pointerup', function (e) {
+        if (!touch || !shapes) return;
+        var dx = e.clientX - touch[0], dy = e.clientY - touch[1];
+        touch = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) goScene(index + (dx < 0 ? 1 : -1));
+        else if (Math.abs(dx) < 10 && Math.abs(dy) < 10) $('playBtn').click();
+    });
+    function goScene(i) { if (SCENES[i]) { openScene(i); play(!calm.matches); if (calm.matches) seek(SCENES[i].beats[0].seconds * 0.8); } }
+    document.addEventListener('mapa', function (e) { goScene(e.detail); });
     $('scrub').addEventListener('input', function () { play(false); seek(this.value / 1000 * SCENES[index].seconds); });
     function fromHash() {
         var m = /^#([a-z-]+?)(?:-(\d+))?$/.exec(location.hash), all = [].concat.apply([], LIST.map(function (g) { return g[1]; }));
         var known = m && all.some(function (s) { return s[0] === m[1]; });
         return known ? [m[1], Number(m[2] || 1) - 1] : null;
     }
-    window.addEventListener('hashchange', function () { var h = fromHash(); if (h) openStory(h[0], h[1], false); });
+    // The address: '#china-2' is a map; '#inicio', '#personajes' and '#mapa' (the last one seen) are the tabs.
+    function openHash() {
+        var h = fromHash(), tab = location.hash.slice(1);
+        window.HistoriaApp.shut();
+        if (tab === 'mapa' && !STORY) h = window.HistoriaApp.store('ultimo') || [LIST[0][1][0][0], 0];
+        if (h || tab === 'mapa') {
+            window.HistoriaApp.show('mapa', !!fromHash());
+            if (h && !(STORY && STORY.id === h[0] && index === h[1])) openStory(h[0], h[1], !!fromHash());
+        } else {
+            play(false);
+            window.HistoriaApp.show(tab === 'personajes' ? tab : 'inicio');
+        }
+    }
+    window.addEventListener('hashchange', openHash);
     new ResizeObserver(resize).observe(canvas);
     resize();
-    var first = fromHash() || [LIST[0][1][0][0], 0];
-    openStory(first[0], first[1], false);
+    openHash();
     requestAnimationFrame(frame);
 })();

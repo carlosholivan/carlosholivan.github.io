@@ -2,15 +2,20 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>La historia, contada con mapas | C. Hernandez-Olivan</title>
-    <link rel="shortcut icon" href="favicon.ico">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/historia-mapa.css">
     <meta name="description" content="La historia de las culturas del mundo en mapas animados: pueblos, ejércitos, lenguas, fronteras y rutas, año a año.">
+    <meta name="theme-color" content="#faf8f5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Historia">
+    <link rel="manifest" href="historia.webmanifest">
+    <link rel="icon" type="image/png" href="images/historia/icono-192.png">
+    <link rel="apple-touch-icon" href="images/historia/icono-180.png">
+    <link rel="stylesheet" href="css/historia-app.css">
+    <link rel="stylesheet" href="css/historia-mapa.css">
 <script>(function(){var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')})();</script>
 </head>
-<body>
+<body data-page="historia-mapa.html">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3CDKKZRCVT"></script>
 <script>
@@ -20,99 +25,82 @@
     gtag('config', 'G-3CDKKZRCVT');
 </script>
 
-<div class="nav-toggle" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-</div>
-
-<button class="dark-btn" id="darkBtn" onclick="toggleDark()" title="Toggle dark mode">🌙</button>
-
-<nav class="nav-menu" id="navMenu">
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="curriculum.html">CV</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="talks.html">Talks</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-            <li><a href="community-service.html">Community Service</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="others.html">Others</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-
-<header>
-    <div class="header-text">
-        <h1><a href="index.html">C. Hernandez-Olivan</a></h1>
-        <p>Postdoctoral Fellow · NTT Kyoto</p>
+<main>
+<section class="view wrap" data-view="inicio" hidden>
+    <div class="head">
+        <div><p class="quiet">El mundo en 21 historias</p><h1>Historia</h1></div>
+        <a class="round" href="#personajes" aria-label="Buscar un personaje" data-icon="search"></a>
+        <button type="button" class="round" data-dark aria-label="Modo claro u oscuro" data-icon="moon"></button>
     </div>
-</header>
+    <div class="rings" id="rings" role="group" aria-label="Personajes de hoy"></div>
+    <a class="hero" id="hero" href="#mapa">
+        <img id="heroCover" alt="">
+        <span class="hero-text"><span id="heroLabel"></span><strong id="heroTitle"></strong><span id="heroMap"></span><span class="bar"><i id="heroBar"></i></span></span>
+    </a>
+    <div class="chips" id="groups" role="group" aria-label="Partes del mundo"></div>
+    <div id="stories"></div>
+    <p class="about small"><a href="others.html">Volver a carlosholivan.github.io</a></p>
+</section>
 
-<section class="relato">
-    <nav class="stories" id="stories" aria-label="Historias"></nav>
-    <h2 id="storyTitle"></h2>
-    <p id="storyLead"></p>
-    <ol class="scenes" id="scenes" aria-label="Mapas"></ol>
-    <div class="stage">
+<section class="view player" data-view="mapa" hidden>
+    <div class="stage" id="stage">
         <canvas id="mapCanvas" role="img" aria-label="Mapa animado. El texto de debajo cuenta lo que pasa en él."></canvas>
+        <div class="over">
+            <ol class="segments" id="segments" aria-hidden="true"></ol>
+            <div class="over-row">
+                <a class="round" href="#inicio" aria-label="Volver a las historias" data-icon="back"></a>
+                <h1 id="storyTitle"></h1>
+            </div>
+        </div>
         <p class="message" id="mapMessage" role="status">Cargando el mapa…</p>
         <output class="year" id="year"></output>
-        <h3 id="sceneTitle"></h3>
     </div>
-    <input type="range" id="scrub" min="0" max="1000" step="any" value="0" aria-label="Momento de este mapa">
-    <div class="telling">
+    <div class="panel">
+        <h2 id="sceneTitle"></h2>
         <p id="caption" aria-live="polite"></p>
+        <input type="range" id="scrub" min="0" max="1000" step="any" value="0" aria-label="Momento de este mapa">
         <div class="controls">
-            <button type="button" id="prevBtn" aria-label="Paso anterior">◀</button>
-            <button type="button" class="play" id="playBtn">▶ Reproducir</button>
-            <button type="button" id="nextBtn" aria-label="Paso siguiente">▶</button>
+            <button type="button" class="rate" id="speed" aria-label="Velocidad: normal">1×</button>
+            <button type="button" class="round" id="prevBtn" aria-label="Paso anterior" data-icon="back"></button>
+            <button type="button" class="play" id="playBtn" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M8 5v14l11-7z"/><path class="halt" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+            <button type="button" class="round" id="nextBtn" aria-label="Paso siguiente" data-icon="next"></button>
             <span id="step"></span>
-            <label>Velocidad
-                <select id="speed"><option value="0.6">Lenta</option><option value="1" selected>Normal</option><option value="1.7">Rápida</option></select>
-            </label>
         </div>
-    </div>
-    <p class="here" id="here" hidden></p>
-    <ul class="key" id="key" aria-label="Leyenda"></ul>
-    <details open>
-        <summary>Qué es exacto y qué es aproximado</summary>
-        <p id="sure"></p>
-        <p class="cited" id="cited"></p>
-    </details>
-    <p class="cited">Relieve y costas: actuales. Alturas de <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> (Mapzen, con datos de SRTM, GMTED2010 y ETOPO1); costas y ríos de <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Fronteras: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, recortadas, simplificadas y con los nombres traducidos.</p>
-    <p><a href="historia.html">Ver el globo de la historia del mundo</a></p>
-    <div id="reading" hidden>
-        <h2 id="readTitle"></h2>
-        <div class="reading" id="readText"></div>
-    </div>
-    <div id="people" hidden>
-        <h2>Personajes</h2>
-        <div class="finder">
-            <label>Buscar <input type="search" id="findName" placeholder="Napoleón, Confucio, poeta…"></label>
-            <label>Tipo <select id="findKind"></select></label>
-            <label><input type="checkbox" id="findAll"> De todas las historias</label>
+        <ol class="chips" id="scenes" aria-label="Mapas de esta historia"></ol>
+        <div class="tabs" id="tabs" role="tablist" aria-label="Más sobre este mapa">
+            <button type="button" role="tab" id="tabRead" aria-controls="paneRead">Leer</button>
+            <button type="button" role="tab" id="tabCast" aria-controls="paneCast">Personajes</button>
+            <button type="button" role="tab" id="tabKey" aria-controls="paneKey">Leyenda</button>
         </div>
-        <p class="cited" id="found" role="status"></p>
-        <div class="cards" id="cards"></div>
-        <button type="button" id="moreCards" hidden>Ver más</button>
+        <div id="paneRead" class="pane reading" role="tabpanel" aria-labelledby="tabRead">
+            <div id="readText"></div>
+            <button type="button" class="btn soft wide" id="nextMap"></button>
+        </div>
+        <div id="paneCast" class="pane" role="tabpanel" aria-labelledby="tabCast"><div class="rows" id="cast"></div></div>
+        <div id="paneKey" class="pane" role="tabpanel" aria-labelledby="tabKey">
+            <ul class="key" id="key" aria-label="Leyenda"></ul>
+            <h3>Qué es exacto y qué es aproximado</h3>
+            <p id="sure"></p>
+            <p class="small" id="cited"></p>
+            <p class="small">Relieve y costas: actuales. Alturas de <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> (Mapzen, con datos de SRTM, GMTED2010 y ETOPO1); costas y ríos de <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Fronteras: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, Seshat Global History Databank (<a href="https://doi.org/10.1038/s41597-025-04516-9">artículo</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, recortadas, simplificadas y con los nombres traducidos.</p>
+        </div>
     </div>
 </section>
 
-<footer>
-    <p>&copy; 2025 C. Hernandez-Olivan. Last updated: December 2026.</p>
-</footer>
+<section class="view wrap" data-view="personajes" hidden>
+    <div class="head"><div><h1>Personajes</h1></div></div>
+    <label class="search" data-icon="search"><input type="search" id="findName" placeholder="Napoleón, Confucio, poeta…" aria-label="Buscar un personaje" autocomplete="off"></label>
+    <div class="chips" id="findKind" role="group" aria-label="Tipo de personaje"></div>
+    <p class="small" id="found" role="status"></p>
+    <div class="rows" id="cards"></div>
+    <button type="button" class="btn soft wide" id="moreCards" hidden>Ver más</button>
+</section>
+</main>
 
-<script>
-    function toggleMenu() {
-        document.getElementById('navMenu').classList.toggle('active');
-    }
-    function toggleDark() {
-        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
-        localStorage.setItem('theme', isDark ? 'light' : 'dark');
-    }
-</script>
+<script src="js/historia-app.js"></script>
 <script src="js/historia-mapa-indice.js"></script>
 <script src="js/historia-lectura.js"></script>
+<script src="js/historia-inicio.js"></script>
 <script src="js/historia-mapa.js"></script>
 </body>
 </html>
