@@ -63,7 +63,7 @@ H.links.push(
 ['spinoza', 'maimonides', 'Estudió a Maimónides antes de apartarse de la tradición.'],
 ['spinoza', 'descartes', 'Parte de Descartes y rechaza que mente y cuerpo sean dos cosas.'],
 ['spinoza', 'exilio', 'Aplicó la crítica histórica a la Biblia, el libro nacido en parte de aquel exilio.'],
-['lisboa1755', 'ilustracion', 'Voltaire y Rousseau discutieron sobre el desastre.'],
+['lisboa1755', 'ilustracion', 'Voltaire y Rousseau sacaron del desastre conclusiones distintas.'],
 ['lisboa1755', 'kant', 'El joven Kant escribió tres textos para explicar el terremoto.'],
 ['industrial', 'trata', 'El algodón de las fábricas lo cultivaban personas esclavizadas.'],
 ['industrial', 'marx', 'Marx y Engels describieron la vida de aquellos obreros.'],

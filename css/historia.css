@@ -37,7 +37,7 @@
 .empire-card dt { color: var(--ink2); } .empire-card dd { margin: 0; }
 .empire-card p { margin: 0 0 12px; }
 .empire-card .original, .empire-card .kind-line, .empire-card .cited { color: var(--ink2); font-size: .84rem; }
-.empire-card .original { margin-top: -6px; } .empire-card .kind-line { margin: 0 50px 4px 0; } .empire-card .cited { margin-top: 14px; }
+.empire-card .original { margin-top: -6px; } .empire-card .kind-line { margin: 0 50px 4px 0; } .empire-card .cited { margin-top: 14px; } .empire-card li .cited { margin: 2px 0 0; }
 .empire-card .jumps { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .jump { min-height: 42px; padding: 0 15px; border: 1px solid var(--line); border-radius: 21px; background: var(--card); font-size: .88rem; }
 .jump:disabled { opacity: .4; }

@@ -35,7 +35,7 @@ H.links.push(
 ['sangam', 'chola', 'Los poemas ya hablan de los reyes chola, antepasados lejanos del imperio.'],
 ['sangam', 'bhakti', 'La poesía de devoción nació también en tamil.'],
 ['mahinda', 'ashoka', 'La crónica lo presenta como hijo suyo.'],
-['mahinda', 'buda', 'En la isla se escribieron por primera vez sus enseñanzas.'],
+['mahinda', 'buda', 'En la isla se puso por escrito el canon pali, la colección de enseñanzas de la escuela theravada.'],
 ['gandhara', 'alejandro', 'La presencia griega en la zona empezó con sus conquistas.'],
 ['gandhara', 'budachina', 'De aquí salieron monjes y traductores hacia China.'],
 ['gandhara', 'ashoka', 'El budismo arraigó en la región en su época.'],

@@ -36,6 +36,9 @@ for (const [a, b, text] of links) {
     pairs.add(pair);
     linked.add(a).add(b);
 }
+require(path.join(root, 'js/historia-relaciones.js'));
+const exact = new Set(links.map(l => l[0] + '>' + l[1])), sourced = Object.keys(window.HITOS.linkSources);
+for (const pair of sourced) if (!exact.has(pair)) bad('source for unknown link ' + pair);
 for (const id of ids.keys()) if (!linked.has(id)) bad(id + ': no links');
 for (const [title, , steps] of threads) {
     steps.forEach(id => { if (!ids.has(id)) bad(title + ': unknown ' + id); });
@@ -70,6 +73,6 @@ for (const c of countries) {
 for (const id of Object.keys(changes)) if (!uses[id] || uses[id].size < 2) bad('change ' + id + ': fewer than two countries');
 console.log(countries.length, 'countries,', countries.reduce((n, c) => n + c.steps.length, 0), 'steps,', Object.keys(changes).length, 'shared changes');
 console.log(Object.keys(sources).length, 'milestones with sources');
-console.log(list.length, 'milestones,', links.length, 'links,', threads.length, 'threads');
+console.log(list.length, 'milestones,', links.length, 'links (' + sourced.length + ' with sources),', threads.length, 'threads');
 problems.forEach(p => console.log('PROBLEM', p));
 process.exitCode = problems.length ? 1 : 0;

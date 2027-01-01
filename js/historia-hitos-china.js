@@ -25,7 +25,7 @@ H.links.push(
 ['trung', 'vietnam', 'En el siglo XX, los gobiernos vietnamitas usaron a las hermanas como símbolo de resistencia.'],
 ['trung', 'seda', 'Son dos caras de la expansión Han: hacia Asia Central y hacia el sur.'],
 ['examenes', 'confucio', 'Se examinaba sobre los libros de su escuela.'],
-['examenes', 'zhuxi', 'Desde 1313 sus comentarios fueron la base de la prueba.'],
+['examenes', 'zhuxi', 'Cuando los mongoles restauraron los exámenes, en 1315, sus comentarios pasaron a ser la base de la prueba.'],
 ['examenes', 'taiping', 'Hong Xiuquan suspendió varias veces antes de creerse enviado de Dios.'],
 ['examenes', 'hangul', 'La élite que se examinaba en chino despreció el nuevo alfabeto.'],
 ['lamas', 'padma', 'Los mongoles recibieron el budismo en su forma tibetana.'],
