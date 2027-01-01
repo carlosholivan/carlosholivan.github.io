@@ -7,11 +7,17 @@ window.RELATOS_INDICE = [
     ['El Pacífico', [['polinesia', 'Polinesia y el Pacífico', 6], ['australia', 'Australia y Nueva Guinea', 6]]],
     ['Mediterráneo y Europa', [['grecia-roma', 'Grecia y Roma', 7], ['cartago', 'Cartago y las guerras púnicas', 7], ['norte-europa', 'Celtas, germanos, eslavos y vikingos', 7], ['espana', 'España', 11], ['corona-espanola', 'La Corona española y su imperio', 8], ['corona-britanica', 'La Corona británica y su imperio', 7], ['diaspora', 'Judíos y romaníes', 7]]],
     ['El mundo entero', [['mundo-moderno', 'El mundo desde 1492', 9]]],
-    ['Religiones y mitos', [['religiones', 'Las religiones del mundo', 6], ['mitos', 'Mitos del mundo', 8], ['un-solo-dios', 'El Dios único: Zoroastro, Israel y Mani', 5], ['hinduismo', 'Hinduismo, jainismo y sijismo', 6], ['budismo', 'El budismo', 7], ['tao', 'Confucio, el tao y los kami', 5], ['cristianismo', 'El cristianismo', 8], ['islam', 'El islam', 7]]]
+    ['Religiones y mitos', [['religiones', 'Las religiones del mundo', 6], ['mitos', 'Mitos del mundo', 8], ['un-solo-dios', 'El Dios único: Zoroastro, Israel y Mani', 5], ['hinduismo', 'Hinduismo, jainismo y sijismo', 6], ['budismo', 'El budismo', 7], ['tao', 'Confucio, el tao y los kami', 5], ['cristianismo', 'El cristianismo', 8], ['islam', 'El islam', 7]]],
+    ['Lenguas y escrituras', [['lenguas', 'Las lenguas del mundo', 5], ['escrituras', 'La escritura', 6], ['romances', 'Del latín al español', 5], ['ingles', 'El inglés y las germánicas', 5], ['lenguas-africa', 'Árabe, hebreo y lenguas de África', 5], ['lenguas-asia', 'El chino y las lenguas de Asia', 5], ['lenguas-vivas', 'Lenguas de América, criollas y renacidas', 5]]],
+    ['Filosofía', [['filosofia-griega', 'Grecia y Roma: la filosofía', 5], ['filosofia-asia', 'Pensar en la India, China y Japón', 5], ['filosofia-media', 'Filósofos del islam, judíos y cristianos', 5], ['filosofia-moderna', 'De Descartes a Nietzsche', 5], ['filosofia-siglo-xx', 'La filosofía desde 1900', 5], ['filosofia-sur', 'El pensamiento de África y América', 5]]],
+    ['Literatura', [['epopeyas', 'Las grandes epopeyas', 6], ['poesia', 'La poesía del mundo', 5], ['cuentos-teatro', 'Cuentos que viajan y teatros', 5], ['novela', 'La novela, de Genji a hoy', 6]]]
 ];
 /* The subjects, with their cards in js/historia-saber-<id>.js: [id, sign, groups of stories]. */
 window.RELATOS_TEMAS = [
-    ['religiones', '🛕', ['Religiones y mitos']]
+    ['religiones', '🛕', ['Religiones y mitos']],
+    ['lenguas', '🗣️', ['Lenguas y escrituras']],
+    ['filosofia', '💭', ['Filosofía']],
+    ['literatura', '📚', ['Literatura']]
 ];
 /* Relief maps of images/historia: west, south, east, north. */
 window.RELATOS_MAPAS = {

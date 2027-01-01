@@ -132,8 +132,9 @@
         };
     });
     HITOS.links.forEach(function (l) {
-        events[l[0]].links.push({ to: events[l[1]], text: l[2] });
-        events[l[1]].links.push({ to: events[l[0]], text: l[2] });
+        var sources = HITOS.linkSources[l[0] + '>' + l[1]];
+        events[l[0]].links.push({ to: events[l[1]], text: l[2], sources: sources });
+        events[l[1]].links.push({ to: events[l[0]], text: l[2], sources: sources });
     });
     var inOrder = Object.keys(events).map(function (id) { return events[id]; })
         .sort(function (a, b) { return a.from - b.from; });
@@ -1088,8 +1089,15 @@
         }
         card.appendChild(el('h4', '', 'Se relaciona con'));
         var list = el('ul');
-        e.links.forEach(function (l) { list.appendChild(eventRow(l.to, l.text)); });
+        e.links.forEach(function (l) {
+            var row = eventRow(l.to, l.text);
+            if (l.sources) row.appendChild(citedLine(l.sources));
+            list.appendChild(row);
+        });
         card.appendChild(list);
+        if (e.links.some(function (l) { return !l.sources; })) {
+            card.appendChild(el('p', 'cited', 'Las relaciones sin fuente son una lectura nuestra, todavía sin comprobar.'));
+        }
         if (HITOS.sources[e.id]) {
             card.appendChild(citedLine(HITOS.sources[e.id]));
         }

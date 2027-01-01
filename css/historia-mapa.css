@@ -121,7 +121,7 @@
 .tile:only-child { grid-column: 1 / -1; }
 .tile-sign { font-size: 1.7rem; line-height: 1.2; }
 .tile strong { font: 600 1.05rem/1.22 var(--serif); }
-.disc.sign { background: var(--soft); font-size: 1.45rem; }
+.disc.sign { background: var(--soft); color: var(--ink); font-size: 1.45rem; }
 .who .disc.sign { font-size: 1.9rem; }
 .back { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin-left: -6px; color: var(--accent); font-weight: 600; text-decoration: none; }
 .back svg { width: 20px; }
