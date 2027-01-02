@@ -143,6 +143,11 @@ html[data-theme="dark"] { --trip-muted: #aaaaaa; --photo-back: #1d1d1d; }
 .stays a { flex: 0 0 80px; }
 .stays span { color: var(--trip-muted); }
 
+/* Ticket prices: what it is on the left, how much on the right */
+.prices { margin: 12px 0 22px; padding: 0; list-style: none; }
+.prices li { display: flex; justify-content: space-between; gap: 14px; margin: 0; padding: 9px 0; border-bottom: 1px solid var(--photo-back); line-height: 1.4; }
+.prices b { flex: none; font-weight: 600; font-variant-numeric: tabular-nums; }
+
 /* Illustrated map of one day */
 .trip .day-map { display: block; width: 100%; height: auto; margin: 6px 0 20px; border-radius: 8px; }
 
