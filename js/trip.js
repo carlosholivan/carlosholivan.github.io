@@ -190,22 +190,29 @@
         if (bottom) section.insertBefore(bottom, section.querySelector('.back'));
     }
 
-    // ---------- Scores: <ul class="ratings"><li data-score="9" data-note="...">Comida</li></ul>, out of 10; the note is optional ----------
+    // ---------- Scores: <ul class="ratings"><li data-score="9" data-note="...">Comida</li></ul>, out of 10; the note is optional.
+    // Without data-score the row shows only its note and stays out of the mean ----------
 
     function spanish(number) { return String(Math.round(number * 10) / 10).replace('.', ','); }
 
     document.querySelectorAll('.ratings').forEach(function (list) {
-        var rows = Array.from(list.children), sum = 0;
+        var rows = Array.from(list.children), sum = 0, scored = 0;
         rows.forEach(function (row) {
+            if (!row.hasAttribute('data-score')) {
+                row.innerHTML = '<span>' + row.textContent + '</span><span class="note">' + (row.dataset.note || 'Sin valorar') + '</span>';
+                return;
+            }
             var score = Number(row.dataset.score);
             sum += score;
+            scored++;
             row.innerHTML = '<span>' + row.textContent + '</span><span class="bar" aria-hidden="true"><i style="width:' +
                 score * 10 + '%"></i></span><span class="score">' + spanish(score) + '</span>' +
                 (row.dataset.note ? '<span class="note">' + row.dataset.note + '</span>' : '');
         });
+        if (!scored) return;
         var mean = document.createElement('p');
         mean.className = 'rating-mean';
-        mean.innerHTML = '<strong>' + spanish(sum / rows.length) + '</strong><span>de 10, nota media</span>';
+        mean.innerHTML = '<strong>' + spanish(sum / scored) + '</strong><span>de 10, nota media</span>';
         list.before(mean);
     });
 
