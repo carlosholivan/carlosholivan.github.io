@@ -316,3 +316,5 @@ html[data-theme="dark"] .plants::after { opacity: 0.22; }
 .left-tulip::before, .right-tulip::after { background-image: url(../images/plants/tulip.svg); }
 .left-turkish-tulip::before, .right-turkish-tulip::after { background-image: url(../images/plants/turkish-tulip.svg); }
 .left-water-palm::before, .right-water-palm::after { background-image: url(../images/plants/water-palm.svg); }
+
+.trip-disclaimer { margin: 34px 0 0; padding-top: 16px; border-top: 1px solid var(--trip-line, rgba(0,0,0,.1)); color: var(--trip-muted); font-size: 0.85rem; line-height: 1.5; }
